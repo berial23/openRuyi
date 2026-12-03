@@ -5,6 +5,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 Name:           json-glib
 Version:        1.10.8
 Release:        %autorelease
@@ -18,7 +20,13 @@ BuildSystem:    meson
 
 BuildOption(conf):  -Ddocumentation=disabled
 BuildOption(conf):  -Dman=true
+%if %{with tests}
+BuildOption(conf):  -Dtests=true
+BuildOption(conf):  -Dinstalled_tests=true
+%else
 BuildOption(conf):  -Dtests=false
+BuildOption(conf):  -Dinstalled_tests=false
+%endif
 
 BuildRequires:  meson
 BuildRequires:  gettext-devel
@@ -43,6 +51,12 @@ needed to develop applications that use the json-glib library.
 %find_lang json-glib-1.0 --generate-subpackages
 
 %files -f json-glib-1.0.lang
+%if %{with tests}
+%dir %{_libexecdir}/installed-tests
+%{_libexecdir}/installed-tests/json-glib-1.0/
+%dir %{_datadir}/installed-tests
+%{_datadir}/installed-tests/json-glib-1.0/
+%endif
 %license LICENSES/LGPL-2.1-or-later.txt
 %doc NEWS README.md
 %{_libdir}/libjson-glib-1.0.so.0*
