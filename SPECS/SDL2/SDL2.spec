@@ -6,6 +6,7 @@
 # SPDX-License-Identifier: MulanPSL-2.0
 
 %bcond static 1
+%bcond tests 0
 
 Name:           SDL2
 Version:        2.32.10
@@ -42,6 +43,16 @@ BuildOption(conf):  -DSDL_STATIC=ON
 BuildOption(conf):  -DSDL_STATIC_PIC=ON
 %else
 BuildOption(conf):  -DSDL_STATIC=OFF
+%endif
+%if %{with tests}
+%if %{without static}
+%{error:Installed SDL2 tests require --with static}
+%endif
+BuildOption(conf):  -DSDL_TEST=ON
+BuildOption(conf):  -DSDL_TESTS=ON
+BuildOption(conf):  -DSDL_INSTALL_TESTS=ON
+%else
+BuildOption(conf):  -DSDL_INSTALL_TESTS=OFF
 %endif
 
 BuildRequires:  cmake
@@ -92,6 +103,10 @@ sed -i -e 's/\r//g' TODO.txt README.md WhatsNew.txt BUGS.txt LICENSE.txt CREDITS
 %install -a
 
 %files
+%if %{with tests}
+%{_libexecdir}/installed-tests/SDL2/
+%{_datadir}/installed-tests/SDL2/
+%endif
 %license LICENSE.txt
 %doc BUGS.txt CREDITS.txt README-SDL.txt
 %{_libdir}/libSDL2-2.0.so.0*
