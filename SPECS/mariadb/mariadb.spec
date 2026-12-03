@@ -386,6 +386,12 @@ rm -f %{buildroot}%{_bindir}/test-connect-t \
       %{buildroot}%{_mandir}/man1/my_safe_process.1* \
       %{buildroot}%{_mandir}/man1/mysql-test-run.pl.1* \
       %{buildroot}%{_mandir}/man1/mysql-stress-test.pl.1*
+# The PAM test files bypass the empty INSTALL_MYSQLTESTDIR setting.
+rm -f %{buildroot}/suite/plugins/pam/pam_mariadb_mtr.so \
+      %{buildroot}/suite/plugins/pam/mariadb_mtr
+rmdir %{buildroot}/suite/plugins/pam \
+       %{buildroot}/suite/plugins \
+       %{buildroot}/suite 2>/dev/null || :
 %endif
 
 # mariadb-tools.files
