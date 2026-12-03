@@ -25,7 +25,6 @@ Source1:        https://github.com/ebassi/mutest/archive/%{mutest_commit}/mutest
 BuildSystem:    meson
 
 %if %{with tests}
-BuildOption(conf):  -Dtests=true
 BuildOption(conf):  --wrap-mode=nodownload
 BuildOption(conf):  --force-fallback-for=mutest-1
 BuildOption(conf):  -Dinstalled_tests=true
