@@ -31,7 +31,6 @@ BuildOption(conf):  -DHDF5_ENABLE_ZLIB_SUPPORT=ON
 BuildOption(conf):  -DHDF5_BUILD_EXAMPLES=OFF
 BuildOption(conf):  -DBUILD_TESTING=ON
 %if %{with tests}
-BuildOption(conf):  -DHDF5_TEST_API=ON
 BuildOption(conf):  -DHDF5_TEST_API_INSTALL=ON
 %else
 BuildOption(conf):  -DHDF5_TEST_API_INSTALL=OFF
