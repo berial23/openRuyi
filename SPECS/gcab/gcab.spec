@@ -4,6 +4,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 Name:           gcab
 Version:        1.6
 Release:        %autorelease
@@ -15,6 +17,13 @@ VCS:            git:https://gitlab.gnome.org/GNOME/gcab.git
 Source0:        https://gitlab.gnome.org/GNOME/gcab/-/archive/v%{version}/gcab-v%{version}.tar.gz
 BuildSystem:    meson
 
+%if %{with tests}
+BuildOption(conf):  -Dtests=true
+BuildOption(conf):  -Dinstalled_tests=true
+%else
+BuildOption(conf):  -Dinstalled_tests=false
+%endif
+
 BuildRequires:  gettext
 BuildRequires:  git
 BuildRequires:  gtk-doc
@@ -25,6 +34,10 @@ BuildRequires:  pkgconfig(zlib)
 BuildRequires:  vala
 
 Requires:       gcab-libs
+
+%if %{with tests}
+Requires:       %{name}-libs%{?_isa} = %{version}-%{release}
+%endif
 
 %description
 gcab is a tool to manipulate Cabinet archive.
@@ -50,6 +63,12 @@ Libraries, includes, etc. to compile with the gcab library.
 %find_lang %{name} --generate-subpackages
 
 %files -f %{name}.lang
+%if %{with tests}
+%dir %{_libexecdir}/installed-tests
+%{_libexecdir}/installed-tests/libgcab-1.0/
+%dir %{_datadir}/installed-tests
+%{_datadir}/installed-tests/libgcab-1.0/
+%endif
 %doc COPYING NEWS
 %{_bindir}/gcab
 %{_mandir}/man1/gcab.1*
