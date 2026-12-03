@@ -5,6 +5,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 # CPU is the default flavor
 %global flavor @BUILD_FLAVOR@%{nil}
 %if "%{flavor}" == "rocm"
@@ -64,7 +66,13 @@ BuildOption(conf):  -DLLAMA_BUILD_NUMBER=%{build_number}
 # Source0 is an archive without .git; preserve the verified release tag commit
 BuildOption(conf):  -DLLAMA_BUILD_COMMIT=b29c606e28a01b1bc8c1351026a0fa6e616bf6c4
 BuildOption(conf):  -DLLAMA_BUILD_EXAMPLES=OFF
+%if %{with tests}
+BuildOption(conf):  -DLLAMA_BUILD_TESTS=ON
+BuildOption(conf):  -DLLAMA_BUILD_COMMON=ON
+BuildOption(conf):  -DLLAMA_TESTS_INSTALL=ON
+%else
 BuildOption(conf):  -DLLAMA_TESTS_INSTALL=OFF
+%endif
 # Building the Web UI downloads frontend assets
 BuildOption(conf):  -DLLAMA_BUILD_UI=OFF
 BuildOption(conf):  -DLLAMA_USE_PREBUILT_UI=OFF
@@ -149,6 +157,9 @@ developing applications against llama.cpp and ggml.
 LD_LIBRARY_PATH=%{_vpath_builddir}/bin %{_vpath_builddir}/bin/llama-cli --version
 
 %files
+%if %{with tests}
+%{_bindir}/test-*
+%endif
 %doc README.md
 %license LICENSE licenses/LICENSE-jsonhpp vendor/cpp-httplib/LICENSE
 %{_bindir}/llama*
