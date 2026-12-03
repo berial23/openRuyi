@@ -68,10 +68,8 @@ Source7:        https://github.com/google/libnop/archive/%{libnop_commit}/libnop
 Source8:        https://files.pythonhosted.org/packages/source/s/scikit_build_core/scikit_build_core-%{skbc_version}.tar.gz
 # Functional smoke test for the just-built torch, run by the check stage.
 Source9:        pytorch-smoke-test.py
-%if %{with tests}
 #!RemoteAsset:  sha256:745c55415660044610f7fcd3af7a6420d5de16a7dbb9ebfe2e131275676232be
 Source10:       https://github.com/google/googletest/archive/%{googletest_commit}/googletest-%{googletest_commit}.tar.gz
-%endif
 BuildSystem:    pyproject
 
 BuildOption(prep):  -n pytorch-%{commit}
