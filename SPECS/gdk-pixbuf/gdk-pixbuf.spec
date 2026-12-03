@@ -6,6 +6,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 %global glib_version 2.56.0
 
 Name:           gdk-pixbuf
@@ -23,6 +25,12 @@ BuildOption(conf):  -Dman=true
 BuildOption(conf):  -Dothers=enabled
 BuildOption(conf):  -Dandroid=disabled
 BuildOption(conf):  -Dglycin=disabled
+%if %{with tests}
+BuildOption(conf):  -Dtests=true
+BuildOption(conf):  -Dinstalled_tests=true
+%else
+BuildOption(conf):  -Dinstalled_tests=false
+%endif
 
 BuildRequires:  docbook-xsl
 BuildRequires:  gettext
@@ -57,6 +65,7 @@ Requires:       glib-devel%{?_isa} >= %{glib_version}
 This package contains the libraries and header files that are needed
 for writing applications that are using gdk-pixbuf.
 
+%if %{with tests}
 %package        tests
 Summary:        Tests for the %{name} package
 Requires:       %{name}%{?_isa} = %{version}-%{release}
@@ -64,6 +73,7 @@ Requires:       %{name}%{?_isa} = %{version}-%{release}
 %description    tests
 The %{name}-tests package contains tests that can be used to verify
 the functionality of the installed %{name} package.
+%endif
 
 %install -a
 %find_lang %{name} --generate-subpackages
@@ -101,9 +111,13 @@ gdk-pixbuf-query-loaders --update-cache
 %doc %{_datadir}/doc/gdk-pixbuf/
 %doc %{_datadir}/doc/gdk-pixdata/
 
+%if %{with tests}
 %files tests
-%{_libexecdir}/installed-tests
-%{_datadir}/installed-tests
+%dir %{_libexecdir}/installed-tests
+%{_libexecdir}/installed-tests/gdk-pixbuf/
+%dir %{_datadir}/installed-tests
+%{_datadir}/installed-tests/gdk-pixbuf/
+%endif
 
 %changelog
 %autochangelog
