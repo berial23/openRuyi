@@ -7,6 +7,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 Name:           libdrm
 Version:        2.4.134
 Release:        %autorelease
@@ -23,6 +25,11 @@ BuildOption(conf):  -Dvalgrind=disabled
 BuildOption(conf):  -Dman-pages=disabled
 BuildOption(conf):  -Dtests=true
 BuildOption(conf):  -Dcairo-tests=disabled
+%if %{with tests}
+BuildOption(conf):  -Dinstall-test-programs=true
+%else
+BuildOption(conf):  -Dinstall-test-programs=false
+%endif
 
 BuildRequires:  meson
 BuildRequires:  gcc
@@ -47,6 +54,10 @@ Requires:       linux-headers
 This package contains the header files and development libraries for libdrm.
 
 %files
+%if %{with tests}
+# Upstream only installs test programs into bindir; the driver set varies by architecture.
+%{_bindir}/*
+%endif
 %{_libdir}/lib*.so.*
 %dir %{_datadir}/libdrm
 %{_datadir}/libdrm/*.ids
