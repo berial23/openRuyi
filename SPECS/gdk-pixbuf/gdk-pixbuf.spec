@@ -26,7 +26,6 @@ BuildOption(conf):  -Dothers=enabled
 BuildOption(conf):  -Dandroid=disabled
 BuildOption(conf):  -Dglycin=disabled
 %if %{with tests}
-BuildOption(conf):  -Dtests=true
 BuildOption(conf):  -Dinstalled_tests=true
 %else
 BuildOption(conf):  -Dinstalled_tests=false
