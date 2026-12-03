@@ -44,6 +44,7 @@
 %bcond valgrind 0
 # We don't want eBPF support yet
 %bcond bpf 0
+%bcond tests 0
 
 %global base_version 262.2
 
@@ -113,7 +114,11 @@ BuildOption(conf):  -Ddefault-kill-user-processes=false
 BuildOption(conf):  -Dfirst-boot-full-preset=true
 # No Tests
 BuildOption(conf):  -Dtests=true
+%if %{with tests}
+BuildOption(conf):  -Dinstall-tests=true
+%else
 BuildOption(conf):  -Dinstall-tests=false
+%endif
 BuildOption(conf):  -Dnobody-user=nobody
 BuildOption(conf):  -Dnobody-group=nobody
 BuildOption(conf):  -Dremote=%{?with_journal_remote:enabled}%{!?with_journal_remote:disabled}
@@ -220,6 +225,11 @@ Provides:       %{_bindir}/systemctl
 Provides:       %{_bindir}/shutdown
 Provides:       syslog
 Provides:       systemd-units = %{version}-%{release}
+
+%if %{with tests}
+Requires:       %{name}-shared%{?_isa} = %{version}-%{release}
+Requires:       python3
+%endif
 
 %description
 systemd is a system and service manager that runs as PID 1 and starts the rest
@@ -804,6 +814,9 @@ fi
 %endif
 
 %files
+%if %{with tests}
+%{pkgdir}/tests/
+%endif
 %license LICENSE.GPL2 LICENSES/*.txt
 %doc README.md
 %exclude %{_docdir}/systemd/LICENSE*
