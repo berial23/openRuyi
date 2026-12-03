@@ -9,6 +9,7 @@
 # bootstrap may need to disable selinux and systemd.
 %bcond selinux 1
 %bcond systemd 1
+%bcond tests 0
 
 Name:           dbus
 Version:        1.16.2
@@ -44,12 +45,24 @@ BuildOption(conf):  -Dlibaudit=enabled
 BuildOption(conf):  -Dapparmor=disabled
 BuildOption(conf):  -Dkqueue=disabled
 BuildOption(conf):  -Dlaunchd=disabled
+%if %{with tests}
+BuildOption(conf):  -Dmodular_tests=enabled
+BuildOption(conf):  -Dinstalled_tests=true
+%else
 BuildOption(conf):  -Dmodular_tests=disabled
+BuildOption(conf):  -Dinstalled_tests=false
+%endif
 
 BuildRequires:  meson
 BuildRequires:  pkgconfig(audit)
 BuildRequires:  pkgconfig(libcap-ng)
 BuildRequires:  pkgconfig(expat)
+%if %{with tests}
+BuildRequires:  pkgconfig(glib-2.0)
+%endif
+%if %{with tests}
+BuildRequires:  pkgconfig(gio-unix-2.0)
+%endif
 BuildRequires:  pkgconfig
 %if %{with systemd}
 BuildRequires:  pkgconfig(libsystemd) >= 209
@@ -66,6 +79,10 @@ Requires:       dbus-common
 Requires:       user(messagebus)
 Requires:       dbus-tools
 Requires:       dbus-broker
+
+%if %{with tests}
+Requires:       %{name}-tools%{?_isa} = %{version}-%{release}
+%endif
 
 %description
 D-Bus is a message bus system, a simple way for applications to talk to one another.
@@ -127,6 +144,12 @@ fi
 %tmpfiles_create %{_prefix}/lib/tmpfiles.d/dbus.conf
 
 %files
+%if %{with tests}
+%dir %{_libexecdir}/installed-tests
+%{_libexecdir}/installed-tests/dbus/
+%dir %{_datadir}/installed-tests
+%{_datadir}/installed-tests/dbus/
+%endif
 %license COPYING
 %doc AUTHORS NEWS README
 %doc %{_docdir}/dbus
