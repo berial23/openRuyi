@@ -17,11 +17,9 @@ License:        MIT
 URL:            https://github.com/ebassi/graphene
 #!RemoteAsset:  sha256:922dc109d2dc5dc56617a29bd716c79dd84db31721a8493a13a5f79109a4a4ed
 Source0:        https://github.com/ebassi/graphene/archive/refs/tags/%{version}.tar.gz
-%if %{with tests}
 # Graphene 1.10.8's upstream submodule revision, used as an offline fallback.
 #!RemoteAsset:  sha256:8e5728113f7247bd6f6655dae94642f646c03b747f44724a6dc2e5f95a627d99
 Source1:        https://github.com/ebassi/mutest/archive/%{mutest_commit}/mutest-%{mutest_commit}.tar.gz
-%endif
 BuildSystem:    meson
 
 %if %{with tests}
