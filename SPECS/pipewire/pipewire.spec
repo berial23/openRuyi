@@ -55,7 +55,6 @@ BuildOption(conf):  -Dlv2=disabled
 BuildOption(conf):  -Droc=disabled
 BuildOption(conf):  -Dlibffado=disabled
 %if %{with tests}
-BuildOption(conf):  -Dtests=enabled
 BuildOption(conf):  -Dinstalled_tests=enabled
 %else
 BuildOption(conf):  -Dinstalled_tests=disabled
