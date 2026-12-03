@@ -5,16 +5,30 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 Name:           strace
 Version:        6.19
 Release:        %autorelease
 Summary:        Tracks and displays system calls associated with a running process
+%if %{with tests}
+License:        (LGPL-2.1-or-later) AND (GPL-2.0-or-later)
+%else
 License:        LGPL-2.1-or-later
+%endif
 URL:            http://strace.io/
 VCS:            git:https://github.com/strace/strace.git
 #!RemoteAsset:  sha256:e076c851eec0972486ec842164fdc54547f9d17abd3d1449de8b120f5d299143
 Source0:        https://strace.io/files/%{version}/strace-%{version}.tar.xz
 BuildSystem:    autotools
+
+%if %{with tests}
+# Keep the decoder and tests aligned with this release's bundled Linux UAPI.
+BuildOption(conf):  --enable-bundled=yes
+BuildOption(conf):  --enable-install-tests=yes
+%else
+BuildOption(conf):  --enable-install-tests=no
+%endif
 
 BuildRequires:  xz
 BuildRequires:  gzip
@@ -22,6 +36,14 @@ BuildRequires:  make
 BuildRequires:  pkgconfig(libelf)
 BuildRequires:  binutils-devel
 BuildRequires:  pkgconfig(libselinux)
+
+%if %{with tests}
+Requires:       coreutils
+Requires:       diffutils
+Requires:       gawk
+Requires:       grep
+Requires:       sed
+%endif
 
 %description
 The strace program intercepts and records the system calls called and
@@ -37,6 +59,13 @@ received by a process.
 %make_build check || echo "+++ WARNING FAILED TESTS! +++"
 
 %files
+%if %{with tests}
+%license tests/COPYING tests/GPL-2.0-or-later
+%endif
+%if %{with tests}
+%dir %{_libexecdir}/strace
+%{_libexecdir}/strace/tests*/
+%endif
 %defattr(-,root,root)
 %doc CREDITS README doc/README-linux-ptrace NEWS
 %{_bindir}/strace
