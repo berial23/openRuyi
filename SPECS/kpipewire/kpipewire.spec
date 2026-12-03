@@ -4,6 +4,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 %define kf6_version 6.18.0
 %define qt6_version 6.9.0
 
@@ -18,14 +20,24 @@ Name:           kpipewire
 Version:        6.8.2
 Release:        %autorelease
 Summary:        PipeWire integration for KDE Plasma
+%if %{with tests}
+License:        (LGPL-2.0-only AND LGPL-3.0-only) AND (LGPL-2.0-or-later AND LGPL-2.1-or-later)
+%else
 License:        LGPL-2.0-only AND LGPL-3.0-only
+%endif
 URL:            https://www.kde.org
 VCS:            git:https://invent.kde.org/plasma/kpipewire.git
 #!RemoteAsset:  sha256:2e31626f72cb2154fef14e922cb6021f970bf8d87568ab8163b720dd1a7c17a5
 Source:         https://invent.kde.org/plasma/%{name}/-/archive/v%{version}/%{name}-v%{version}.tar.gz
 BuildSystem:    cmake
 
+%if %{with tests}
+BuildOption(conf):  -DBUILD_TESTING=ON
+BuildOption(conf):  -DINSTALL_TESTS=ON
+%else
 BuildOption(conf):  -DBUILD_TESTING=OFF
+BuildOption(conf):  -DINSTALL_TESTS=OFF
+%endif
 
 BuildRequires:  kf6-extra-cmake-modules
 BuildRequires:  pkgconfig
@@ -52,6 +64,22 @@ BuildRequires:  pkgconfig(libpipewire-0.3)
 BuildRequires:  pkgconfig(libswscale)
 BuildRequires:  pkgconfig(libva)
 BuildRequires:  pkgconfig(libva-drm)
+%if %{with tests}
+BuildRequires:  pkgconfig(wayland-client)
+
+# Programs used by the upstream build-time integration tests.
+BuildRequires:  dbus-tools
+BuildRequires:  pipewire
+BuildRequires:  procps
+BuildRequires:  pulseaudio
+BuildRequires:  qt6-qtbase-gui
+BuildRequires:  wireplumber
+%endif
+
+%if %{with tests}
+Requires:       kf6-kirigami
+Requires:       plasma-workspace
+%endif
 
 %description
 KPipeWire provides PipeWire integration for the Plasma desktop and mobile shells.
@@ -73,6 +101,13 @@ which use KPipeWire.
 %find_lang %{name} --with-qt --all-name --generate-subpackages
 
 %files -f %{name}.lang
+%if %{with tests}
+%{_bindir}/recordme
+%{_bindir}/kpipewireheadlesstest
+%{_bindir}/xdp-recordme
+%{_datadir}/applications/org.kde.recordme.desktop
+%{_datadir}/applications/org.kde.kpipewireheadlesstest.desktop
+%endif
 %doc README.md
 %license LICENSES/*
 %{_kf6_libdir}/libKPipeWire.so.*
