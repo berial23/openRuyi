@@ -6,6 +6,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 %global srcname dbus-python
 
 Name:           python-dbus-python
@@ -23,6 +25,9 @@ BuildSystem:    pyproject
 
 BuildOption(install):  dbus
 
+%if %{with tests}
+BuildRequires:  dbus-tools
+%endif
 BuildRequires:  meson
 BuildRequires:  ninja
 BuildRequires:  patchelf
@@ -41,6 +46,11 @@ Provides:       dbus-python
 Provides:       python3-dbus-python = %{version}-%{release}
 Provides:       python3-dbus-python%{?_isa} = %{version}-%{release}
 %python_provide python3-dbus-python
+
+%if %{with tests}
+Requires:       dbus-tools
+Requires:       python3dist(pygobject)
+%endif
 
 %description
 D-Bus python bindings for use with python programs.
@@ -63,7 +73,11 @@ sed -i -e "/^ *'ninja'/d" -e "/^ *'patchelf'/d" pyproject.toml
 %pyproject_buildrequires -p
 
 %conf -a
-%meson
+%if %{with tests}
+%meson -Dtests=enabled -Dinstalled_tests=true
+%else
+%meson -Dinstalled_tests=false
+%endif
 
 %build -a
 %meson_build
@@ -79,6 +93,12 @@ find %{buildroot}%{_prefix}/include -path '*/dbus_python/*' -delete
 find %{buildroot}%{_prefix}/include -name 'dbus_python' -type d -exec rm -rf {} +
 
 %files -f %{pyproject_files}
+%if %{with tests}
+%dir %{_libexecdir}/installed-tests
+%{_libexecdir}/installed-tests/dbus-python/
+%dir %{_datadir}/installed-tests
+%{_datadir}/installed-tests/dbus-python/
+%endif
 %doc NEWS
 %license COPYING
 %{python3_sitearch}/*.so
