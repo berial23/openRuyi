@@ -4,6 +4,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 Name:           kronosnet
 Version:        1.33
 Release:        %autorelease
@@ -18,6 +20,11 @@ BuildSystem:    autotools
 BuildOption(conf):  --disable-libknet-sctp
 BuildOption(conf):  --disable-libnozzle
 BuildOption(conf):  --disable-static
+%if %{with tests}
+BuildOption(conf):  --enable-install-tests
+%else
+BuildOption(conf):  --disable-install-tests
+%endif
 
 BuildRequires:  autoconf
 BuildRequires:  automake
@@ -63,6 +70,9 @@ rm -rf %{buildroot}%{_docdir}/%{name}
 # that are not available inside the build chroot.
 
 %files
+%if %{with tests}
+%{_libdir}/kronosnet/tests/
+%endif
 %doc README README.licence
 %license COPYING.applications COPYING.libraries COPYRIGHT
 %{_libdir}/libknet.so.*
