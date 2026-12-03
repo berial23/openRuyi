@@ -66,7 +66,6 @@ BuildRequires:  pkgconfig(libva)
 BuildRequires:  pkgconfig(libva-drm)
 %if %{with tests}
 BuildRequires:  pkgconfig(wayland-client)
-
 # Programs used by the upstream build-time integration tests.
 BuildRequires:  dbus-tools
 BuildRequires:  pipewire
