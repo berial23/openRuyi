@@ -4,6 +4,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 Name:           ibus
 Version:        1.5.33
 Release:        %autorelease
@@ -28,6 +30,12 @@ BuildOption(conf):  --enable-introspection
 BuildOption(conf):  --disable-dconf
 BuildOption(conf):  --disable-appindicator
 BuildOption(conf):  --disable-emoji-dict
+%if %{with tests}
+BuildOption(conf):  --enable-tests
+BuildOption(conf):  --enable-install-tests
+%else
+BuildOption(conf):  --disable-install-tests
+%endif
 # These tests need GUI environment
 BuildOption(check):  DISABLE_GUI_TESTS="ibus-compose ibus-keypress test-stress xkb-latin-layouts"
 
@@ -41,6 +49,13 @@ BuildRequires:  pkgconfig(libsystemd)
 BuildRequires:  unicode-ucd
 BuildRequires:  automake
 BuildRequires:  vala
+
+%if %{with tests}
+Requires:       %{name}-devel%{?_isa} = %{version}-%{release}
+Requires:       dbus-tools
+Requires:       iso-codes
+Requires:       python3dist(pygobject)
+%endif
 
 %description
 IBus means Intelligent Input Bus. It is an input framework for Linux OS.
@@ -100,6 +115,16 @@ make -C ui/gtk3 maintainer-clean-generic
 %{_datadir}/man/man1/ibus-setup.1.gz
 
 %files -f %{name}10.lang
+%if %{with tests}
+%{_bindir}/ibus-desktop-testing-runner
+%{_libexecdir}/ibus-desktop-testing-autostart
+%{_libexecdir}/ibus-desktop-testing-module
+%dir %{_libexecdir}/installed-tests
+%{_libexecdir}/installed-tests/ibus/
+%dir %{_datadir}/installed-tests
+%{_datadir}/installed-tests/ibus/
+%{_datadir}/ibus/tests/
+%endif
 %license COPYING
 %{_bindir}/ibus
 %{_bindir}/ibus-daemon
