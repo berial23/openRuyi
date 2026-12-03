@@ -5,6 +5,8 @@
 #
 # SPDX-License-Identifier: MulanPSL-2.0
 
+%bcond tests 0
+
 Name:           hdf5
 Version:        2.2.0
 Release:        %autorelease
@@ -28,6 +30,12 @@ BuildOption(conf):  -DHDF5_INSTALL_CMAKE_DIR=%{_lib}/cmake/hdf5
 BuildOption(conf):  -DHDF5_ENABLE_ZLIB_SUPPORT=ON
 BuildOption(conf):  -DHDF5_BUILD_EXAMPLES=OFF
 BuildOption(conf):  -DBUILD_TESTING=ON
+%if %{with tests}
+BuildOption(conf):  -DHDF5_TEST_API=ON
+BuildOption(conf):  -DHDF5_TEST_API_INSTALL=ON
+%else
+BuildOption(conf):  -DHDF5_TEST_API_INSTALL=OFF
+%endif
 BuildOption(conf):  -DCMAKE_SKIP_RPATH=ON
 BuildOption(conf):  -DHDF5_ENABLE_SZIP_SUPPORT=ON
 
@@ -63,6 +71,10 @@ HDF5 development headers and libraries.
 export LD_LIBRARY_PATH="$PWD/%{_vpath_builddir}/bin${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 
 %files
+%if %{with tests}
+%{_bindir}/h5_api_test
+%{_bindir}/testhdf5
+%endif
 %doc ACKNOWLEDGMENTS README.md
 %license %{_datadir}/LICENSE
 %{_docdir}/HDF5/CHANGELOG.md
