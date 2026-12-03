@@ -95,6 +95,23 @@ KPipeWire provides PipeWire integration for the Plasma desktop and mobile shells
 This package provides the development files needed to build applications
 which use KPipeWire.
 
+%check
+export QT_QPA_PLATFORM=offscreen
+export QT_QUICK_BACKEND=software
+export KDECI_BUILD=1
+export XDG_RUNTIME_DIR="$(mktemp -d)"
+trap 'rm -rf "$XDG_RUNTIME_DIR"' EXIT
+check_wrapper=()
+%if %{with tests}
+check_wrapper=(dbus-run-session --)
+%endif
+# The ctest macro expands to multiple lines, so run it in a shell function.
+run_ctest() {
+%ctest
+}
+export -f run_ctest
+"${check_wrapper[@]}" bash -c run_ctest
+
 %install -a
 # Use langpacks macro to auto-split translations
 %find_lang %{name} --with-qt --all-name --generate-subpackages
