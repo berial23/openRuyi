@@ -67,8 +67,6 @@ BuildOption(conf):  -DLLAMA_BUILD_NUMBER=%{build_number}
 BuildOption(conf):  -DLLAMA_BUILD_COMMIT=b29c606e28a01b1bc8c1351026a0fa6e616bf6c4
 BuildOption(conf):  -DLLAMA_BUILD_EXAMPLES=OFF
 %if %{with tests}
-BuildOption(conf):  -DLLAMA_BUILD_TESTS=ON
-BuildOption(conf):  -DLLAMA_BUILD_COMMON=ON
 BuildOption(conf):  -DLLAMA_TESTS_INSTALL=ON
 %else
 BuildOption(conf):  -DLLAMA_TESTS_INSTALL=OFF
