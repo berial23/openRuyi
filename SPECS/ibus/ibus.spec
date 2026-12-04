@@ -27,12 +27,13 @@ BuildOption(conf):  --enable-gtk3
 BuildOption(conf):  --enable-wayland
 BuildOption(conf):  --enable-introspection
 # We don't have these dependencies now
-BuildOption(conf):  --disable-dconf
 BuildOption(conf):  --disable-appindicator
 BuildOption(conf):  --disable-emoji-dict
 %if %{with tests}
+BuildOption(conf):  --enable-dconf
 BuildOption(conf):  --enable-install-tests
 %else
+BuildOption(conf):  --disable-dconf
 BuildOption(conf):  --disable-install-tests
 %endif
 # These tests need GUI environment
@@ -50,6 +51,7 @@ BuildRequires:  automake
 BuildRequires:  vala
 
 %if %{with tests}
+BuildRequires:  pkgconfig(dconf)
 Requires:       %{name}-devel%{?_isa} = %{version}-%{release}
 Requires:       dbus-tools
 Requires:       iso-codes
@@ -115,6 +117,7 @@ make -C ui/gtk3 maintainer-clean-generic
 
 %files -f %{name}10.lang
 %if %{with tests}
+%{_libexecdir}/ibus-dconf
 %{_bindir}/ibus-desktop-testing-runner
 %{_libexecdir}/ibus-desktop-testing-autostart
 %{_libexecdir}/ibus-desktop-testing-module
