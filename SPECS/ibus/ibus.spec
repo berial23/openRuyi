@@ -118,6 +118,13 @@ make -C ui/gtk3 maintainer-clean-generic
 %files -f %{name}10.lang
 %if %{with tests}
 %{_libexecdir}/ibus-dconf
+%dir %{_sysconfdir}/dconf/db/ibus.d
+%config(noreplace) %{_sysconfdir}/dconf/db/ibus.d/00-upstream-settings
+%config(noreplace) %{_sysconfdir}/dconf/profile/ibus
+%{_datadir}/GConf/gsettings/ibus.convert
+%{_datadir}/glib-2.0/schemas/org.freedesktop.ibus.gschema.xml
+%{_mandir}/man5/00-upstream-settings.5*
+%{_mandir}/man5/ibus.5*
 %{_bindir}/ibus-desktop-testing-runner
 %{_libexecdir}/ibus-desktop-testing-autostart
 %{_libexecdir}/ibus-desktop-testing-module
