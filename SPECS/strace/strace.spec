@@ -22,9 +22,9 @@ VCS:            git:https://github.com/strace/strace.git
 Source0:        https://strace.io/files/%{version}/strace-%{version}.tar.xz
 BuildSystem:    autotools
 
-%if %{with tests}
-# Keep the decoder and tests aligned with this release's bundled Linux UAPI.
+# Keep the decoder aligned with this release's bundled Linux UAPI in both profiles.
 BuildOption(conf):  --enable-bundled=yes
+%if %{with tests}
 BuildOption(conf):  --enable-install-tests=yes
 %else
 BuildOption(conf):  --enable-install-tests=no
