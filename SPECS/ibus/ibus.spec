@@ -31,7 +31,6 @@ BuildOption(conf):  --disable-dconf
 BuildOption(conf):  --disable-appindicator
 BuildOption(conf):  --disable-emoji-dict
 %if %{with tests}
-BuildOption(conf):  --enable-tests
 BuildOption(conf):  --enable-install-tests
 %else
 BuildOption(conf):  --disable-install-tests
