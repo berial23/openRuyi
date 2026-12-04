@@ -18,7 +18,6 @@ Source0:        https://gitlab.gnome.org/GNOME/gcab/-/archive/v%{version}/gcab-v
 BuildSystem:    meson
 
 %if %{with tests}
-BuildOption(conf):  -Dtests=true
 BuildOption(conf):  -Dinstalled_tests=true
 %else
 BuildOption(conf):  -Dinstalled_tests=false
