@@ -1,0 +1,467 @@
+[
+  {
+    "package": "mesa",
+    "version": "26.3.1",
+    "architecture": "x86_64",
+    "mode": "OFF",
+    "commit": "78a3c527b4561326d06fee310ec4cf1482487cec",
+    "spec_sha256": "798e96efc5669083cc03c89d410d76448c0ecd183589c5236955e08df6d955bb",
+    "build_method": "native openRuyi container rpmbuild",
+    "OBS_status": "unresolvable: nothing provides python(abi) = 3.14 needed by meson, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap)",
+    "build": "PASS",
+    "installation": "PASS",
+    "payload": "PASS_ABSENT",
+    "smoke": "PASS",
+    "test_entry_count": 0,
+    "test_counts": {},
+    "test_entries": [],
+    "rpms": [
+      {
+        "name": "libgbm",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "x86_64",
+        "sha256": "bc13689af5821ec4db77be9bfb5a2e9e6efd30ec625f8949376b24e39584a3a3"
+      },
+      {
+        "name": "mesa-dril",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "x86_64",
+        "sha256": "65a158eddeb7ac641aac3addd102f438e31bfaeb69fa6d502f312e9f2b145dcd"
+      },
+      {
+        "name": "mesa-drirc",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "noarch",
+        "sha256": "524e2edfa39ebcebcfe2d226383e36b4b2e409bdc325ade284e118a116216ec6"
+      },
+      {
+        "name": "mesa-gallium",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "x86_64",
+        "sha256": "aadf9cea97c1955a53716010b7747ab03e1eceec5ce4df51294e016d32357b33"
+      },
+      {
+        "name": "mesa-gl",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "x86_64",
+        "sha256": "6445e7e5b2cff2e32e4d46db512559d2a95d801481d64b481977d6fa1533b386"
+      },
+      {
+        "name": "mesa-gl-ext-headers",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "noarch",
+        "sha256": "90f612aa0c3234919d21b3adb934c298c2d3acc536af739c2dcb746f7d54dd03"
+      },
+      {
+        "name": "mesa-va",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "x86_64",
+        "sha256": "e6e3468f969bdcce417dbbe39695791cfd2a928b1b42f631c5925e8e61c53baa"
+      },
+      {
+        "name": "mesa-vulkan-drivers",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "x86_64",
+        "sha256": "bd0ff5b3a9b78eef3f9bc2a6f8bbcd290d2659e7fcf9fc96ea508ce331097777"
+      },
+      {
+        "name": "mesa-vulkan-layers",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "x86_64",
+        "sha256": "c3b13cf8c71b87b6f70365641c8a1cbc8bbe207f4e29f7ff3c00b6c58844dfed"
+      }
+    ],
+    "evidence": {
+      "scripts": "mesa/x86_64-off/scripts",
+      "logs": "mesa/x86_64-off/logs.tar.gz",
+      "installation": "mesa/x86_64-off/installation.log",
+      "build": "mesa/x86_64-off/build-logs.tar.gz"
+    },
+    "build_check_counts": {
+      "Ok": 20,
+      "Fail": 0,
+      "Skipped": null
+    }
+  },
+  {
+    "package": "mesa",
+    "version": "26.3.1",
+    "architecture": "x86_64",
+    "mode": "ON",
+    "commit": "78a3c527b4561326d06fee310ec4cf1482487cec",
+    "spec_sha256": "798e96efc5669083cc03c89d410d76448c0ecd183589c5236955e08df6d955bb",
+    "build_method": "native openRuyi container rpmbuild",
+    "OBS_status": "unresolvable: nothing provides python(abi) = 3.14 needed by meson, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap)",
+    "build": "PASS",
+    "installation": "PASS",
+    "payload": "PASS",
+    "smoke": "PASS",
+    "test_entry_count": 9,
+    "test_counts": {
+      "BLOCKED_HARDWARE": 9
+    },
+    "test_entries": [
+      {
+        "name": "/usr/bin/intel_gfx11_mi_builder_test",
+        "path": "/usr/bin/intel_gfx11_mi_builder_test",
+        "kind": "native",
+        "command": [
+          "/usr/bin/intel_gfx11_mi_builder_test"
+        ],
+        "status": "BLOCKED_HARDWARE",
+        "prerequisites": [
+          "Intel GPU generation matching intel_gfx11_mi_builder_test",
+          "matching Intel kernel DRM driver and accessible card/render node"
+        ],
+        "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+        "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+        "script_directory": "scripts",
+        "final_status": "BLOCKED_HARDWARE"
+      },
+      {
+        "name": "/usr/bin/intel_gfx125_mi_builder_test",
+        "path": "/usr/bin/intel_gfx125_mi_builder_test",
+        "kind": "native",
+        "command": [
+          "/usr/bin/intel_gfx125_mi_builder_test"
+        ],
+        "status": "BLOCKED_HARDWARE",
+        "prerequisites": [
+          "Intel GPU generation matching intel_gfx125_mi_builder_test",
+          "matching Intel kernel DRM driver and accessible card/render node"
+        ],
+        "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+        "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+        "script_directory": "scripts",
+        "final_status": "BLOCKED_HARDWARE"
+      },
+      {
+        "name": "/usr/bin/intel_gfx12_mi_builder_test",
+        "path": "/usr/bin/intel_gfx12_mi_builder_test",
+        "kind": "native",
+        "command": [
+          "/usr/bin/intel_gfx12_mi_builder_test"
+        ],
+        "status": "BLOCKED_HARDWARE",
+        "prerequisites": [
+          "Intel GPU generation matching intel_gfx12_mi_builder_test",
+          "matching Intel kernel DRM driver and accessible card/render node"
+        ],
+        "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+        "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+        "script_directory": "scripts",
+        "final_status": "BLOCKED_HARDWARE"
+      },
+      {
+        "name": "/usr/bin/intel_gfx20_mi_builder_test",
+        "path": "/usr/bin/intel_gfx20_mi_builder_test",
+        "kind": "native",
+        "command": [
+          "/usr/bin/intel_gfx20_mi_builder_test"
+        ],
+        "status": "BLOCKED_HARDWARE",
+        "prerequisites": [
+          "Intel GPU generation matching intel_gfx20_mi_builder_test",
+          "matching Intel kernel DRM driver and accessible card/render node"
+        ],
+        "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+        "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+        "script_directory": "scripts",
+        "final_status": "BLOCKED_HARDWARE"
+      },
+      {
+        "name": "/usr/bin/intel_gfx30_mi_builder_test",
+        "path": "/usr/bin/intel_gfx30_mi_builder_test",
+        "kind": "native",
+        "command": [
+          "/usr/bin/intel_gfx30_mi_builder_test"
+        ],
+        "status": "BLOCKED_HARDWARE",
+        "prerequisites": [
+          "Intel GPU generation matching intel_gfx30_mi_builder_test",
+          "matching Intel kernel DRM driver and accessible card/render node"
+        ],
+        "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+        "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+        "script_directory": "scripts",
+        "final_status": "BLOCKED_HARDWARE"
+      },
+      {
+        "name": "/usr/bin/intel_gfx7_mi_builder_test",
+        "path": "/usr/bin/intel_gfx7_mi_builder_test",
+        "kind": "native",
+        "command": [
+          "/usr/bin/intel_gfx7_mi_builder_test"
+        ],
+        "status": "BLOCKED_HARDWARE",
+        "prerequisites": [
+          "Intel GPU generation matching intel_gfx7_mi_builder_test",
+          "matching Intel kernel DRM driver and accessible card/render node"
+        ],
+        "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+        "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+        "script_directory": "scripts",
+        "final_status": "BLOCKED_HARDWARE"
+      },
+      {
+        "name": "/usr/bin/intel_gfx8_mi_builder_test",
+        "path": "/usr/bin/intel_gfx8_mi_builder_test",
+        "kind": "native",
+        "command": [
+          "/usr/bin/intel_gfx8_mi_builder_test"
+        ],
+        "status": "BLOCKED_HARDWARE",
+        "prerequisites": [
+          "Intel GPU generation matching intel_gfx8_mi_builder_test",
+          "matching Intel kernel DRM driver and accessible card/render node"
+        ],
+        "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+        "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+        "script_directory": "scripts",
+        "final_status": "BLOCKED_HARDWARE"
+      },
+      {
+        "name": "/usr/bin/intel_gfx9_mi_builder_test",
+        "path": "/usr/bin/intel_gfx9_mi_builder_test",
+        "kind": "native",
+        "command": [
+          "/usr/bin/intel_gfx9_mi_builder_test"
+        ],
+        "status": "BLOCKED_HARDWARE",
+        "prerequisites": [
+          "Intel GPU generation matching intel_gfx9_mi_builder_test",
+          "matching Intel kernel DRM driver and accessible card/render node"
+        ],
+        "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+        "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+        "script_directory": "scripts",
+        "final_status": "BLOCKED_HARDWARE"
+      },
+      {
+        "name": "/usr/bin/intel_hsw_mi_builder_test",
+        "path": "/usr/bin/intel_hsw_mi_builder_test",
+        "kind": "native",
+        "command": [
+          "/usr/bin/intel_hsw_mi_builder_test"
+        ],
+        "status": "BLOCKED_HARDWARE",
+        "prerequisites": [
+          "Intel GPU generation matching intel_hsw_mi_builder_test",
+          "matching Intel kernel DRM driver and accessible card/render node"
+        ],
+        "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+        "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+        "script_directory": "scripts",
+        "final_status": "BLOCKED_HARDWARE"
+      }
+    ],
+    "rpms": [
+      {
+        "name": "libgbm",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211on",
+        "arch": "x86_64",
+        "sha256": "c5f129a05c9853e5f04a31e1e75c12ca73b6c10304812552257f0b56908e4194"
+      },
+      {
+        "name": "mesa-dril",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211on",
+        "arch": "x86_64",
+        "sha256": "407cbe8f4eece3488e08fda5cc3198d610b2d0d673e1b6215967dc60c1ccbf1d"
+      },
+      {
+        "name": "mesa-drirc",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211on",
+        "arch": "noarch",
+        "sha256": "34ac595e42791574c62fcca69c06b330bc80744f5ad731ac96df7d13634dd798"
+      },
+      {
+        "name": "mesa-gallium",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211on",
+        "arch": "x86_64",
+        "sha256": "4709ca0a4834953ff090c5c95953aa240626d6b70d6084d4385591948b2671ca"
+      },
+      {
+        "name": "mesa-gl",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211on",
+        "arch": "x86_64",
+        "sha256": "98efb7d638de4f01ee0463ac355cbb651d0d6934aed0da7f4173f6fa7b385635"
+      },
+      {
+        "name": "mesa-gl-ext-headers",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211on",
+        "arch": "noarch",
+        "sha256": "5c322201020a7b0340125c117b5cf014a1a189863f5cf19adc4eb71a948680eb"
+      },
+      {
+        "name": "mesa-va",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211on",
+        "arch": "x86_64",
+        "sha256": "843cbb3a5c5faed7711265d6da4e855ee8c7172c65b8e9fd8863bf8ab814e040"
+      },
+      {
+        "name": "mesa-vulkan-drivers",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211on",
+        "arch": "x86_64",
+        "sha256": "b45404b85c9887678a10be883ee1045bb287bb916e7e272223415b268903061a"
+      },
+      {
+        "name": "mesa-vulkan-layers",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211on",
+        "arch": "x86_64",
+        "sha256": "0414fd40d7a9f9fee2c4f5bcde7f975785cdea23e9b2ae78744cc196c0aedcb7"
+      }
+    ],
+    "evidence": {
+      "scripts": "mesa/x86_64-on/scripts",
+      "logs": "mesa/x86_64-on/logs.tar.gz",
+      "installation": "mesa/x86_64-on/installation.log",
+      "build": "mesa/x86_64-on/build-logs.tar.gz"
+    },
+    "build_check_counts": {
+      "Ok": 108,
+      "Fail": 0,
+      "Skipped": 1
+    }
+  },
+  {
+    "package": "mesa",
+    "version": "26.3.1",
+    "architecture": "riscv64",
+    "mode": "OFF",
+    "commit": "78a3c527b4561326d06fee310ec4cf1482487cec",
+    "spec_sha256": "798e96efc5669083cc03c89d410d76448c0ecd183589c5236955e08df6d955bb",
+    "build_method": "native openRuyi container rpmbuild",
+    "OBS_status": "unresolvable: nothing provides python3.15dist(packaging) needed by python3-rpm-generators, nothing provides python(abi) = 3.15 needed by python3-rpm-generators, (got version 3.14 provided by python3), (got version 3.14 provided by python3), (got version 3.14 provided by python3-bootstrap)",
+    "build": "PASS",
+    "installation": "PASS",
+    "payload": "PASS_ABSENT",
+    "smoke": "PASS",
+    "test_entry_count": 0,
+    "test_counts": {},
+    "test_entries": [],
+    "rpms": [
+      {
+        "name": "libgbm",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "riscv64",
+        "sha256": "118e20f2dfc4e047710640cd7554e8e0ea2b29a42367c23247df521213341b3c"
+      },
+      {
+        "name": "mesa-dril",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "riscv64",
+        "sha256": "d76687d99db3a4bd32770b5e0f0f763e8229a07d3b198a7716d003258b0cd3b0"
+      },
+      {
+        "name": "mesa-drirc",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "noarch",
+        "sha256": "db0cf844dcbdcc4d838a6c6b10baf66a220fe0c2cc7819f30d8230a59ff107a2"
+      },
+      {
+        "name": "mesa-gallium",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "riscv64",
+        "sha256": "24c984c8d1089388ae37177ae95986cf4474abfc610da96534b93e5a93f3683c"
+      },
+      {
+        "name": "mesa-gl",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "riscv64",
+        "sha256": "50140ae06184fabcf6fb3449d230cdadeb038c23731817204a8523402fb84b9c"
+      },
+      {
+        "name": "mesa-gl-ext-headers",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "noarch",
+        "sha256": "d00f4664e2096f6e371ff2747f7d3623a3654af281357158fae9372878e71870"
+      },
+      {
+        "name": "mesa-va",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "riscv64",
+        "sha256": "30f89d0e815c65aabd5dca3f498c4727186dc00a43f46846696ba834169569c6"
+      },
+      {
+        "name": "mesa-vulkan-drivers",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "riscv64",
+        "sha256": "29da4b030516de81918fd73ccf6081b23c57b41f07b33ba3e69c9e58b4ee28d7"
+      },
+      {
+        "name": "mesa-vulkan-layers",
+        "version": "26.3.1",
+        "release": "1.nor.it20261211off",
+        "arch": "riscv64",
+        "sha256": "75b016e479d85f70e9c76b32de53e4b2fa0508e07a8f2db6c09f477860106c71"
+      }
+    ],
+    "evidence": {
+      "scripts": "mesa/riscv64-off/scripts",
+      "logs": "mesa/riscv64-off/logs.tar.gz",
+      "installation": "mesa/riscv64-off/installation.log",
+      "build": "mesa/riscv64-off/build-logs.tar.gz"
+    },
+    "build_check_counts": {
+      "Ok": 20,
+      "Fail": 0,
+      "Skipped": null
+    }
+  },
+  {
+    "package": "mesa",
+    "version": "26.3.1",
+    "architecture": "riscv64",
+    "mode": "ON",
+    "commit": "78a3c527b4561326d06fee310ec4cf1482487cec",
+    "spec_sha256": "798e96efc5669083cc03c89d410d76448c0ecd183589c5236955e08df6d955bb",
+    "build_method": "native openRuyi container rpmbuild",
+    "OBS_status": "unresolvable: nothing provides python3.15dist(packaging) needed by python3-rpm-generators, nothing provides python(abi) = 3.15 needed by python3-rpm-generators, (got version 3.14 provided by python3), (got version 3.14 provided by python3), (got version 3.14 provided by python3-bootstrap)",
+    "build": "FAIL",
+    "installation": "NOT RUN",
+    "payload": "NOT RUN",
+    "smoke": "NOT RUN",
+    "test_entry_count": 0,
+    "test_counts": {},
+    "test_entries": [],
+    "rpms": [],
+    "evidence": {
+      "scripts": "mesa/riscv64-on/scripts",
+      "logs": "mesa/riscv64-on/logs.tar.gz",
+      "installation": null,
+      "build": "mesa/riscv64-on/build-logs.tar.gz"
+    },
+    "build_check_counts": {
+      "Ok": 105,
+      "Fail": 1,
+      "Skipped": 1
+    },
+    "build_failure_reason": "The %check lp_test_arit case reports round.v1/round.v4 mismatches at +/-0.5 (expected signed zero, produced +/-1). No successful ON RPMs were produced."
+  }
+]

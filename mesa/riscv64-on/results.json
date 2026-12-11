@@ -1,0 +1,30 @@
+{
+  "package": "mesa",
+  "version": "26.3.1",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "commit": "78a3c527b4561326d06fee310ec4cf1482487cec",
+  "spec_sha256": "798e96efc5669083cc03c89d410d76448c0ecd183589c5236955e08df6d955bb",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: nothing provides python3.15dist(packaging) needed by python3-rpm-generators, nothing provides python(abi) = 3.15 needed by python3-rpm-generators, (got version 3.14 provided by python3), (got version 3.14 provided by python3), (got version 3.14 provided by python3-bootstrap)",
+  "build": "FAIL",
+  "installation": "NOT RUN",
+  "payload": "NOT RUN",
+  "smoke": "NOT RUN",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [],
+  "evidence": {
+    "scripts": "mesa/riscv64-on/scripts",
+    "logs": "mesa/riscv64-on/logs.tar.gz",
+    "installation": null,
+    "build": "mesa/riscv64-on/build-logs.tar.gz"
+  },
+  "build_check_counts": {
+    "Ok": 105,
+    "Fail": 1,
+    "Skipped": 1
+  },
+  "build_failure_reason": "The %check lp_test_arit case reports round.v1/round.v4 mismatches at +/-0.5 (expected signed zero, produced +/-1). No successful ON RPMs were produced."
+}

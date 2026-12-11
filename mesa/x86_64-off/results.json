@@ -1,0 +1,93 @@
+{
+  "package": "mesa",
+  "version": "26.3.1",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "commit": "78a3c527b4561326d06fee310ec4cf1482487cec",
+  "spec_sha256": "798e96efc5669083cc03c89d410d76448c0ecd183589c5236955e08df6d955bb",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: nothing provides python(abi) = 3.14 needed by meson, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap)",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "libgbm",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "bc13689af5821ec4db77be9bfb5a2e9e6efd30ec625f8949376b24e39584a3a3"
+    },
+    {
+      "name": "mesa-dril",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "65a158eddeb7ac641aac3addd102f438e31bfaeb69fa6d502f312e9f2b145dcd"
+    },
+    {
+      "name": "mesa-drirc",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "noarch",
+      "sha256": "524e2edfa39ebcebcfe2d226383e36b4b2e409bdc325ade284e118a116216ec6"
+    },
+    {
+      "name": "mesa-gallium",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "aadf9cea97c1955a53716010b7747ab03e1eceec5ce4df51294e016d32357b33"
+    },
+    {
+      "name": "mesa-gl",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "6445e7e5b2cff2e32e4d46db512559d2a95d801481d64b481977d6fa1533b386"
+    },
+    {
+      "name": "mesa-gl-ext-headers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "noarch",
+      "sha256": "90f612aa0c3234919d21b3adb934c298c2d3acc536af739c2dcb746f7d54dd03"
+    },
+    {
+      "name": "mesa-va",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "e6e3468f969bdcce417dbbe39695791cfd2a928b1b42f631c5925e8e61c53baa"
+    },
+    {
+      "name": "mesa-vulkan-drivers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "bd0ff5b3a9b78eef3f9bc2a6f8bbcd290d2659e7fcf9fc96ea508ce331097777"
+    },
+    {
+      "name": "mesa-vulkan-layers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "c3b13cf8c71b87b6f70365641c8a1cbc8bbe207f4e29f7ff3c00b6c58844dfed"
+    }
+  ],
+  "evidence": {
+    "scripts": "mesa/x86_64-off/scripts",
+    "logs": "mesa/x86_64-off/logs.tar.gz",
+    "installation": "mesa/x86_64-off/installation.log",
+    "build": "mesa/x86_64-off/build-logs.tar.gz"
+  },
+  "build_check_counts": {
+    "Ok": 20,
+    "Fail": 0,
+    "Skipped": null
+  }
+}

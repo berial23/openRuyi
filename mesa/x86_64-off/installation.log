@@ -1,0 +1,253 @@
+COMMAND: ["dnf", "-y", "--setopt=install_weak_deps=False", "--setopt=localpkg_gpgcheck=False", "--setopt=optional_metadata_types=filelists", "--refresh", "install", "/bundle/rpms/libgbm-26.3.1-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/mesa-dril-26.3.1-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/mesa-drirc-26.3.1-1.nor.it20261211off.noarch.rpm", "/bundle/rpms/mesa-gallium-26.3.1-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/mesa-gl-26.3.1-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/mesa-gl-ext-headers-26.3.1-1.nor.it20261211off.noarch.rpm", "/bundle/rpms/mesa-va-26.3.1-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/mesa-vulkan-drivers-26.3.1-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/mesa-vulkan-layers-26.3.1-1.nor.it20261211off.x86_64.rpm"]
+EXIT: 0
+Updating and loading repositories:
+ openruyi Base                          100% |  16.3 KiB/s |   1.6 KiB |  00m00s
+Repositories loaded.
+Package              Arch   Version                      Repository        Size
+Installing:
+ libgbm              x86_64 0:26.3.1-1.nor.it20261211off @commandline  22.1 KiB
+ mesa-dril           x86_64 0:26.3.1-1.nor.it20261211off @commandline 118.9 KiB
+ mesa-drirc          noarch 0:26.3.1-1.nor.it20261211off @commandline  82.1 KiB
+ mesa-gallium        x86_64 0:26.3.1-1.nor.it20261211off @commandline  43.8 MiB
+ mesa-gl             x86_64 0:26.3.1-1.nor.it20261211off @commandline 967.9 KiB
+ mesa-gl-ext-headers noarch 0:26.3.1-1.nor.it20261211off @commandline  21.5 KiB
+ mesa-va             x86_64 0:26.3.1-1.nor.it20261211off @commandline  92.0   B
+ mesa-vulkan-drivers x86_64 0:26.3.1-1.nor.it20261211off @commandline 107.0 MiB
+ mesa-vulkan-layers  x86_64 0:26.3.1-1.nor.it20261211off @commandline   2.3 MiB
+Installing dependencies:
+ hwdata              noarch 0:0.407-9.17.or              Base           9.9 MiB
+ libX11              x86_64 0:1.8.13-9.6.or              Base           2.5 MiB
+ libXau              x86_64 0:1.0.12-8.5.or              Base          71.6 KiB
+ libXext             x86_64 0:1.3.7-7.17.or              Base          91.0 KiB
+ libXxf86vm          x86_64 0:1.1.6-7.17.or              Base          23.4 KiB
+ libdisplay-info     x86_64 0:0.2.0-4.48.or              Base         276.5 KiB
+ libdrm              x86_64 0:2.4.134-12.1.or            Base         531.0 KiB
+ libedit             x86_64 0:20250104.3.1-4.96.or       Base         253.6 KiB
+ libelf              x86_64 0:0.196-18.40.or             Base         122.3 KiB
+ libpciaccess        x86_64 0:0.18-5.49.or               Base          46.9 KiB
+ libpkgconf8         x86_64 0:3.0.11-9.1.or              Base         114.7 KiB
+ libpng              x86_64 0:1.6.58-10.16.or            Base         240.4 KiB
+ libxcb              x86_64 0:1.17.0-6.19.or             Base           1.1 MiB
+ libxshmfence        x86_64 0:1.3.3-9.2.or               Base          15.2 KiB
+ llvm22-libs         x86_64 0:22.1.8-24.2.or             Base         133.5 MiB
+ lm_sensors-libs     x86_64 0:3.6.0-5.60.or              Base          88.5 KiB
+ pkgconf             x86_64 0:3.0.11-9.1.or              Base         235.5 KiB
+ pkgconf-m4          noarch 0:3.0.11-9.1.or              Base          14.3 KiB
+ pkgconf-pkg-config  x86_64 0:3.0.11-9.1.or              Base           1.3 KiB
+ spirv-tools         x86_64 0:1.4.357.0-8.4.or           Base           7.7 MiB
+ wayland             x86_64 0:1.26.0-10.3.or             Base         201.9 KiB
+ xcb-util-keysyms    x86_64 0:0.4.1-8.24.or              Base          15.9 KiB
+
+Transaction Summary:
+ Installing:        31 packages
+
+Total size of inbound packages is 87 MiB. Need to download 50 MiB.
+After this operation, 311 MiB extra will be used (install 311 MiB, remove 0 B).
+[ 1/22] libelf-0:0.196-18.40.or.x86_64  100% | 384.5 KiB/s |  64.2 KiB |  00m00s
+[ 2/22] libdrm-0:2.4.134-12.1.or.x86_64 100% | 938.3 KiB/s | 222.4 KiB |  00m00s
+[ 3/22] libxcb-0:1.17.0-6.19.or.x86_64  100% |   2.4 MiB/s | 262.5 KiB |  00m00s
+[ 4/22] libxshmfence-0:1.3.3-9.2.or.x86 100% | 226.6 KiB/s |  11.8 KiB |  00m00s
+[ 5/22] libX11-0:1.8.13-9.6.or.x86_64   100% |   2.9 MiB/s | 931.9 KiB |  00m00s
+[ 6/22] lm_sensors-libs-0:3.6.0-5.60.or 100% |   1.0 MiB/s |  44.6 KiB |  00m00s
+[ 7/22] libXext-0:1.3.7-7.17.or.x86_64  100% | 860.3 KiB/s |  42.2 KiB |  00m00s
+[ 8/22] libXxf86vm-0:1.1.6-7.17.or.x86_ 100% | 408.2 KiB/s |  17.1 KiB |  00m00s
+[ 9/22] wayland-0:1.26.0-10.3.or.x86_64 100% |   1.4 MiB/s |  81.4 KiB |  00m00s
+[10/22] spirv-tools-0:1.4.357.0-8.4.or. 100% |  14.2 MiB/s |   2.5 MiB |  00m00s
+[11/22] libdisplay-info-0:0.2.0-4.48.or 100% |   2.1 MiB/s | 122.0 KiB |  00m00s
+[12/22] xcb-util-keysyms-0:0.4.1-8.24.o 100% | 269.4 KiB/s |  13.5 KiB |  00m00s
+[13/22] libpng-0:1.6.58-10.16.or.x86_64 100% |   2.9 MiB/s | 140.7 KiB |  00m00s
+[14/22] libpciaccess-0:0.18-5.49.or.x86 100% | 629.2 KiB/s |  27.7 KiB |  00m00s
+[15/22] libXau-0:1.0.12-8.5.or.x86_64   100% | 756.5 KiB/s |  34.8 KiB |  00m00s
+[16/22] libedit-0:20250104.3.1-4.96.or. 100% |   2.5 MiB/s | 121.8 KiB |  00m00s
+[17/22] pkgconf-pkg-config-0:3.0.11-9.1 100% | 239.0 KiB/s |   9.1 KiB |  00m00s
+[18/22] pkgconf-0:3.0.11-9.1.or.x86_64  100% |   1.8 MiB/s | 105.8 KiB |  00m00s
+[19/22] pkgconf-m4-0:3.0.11-9.1.or.noar 100% | 338.0 KiB/s |  14.2 KiB |  00m00s
+[20/22] libpkgconf8-0:3.0.11-9.1.or.x86 100% |   1.3 MiB/s |  60.7 KiB |  00m00s
+[21/22] hwdata-0:0.407-9.17.or.noarch   100% |   7.5 MiB/s |   2.2 MiB |  00m00s
+[22/22] llvm22-libs-0:22.1.8-24.2.or.x8 100% |  16.9 MiB/s |  42.9 MiB |  00m03s
+--------------------------------------------------------------------------------
+[22/22] Total                           100% |  17.1 MiB/s |  49.9 MiB |  00m03s
+Running transaction
+[ 1/33] Verify package files            100% |  64.0   B/s |  31.0   B |  00m00s
+[ 2/33] Prepare transaction             100% | 645.0   B/s |  31.0   B |  00m00s
+[ 3/33] Installing wayland-0:1.26.0-10. 100% |   9.5 MiB/s | 204.2 KiB |  00m00s
+[ 4/33] Installing spirv-tools-0:1.4.35 100% |  59.6 MiB/s |   7.7 MiB |  00m00s
+[ 5/33] Installing libxshmfence-0:1.3.3 100% |   1.6 MiB/s |  16.3 KiB |  00m00s
+[ 6/33] Installing libelf-0:0.196-18.40 100% |  10.9 MiB/s | 123.1 KiB |  00m00s
+[ 7/33] Installing mesa-drirc-0:26.3.1- 100% |   5.9 MiB/s |  84.7 KiB |  00m00s
+[ 8/33] Installing libpkgconf8-0:3.0.11 100% |   7.5 MiB/s | 115.8 KiB |  00m00s
+[ 9/33] Installing pkgconf-0:3.0.11-9.1 100% |   7.1 MiB/s | 239.9 KiB |  00m00s
+[10/33] Installing pkgconf-m4-0:3.0.11- 100% | 841.1 KiB/s |  15.1 KiB |  00m00s
+[11/33] Installing pkgconf-pkg-config-0 100% | 115.5 KiB/s |   2.2 KiB |  00m00s
+[12/33] Installing hwdata-0:0.407-9.17. 100% |  91.8 MiB/s |   9.9 MiB |  00m00s
+[13/33] Installing libpciaccess-0:0.18- 100% |   3.6 MiB/s |  48.3 KiB |  00m00s
+[14/33] Installing libdrm-0:2.4.134-12. 100% |  18.7 MiB/s | 537.4 KiB |  00m00s
+[15/33] Installing libgbm-0:26.3.1-1.no 100% |   1.6 MiB/s |  22.9 KiB |  00m00s
+[16/33] Installing libedit-0:20250104.3 100% |   8.9 MiB/s | 255.1 KiB |  00m00s
+[17/33] Installing llvm22-libs-0:22.1.8 100% | 103.0 MiB/s | 133.5 MiB |  00m01s
+[18/33] Installing libXau-0:1.0.12-8.5. 100% |   3.6 MiB/s |  73.1 KiB |  00m00s
+[19/33] Installing libxcb-0:1.17.0-6.19 100% |  15.6 MiB/s |   1.1 MiB |  00m00s
+[20/33] Installing libX11-0:1.8.13-9.6. 100% |  16.0 MiB/s |   2.5 MiB |  00m00s
+[21/33] Installing libXext-0:1.3.7-7.17 100% |   2.7 MiB/s |  92.4 KiB |  00m00s
+[22/33] Installing libXxf86vm-0:1.1.6-7 100% | 545.1 KiB/s |  24.5 KiB |  00m00s
+[23/33] Installing xcb-util-keysyms-0:0 100% |  67.9 KiB/s |  17.4 KiB |  00m00s
+[24/33] Installing libpng-0:1.6.58-10.1 100% |   9.8 MiB/s | 241.6 KiB |  00m00s
+[25/33] Installing libdisplay-info-0:0. 100% |  12.4 MiB/s | 278.3 KiB |  00m00s
+[26/33] Installing lm_sensors-libs-0:3. 100% |   4.0 MiB/s |  89.6 KiB |  00m00s
+[27/33] Installing mesa-gallium-0:26.3. 100% | 142.6 MiB/s |  43.8 MiB |  00m00s
+[28/33] Installing mesa-gl-0:26.3.1-1.n 100% |  26.3 MiB/s | 970.1 KiB |  00m00s
+[29/33] Installing mesa-dril-0:26.3.1-1 100% |   4.4 MiB/s | 126.3 KiB |  00m00s
+[30/33] Installing mesa-va-0:26.3.1-1.n 100% |  49.6 KiB/s | 812.0   B |  00m00s
+[31/33] Installing mesa-vulkan-drivers- 100% | 188.4 MiB/s | 107.0 MiB |  00m01s
+[32/33] Installing mesa-vulkan-layers-0 100% |  40.8 MiB/s |   2.3 MiB |  00m00s
+[33/33] Installing mesa-gl-ext-headers- 100% |  30.6 KiB/s |  21.9 KiB |  00m01s
+Warning: skipped OpenPGP checks for 9 packages from repository: @commandline
+Complete!
+
+
+COMMAND: ["rpm", "-q", "--qf", "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n", "libgbm", "mesa-dril", "mesa-drirc", "mesa-gallium", "mesa-gl", "mesa-gl-ext-headers", "mesa-va", "mesa-vulkan-drivers", "mesa-vulkan-layers"]
+EXIT: 0
+libgbm-26.3.1-1.nor.it20261211off.x86_64
+mesa-dril-26.3.1-1.nor.it20261211off.x86_64
+mesa-drirc-26.3.1-1.nor.it20261211off.noarch
+mesa-gallium-26.3.1-1.nor.it20261211off.x86_64
+mesa-gl-26.3.1-1.nor.it20261211off.x86_64
+mesa-gl-ext-headers-26.3.1-1.nor.it20261211off.noarch
+mesa-va-26.3.1-1.nor.it20261211off.x86_64
+mesa-vulkan-drivers-26.3.1-1.nor.it20261211off.x86_64
+mesa-vulkan-layers-26.3.1-1.nor.it20261211off.x86_64
+
+
+COMMAND: ["dnf", "check"]
+EXIT: 0
+
+
+COMMAND: ["rpm", "-qa", "--qf", "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"]
+EXIT: 0
+gpg-pubkey 0:51101b1408f35f75be9c12807447da4c8d2e5d3a-6a5041a5.(none)
+gpg-pubkey 0:0ecf7bb14ffa0e0f280c91833db57260939a6f60-6a59e7fe.(none)
+publicsuffix-list 0:20260701-6.9.or.x86_64
+openruyi-release 0:2-11.9.or.x86_64
+setup 0:2.15-11.30.or.noarch
+filesystem 0:3.18-16.18.or.x86_64
+glibc 0:2.44+git20261107.c5c6fc6f449d-26.3.or.x86_64
+zlib-ng-compat 0:2.3.3-10.57.or.x86_64
+libgcc-s 0:16.2.0-16.4.or.x86_64
+libstdc++ 0:16.2.0-16.4.or.x86_64
+libgpg-error 0:1.61-6.2.or.x86_64
+ncurses 0:6.5-9.46.or.x86_64
+bash 0:5.3.3-9.3.or.x86_64
+bzip2 0:1.0.8-3.107.or.x86_64
+zstd 0:1.5.7-5.7.or.x86_64
+readline 0:8.3-5.72.or.x86_64
+xz 0:5.8.4-7.3.or.x86_64
+sqlite 0:3.54.1-11.2.or.x86_64
+libxml2 0:2.14.5-8.70.or.x86_64
+pcre2 0:10.49-15.2.or.x86_64
+libselinux 0:3.10-8.84.or.x86_64
+libassuan 0:3.0.2-6.2.or.x86_64
+gmp 0:6.3.0-3.105.or.x86_64
+fmt 0:12.1.0-7.18.or.x86_64
+systemd-libs 0:262.2-29.1.or.x86_64
+libffi 0:3.8.0-8.10.or.x86_64
+libunistring 0:1.4.2-6.10.or.x86_64
+libidn2 0:2.3.8-6.8.or.x86_64
+nettle 0:3.10.2-3.104.or.x86_64
+libgcrypt 0:1.12.4-5.2.or.x86_64
+attr 0:2.6.0-9.2.or.x86_64
+acl 0:2.3.2-10.75.or.x86_64
+libcap 0:2.76-5.123.or.x86_64
+json-c 0:0.19-8.1.or.x86_64
+libtasn1 0:4.21.0-6.86.or.x86_64
+p11-kit 0:0.26.5-10.79.or.x86_64
+libuuid 0:2.42.4-17.2.or.x86_64
+libeconf 0:0.7.8-4.129.or.x86_64
+libblkid 0:2.42.4-17.2.or.x86_64
+libmount 0:2.42.4-17.2.or.x86_64
+glib 0:2.87.1-17.1.or.x86_64
+gnutls-libs 0:3.8.13-11.56.or.x86_64
+coreutils 0:9.11-13.80.or.x86_64
+sed 0:4.9-3.114.or.x86_64
+libpsl 0:0.21.5-4.134.or.x86_64
+sdbus-cpp 0:2.1.0-4.45.or.x86_64
+pinentry 0:1.3.2-5.17.or.x86_64
+gpgme 0:2.3.1-8.1.or.x86_64
+findutils 0:4.10.0-3.107.or.x86_64
+grep 0:3.12-3.31.or.x86_64
+ca-certificates 0:20251015-3.114.or.x86_64
+ca-certificates-mozilla 0:2.92-6.2.or.x86_64
+python-pip-wheel 0:26.2.2-11.2.or.noarch
+lua 0:5.4.8-6.75.or.x86_64
+tzdata 0:2026f-10.1.or.x86_64
+libksba 0:1.8.1-6.2.or.x86_64
+libgomp 0:16.2.0-16.4.or.x86_64
+popt 0:1.19-5.2.or.x86_64
+npth 0:1.8-5.2.or.x86_64
+gnupg 0:2.5.24-17.2.or.x86_64
+lz4 0:1.10.0-8.76.or.x86_64
+libsmartcols 0:2.42.4-17.2.or.x86_64
+expat 0:2.11.0-16.1.or.x86_64
+gdbm-libs 0:1.26-4.103.or.x86_64
+mpdecimal 0:4.0.1-5.2.or.x86_64
+jitterentropy 0:3.6.3-3.106.or.x86_64
+openssl 0:4.1.0-22.1.or.x86_64
+libarchive 0:3.8.9-9.4.or.x86_64
+rpm 0:6.0.1-22.1.or.x86_64
+rpm-config-openruyi 0:20251216-41.1.or.noarch
+libsolv 0:0.7.37-10.29.or.x86_64
+python3-libs 0:3.14.9-16.1.or.x86_64
+nghttp2 0:1.69.0-8.75.or.x86_64
+curl 0:8.23.0-14.1.or.x86_64
+zchunk 0:1.5.3-5.62.or.x86_64
+librepo 0:1.21.1-7.4.or.x86_64
+libdnf5 0:5.4.2.0-13.1.or.x86_64
+libdnf5-cli 0:5.4.2.0-13.1.or.x86_64
+dnf5 0:5.4.2.0-13.1.or.x86_64
+python3 0:3.14.9-16.1.or.x86_64
+openruyi-repos 0:4-6.2.or.x86_64
+wayland 0:1.26.0-10.3.or.x86_64
+spirv-tools 0:1.4.357.0-8.4.or.x86_64
+libxshmfence 0:1.3.3-9.2.or.x86_64
+libelf 0:0.196-18.40.or.x86_64
+mesa-drirc 0:26.3.1-1.nor.it20261211off.noarch
+libpkgconf8 0:3.0.11-9.1.or.x86_64
+pkgconf 0:3.0.11-9.1.or.x86_64
+pkgconf-m4 0:3.0.11-9.1.or.noarch
+pkgconf-pkg-config 0:3.0.11-9.1.or.x86_64
+hwdata 0:0.407-9.17.or.noarch
+libpciaccess 0:0.18-5.49.or.x86_64
+libdrm 0:2.4.134-12.1.or.x86_64
+libgbm 0:26.3.1-1.nor.it20261211off.x86_64
+libedit 0:20250104.3.1-4.96.or.x86_64
+llvm22-libs 0:22.1.8-24.2.or.x86_64
+libXau 0:1.0.12-8.5.or.x86_64
+libxcb 0:1.17.0-6.19.or.x86_64
+libX11 0:1.8.13-9.6.or.x86_64
+libXext 0:1.3.7-7.17.or.x86_64
+libXxf86vm 0:1.1.6-7.17.or.x86_64
+xcb-util-keysyms 0:0.4.1-8.24.or.x86_64
+libpng 0:1.6.58-10.16.or.x86_64
+libdisplay-info 0:0.2.0-4.48.or.x86_64
+lm_sensors-libs 0:3.6.0-5.60.or.x86_64
+mesa-gallium 0:26.3.1-1.nor.it20261211off.x86_64
+mesa-gl 0:26.3.1-1.nor.it20261211off.x86_64
+mesa-dril 0:26.3.1-1.nor.it20261211off.x86_64
+mesa-va 0:26.3.1-1.nor.it20261211off.x86_64
+mesa-vulkan-drivers 0:26.3.1-1.nor.it20261211off.x86_64
+mesa-vulkan-layers 0:26.3.1-1.nor.it20261211off.x86_64
+mesa-gl-ext-headers 0:26.3.1-1.nor.it20261211off.noarch
+
+
+COMMAND: ["python3", "-c", "import ctypes; ctypes.CDLL(\"libgbm.so.1\"); ctypes.CDLL(\"libEGL_mesa.so.0\"); ctypes.CDLL(\"/usr/lib64/libvulkan_lvp.so\"); print(\"GBM/Mesa EGL/lavapipe load OK\")"]
+EXIT: 0
+GBM/Mesa EGL/lavapipe load OK
+
+
+COMMAND: ["rpm", "-q", "--qf", "%{LICENSE}\n", "mesa-vulkan-drivers"]
+EXIT: 0
+MIT
+
+
+COMMAND: ["rpm", "-qL", "mesa-vulkan-drivers"]
+EXIT: 0
+

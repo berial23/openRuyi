@@ -1,0 +1,883 @@
+{
+  "package": "mesa",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "source_manifest": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/manifest.json",
+  "source_mapping": {
+    "package": "mesa",
+    "commit": "78a3c527b4561326d06fee310ec4cf1482487cec",
+    "spec_sha256": "798e96efc5669083cc03c89d410d76448c0ecd183589c5236955e08df6d955bb",
+    "inputs": {
+      "mesa-26.3.0-zink-kmsro-for-img-blob.patch": "20fbb8cd7bcbe1968ea5d5d8a8b7be13e21e659f30e63fd1c6a291e9a947e926",
+      "mesa-26.3.1.tar.xz": "4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961",
+      "mesa.spec": "798e96efc5669083cc03c89d410d76448c0ecd183589c5236955e08df6d955bb",
+      "mesa-26.3.0-pvr-conformance.patch": "95e6df6e3d942ec1ef9798fbd9e2d028e24c74a81f56d73e373142f2c6481e5b"
+    }
+  },
+  "baseline_sha256": "07c12ae1fd2d4968d5c6aed89543fdfe77be7f633a633bcec3f3c2ea9fbc52b3",
+  "rpms": [
+    {
+      "name": "libgbm",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "bc13689af5821ec4db77be9bfb5a2e9e6efd30ec625f8949376b24e39584a3a3",
+      "rpm": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/rpms/libgbm-26.3.1-1.nor.it20261211off.x86_64.rpm",
+      "file": "libgbm-26.3.1-1.nor.it20261211off.x86_64.rpm"
+    },
+    {
+      "name": "mesa-dril",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "65a158eddeb7ac641aac3addd102f438e31bfaeb69fa6d502f312e9f2b145dcd",
+      "rpm": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/rpms/mesa-dril-26.3.1-1.nor.it20261211off.x86_64.rpm",
+      "file": "mesa-dril-26.3.1-1.nor.it20261211off.x86_64.rpm"
+    },
+    {
+      "name": "mesa-drirc",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "noarch",
+      "sha256": "524e2edfa39ebcebcfe2d226383e36b4b2e409bdc325ade284e118a116216ec6",
+      "rpm": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/rpms/mesa-drirc-26.3.1-1.nor.it20261211off.noarch.rpm",
+      "file": "mesa-drirc-26.3.1-1.nor.it20261211off.noarch.rpm"
+    },
+    {
+      "name": "mesa-gallium",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "aadf9cea97c1955a53716010b7747ab03e1eceec5ce4df51294e016d32357b33",
+      "rpm": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/rpms/mesa-gallium-26.3.1-1.nor.it20261211off.x86_64.rpm",
+      "file": "mesa-gallium-26.3.1-1.nor.it20261211off.x86_64.rpm"
+    },
+    {
+      "name": "mesa-gl",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "6445e7e5b2cff2e32e4d46db512559d2a95d801481d64b481977d6fa1533b386",
+      "rpm": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/rpms/mesa-gl-26.3.1-1.nor.it20261211off.x86_64.rpm",
+      "file": "mesa-gl-26.3.1-1.nor.it20261211off.x86_64.rpm"
+    },
+    {
+      "name": "mesa-gl-ext-headers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "noarch",
+      "sha256": "90f612aa0c3234919d21b3adb934c298c2d3acc536af739c2dcb746f7d54dd03",
+      "rpm": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/rpms/mesa-gl-ext-headers-26.3.1-1.nor.it20261211off.noarch.rpm",
+      "file": "mesa-gl-ext-headers-26.3.1-1.nor.it20261211off.noarch.rpm"
+    },
+    {
+      "name": "mesa-va",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "e6e3468f969bdcce417dbbe39695791cfd2a928b1b42f631c5925e8e61c53baa",
+      "rpm": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/rpms/mesa-va-26.3.1-1.nor.it20261211off.x86_64.rpm",
+      "file": "mesa-va-26.3.1-1.nor.it20261211off.x86_64.rpm"
+    },
+    {
+      "name": "mesa-vulkan-drivers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "bd0ff5b3a9b78eef3f9bc2a6f8bbcd290d2659e7fcf9fc96ea508ce331097777",
+      "rpm": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/rpms/mesa-vulkan-drivers-26.3.1-1.nor.it20261211off.x86_64.rpm",
+      "file": "mesa-vulkan-drivers-26.3.1-1.nor.it20261211off.x86_64.rpm"
+    },
+    {
+      "name": "mesa-vulkan-layers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "c3b13cf8c71b87b6f70365641c8a1cbc8bbe207f4e29f7ff3c00b6c58844dfed",
+      "rpm": "build/libdrm-mesa-skill-submit-20261211/validation/native-builds/x86_64/mesa/OFF/rpms/mesa-vulkan-layers-26.3.1-1.nor.it20261211off.x86_64.rpm",
+      "file": "mesa-vulkan-layers-26.3.1-1.nor.it20261211off.x86_64.rpm"
+    }
+  ],
+  "test_payload": [
+    "/usr/bin/intel_gfx11_mi_builder_test",
+    "/usr/bin/intel_gfx125_mi_builder_test",
+    "/usr/bin/intel_gfx12_mi_builder_test",
+    "/usr/bin/intel_gfx20_mi_builder_test",
+    "/usr/bin/intel_gfx30_mi_builder_test",
+    "/usr/bin/intel_gfx7_mi_builder_test",
+    "/usr/bin/intel_gfx8_mi_builder_test",
+    "/usr/bin/intel_gfx9_mi_builder_test",
+    "/usr/bin/intel_hsw_mi_builder_test",
+    "/usr/share/licenses/mesa-vulkan-drivers/gtest-all.cc"
+  ],
+  "test_owners": {},
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/09/7fca72808320584892f7d7bcd96a92890afc6d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libgbm"
+    },
+    {
+      "path": "/usr/lib64/libgbm.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libgbm"
+    },
+    {
+      "path": "/usr/lib64/libgbm.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libgbm"
+    },
+    {
+      "path": "/usr/lib/.build-id/47/646673458a77c75b6a0c7f78203a4e3695406d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/apple_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/armada-drm_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/crocus_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/etnaviv_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/exynos_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/gm12u320_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/hdlcd_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/hx8357d_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/ili9163_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/ili9225_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/ili9341_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/ili9486_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/imx-dcss_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/imx-drm_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/imx-lcdif_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/ingenic-drm_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/iris_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/kirin_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/kms_swrast_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/komeda_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/libdril_dri.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/mali-dp_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/mcde_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/mediatek_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/meson_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/mi0283qt_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/mxsfb-drm_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/nouveau_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/panel-mipi-dbi_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/pl111_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/r300_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/r600_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/radeonsi_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/rcar-du_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/repaper_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/rockchip_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/rzg2l-du_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/ssd130x_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/st7586_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/st7735r_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/sti_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/stm_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/sun4i-drm_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/swrast_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/udl_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/virtio_gpu_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/vkms_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/zink_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/lib64/dri/zynqmp-dpsub_dri.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-dril"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-anv-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-crocus-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-hasvk-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-iris-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-lavapipe-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-mesa-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-nvk-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-pvr-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-r300-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-r600-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-radeonsi-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-radv-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-venus-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-virtio_gpu-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/00-zink-defaults.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/share/drirc.d/01-radv-performance.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-drirc"
+    },
+    {
+      "path": "/usr/lib/.build-id/19/b26a41f93cb3e6024a6d4ddd0d3b0414b4414d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-gallium"
+    },
+    {
+      "path": "/usr/lib64/libgallium-26.3.1.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-gallium"
+    },
+    {
+      "path": "/usr/lib/.build-id/2e/1d4568fd70ba1f5620a33e2c900ee72c5cea91",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/lib/.build-id/cd/e8a3f53b3fbec99271a8d8de7ffebbe8ca60a9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/lib/.build-id/d4/a96aa5766948cdef5adc6378b5390852dba86c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/lib64/gbm/dri_gbm.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/lib64/libEGL_mesa.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/lib64/libEGL_mesa.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/lib64/libEGL_mesa.so.0.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/lib64/libGLX_mesa.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/lib64/libGLX_mesa.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/lib64/libGLX_mesa.so.0.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/share/glvnd/egl_vendor.d/50_mesa.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-gl"
+    },
+    {
+      "path": "/usr/include/EGL/eglext_angle.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-gl-ext-headers"
+    },
+    {
+      "path": "/usr/include/EGL/eglmesaext.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-gl-ext-headers"
+    },
+    {
+      "path": "/usr/lib64/dri/nouveau_drv_video.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-va"
+    },
+    {
+      "path": "/usr/lib64/dri/r600_drv_video.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-va"
+    },
+    {
+      "path": "/usr/lib64/dri/radeonsi_drv_video.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-va"
+    },
+    {
+      "path": "/usr/lib64/dri/virtio_gpu_drv_video.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-va"
+    },
+    {
+      "path": "/usr/lib/.build-id/26/502aeb3506f3858fa5649e1c527f0bc0472bda",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib/.build-id/55/0b9502084d426968276165327487cc8a737009",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib/.build-id/69/3cf5de2bde10ceecf4e0480983966e952f9642",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib/.build-id/6e/a04338c9ca4d42793f7c575e8d018edfd19f3e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib/.build-id/76/6663fe4189e220c6a7f726f6ec88908ee7c1ea",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib/.build-id/8d/36c004d2c360a42cd70d3347e270909233980b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib/.build-id/cd/c2eb61b5553ce7346bd77250b26449cc0bebda",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib/.build-id/db/c2afff6c8c6eba2807dd19e8c7d576d20f9dc4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib64/libvulkan_gfxstream.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib64/libvulkan_intel.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib64/libvulkan_intel_hasvk.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib64/libvulkan_lvp.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib64/libvulkan_nouveau.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib64/libvulkan_powervr_mesa.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib64/libvulkan_radeon.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/lib64/libvulkan_virtio.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/share/vulkan/icd.d/gfxstream_vk_icd.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/share/vulkan/icd.d/intel_hasvk_icd.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/share/vulkan/icd.d/intel_icd.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/share/vulkan/icd.d/lvp_icd.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/share/vulkan/icd.d/nouveau_icd.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/share/vulkan/icd.d/powervr_mesa_icd.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/share/vulkan/icd.d/radeon_icd.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/share/vulkan/icd.d/virtio_icd.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-drivers"
+    },
+    {
+      "path": "/usr/bin/mesa-overlay-control.py",
+      "mode": 33133,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/bin/mesa-screenshot-control.py",
+      "mode": 33133,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/lib/.build-id/9e/fedc2aaa022d402b7b1b64596f6cdde5a4fe77",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/lib/.build-id/c2/5af963a2b4dc41c965183d4f5b7c12f4a47cd3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/lib/.build-id/ca/2492a5b0993d14f3eb99ece8397792da5c23da",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/lib/.build-id/e9/2c92bf3550fcc5aa3e0e3bff8fe0d05ad87462",
+      "mode": 41471,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/lib64/libVkLayer_MESA_device_select.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/lib64/libVkLayer_MESA_overlay.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/lib64/libVkLayer_MESA_screenshot.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/lib64/libVkLayer_MESA_vram_report_limit.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/share/vulkan/explicit_layer.d/VkLayer_MESA_overlay.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/share/vulkan/explicit_layer.d/VkLayer_MESA_screenshot.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/share/vulkan/explicit_layer.d/VkLayer_MESA_vram_report_limit.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    },
+    {
+      "path": "/usr/share/vulkan/implicit_layer.d/VkLayer_MESA_device_select.json",
+      "mode": 33188,
+      "directory": false,
+      "owner": "mesa-vulkan-layers"
+    }
+  ],
+  "additional_test_roots": [
+    "/usr/bin/intel_",
+    "/usr/share/licenses/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Native isolated openRuyi container; exact current-source RPMs, full installed entry inventory. No host packages modified.",
+  "negative_test_globs": [
+    "/usr/bin/intel_*_mi_builder_test",
+    "/usr/share/licenses/mesa*/gtest-all.cc"
+  ],
+  "test_payload_reference": "Same-architecture ON/OFF RPM difference"
+}

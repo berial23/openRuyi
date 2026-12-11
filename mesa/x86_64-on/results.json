@@ -1,0 +1,249 @@
+{
+  "package": "mesa",
+  "version": "26.3.1",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "commit": "78a3c527b4561326d06fee310ec4cf1482487cec",
+  "spec_sha256": "798e96efc5669083cc03c89d410d76448c0ecd183589c5236955e08df6d955bb",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: nothing provides python(abi) = 3.14 needed by meson, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap)",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS",
+  "smoke": "PASS",
+  "test_entry_count": 9,
+  "test_counts": {
+    "BLOCKED_HARDWARE": 9
+  },
+  "test_entries": [
+    {
+      "name": "/usr/bin/intel_gfx11_mi_builder_test",
+      "path": "/usr/bin/intel_gfx11_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx11_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx11_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_HARDWARE"
+    },
+    {
+      "name": "/usr/bin/intel_gfx125_mi_builder_test",
+      "path": "/usr/bin/intel_gfx125_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx125_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx125_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_HARDWARE"
+    },
+    {
+      "name": "/usr/bin/intel_gfx12_mi_builder_test",
+      "path": "/usr/bin/intel_gfx12_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx12_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx12_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_HARDWARE"
+    },
+    {
+      "name": "/usr/bin/intel_gfx20_mi_builder_test",
+      "path": "/usr/bin/intel_gfx20_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx20_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx20_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_HARDWARE"
+    },
+    {
+      "name": "/usr/bin/intel_gfx30_mi_builder_test",
+      "path": "/usr/bin/intel_gfx30_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx30_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx30_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_HARDWARE"
+    },
+    {
+      "name": "/usr/bin/intel_gfx7_mi_builder_test",
+      "path": "/usr/bin/intel_gfx7_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx7_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx7_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_HARDWARE"
+    },
+    {
+      "name": "/usr/bin/intel_gfx8_mi_builder_test",
+      "path": "/usr/bin/intel_gfx8_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx8_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx8_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_HARDWARE"
+    },
+    {
+      "name": "/usr/bin/intel_gfx9_mi_builder_test",
+      "path": "/usr/bin/intel_gfx9_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx9_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx9_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_HARDWARE"
+    },
+    {
+      "name": "/usr/bin/intel_hsw_mi_builder_test",
+      "path": "/usr/bin/intel_hsw_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_hsw_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_hsw_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "evidence_directory": "native/x86_64/results/x86_64/mesa/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_HARDWARE"
+    }
+  ],
+  "rpms": [
+    {
+      "name": "libgbm",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "c5f129a05c9853e5f04a31e1e75c12ca73b6c10304812552257f0b56908e4194"
+    },
+    {
+      "name": "mesa-dril",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "407cbe8f4eece3488e08fda5cc3198d610b2d0d673e1b6215967dc60c1ccbf1d"
+    },
+    {
+      "name": "mesa-drirc",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211on",
+      "arch": "noarch",
+      "sha256": "34ac595e42791574c62fcca69c06b330bc80744f5ad731ac96df7d13634dd798"
+    },
+    {
+      "name": "mesa-gallium",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "4709ca0a4834953ff090c5c95953aa240626d6b70d6084d4385591948b2671ca"
+    },
+    {
+      "name": "mesa-gl",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "98efb7d638de4f01ee0463ac355cbb651d0d6934aed0da7f4173f6fa7b385635"
+    },
+    {
+      "name": "mesa-gl-ext-headers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211on",
+      "arch": "noarch",
+      "sha256": "5c322201020a7b0340125c117b5cf014a1a189863f5cf19adc4eb71a948680eb"
+    },
+    {
+      "name": "mesa-va",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "843cbb3a5c5faed7711265d6da4e855ee8c7172c65b8e9fd8863bf8ab814e040"
+    },
+    {
+      "name": "mesa-vulkan-drivers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "b45404b85c9887678a10be883ee1045bb287bb916e7e272223415b268903061a"
+    },
+    {
+      "name": "mesa-vulkan-layers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "0414fd40d7a9f9fee2c4f5bcde7f975785cdea23e9b2ae78744cc196c0aedcb7"
+    }
+  ],
+  "evidence": {
+    "scripts": "mesa/x86_64-on/scripts",
+    "logs": "mesa/x86_64-on/logs.tar.gz",
+    "installation": "mesa/x86_64-on/installation.log",
+    "build": "mesa/x86_64-on/build-logs.tar.gz"
+  },
+  "build_check_counts": {
+    "Ok": 108,
+    "Fail": 0,
+    "Skipped": 1
+  }
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "architecture": "x86_64",
+    "mode": "OFF",
+    "build": "PASS",
+    "check_counts": {
+      "Ok": 20,
+      "Fail": 0,
+      "Skipped": null
+    },
+    "failed_checks": []
+  },
+  {
+    "architecture": "x86_64",
+    "mode": "ON",
+    "build": "PASS",
+    "check_counts": {
+      "Ok": 108,
+      "Fail": 0,
+      "Skipped": 1
+    },
+    "failed_checks": []
+  },
+  {
+    "architecture": "riscv64",
+    "mode": "OFF",
+    "build": "PASS",
+    "check_counts": {
+      "Ok": 20,
+      "Fail": 0,
+      "Skipped": null
+    },
+    "failed_checks": []
+  },
+  {
+    "architecture": "riscv64",
+    "mode": "ON",
+    "build": "FAIL",
+    "check_counts": {
+      "Ok": 105,
+      "Fail": 1,
+      "Skipped": 1
+    },
+    "failed_checks": [
+      "llvmpipe - mesa:lp_test_arit                          FAIL             0.42s   exit status 1",
+      "llvmpipe - mesa:lp_test_arit                          FAIL             0.42s   exit status 1"
+    ]
+  }
+]
