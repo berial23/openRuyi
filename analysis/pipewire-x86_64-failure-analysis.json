@@ -1,0 +1,18 @@
+{
+  "package": "pipewire",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_or_SPEC_changed": false,
+  "failed_entry": "/usr/share/installed-tests/pipewire-0.3/spa-benchmark-aec.test",
+  "exit_code": 254,
+  "raw_log": "native/x86_64/results/x86_64/pipewire/ON/entry-00020.log",
+  "cause": "The unchanged SPEC explicitly disables echo-cancel-webrtc. spa-benchmark-aec hardcodes aec/libspa-aec-webrtc.so and exits 254 when that missing plugin is loaded. The installed descriptor also provides none of the three required audio-file arguments.",
+  "runtime_only_fix_available": false,
+  "reason_no_rerun": "No environment/fixture change can supply the deliberately unbuilt matching WebRTC plugin. Enabling a different packaged feature or changing source/test metadata would require a separate reviewed functional change; original package inputs retained.",
+  "source_findings": "analysis/pipewire-source-prerequisites.json",
+  "final_counts": {
+    "PASS": 22,
+    "FAIL": 1,
+    "BLOCKED_ENVIRONMENT": 36
+  }
+}

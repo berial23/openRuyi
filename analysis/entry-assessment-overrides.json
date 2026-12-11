@@ -1,0 +1,17 @@
+[
+  {
+    "package": "pipewire",
+    "architecture": "riscv64",
+    "mode": "ON",
+    "path": "/usr/share/installed-tests/pipewire-0.3/pw-test-pipewire-alsa-stress.test",
+    "raw_status": "BLOCKED_HARDWARE",
+    "final_status": "BLOCKED_ENVIRONMENT",
+    "reason": "The upstream entry repeatedly opens the PipeWire ALSA PCM in an unbounded 20-thread loop. It requires a private working PipeWire capture graph and a defined stress-duration/load oracle; physical ALSA hardware is not an inherent requirement.",
+    "prerequisites": [
+      "running private PipeWire server and capture graph",
+      "controlled stress duration or completed-workload oracle for the upstream infinite loop"
+    ],
+    "evidence": "analysis/pipewire-source-prerequisites.json",
+    "actual_entry_not_executed": true
+  }
+]

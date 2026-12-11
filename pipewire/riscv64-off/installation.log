@@ -1,0 +1,632 @@
+COMMAND: ["dnf", "-y", "--setopt=install_weak_deps=False", "--setopt=localpkg_gpgcheck=False", "--setopt=optional_metadata_types=filelists", "--refresh", "install", "/bundle/rpms/pipewire-1.5.84-3.1.nor.it20261201off.riscv64.rpm", "/bundle/rpms/pipewire-jack-1.5.84-3.1.nor.it20261201off.riscv64.rpm"]
+EXIT: 0
+Updating and loading repositories:
+ openruyi Base                          100% |  16.2 MiB/s |  24.0 MiB |  00m01s
+Repositories loaded.
+Package                       Arch    Version                        Repository        Size
+Upgrading:
+ systemd-libs                 riscv64 0:262.2-29.2.or                Base           2.1 MiB
+   replacing systemd-libs     riscv64 0:261.1-25.2.or                Base           2.0 MiB
+Installing:
+ pipewire                     riscv64 0:1.5.84-3.1.nor.it20261201off @commandline  43.1 MiB
+ pipewire-jack                riscv64 0:1.5.84-3.1.nor.it20261201off @commandline 494.5 KiB
+Installing dependencies:
+ alsa-lib                     riscv64 0:1.2.15.3-9.11.or             Base           1.4 MiB
+ at-spi2-core                 riscv64 0:2.58.2-5.13.or               Base         984.0 KiB
+ audit                        riscv64 0:4.2.1-9.2.or                 Base         923.9 KiB
+ authselect                   riscv64 0:1.6.1-13.6.or                Base         203.4 KiB
+ avahi                        riscv64 0:0.9~rc5-9.2.or               Base           1.2 MiB
+ brotli                       riscv64 0:1.2.1-13.2.or                Base         786.8 KiB
+ cairo                        riscv64 0:1.18.4-3.42.or               Base           1.6 MiB
+ cairo-gobject                riscv64 0:1.18.4-3.42.or               Base          37.7 KiB
+ cracklib                     riscv64 0:2.10.3-5.2.or                Base           9.0 MiB
+ dbus                         riscv64 0:1.16.2-18.1.or               Base         571.8 KiB
+ dbus-broker                  riscv64 0:37-7.2.or                    Base         208.7 KiB
+ dbus-common                  noarch  0:1.16.2-18.1.or               Base          16.0 KiB
+ dbus-tools                   riscv64 0:1.16.2-18.1.or               Base         312.2 KiB
+ duktape                      riscv64 0:2.7.0-6.4.or                 Base         508.4 KiB
+ elfutils                     riscv64 0:0.196-18.8.or                Base           3.7 MiB
+ fftw                         riscv64 0:3.3.11-12.1.or               Base           4.2 MiB
+ flac-libs                    riscv64 0:1.5.0-10.6.or                Base         502.0 KiB
+ fontconfig                   riscv64 0:2.17.1-5.37.or               Base         577.9 KiB
+ freetype                     riscv64 0:2.14.3-7.10.or               Base         791.4 KiB
+ fribidi                      riscv64 0:1.0.16-7.11.or               Base         182.9 KiB
+ gawk                         riscv64 0:5.4.0-7.9.or                 Base           3.0 MiB
+ gdk-pixbuf                   riscv64 0:2.44.6-14.4.or               Base         514.3 KiB
+ graphene                     riscv64 0:1.10.8-6.2.or                Base         163.8 KiB
+ graphite2                    riscv64 0:1.3.15-6.1.or                Base         161.2 KiB
+ gstreamer                    riscv64 0:1.27.50-8.15.or              Base           3.6 MiB
+ gstreamer-plugins-base       riscv64 0:1.27.50-8.11.or              Base           5.9 MiB
+ gtk3                         riscv64 0:3.24.51-10.13.or             Base          14.1 MiB
+ gzip                         riscv64 0:1.14-4.25.or                 Base         356.5 KiB
+ harfbuzz                     riscv64 0:15.1.0-7.3.or                Base           3.3 MiB
+ hicolor-icon-theme           noarch  0:0.18-5.2.or                  Base          75.7 KiB
+ hwdata                       noarch  0:0.407-9.11.or                Base           9.9 MiB
+ icu4c                        riscv64 0:79.1-9.2.or                  Base          38.4 MiB
+ iso-codes                    noarch  0:4.18.0-7.12.or               Base          21.5 MiB
+ json-glib                    riscv64 0:1.10.8-11.12.or              Base         227.7 KiB
+ keyutils                     riscv64 0:1.6.3-6.3.or                 Base         216.4 KiB
+ krb5                         riscv64 0:1.22.3-17.1.or               Base          21.3 MiB
+ lame                         riscv64 0:4.0-6.1.or                   Base           1.4 MiB
+ libICE                       riscv64 0:1.1.2-5.4.or                 Base         183.6 KiB
+ libSM                        riscv64 0:1.2.6-5.4.or                 Base         240.3 KiB
+ libX11                       riscv64 0:1.8.13-9.5.or                Base           2.4 MiB
+ libXau                       riscv64 0:1.0.12-8.4.or                Base          67.3 KiB
+ libXcomposite                riscv64 0:0.4.7-5.10.or                Base          41.3 KiB
+ libXcursor                   riscv64 0:1.2.3-4.2.or                 Base          43.4 KiB
+ libXext                      riscv64 0:1.3.7-7.11.or                Base          78.7 KiB
+ libXfixes                    riscv64 0:6.0.2-8.2.or                 Base          23.9 KiB
+ libXft                       riscv64 0:2.3.8-3.30.or                Base         145.5 KiB
+ libXi                        riscv64 0:1.8.3-5.4.or                 Base          66.2 KiB
+ libXinerama                  riscv64 0:1.1.6-8.7.or                 Base          13.3 KiB
+ libXrandr                    riscv64 0:1.5.4-3.22.or                Base          41.5 KiB
+ libXrender                   riscv64 0:0.9.12-8.4.or                Base          40.2 KiB
+ libXtst                      riscv64 0:1.2.5-5.4.or                 Base          27.6 KiB
+ libcanberra                  riscv64 0:0.30-3.39.or                 Base         202.5 KiB
+ libcap-ng                    riscv64 0:0.8.5-4.26.or                Base          53.9 KiB
+ libcom_err                   riscv64 0:1.47.4-9.17.or               Base          39.7 KiB
+ libdaemon                    riscv64 0:0.14-9.2.or                  Base          58.7 KiB
+ libdatrie                    riscv64 0:0.2.13-3.17.or               Base          51.7 KiB
+ libdrm                       riscv64 0:2.4.134-12.1.or              Base         468.5 KiB
+ libelf                       riscv64 0:0.196-18.8.or                Base          98.0 KiB
+ libepoxy                     riscv64 0:1.5.10-5.2.or                Base           1.1 MiB
+ libev                        riscv64 0:4.33-6.2.or                  Base         314.0 KiB
+ libevent                     riscv64 0:2.1.12-3.45.or               Base         919.3 KiB
+ libgbm                       riscv64 0:26.3.1-31.1.or               Base          17.8 KiB
+ libglvnd                     riscv64 0:1.7.0-9.2.or                 Base           1.9 MiB
+ libglvnd-egl                 riscv64 0:1.7.0-9.2.or                 Base          61.8 KiB
+ libgudev                     riscv64 0:238-6.2.or                   Base          77.9 KiB
+ libjpeg-turbo                riscv64 0:3.2.1-10.1.or                Base         822.0 KiB
+ libltdl                      riscv64 0:2.5.4-12.19.or               Base          37.8 KiB
+ libogg                       riscv64 0:1.3.6-6.2.or                 Base          43.5 KiB
+ libpciaccess                 riscv64 0:0.18-5.32.or                 Base          38.6 KiB
+ libpkgconf8                  riscv64 0:3.0.11-9.1.or                Base         102.4 KiB
+ libpng                       riscv64 0:1.6.58-10.8.or               Base         200.1 KiB
+ libpwquality                 riscv64 0:1.4.5-10.11.or               Base          89.5 KiB
+ libsndfile                   riscv64 0:1.2.2-5.2.or                 Base         644.7 KiB
+ libsoup                      riscv64 0:3.7.1-9.13.or                Base         854.6 KiB
+ libthai                      riscv64 0:0.1.29-6.9.or                Base         773.0 KiB
+ libtiff                      riscv64 0:4.7.0-6.11.or                Base           1.5 MiB
+ libudev-zero                 riscv64 0:1.0.5-5.2.or                 Base          34.6 KiB
+ libunwind                    riscv64 0:1.8.3-11.2.or                Base         164.1 KiB
+ libverto                     riscv64 0:0.3.2-5.2.or                 Base          23.6 KiB
+ libverto-libev               riscv64 0:0.3.2-5.2.or                 Base           9.9 KiB
+ libvorbis                    riscv64 0:1.3.7-9.8.or                 Base         827.0 KiB
+ libxcb                       riscv64 0:1.17.0-6.13.or               Base           1.0 MiB
+ libxcrypt                    riscv64 0:4.5.2-7.11.or                Base         258.9 KiB
+ libxkbcommon                 riscv64 0:1.13.0-5.37.or               Base         392.4 KiB
+ lmdb-libs                    riscv64 0:0.9.36-12.5.or               Base          82.5 KiB
+ lzo                          riscv64 0:2.10-4.3.or                  Base         184.5 KiB
+ mpfr                         riscv64 0:4.2.2-3.25.or                Base         499.8 KiB
+ mpg123-libs                  riscv64 0:1.33.7-2.1.or                Base         582.7 KiB
+ openruyi-authselect-profiles noarch  0:1.6.1-13.6.or                Base           2.7 KiB
+ opus                         riscv64 0:1.5.2-4.22.or                Base           1.8 MiB
+ pam                          riscv64 0:1.7.1-11.12.or               Base         833.9 KiB
+ pango                        riscv64 0:1.57.0-6.17.or               Base         943.9 KiB
+ pixman                       riscv64 0:0.46.4-10.2.or               Base         416.0 KiB
+ pkgconf                      riscv64 0:3.0.11-9.1.or                Base         203.0 KiB
+ pkgconf-m4                   noarch  0:3.0.11-9.1.or                Base          14.3 KiB
+ pkgconf-pkg-config           riscv64 0:3.0.11-9.1.or                Base           1.3 KiB
+ polkit                       riscv64 0:126-8.1.or                   Base         449.8 KiB
+ pulseaudio                   riscv64 0:17.0-11.9.or                 Base           4.3 MiB
+ rtkit                        riscv64 0:0.14-6.1.or                  Base         139.2 KiB
+ shared-mime-info             riscv64 0:2.4-5.21.or                  Base           2.6 MiB
+ speexdsp                     riscv64 0:1.2.1-5.2.or                 Base         495.0 KiB
+ systemd                      riscv64 0:262.2-29.2.or                Base          10.4 MiB
+ systemd-pam                  riscv64 0:262.2-29.2.or                Base           1.1 MiB
+ systemd-shared               riscv64 0:262.2-29.2.or                Base           7.6 MiB
+ systemd-sysusers             riscv64 0:262.2-29.2.or                Base          63.6 KiB
+ tdb                          riscv64 0:1.4.15-7.3.or                Base          89.4 KiB
+ tinysparql                   riscv64 0:3.10.1-8.12.or               Base           3.0 MiB
+ update-alternatives          riscv64 0:1.33-12.10.or                Base          56.3 KiB
+ vulkan-loader                riscv64 0:1.4.357.0-6.3.or             Base         595.5 KiB
+ wayland                      riscv64 0:1.26.0-10.2.or               Base         181.0 KiB
+ wayland-egl                  riscv64 0:1.26.0-10.2.or               Base           5.7 KiB
+
+Transaction Summary:
+ Installing:       113 packages
+ Upgrading:          1 package
+ Replacing:          1 package
+
+Total size of inbound packages is 82 MiB. Need to download 75 MiB.
+After this operation, 248 MiB extra will be used (install 250 MiB, remove 2 MiB).
+[  1/112] dbus-0:1.16.2-18.1.or.riscv64 100% |   6.7 MiB/s | 307.9 KiB |  00m00s
+[  2/112] avahi-0:0.9~rc5-9.2.or.riscv6 100% |   6.2 MiB/s | 491.4 KiB |  00m00s
+[  3/112] alsa-lib-0:1.2.15.3-9.11.or.r 100% |   4.1 MiB/s | 594.2 KiB |  00m00s
+[  4/112] gstreamer-0:1.27.50-8.15.or.r 100% |   5.8 MiB/s |   1.6 MiB |  00m00s
+[  5/112] fftw-0:3.3.11-12.1.or.riscv64 100% |   6.2 MiB/s |   2.1 MiB |  00m00s
+[  6/112] libcanberra-0:0.30-3.39.or.ri 100% |   2.2 MiB/s |  90.6 KiB |  00m00s
+[  7/112] libdrm-0:2.4.134-12.1.or.risc 100% |   3.3 MiB/s | 222.4 KiB |  00m00s
+[  8/112] gstreamer-plugins-base-0:1.27 100% |   6.2 MiB/s |   2.5 MiB |  00m00s
+[  9/112] libX11-0:1.8.13-9.5.or.riscv6 100% |   4.6 MiB/s | 908.7 KiB |  00m00s
+[ 10/112] libsndfile-0:1.2.2-5.2.or.ris 100% |   3.6 MiB/s | 314.5 KiB |  00m00s
+[ 11/112] opus-0:1.5.2-4.22.or.riscv64  100% |   5.2 MiB/s | 444.2 KiB |  00m00s
+[ 12/112] rtkit-0:0.14-6.1.or.riscv64   100% |   1.9 MiB/s |  61.6 KiB |  00m00s
+[ 13/112] vulkan-loader-0:1.4.357.0-6.3 100% |   2.6 MiB/s | 186.7 KiB |  00m00s
+[ 14/112] pulseaudio-0:17.0-11.9.or.ris 100% |   7.4 MiB/s |   1.5 MiB |  00m00s
+[ 15/112] at-spi2-core-0:2.58.2-5.13.or 100% |   3.8 MiB/s | 338.3 KiB |  00m00s
+[ 16/112] cairo-gobject-0:1.18.4-3.42.o 100% | 466.7 KiB/s |  16.8 KiB |  00m00s
+[ 17/112] cairo-0:1.18.4-3.42.or.riscv6 100% |   5.9 MiB/s | 838.8 KiB |  00m00s
+[ 18/112] gdk-pixbuf-0:2.44.6-14.4.or.r 100% |   3.2 MiB/s | 212.4 KiB |  00m00s
+[ 19/112] systemd-0:262.2-29.2.or.riscv 100% |   7.1 MiB/s |   3.8 MiB |  00m01s
+[ 20/112] libdaemon-0:0.14-9.2.or.riscv 100% | 765.2 KiB/s |  32.9 KiB |  00m00s
+[ 21/112] harfbuzz-0:15.1.0-7.3.or.risc 100% |   5.2 MiB/s |   1.7 MiB |  00m00s
+[ 22/112] libevent-0:2.1.12-3.45.or.ris 100% |   3.6 MiB/s | 345.7 KiB |  00m00s
+[ 23/112] pango-0:1.57.0-6.17.or.riscv6 100% |   4.8 MiB/s | 404.3 KiB |  00m00s
+[ 24/112] dbus-broker-0:37-7.2.or.riscv 100% |   2.9 MiB/s | 117.4 KiB |  00m00s
+[ 25/112] dbus-common-0:1.16.2-18.1.or. 100% | 520.9 KiB/s |  15.1 KiB |  00m00s
+[ 26/112] dbus-tools-0:1.16.2-18.1.or.r 100% |   1.7 MiB/s | 141.5 KiB |  00m00s
+[ 27/112] update-alternatives-0:1.33-12 100% | 585.4 KiB/s |  38.6 KiB |  00m00s
+[ 28/112] libunwind-0:1.8.3-11.2.or.ris 100% |   2.1 MiB/s |  82.0 KiB |  00m00s
+[ 29/112] graphene-0:1.10.8-6.2.or.risc 100% |   2.0 MiB/s |  76.1 KiB |  00m00s
+[ 30/112] gtk3-0:3.24.51-10.13.or.riscv 100% |   7.1 MiB/s |   5.5 MiB |  00m01s
+[ 31/112] elfutils-0:0.196-18.8.or.risc 100% |   4.6 MiB/s | 940.1 KiB |  00m00s
+[ 32/112] libXext-0:1.3.7-7.11.or.riscv 100% |   1.8 MiB/s |  41.6 KiB |  00m00s
+[ 33/112] libXi-0:1.8.3-5.4.or.riscv64  100% |   1.6 MiB/s |  42.9 KiB |  00m00s
+[ 34/112] libgbm-0:26.3.1-31.1.or.riscv 100% | 405.3 KiB/s |  14.2 KiB |  00m00s
+[ 35/112] libglvnd-0:1.7.0-9.2.or.riscv 100% |   4.5 MiB/s | 367.3 KiB |  00m00s
+[ 36/112] libglvnd-egl-0:1.7.0-9.2.or.r 100% | 791.8 KiB/s |  38.8 KiB |  00m00s
+[ 37/112] libgudev-0:238-6.2.or.riscv64 100% |   1.0 MiB/s |  36.6 KiB |  00m00s
+[ 38/112] libjpeg-turbo-0:3.2.1-10.1.or 100% |   4.9 MiB/s | 331.6 KiB |  00m00s
+[ 39/112] libogg-0:1.3.6-6.2.or.riscv64 100% | 858.8 KiB/s |  33.5 KiB |  00m00s
+[ 40/112] libpng-0:1.6.58-10.8.or.riscv 100% |   2.7 MiB/s | 131.7 KiB |  00m00s
+[ 41/112] libvorbis-0:1.3.7-9.8.or.risc 100% |   4.0 MiB/s | 217.5 KiB |  00m00s
+[ 42/112] wayland-0:1.26.0-10.2.or.risc 100% |   2.4 MiB/s |  77.1 KiB |  00m00s
+[ 43/112] libxcb-0:1.17.0-6.13.or.riscv 100% |   4.5 MiB/s | 271.4 KiB |  00m00s
+[ 44/112] wayland-egl-0:1.26.0-10.2.or. 100% | 288.7 KiB/s |   9.5 KiB |  00m00s
+[ 45/112] libltdl-0:2.5.4-12.19.or.risc 100% | 919.3 KiB/s |  25.7 KiB |  00m00s
+[ 46/112] tdb-0:1.4.15-7.3.or.riscv64   100% |   2.0 MiB/s |  59.6 KiB |  00m00s
+[ 47/112] libpciaccess-0:0.18-5.32.or.r 100% | 819.5 KiB/s |  27.0 KiB |  00m00s
+[ 48/112] flac-libs-0:1.5.0-10.6.or.ris 100% |   3.7 MiB/s | 218.6 KiB |  00m00s
+[ 49/112] iso-codes-0:4.18.0-7.12.or.no 100% |   8.6 MiB/s |   5.6 MiB |  00m01s
+[ 50/112] lame-0:4.0-6.1.or.riscv64     100% |   3.2 MiB/s | 473.7 KiB |  00m00s
+[ 51/112] libICE-0:1.1.2-5.4.or.riscv64 100% | 936.1 KiB/s |  86.1 KiB |  00m00s
+[ 52/112] libXtst-0:1.2.5-5.4.or.riscv6 100% |   2.2 MiB/s |  20.5 KiB |  00m00s
+[ 53/112] libSM-0:1.2.6-5.4.or.riscv64  100% |   2.5 MiB/s |  59.5 KiB |  00m00s
+[ 54/112] speexdsp-0:1.2.1-5.2.or.riscv 100% |   8.0 MiB/s | 457.4 KiB |  00m00s
+[ 55/112] polkit-0:126-8.1.or.riscv64   100% |   4.2 MiB/s | 175.4 KiB |  00m00s
+[ 56/112] systemd-sysusers-0:262.2-29.2 100% |   1.4 MiB/s |  39.2 KiB |  00m00s
+[ 57/112] systemd-pam-0:262.2-29.2.or.r 100% |   5.9 MiB/s | 501.9 KiB |  00m00s
+[ 58/112] fontconfig-0:2.17.1-5.37.or.r 100% |   4.0 MiB/s | 259.2 KiB |  00m00s
+[ 59/112] freetype-0:2.14.3-7.10.or.ris 100% |   4.5 MiB/s | 479.9 KiB |  00m00s
+[ 60/112] libXrender-0:0.9.12-8.4.or.ri 100% | 633.9 KiB/s |  27.9 KiB |  00m00s
+[ 61/112] lzo-0:2.10-4.3.or.riscv64     100% |   2.5 MiB/s |  85.2 KiB |  00m00s
+[ 62/112] pixman-0:0.46.4-10.2.or.riscv 100% |   4.5 MiB/s | 226.4 KiB |  00m00s
+[ 63/112] libtiff-0:4.7.0-6.11.or.riscv 100% |   5.5 MiB/s | 567.5 KiB |  00m00s
+[ 64/112] shared-mime-info-0:2.4-5.21.o 100% |   4.2 MiB/s | 402.9 KiB |  00m00s
+[ 65/112] systemd-shared-0:262.2-29.2.o 100% |   8.3 MiB/s |   3.1 MiB |  00m00s
+[ 66/112] fribidi-0:1.0.16-7.11.or.risc 100% |   1.3 MiB/s |  57.0 KiB |  00m00s
+[ 67/112] hicolor-icon-theme-0:0.18-5.2 100% |   1.7 MiB/s |  82.8 KiB |  00m00s
+[ 68/112] libXcomposite-0:0.4.7-5.10.or 100% |   2.0 MiB/s |  25.0 KiB |  00m00s
+[ 69/112] libXcursor-0:1.2.3-4.2.or.ris 100% |   2.6 MiB/s |  32.1 KiB |  00m00s
+[ 70/112] libXfixes-0:6.0.2-8.2.or.risc 100% |   1.3 MiB/s |  18.2 KiB |  00m00s
+[ 71/112] libXinerama-0:1.1.6-8.7.or.ri 100% |   1.1 MiB/s |  13.1 KiB |  00m00s
+[ 72/112] libXrandr-0:1.5.4-3.22.or.ris 100% |   1.8 MiB/s |  27.7 KiB |  00m00s
+[ 73/112] libepoxy-0:1.5.10-5.2.or.risc 100% |   9.3 MiB/s | 276.7 KiB |  00m00s
+[ 74/112] libxkbcommon-0:1.13.0-5.37.or 100% |   5.2 MiB/s | 202.5 KiB |  00m00s
+[ 75/112] graphite2-0:1.3.15-6.1.or.ris 100% |   3.2 MiB/s |  98.2 KiB |  00m00s
+[ 76/112] libXft-0:2.3.8-3.30.or.riscv6 100% |   2.0 MiB/s |  78.1 KiB |  00m00s
+[ 77/112] tinysparql-0:3.10.1-8.12.or.r 100% |   6.8 MiB/s |   1.2 MiB |  00m00s
+[ 78/112] libthai-0:0.1.29-6.9.or.riscv 100% |   3.1 MiB/s | 274.7 KiB |  00m00s
+[ 79/112] libcap-ng-0:0.8.5-4.26.or.ris 100% | 818.2 KiB/s |  31.1 KiB |  00m00s
+[ 80/112] audit-0:4.2.1-9.2.or.riscv64  100% |   5.0 MiB/s | 386.4 KiB |  00m00s
+[ 81/112] libelf-0:0.196-18.8.or.riscv6 100% |   1.9 MiB/s |  63.4 KiB |  00m00s
+[ 82/112] libXau-0:1.0.12-8.4.or.riscv6 100% |   1.2 MiB/s |  34.4 KiB |  00m00s
+[ 83/112] mpg123-libs-0:1.33.7-2.1.or.r 100% |   4.1 MiB/s | 369.2 KiB |  00m00s
+[ 84/112] duktape-0:2.7.0-6.4.or.riscv6 100% |   2.5 MiB/s | 177.3 KiB |  00m00s
+[ 85/112] pam-0:1.7.1-11.12.or.riscv64  100% |   3.4 MiB/s | 298.7 KiB |  00m00s
+[ 86/112] hwdata-0:0.407-9.11.or.noarch 100% |   6.8 MiB/s |   2.2 MiB |  00m00s
+[ 87/112] pkgconf-pkg-config-0:3.0.11-9 100% | 260.7 KiB/s |   9.1 KiB |  00m00s
+[ 88/112] brotli-0:1.2.1-13.2.or.riscv6 100% |   4.6 MiB/s | 424.5 KiB |  00m00s
+[ 89/112] json-glib-0:1.10.8-11.12.or.r 100% |   2.8 MiB/s | 103.2 KiB |  00m00s
+[ 90/112] libsoup-0:3.7.1-9.13.or.riscv 100% |   1.5 MiB/s | 363.9 KiB |  00m00s
+[ 91/112] libdatrie-0:0.2.13-3.17.or.ri 100% |  97.3 KiB/s |  32.9 KiB |  00m00s
+[ 92/112] libxcrypt-0:4.5.2-7.11.or.ris 100% | 865.4 KiB/s | 139.3 KiB |  00m00s
+[ 93/112] openruyi-authselect-profiles- 100% | 138.9 KiB/s |  10.6 KiB |  00m00s
+[ 94/112] pkgconf-0:3.0.11-9.1.or.riscv 100% |   1.5 MiB/s | 105.0 KiB |  00m00s
+[ 95/112] gawk-0:5.4.0-7.9.or.riscv64   100% |   3.7 MiB/s |   1.6 MiB |  00m00s
+[ 96/112] pkgconf-m4-0:3.0.11-9.1.or.no 100% | 229.7 KiB/s |  14.2 KiB |  00m00s
+[ 97/112] mpfr-0:4.2.2-3.25.or.riscv64  100% |   3.7 MiB/s | 298.1 KiB |  00m00s
+[ 98/112] authselect-0:1.6.1-13.6.or.ri 100% |   1.9 MiB/s |  85.8 KiB |  00m00s
+[ 99/112] libpwquality-0:1.4.5-10.11.or 100% | 916.1 KiB/s |  53.1 KiB |  00m00s
+[100/112] libpkgconf8-0:3.0.11-9.1.or.r 100% |   1.4 MiB/s |  58.7 KiB |  00m00s
+[101/112] keyutils-0:1.6.3-6.3.or.riscv 100% |   2.2 MiB/s | 142.3 KiB |  00m00s
+[102/112] libcom_err-0:1.47.4-9.17.or.r 100% | 583.7 KiB/s |  23.9 KiB |  00m00s
+[103/112] libverto-0:0.3.2-5.2.or.riscv 100% | 527.0 KiB/s |  20.0 KiB |  00m00s
+[104/112] libverto-libev-0:0.3.2-5.2.or 100% | 301.4 KiB/s |  11.2 KiB |  00m00s
+[105/112] lmdb-libs-0:0.9.36-12.5.or.ri 100% |   1.5 MiB/s |  61.3 KiB |  00m00s
+[106/112] icu4c-0:79.1-9.2.or.riscv64   100% |   6.5 MiB/s |  14.2 MiB |  00m02s
+[107/112] krb5-0:1.22.3-17.1.or.riscv64 100% |   7.1 MiB/s |   5.4 MiB |  00m01s
+[108/112] libev-0:4.33-6.2.or.riscv64   100% |   1.6 MiB/s | 129.0 KiB |  00m00s
+[109/112] gzip-0:1.14-4.25.or.riscv64   100% |   3.0 MiB/s | 178.0 KiB |  00m00s
+[110/112] libudev-zero-0:1.0.5-5.2.or.r 100% | 593.5 KiB/s |  25.5 KiB |  00m00s
+[111/112] systemd-libs-0:262.2-29.2.or. 100% |   6.4 MiB/s |   1.0 MiB |  00m00s
+[112/112] cracklib-0:2.10.3-5.2.or.risc 100% |   8.0 MiB/s |   4.4 MiB |  00m01s
+--------------------------------------------------------------------------------
+[112/112] Total                         100% |  13.5 MiB/s |  74.9 MiB |  00m06s
+Running transaction
+[  1/117] Verify package files          100% | 225.0   B/s | 114.0   B |  00m01s
+>>> Running %pretrans scriptlet: fontconfig-0:2.17.1-5.37.or.riscv64
+>>> Finished %pretrans scriptlet: fontconfig-0:2.17.1-5.37.or.riscv64
+>>> [RPM] /bundle/rpms/pipewire-1.5.84-3.1.nor.it20261201off.riscv64.rpm: Header OpenPGP V3 RSA/SHA256 signature, key ID a5db29cb03654aff: NOKEY
+[  2/117] Prepare transaction           100% | 827.0   B/s | 115.0   B |  00m00s
+[  3/117] Upgrading systemd-libs-0:262. 100% |  67.0 MiB/s |   2.1 MiB |  00m00s
+[  4/117] Installing libpng-0:1.6.58-10 100% |  15.1 MiB/s | 201.4 KiB |  00m00s
+[  5/117] Installing alsa-lib-0:1.2.15. 100% |  36.3 MiB/s |   1.4 MiB |  00m00s
+[  6/117] Installing libudev-zero-0:1.0 100% |   2.9 MiB/s |  35.9 KiB |  00m00s
+[  7/117] Installing libogg-0:1.3.6-6.2 100% |   3.4 MiB/s |  45.2 KiB |  00m00s
+[  8/117] Installing libvorbis-0:1.3.7- 100% |  45.0 MiB/s | 829.6 KiB |  00m00s
+[  9/117] Installing libjpeg-turbo-0:3. 100% |  36.6 MiB/s | 823.7 KiB |  00m00s
+[ 10/117] Installing opus-0:1.5.2-4.22. 100% |  38.7 MiB/s |   1.8 MiB |  00m00s
+[ 11/117] Installing libverto-0:0.3.2-5 100% |   1.7 MiB/s |  25.4 KiB |  00m00s
+[ 12/117] Installing brotli-0:1.2.1-13. 100% |  35.1 MiB/s | 789.7 KiB |  00m00s
+[ 13/117] Installing freetype-0:2.14.3- 100% |  36.9 MiB/s | 793.1 KiB |  00m00s
+[ 14/117] Installing fontconfig-0:2.17. 100% | 287.8 KiB/s | 596.9 KiB |  00m02s
+[ 15/117] Installing libcap-ng-0:0.8.5- 100% |   1.3 MiB/s |  55.7 KiB |  00m00s
+[ 16/117] Installing icu4c-0:79.1-9.2.o 100% | 173.8 MiB/s |  38.4 MiB |  00m00s
+[ 17/117] Installing fribidi-0:1.0.16-7 100% |  12.1 MiB/s | 185.4 KiB |  00m00s
+[ 18/117] Installing systemd-shared-0:2 100% | 149.2 MiB/s |   7.6 MiB |  00m00s
+[ 19/117] Installing systemd-pam-0:262. 100% |  61.4 MiB/s |   1.1 MiB |  00m00s
+[ 20/117] Installing libICE-0:1.1.2-5.4 100% |  15.1 MiB/s | 185.0 KiB |  00m00s
+[ 21/117] Installing tdb-0:1.4.15-7.3.o 100% |   8.0 MiB/s |  90.5 KiB |  00m00s
+[ 22/117] Installing libltdl-0:2.5.4-12 100% |   3.4 MiB/s |  38.7 KiB |  00m00s
+[ 23/117] Installing wayland-egl-0:1.26 100% | 654.7 KiB/s |   6.5 KiB |  00m00s
+[ 24/117] Installing wayland-0:1.26.0-1 100% |  12.8 MiB/s | 183.3 KiB |  00m00s
+[ 25/117] Installing fftw-0:3.3.11-12.1 100% |  89.3 MiB/s |   4.2 MiB |  00m00s
+[ 26/117] Installing libSM-0:1.2.6-5.4. 100% |  21.4 MiB/s | 241.5 KiB |  00m00s
+[ 27/117] Installing systemd-sysusers-0 100% |   4.6 MiB/s |  65.5 KiB |  00m00s
+[ 28/117] Installing libtiff-0:4.7.0-6. 100% |  41.2 MiB/s |   1.5 MiB |  00m00s
+[ 29/117] Installing flac-libs-0:1.5.0- 100% |  30.8 MiB/s | 504.7 KiB |  00m00s
+[ 30/117] Installing libgudev-0:238-6.2 100% |   6.0 MiB/s |  79.5 KiB |  00m00s
+[ 31/117] Installing gzip-0:1.14-4.25.o 100% |  16.8 MiB/s | 361.8 KiB |  00m00s
+[ 32/117] Installing cracklib-0:2.10.3- 100% | 132.3 MiB/s |   9.0 MiB |  00m00s
+[ 33/117] Installing libev-0:4.33-6.2.o 100% |  22.0 MiB/s | 315.6 KiB |  00m00s
+[ 34/117] Installing libverto-libev-0:0 100% |   1.2 MiB/s |  10.7 KiB |  00m00s
+[ 35/117] Installing lmdb-libs-0:0.9.36 100% |   7.4 MiB/s |  83.2 KiB |  00m00s
+[ 36/117] Installing libcom_err-0:1.47. 100% |   4.0 MiB/s |  41.1 KiB |  00m00s
+[ 37/117] Installing keyutils-0:1.6.3-6 100% |   8.5 MiB/s | 227.6 KiB |  00m00s
+[ 38/117] Installing libpkgconf8-0:3.0. 100% |   9.2 MiB/s | 103.5 KiB |  00m00s
+[ 39/117] Installing pkgconf-0:3.0.11-9 100% |  10.7 MiB/s | 207.5 KiB |  00m00s
+[ 40/117] Installing mpfr-0:4.2.2-3.25. 100% |  32.6 MiB/s | 501.0 KiB |  00m00s
+[ 41/117] Installing gawk-0:5.4.0-7.9.o 100% |  61.9 MiB/s |   3.0 MiB |  00m00s
+[ 42/117] Installing audit-0:4.2.1-9.2. 100% |  22.4 MiB/s | 941.4 KiB |  00m00s
+[ 43/117] Installing dbus-broker-0:37-7 100% |  18.6 MiB/s | 209.6 KiB |  00m00s
+[ 44/117] Installing authselect-0:1.6.1 100% |   8.6 MiB/s | 211.4 KiB |  00m00s
+[ 45/117] Installing pkgconf-m4-0:3.0.1 100% |   1.5 MiB/s |  15.1 KiB |  00m00s
+[ 46/117] Installing pkgconf-pkg-config 100% | 183.3 KiB/s |   2.2 KiB |  00m00s
+[ 47/117] Installing hicolor-icon-theme 100% |   1.2 MiB/s | 195.0 KiB |  00m00s
+[ 48/117] Installing hwdata-0:0.407-9.1 100% | 162.5 MiB/s |   9.9 MiB |  00m00s
+[ 49/117] Installing libpciaccess-0:0.1 100% |   3.0 MiB/s |  40.0 KiB |  00m00s
+[ 50/117] Installing libdrm-0:2.4.134-1 100% |  21.1 MiB/s | 474.7 KiB |  00m00s
+[ 51/117] Installing libgbm-0:26.3.1-31 100% |   1.8 MiB/s |  18.6 KiB |  00m00s
+[ 52/117] Installing libxcrypt-0:4.5.2- 100% |  19.6 MiB/s | 260.9 KiB |  00m00s
+[ 53/117] Installing openruyi-authselec 100% | 359.1 KiB/s |   4.7 KiB |  00m00s
+[ 54/117] Installing pam-0:1.7.1-11.12. 100% |  14.8 MiB/s | 861.9 KiB |  00m00s
+[ 55/117] Installing libpwquality-0:1.4 100% |   5.1 MiB/s |  93.6 KiB |  00m00s
+[ 56/117] Installing libdatrie-0:0.2.13 100% |   5.2 MiB/s |  52.9 KiB |  00m00s
+[ 57/117] Installing libthai-0:0.1.29-6 100% |  44.5 MiB/s | 774.8 KiB |  00m00s
+[ 58/117] Installing json-glib-0:1.10.8 100% |  14.0 MiB/s | 229.7 KiB |  00m00s
+[ 59/117] Installing duktape-0:2.7.0-6. 100% |  33.2 MiB/s | 510.4 KiB |  00m00s
+[ 60/117] Installing mpg123-libs-0:1.33 100% |  33.6 MiB/s | 585.0 KiB |  00m00s
+[ 61/117] Installing lame-0:4.0-6.1.or. 100% |  49.1 MiB/s |   1.4 MiB |  00m00s
+[ 62/117] Installing libsndfile-0:1.2.2 100% |  26.5 MiB/s | 652.1 KiB |  00m00s
+[ 63/117] Installing libXau-0:1.0.12-8. 100% |   5.6 MiB/s |  68.8 KiB |  00m00s
+[ 64/117] Installing libxcb-0:1.17.0-6. 100% |  28.1 MiB/s |   1.0 MiB |  00m00s
+[ 65/117] Installing libX11-0:1.8.13-9. 100% |  29.1 MiB/s |   2.4 MiB |  00m00s
+[ 66/117] Installing libXext-0:1.3.7-7. 100% |   6.0 MiB/s |  80.1 KiB |  00m00s
+[ 67/117] Installing libXrender-0:0.9.1 100% |   3.1 MiB/s |  41.6 KiB |  00m00s
+[ 68/117] Installing libXi-0:1.8.3-5.4. 100% |   5.5 MiB/s |  67.3 KiB |  00m00s
+[ 69/117] Installing libXtst-0:1.2.5-5. 100% |   2.3 MiB/s |  28.7 KiB |  00m00s
+[ 70/117] Installing libglvnd-0:1.7.0-9 100% |  74.7 MiB/s |   1.9 MiB |  00m00s
+[ 71/117] Installing libXfixes-0:6.0.2- 100% |   1.9 MiB/s |  25.3 KiB |  00m00s
+[ 72/117] Installing libXcursor-0:1.2.3 100% |   3.4 MiB/s |  44.9 KiB |  00m00s
+[ 73/117] Installing libglvnd-egl-0:1.7 100% |   4.4 MiB/s |  63.5 KiB |  00m00s
+[ 74/117] Installing libXrandr-0:1.5.4- 100% |   3.5 MiB/s |  42.9 KiB |  00m00s
+[ 75/117] Installing libXft-0:2.3.8-3.3 100% |  11.0 MiB/s | 147.0 KiB |  00m00s
+[ 76/117] Installing libXinerama-0:1.1. 100% |   1.3 MiB/s |  14.5 KiB |  00m00s
+[ 77/117] Installing libXcomposite-0:0. 100% |   3.2 MiB/s |  42.9 KiB |  00m00s
+[ 78/117] Installing libelf-0:0.196-18. 100% |   7.4 MiB/s |  98.8 KiB |  00m00s
+[ 79/117] Installing elfutils-0:0.196-1 100% |  61.5 MiB/s |   3.8 MiB |  00m00s
+[ 80/117] Installing graphite2-0:1.3.15 100% |  12.3 MiB/s | 163.3 KiB |  00m00s
+[ 81/117] Installing libxkbcommon-0:1.1 100% |  29.6 MiB/s | 394.1 KiB |  00m00s
+[ 82/117] Installing libepoxy-0:1.5.10- 100% |  66.9 MiB/s |   1.1 MiB |  00m00s
+[ 83/117] Installing shared-mime-info-0 100% |  63.9 MiB/s |   2.6 MiB |  00m00s
+[ 84/117] Installing gdk-pixbuf-0:2.44. 100% |  18.3 MiB/s | 523.8 KiB |  00m00s
+[ 85/117] Installing pixman-0:0.46.4-10 100% |  33.9 MiB/s | 417.1 KiB |  00m00s
+[ 86/117] Installing lzo-0:2.10-4.3.or. 100% |  15.2 MiB/s | 186.7 KiB |  00m00s
+[ 87/117] Installing cairo-0:1.18.4-3.4 100% |  71.7 MiB/s |   1.6 MiB |  00m00s
+[ 88/117] Installing harfbuzz-0:15.1.0- 100% |  87.0 MiB/s |   3.3 MiB |  00m00s
+[ 89/117] Installing pango-0:1.57.0-6.1 100% |  38.6 MiB/s | 949.5 KiB |  00m00s
+[ 90/117] Installing cairo-gobject-0:1. 100% |   1.4 MiB/s |  38.6 KiB |  00m00s
+[ 91/117] Installing speexdsp-0:1.2.1-5 100% |  27.0 MiB/s | 497.1 KiB |  00m00s
+[ 92/117] Installing iso-codes-0:4.18.0 100% |  54.2 MiB/s |  21.6 MiB |  00m00s
+[ 93/117] Installing graphene-0:1.10.8- 100% |  11.5 MiB/s | 165.5 KiB |  00m00s
+[ 94/117] Installing libunwind-0:1.8.3- 100% |   9.1 MiB/s | 168.0 KiB |  00m00s
+[ 95/117] Installing gstreamer-0:1.27.5 100% |  75.9 MiB/s |   3.6 MiB |  00m00s
+[ 96/117] Installing gstreamer-plugins- 100% |  75.4 MiB/s |   5.9 MiB |  00m00s
+[ 97/117] Installing update-alternative 100% |   4.7 MiB/s |  57.9 KiB |  00m00s
+[ 98/117] Installing dbus-tools-0:1.16. 100% |  15.4 MiB/s | 316.0 KiB |  00m00s
+[ 99/117] Installing systemd-0:262.2-29 100% |  13.9 MiB/s |  10.5 MiB |  00m01s
+[100/117] Installing dbus-0:1.16.2-18.1 100% |  16.5 MiB/s | 575.7 KiB |  00m00s
+[101/117] Installing dbus-common-0:1.16 100% | 575.5 KiB/s |  19.6 KiB |  00m00s
+[102/117] Installing at-spi2-core-0:2.5 100% |  14.7 MiB/s | 990.8 KiB |  00m00s
+>>> Running %pre scriptlet: polkit-0:126-8.1.or.riscv64
+>>> Finished %pre scriptlet: polkit-0:126-8.1.or.riscv64
+>>> Scriptlet output:
+>>> Creating group 'polkitd' with GID 993.
+>>> Creating user 'polkitd' (User for polkitd) with UID 993 and GID 993.
+>>> 
+[103/117] Installing polkit-0:126-8.1.o 100% |   4.9 MiB/s | 457.7 KiB |  00m00s
+>>> Running %pre scriptlet: rtkit-0:0.14-6.1.or.riscv64
+>>> Finished %pre scriptlet: rtkit-0:0.14-6.1.or.riscv64
+>>> Scriptlet output:
+>>> Creating group 'rtkit' with GID 992.
+>>> Creating user 'rtkit' (RealtimeKit) with UID 992 and GID 992.
+>>> 
+[104/117] Installing rtkit-0:0.14-6.1.o 100% |   2.2 MiB/s | 142.3 KiB |  00m00s
+[105/117] Installing pulseaudio-0:17.0- 100% |  31.7 MiB/s |   4.4 MiB |  00m00s
+>>> Running %post scriptlet: pulseaudio-0:17.0-11.9.or.riscv64
+>>> Finished %post scriptlet: pulseaudio-0:17.0-11.9.or.riscv64
+>>> Scriptlet output:
+>>> Created symlink '/etc/systemd/user/sockets.target.wants/pulseaudio.socket' → '/usr/lib/systemd/user/pulseaudio.socket'.
+>>> Created symlink '/etc/systemd/user/default.target.wants/pulseaudio.service' → '/usr/lib/systemd/user/pulseaudio.service'.
+>>> 
+[106/117] Installing libcanberra-0:0.30 100% |   3.7 MiB/s | 207.2 KiB |  00m00s
+[107/117] Installing krb5-0:1.22.3-17.1 100% |  35.0 MiB/s |  21.7 MiB |  00m01s
+[108/117] Installing libsoup-0:3.7.1-9. 100% |  39.8 MiB/s | 856.7 KiB |  00m00s
+[109/117] Installing tinysparql-0:3.10. 100% |  50.6 MiB/s |   3.0 MiB |  00m00s
+[110/117] Installing gtk3-0:3.24.51-10. 100% | 123.7 MiB/s |  14.1 MiB |  00m00s
+[111/117] Installing libevent-0:2.1.12- 100% |  41.0 MiB/s | 923.4 KiB |  00m00s
+[112/117] Installing libdaemon-0:0.14-9 100% | 790.9 KiB/s |  60.1 KiB |  00m00s
+>>> Running %pre scriptlet: avahi-0:0.9~rc5-9.2.or.riscv64
+>>> Finished %pre scriptlet: avahi-0:0.9~rc5-9.2.or.riscv64
+>>> Scriptlet output:
+>>> Creating group 'pulse-access' with GID 991.
+>>> Creating group 'pulse-rt' with GID 990.
+>>> Creating group 'avahi' with GID 70.
+>>> Creating user 'avahi' (Avahi mDNS/DNS-SD Stack) with UID 70 and GID 70.
+>>> Creating group 'pulse' with GID 171.
+>>> Creating user 'pulse' (PulseAudio System Daemon) with UID 171 and GID 171.
+>>> Creating group 'avahi-autoipd' with GID 170.
+>>> Creating user 'avahi-autoipd' (Avahi IPv4LL Stack) with UID 170 and GID 170.
+>>> 
+[113/117] Installing avahi-0:0.9~rc5-9. 100% |  15.8 MiB/s |   1.2 MiB |  00m00s
+[114/117] Installing vulkan-loader-0:1. 100% |  22.5 MiB/s | 598.1 KiB |  00m00s
+[115/117] Installing pipewire-0:1.5.84- 100% |  65.9 MiB/s |  43.4 MiB |  00m01s
+>>> Running %post scriptlet: pipewire-0:1.5.84-3.1.nor.it20261201off.riscv64
+>>> Finished %post scriptlet: pipewire-0:1.5.84-3.1.nor.it20261201off.riscv64
+>>> Scriptlet output:
+>>> Created symlink '/etc/systemd/user/default.target.wants/pipewire.service' → '/usr/lib/systemd/user/pipewire.service'.
+>>> Created symlink '/etc/systemd/user/sockets.target.wants/pipewire.socket' → '/usr/lib/systemd/user/pipewire.socket'.
+>>> Created symlink '/etc/systemd/user/default.target.wants/pipewire-pulse.service' → '/usr/lib/systemd/user/pipewire-pulse.service'.
+>>> Created symlink '/etc/systemd/user/sockets.target.wants/pipewire-pulse.socket' → '/usr/lib/systemd/user/pipewire-pulse.socket'.
+>>> 
+[116/117] Installing pipewire-jack-0:1. 100% |  26.9 MiB/s | 496.4 KiB |  00m00s
+[117/117] Removing systemd-libs-0:261.1 100% |   1.0   B/s |  16.0   B |  00m08s
+>>> Running %triggerin scriptlet: systemd-0:262.2-29.2.or.riscv64
+>>> Finished %triggerin scriptlet: systemd-0:262.2-29.2.or.riscv64
+>>> Scriptlet output:
+>>> Creating group 'pipewire' with GID 989.
+>>> Creating user 'pipewire' (PipeWire System Daemon) with UID 989 and GID 989.
+>>> 
+Warning: skipped OpenPGP checks for 2 packages from repository: @commandline
+Complete!
+
+
+COMMAND: ["rpm", "-q", "--qf", "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n", "pipewire", "pipewire-jack"]
+EXIT: 0
+pipewire-1.5.84-3.1.nor.it20261201off.riscv64
+pipewire-jack-1.5.84-3.1.nor.it20261201off.riscv64
+
+
+COMMAND: ["dnf", "check"]
+EXIT: 0
+
+
+COMMAND: ["rpm", "-qa", "--qf", "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"]
+EXIT: 0
+python-unversioned-command 0:3.14.9-14.2.or.noarch
+gpgme 0:2.3.1-8.1.or.riscv64
+openssl 0:4.1.0-22.1.or.riscv64
+jitterentropy 0:3.6.3-3.31.or.riscv64
+pkgconf 0:3.0.11-9.1.or.riscv64
+gawk 0:5.4.0-7.9.or.riscv64
+audit 0:4.2.1-9.2.or.riscv64
+dbus-broker 0:37-7.2.or.riscv64
+authselect 0:1.6.1-13.6.or.riscv64
+pkgconf-m4 0:3.0.11-9.1.or.noarch
+pkgconf-pkg-config 0:3.0.11-9.1.or.riscv64
+hicolor-icon-theme 0:0.18-5.2.or.noarch
+hwdata 0:0.407-9.11.or.noarch
+libpciaccess 0:0.18-5.32.or.riscv64
+libdrm 0:2.4.134-12.1.or.riscv64
+libgbm 0:26.3.1-31.1.or.riscv64
+libxcrypt 0:4.5.2-7.11.or.riscv64
+openruyi-authselect-profiles 0:1.6.1-13.6.or.noarch
+pam 0:1.7.1-11.12.or.riscv64
+libpwquality 0:1.4.5-10.11.or.riscv64
+libdatrie 0:0.2.13-3.17.or.riscv64
+libthai 0:0.1.29-6.9.or.riscv64
+json-glib 0:1.10.8-11.12.or.riscv64
+duktape 0:2.7.0-6.4.or.riscv64
+mpg123-libs 0:1.33.7-2.1.or.riscv64
+lame 0:4.0-6.1.or.riscv64
+libsndfile 0:1.2.2-5.2.or.riscv64
+libXau 0:1.0.12-8.4.or.riscv64
+libxcb 0:1.17.0-6.13.or.riscv64
+libX11 0:1.8.13-9.5.or.riscv64
+libXext 0:1.3.7-7.11.or.riscv64
+libXrender 0:0.9.12-8.4.or.riscv64
+libXi 0:1.8.3-5.4.or.riscv64
+libXtst 0:1.2.5-5.4.or.riscv64
+libglvnd 0:1.7.0-9.2.or.riscv64
+libXfixes 0:6.0.2-8.2.or.riscv64
+libXcursor 0:1.2.3-4.2.or.riscv64
+libglvnd-egl 0:1.7.0-9.2.or.riscv64
+libXrandr 0:1.5.4-3.22.or.riscv64
+libXft 0:2.3.8-3.30.or.riscv64
+libXinerama 0:1.1.6-8.7.or.riscv64
+libXcomposite 0:0.4.7-5.10.or.riscv64
+libelf 0:0.196-18.8.or.riscv64
+elfutils 0:0.196-18.8.or.riscv64
+graphite2 0:1.3.15-6.1.or.riscv64
+libxkbcommon 0:1.13.0-5.37.or.riscv64
+libepoxy 0:1.5.10-5.2.or.riscv64
+shared-mime-info 0:2.4-5.21.or.riscv64
+gdk-pixbuf 0:2.44.6-14.4.or.riscv64
+pixman 0:0.46.4-10.2.or.riscv64
+lzo 0:2.10-4.3.or.riscv64
+cairo 0:1.18.4-3.42.or.riscv64
+harfbuzz 0:15.1.0-7.3.or.riscv64
+pango 0:1.57.0-6.17.or.riscv64
+speexdsp 0:1.2.1-5.2.or.riscv64
+iso-codes 0:4.18.0-7.12.or.noarch
+graphene 0:1.10.8-6.2.or.riscv64
+libunwind 0:1.8.3-11.2.or.riscv64
+gstreamer 0:1.27.50-8.15.or.riscv64
+gstreamer-plugins-base 0:1.27.50-8.11.or.riscv64
+update-alternatives 0:1.33-12.10.or.riscv64
+dbus-tools 0:1.16.2-18.1.or.riscv64
+systemd 0:262.2-29.2.or.riscv64
+libgomp 0:16.2.0-16.3.or.riscv64
+alsa-lib 0:1.2.15.3-9.11.or.riscv64
+libudev-zero 0:1.0.5-5.2.or.riscv64
+cairo-gobject 0:1.18.4-3.42.or.riscv64
+npth 0:1.8-5.2.or.riscv64
+libarchive 0:3.8.9-9.4.or.riscv64
+publicsuffix-list 0:20260701-6.9.or.riscv64
+openruyi-repos 0:4-6.2.or.riscv64
+curl 0:8.23.0-14.1.or.riscv64
+libblkid 0:2.42.4-17.2.or.riscv64
+libsmartcols 0:2.42.4-17.2.or.riscv64
+libuuid 0:2.42.4-17.2.or.riscv64
+gnupg 0:2.5.24-17.2.or.riscv64
+libmount 0:2.42.4-17.2.or.riscv64
+tzdata 0:2026f-10.1.or.riscv64
+libSM 0:1.2.6-5.4.or.riscv64
+systemd-sysusers 0:262.2-29.2.or.riscv64
+libtiff 0:4.7.0-6.11.or.riscv64
+flac-libs 0:1.5.0-10.6.or.riscv64
+libgudev 0:238-6.2.or.riscv64
+gzip 0:1.14-4.25.or.riscv64
+cracklib 0:2.10.3-5.2.or.riscv64
+libev 0:4.33-6.2.or.riscv64
+libverto-libev 0:0.3.2-5.2.or.riscv64
+lmdb-libs 0:0.9.36-12.5.or.riscv64
+libcom_err 0:1.47.4-9.17.or.riscv64
+keyutils 0:1.6.3-6.3.or.riscv64
+libpkgconf8 0:3.0.11-9.1.or.riscv64
+mpfr 0:4.2.2-3.25.or.riscv64
+glib 0:2.87.1-17.1.or.riscv64
+openssl-3 0:3.6.5-2.1.or.riscv64
+zchunk 0:1.5.3-5.41.or.riscv64
+gpg-pubkey 0:0ecf7bb14ffa0e0f280c91833db57260939a6f60-6a59e7fe.(none)
+nghttp2 0:1.69.0-8.13.or.riscv64
+python-pip-wheel 0:26.2.2-11.2.or.noarch
+librepo 0:1.21.1-7.4.or.riscv64
+openruyi-release 0:2-11.8.or.riscv64
+setup 0:2.15-11.22.or.noarch
+libstdc++ 0:16.2.0-16.3.or.riscv64
+libgpg-error 0:1.61-6.2.or.riscv64
+systemd-libs 0:262.2-29.2.or.riscv64
+libdnf5-cli 0:5.4.2.0-13.1.or.riscv64
+libltdl 0:2.5.4-12.19.or.riscv64
+libdnf5 0:5.4.2.0-13.1.or.riscv64
+dnf5 0:5.4.2.0-13.1.or.riscv64
+glibc-locale-base 0:2.44+git20261107.c5c6fc6f449d-26.3.or.riscv64
+glibc 0:2.44+git20261107.c5c6fc6f449d-26.3.or.riscv64
+libgcc-s 0:16.2.0-16.3.or.riscv64
+zlib-ng-compat 0:2.3.3-10.10.or.riscv64
+expat 0:2.11.0-16.1.or.riscv64
+gpg-pubkey 0:51101b1408f35f75be9c12807447da4c8d2e5d3a-6a5041a5.(none)
+python3 0:3.14.9-14.2.or.riscv64
+libpng 0:1.6.58-10.8.or.riscv64
+rpm 0:6.0.1-20.3.or.riscv64
+popt 0:1.19-5.2.or.riscv64
+libogg 0:1.3.6-6.2.or.riscv64
+libvorbis 0:1.3.7-9.8.or.riscv64
+libjpeg-turbo 0:3.2.1-10.1.or.riscv64
+libverto 0:0.3.2-5.2.or.riscv64
+brotli 0:1.2.1-13.2.or.riscv64
+libassuan 0:3.0.2-6.2.or.riscv64
+fmt 0:12.1.0-7.10.or.riscv64
+gmp 0:6.3.0-3.36.or.riscv64
+bash 0:5.3.3-9.3.or.riscv64
+bzip2 0:1.0.8-3.28.or.riscv64
+zstd 0:1.5.7-5.5.or.riscv64
+mpdecimal 0:4.0.1-5.2.or.riscv64
+libsolv 0:0.7.37-10.19.or.riscv64
+rpm-config-openruyi 0:20251216-41.1.or.noarch
+opus 0:1.5.2-4.22.or.riscv64
+freetype 0:2.14.3-7.10.or.riscv64
+fontconfig 0:2.17.1-5.37.or.riscv64
+libcap-ng 0:0.8.5-4.26.or.riscv64
+pcre2 0:10.49-15.2.or.riscv64
+xz 0:5.8.4-7.3.or.riscv64
+libunistring 0:1.4.2-6.9.or.riscv64
+libidn2 0:2.3.8-6.7.or.riscv64
+pipewire-jack 0:1.5.84-3.1.nor.it20261201off.riscv64
+sqlite 0:3.54.1-11.2.or.riscv64
+nettle 0:3.10.2-3.27.or.riscv64
+libgcrypt 0:1.12.4-5.2.or.riscv64
+attr 0:2.6.0-9.2.or.riscv64
+acl 0:2.3.2-10.9.or.riscv64
+json-c 0:0.19-8.1.or.riscv64
+libcap 0:2.76-5.29.or.riscv64
+libeconf 0:0.7.8-4.40.or.riscv64
+libffi 0:3.8.0-8.3.or.riscv64
+libtasn1 0:4.21.0-6.12.or.riscv64
+p11-kit 0:0.26.5-10.7.or.riscv64
+gnutls-libs 0:3.8.13-11.18.or.riscv64
+sed 0:4.9-3.27.or.riscv64
+sdbus-cpp 0:2.1.0-4.28.or.riscv64
+libpsl 0:0.21.5-4.57.or.riscv64
+findutils 0:4.10.0-3.29.or.riscv64
+lz4 0:1.10.0-8.8.or.riscv64
+ncurses 0:6.5-9.5.or.riscv64
+readline 0:8.3-5.6.or.riscv64
+libxml2 0:2.14.5-8.14.or.riscv64
+libselinux 0:3.10-8.14.or.riscv64
+python3-libs 0:3.14.9-14.2.or.riscv64
+icu4c 0:79.1-9.2.or.riscv64
+fribidi 0:1.0.16-7.11.or.riscv64
+systemd-shared 0:262.2-29.2.or.riscv64
+systemd-pam 0:262.2-29.2.or.riscv64
+libICE 0:1.1.2-5.4.or.riscv64
+tdb 0:1.4.15-7.3.or.riscv64
+wayland-egl 0:1.26.0-10.2.or.riscv64
+wayland 0:1.26.0-10.2.or.riscv64
+fftw 0:3.3.11-12.1.or.riscv64
+filesystem 0:3.18-16.10.or.riscv64
+coreutils 0:9.11-13.10.or.riscv64
+grep 0:3.12-3.21.or.riscv64
+ca-certificates 0:20251015-3.34.or.riscv64
+ca-certificates-mozilla 0:2.92-6.2.or.riscv64
+lua 0:5.4.8-6.12.or.riscv64
+pinentry 0:1.3.2-5.10.or.riscv64
+gdbm-libs 0:1.26-4.30.or.riscv64
+libksba 0:1.8.1-6.2.or.riscv64
+dbus 0:1.16.2-18.1.or.riscv64
+dbus-common 0:1.16.2-18.1.or.noarch
+at-spi2-core 0:2.58.2-5.13.or.riscv64
+polkit 0:126-8.1.or.riscv64
+rtkit 0:0.14-6.1.or.riscv64
+pulseaudio 0:17.0-11.9.or.riscv64
+libcanberra 0:0.30-3.39.or.riscv64
+krb5 0:1.22.3-17.1.or.riscv64
+libsoup 0:3.7.1-9.13.or.riscv64
+tinysparql 0:3.10.1-8.12.or.riscv64
+gtk3 0:3.24.51-10.13.or.riscv64
+libevent 0:2.1.12-3.45.or.riscv64
+libdaemon 0:0.14-9.2.or.riscv64
+avahi 0:0.9~rc5-9.2.or.riscv64
+vulkan-loader 0:1.4.357.0-6.3.or.riscv64
+pipewire 0:1.5.84-3.1.nor.it20261201off.riscv64
+
+
+COMMAND: ["/usr/bin/pipewire", "--version"]
+EXIT: 0
+/usr/bin/pipewire
+Compiled with libpipewire 1.5.84
+Linked with libpipewire 1.5.84
+

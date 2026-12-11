@@ -1,0 +1,154 @@
+[
+  {
+    "package": "rtkit",
+    "architecture": "x86_64",
+    "mode": "OFF",
+    "build": "PASS",
+    "normal_full_build": true,
+    "check_stage_present": true,
+    "check_summary_lines": [
+      "Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.vVBtOR"
+    ],
+    "log": "native-builds/x86_64/rtkit/OFF/rpmbuild.log",
+    "check_stage_excerpt": [
+      "Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.vVBtOR",
+      "No tests defined.",
+      "Processing files: rtkit-0.14-1.nor.it20261212off.x86_64",
+      "Executing(%doc): /usr/bin/bash -e /var/tmp/rpm-tmp.v0yLT3",
+      "Provides: group(rtkit) rtkit = 0.14-1.nor.it20261212off rtkit(x86-64) = 0.14-1.nor.it20261212off user(rtkit) = dSBydGtpdCAtICJSZWFsdGltZUtpdCIgLSAt",
+      "Requires(interp): /bin/sh /bin/sh /bin/sh /bin/sh",
+      "Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1",
+      "Requires(pre): /bin/sh",
+      "Requires(post): /bin/sh",
+      "Requires(preun): /bin/sh"
+    ]
+  },
+  {
+    "package": "rtkit",
+    "architecture": "x86_64",
+    "mode": "ON",
+    "build": "PASS",
+    "normal_full_build": true,
+    "check_stage_present": true,
+    "check_summary_lines": [
+      "Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.0CthJn"
+    ],
+    "log": "native-builds/x86_64/rtkit/ON/rpmbuild.log",
+    "check_stage_excerpt": [
+      "Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.0CthJn",
+      "No tests defined.",
+      "Processing files: rtkit-0.14-1.nor.it20261212on.x86_64",
+      "Executing(%doc): /usr/bin/bash -e /var/tmp/rpm-tmp.IsiRsb",
+      "Provides: group(rtkit) rtkit = 0.14-1.nor.it20261212on rtkit(x86-64) = 0.14-1.nor.it20261212on user(rtkit) = dSBydGtpdCAtICJSZWFsdGltZUtpdCIgLSAt",
+      "Requires(interp): /bin/sh /bin/sh /bin/sh /bin/sh",
+      "Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1",
+      "Requires(pre): /bin/sh",
+      "Requires(post): /bin/sh",
+      "Requires(preun): /bin/sh"
+    ]
+  },
+  {
+    "package": "rtkit",
+    "architecture": "riscv64",
+    "mode": "OFF",
+    "build": "PASS",
+    "normal_full_build": true,
+    "check_stage_present": true,
+    "check_summary_lines": [
+      "[  205s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.uuFK6E"
+    ],
+    "log": "builds/rtkit/riscv64/build.log",
+    "check_stage_excerpt": [
+      "[  205s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.uuFK6E",
+      "[  205s] + umask 022",
+      "[  205s] + cd /home/abuild/rpmbuild/BUILD/rtkit-0.14-build",
+      "[  205s] + cd rtkit-0.14",
+      "[  205s] + /usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs",
+      "[  206s] No tests defined.",
+      "[  206s] + RPM_EC=0",
+      "[  206s] ++ jobs -p",
+      "[  206s] + exit 0",
+      "[  206s] Processing files: rtkit-0.14-3.1.nor.it20261201off.riscv64"
+    ]
+  },
+  {
+    "package": "rtkit",
+    "architecture": "riscv64",
+    "mode": "ON",
+    "build": "PASS",
+    "normal_full_build": true,
+    "check_stage_present": true,
+    "check_summary_lines": [
+      "[  132s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.ePUD92"
+    ],
+    "log": "builds/rtkit/riscv64-tests-on/build.log",
+    "check_stage_excerpt": [
+      "[  132s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.ePUD92",
+      "[  132s] + umask 022",
+      "[  132s] + cd /home/abuild/rpmbuild/BUILD/rtkit-0.14-build",
+      "[  132s] + cd rtkit-0.14",
+      "[  132s] + /usr/bin/meson test -C riscv64-openruyi-linux -j32 --print-errorlogs",
+      "[  133s] No tests defined.",
+      "[  133s] + RPM_EC=0",
+      "[  133s] ++ jobs -p",
+      "[  133s] + exit 0",
+      "[  133s] Processing files: rtkit-0.14-3.1.nor.it20261201on.riscv64"
+    ]
+  },
+  {
+    "package": "pipewire",
+    "architecture": "x86_64",
+    "mode": "OFF",
+    "build": "PASS",
+    "normal_full_build": true,
+    "check_stage_present": true,
+    "check_summary_lines": [
+      "Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.2J75j4",
+      "Ok:                51  ",
+      "Fail:              0   "
+    ],
+    "log": "native-builds/x86_64/pipewire/OFF/rpmbuild.log"
+  },
+  {
+    "package": "pipewire",
+    "architecture": "x86_64",
+    "mode": "ON",
+    "build": "PASS",
+    "normal_full_build": true,
+    "check_stage_present": true,
+    "check_summary_lines": [
+      "Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.Wrp2Qt",
+      "Ok:                51  ",
+      "Fail:              0   "
+    ],
+    "log": "native-builds/x86_64/pipewire/ON/rpmbuild.log"
+  },
+  {
+    "package": "pipewire",
+    "architecture": "riscv64",
+    "mode": "OFF",
+    "build": "PASS",
+    "normal_full_build": true,
+    "check_stage_present": true,
+    "check_summary_lines": [
+      "[ 1142s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.R2VtvD",
+      "[ 1146s] Ok:                51  ",
+      "[ 1146s] Fail:              0   "
+    ],
+    "log": "builds/pipewire/riscv64/build.log"
+  },
+  {
+    "package": "pipewire",
+    "architecture": "riscv64",
+    "mode": "ON",
+    "build": "PASS",
+    "normal_full_build": true,
+    "check_stage_present": true,
+    "check_summary_lines": [
+      "[ 1132s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.ff9XmX",
+      "[ 1136s] Ok:                51  ",
+      "[ 1136s] Fail:              0   "
+    ],
+    "log": "builds/pipewire/riscv64-tests-on/build.log"
+  }
+]

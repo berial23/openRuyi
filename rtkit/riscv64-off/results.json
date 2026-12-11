@@ -1,0 +1,32 @@
+{
+  "package": "rtkit",
+  "version": "0.14",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "commit": "6aa0dc14de399866805b9841617a1cea6998689c",
+  "spec_sha256": "55e559acbbbb4ccd15efd4804228b4af29db06a3288f6f7b6a707c05116aa277",
+  "build_method": "OBS",
+  "OBS_status": "succeeded",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "rtkit",
+      "version": "0.14",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "59c6a40b38c237e4d4500e1bc89e522881709d06562c4281d2d1c9fa2d2478f8"
+    }
+  ],
+  "evidence": {
+    "scripts": "rtkit/riscv64-off/scripts",
+    "logs": "rtkit/riscv64-off/logs.tar.gz",
+    "installation": "rtkit/riscv64-off/installation.log",
+    "build": "rtkit/riscv64-off/build-logs.tar.gz"
+  }
+}

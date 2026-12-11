@@ -1,0 +1,63 @@
+{
+  "package": "rtkit",
+  "version": "0.14",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "commit": "6aa0dc14de399866805b9841617a1cea6998689c",
+  "spec_sha256": "55e559acbbbb4ccd15efd4804228b4af29db06a3288f6f7b6a707c05116aa277",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: nothing provides python(abi) = 3.14 needed by meson, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap)",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS",
+  "smoke": "PASS",
+  "test_entry_count": 1,
+  "test_counts": {
+    "PASS": 1
+  },
+  "test_entries": [
+    {
+      "name": "rtkit-test",
+      "path": "/usr/libexec/installed-tests/rtkit/rtkit-test",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/rtkit/rtkit-test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "log": "test-0000.log",
+      "tap": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "reason": null,
+      "environment": {},
+      "gtest_summary": {
+        "passed": null,
+        "failed": 0,
+        "skipped": 0
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/rtkit/ON",
+      "log_archive_path": "runtime/test-0000.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    }
+  ],
+  "rpms": [
+    {
+      "name": "rtkit",
+      "version": "0.14",
+      "release": "1.nor.it20261212on",
+      "arch": "x86_64",
+      "sha256": "73e8f8ad914923a7cdfa5e8e3bbc25b729fc4221f1f03c9670930e9fcea9b6c4"
+    }
+  ],
+  "evidence": {
+    "scripts": "rtkit/x86_64-on/scripts",
+    "logs": "rtkit/x86_64-on/logs.tar.gz",
+    "installation": "rtkit/x86_64-on/installation.log",
+    "build": "rtkit/x86_64-on/build-logs.tar.gz"
+  }
+}

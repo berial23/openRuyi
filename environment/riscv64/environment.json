@@ -1,0 +1,56 @@
+{
+  "uname": {
+    "command": [
+      "uname",
+      "-a"
+    ],
+    "exit_code": 0,
+    "stdout": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux\n",
+    "stderr": ""
+  },
+  "arch": {
+    "command": [
+      "uname",
+      "-m"
+    ],
+    "exit_code": 0,
+    "stdout": "riscv64\n",
+    "stderr": ""
+  },
+  "os_release": {
+    "command": [
+      "cat",
+      "/etc/os-release"
+    ],
+    "exit_code": 0,
+    "stdout": "NAME=\"openRuyi\"\nPRETTY_NAME=\"openRuyi Creek\"\nID=\"openruyi\"\nID_LIKE=\"openruyi\"\nLOGO=\"openRuyi\"\nVERSION_ID=\"Creek\"\n",
+    "stderr": ""
+  },
+  "cpu": {
+    "command": [
+      "lscpu"
+    ],
+    "exit_code": 0,
+    "stdout": "Architecture:                            riscv64\nByte Order:                              Little Endian\nCPU(s):                                  8\nOn-line CPU(s) list:                     0-7\nVendor ID:                               0x710\nModel name:                              spacemit,x100\nCPU family:                              0x8000000058000002\nModel:                                   0x33d8a600\nThread(s) per core:                      1\nCore(s) per socket:                      8\nSocket(s):                               1\nISA:                                     rv64imafdcbvh smaia smstateen ssaia sscofpmf ssnpm sstc svade svinval svnapot svpbmt za64rs zaamo zalrsc zawrs zba zbb zbc zbs zca zcb zcd zcmop zfa zfbfmin zfh zfhmin zic64b zicbom zicbop zicboz ziccamoa ziccif zicclsm ziccrse zicntr zicond zicsr zifencei zihintntl zihintpause zihpm zimop zkt zvbb zvbc zve32f zve32x zve64d zve64f zve64x zvfbfmin zvfbfwma zvfh zvfhmin zvkb zvkg zvkned zvknha zvknhb zvksed zvksh zvkt\nL1d cache:                               512 KiB (8 instances)\nL1i cache:                               512 KiB (8 instances)\nL2 cache:                                8 MiB (2 instances)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-7\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Not affected\nVulnerability Spectre v1:                Not affected\nVulnerability Spectre v2:                Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected\n",
+    "stderr": ""
+  },
+  "memory": {
+    "command": [
+      "free",
+      "-m"
+    ],
+    "exit_code": 0,
+    "stdout": "               total        used        free      shared  buff/cache   available\nMem:           32041         611       11736           1       19890       31430\nSwap:              0           0           0\n",
+    "stderr": ""
+  },
+  "id": {
+    "command": [
+      "id"
+    ],
+    "exit_code": 0,
+    "stdout": "uid=1000(berial) gid=1000(berial) groups=1000(berial),10(wheel)\n",
+    "stderr": ""
+  },
+  "podman_version": "5.8.2",
+  "container_os": "NAME=\"openRuyi\"\nPRETTY_NAME=\"openRuyi Creek\"\nID=\"openruyi\"\nID_LIKE=\"openruyi\"\nLOGO=\"openRuyi\"\nVERSION_ID=\"Creek\"\n"
+}

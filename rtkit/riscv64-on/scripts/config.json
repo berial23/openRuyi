@@ -1,0 +1,135 @@
+{
+  "package": "rtkit",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/rtkit-pipewire-skill-submit-20261211/validation/builds/rtkit/riscv64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "rtkit",
+    "source_revision": "3",
+    "raw_srcmd5": "c48e9ba7bab046576736ab73a5964c9e",
+    "expanded_srcmd5": "9dbb63e4179953301679f332e7924562",
+    "spec_sha256": "55e559acbbbb4ccd15efd4804228b4af29db06a3288f6f7b6a707c05116aa277"
+  },
+  "baseline_sha256": "54f435f1d0f7a84d4937ab15dcc251c984e6543ac38dcf42a6946a4fab065d97",
+  "rpms": [
+    {
+      "name": "rtkit",
+      "version": "0.14",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "30bd68bf8ecfa7545c65ab985369cb780e769c3847f64f37ce5d0ff6de7a6202",
+      "rpm": "build/rtkit-pipewire-skill-submit-20261211/validation/builds/rtkit/riscv64-tests-on/rpms/rtkit-0.14-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "rtkit-0.14-3.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "test_payload": [
+    "/usr/libexec/installed-tests/rtkit/rtkit-test"
+  ],
+  "test_owners": {
+    "/usr/libexec/installed-tests/rtkit/rtkit-test": "rtkit"
+  },
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/bin/rtkitctl",
+      "mode": 33261,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/lib/systemd/system/rtkit-daemon.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/lib/sysusers.d/rtkit.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/rtkit/rtkit-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/libexec/rtkit-daemon",
+      "mode": 33261,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/dbus-1/interfaces/org.freedesktop.RealtimeKit1.xml",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/dbus-1/system-services/org.freedesktop.RealtimeKit1.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/dbus-1/system.d/org.freedesktop.RealtimeKit1.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/doc/rtkit/GPL",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/doc/rtkit/LICENSE",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/doc/rtkit/README",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/doc/rtkit/rtkit.c",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/doc/rtkit/rtkit.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/man/man8/rtkitctl.8.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    },
+    {
+      "path": "/usr/share/polkit-1/actions/org.freedesktop.RealtimeKit1.policy",
+      "mode": 33188,
+      "directory": false,
+      "owner": "rtkit"
+    }
+  ],
+  "additional_test_roots": [
+    "/usr/libexec/installed-tests/",
+    "/usr/share/installed-tests/"
+  ],
+  "additional_test_packages": [
+    "dbus-tools"
+  ],
+  "execution_scope": "Native isolated openRuyi container; exact current-source RPMs, full installed entry inventory. No host packages modified.",
+  "rtkit_private_polkit": true,
+  "negative_test_globs": [
+    "/usr/libexec/installed-tests/rtkit/*"
+  ]
+}

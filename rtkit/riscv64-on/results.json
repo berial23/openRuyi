@@ -1,0 +1,63 @@
+{
+  "package": "rtkit",
+  "version": "0.14",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "commit": "6aa0dc14de399866805b9841617a1cea6998689c",
+  "spec_sha256": "55e559acbbbb4ccd15efd4804228b4af29db06a3288f6f7b6a707c05116aa277",
+  "build_method": "OBS",
+  "OBS_status": "succeeded",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS",
+  "smoke": "PASS",
+  "test_entry_count": 1,
+  "test_counts": {
+    "PASS": 1
+  },
+  "test_entries": [
+    {
+      "name": "rtkit-test",
+      "path": "/usr/libexec/installed-tests/rtkit/rtkit-test",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/rtkit/rtkit-test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "log": "test-0000.log",
+      "tap": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "reason": null,
+      "environment": {},
+      "gtest_summary": {
+        "passed": null,
+        "failed": 0,
+        "skipped": 0
+      },
+      "evidence_directory": "native/riscv64/results/riscv64/rtkit/ON",
+      "log_archive_path": "runtime/test-0000.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    }
+  ],
+  "rpms": [
+    {
+      "name": "rtkit",
+      "version": "0.14",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "30bd68bf8ecfa7545c65ab985369cb780e769c3847f64f37ce5d0ff6de7a6202"
+    }
+  ],
+  "evidence": {
+    "scripts": "rtkit/riscv64-on/scripts",
+    "logs": "rtkit/riscv64-on/logs.tar.gz",
+    "installation": "rtkit/riscv64-on/installation.log",
+    "build": "rtkit/riscv64-on/build-logs.tar.gz"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "source_sha256": "b9d137dcf18ff228d67312f9a205e3ea8766a13d9a841a029832568ea8928efe",
+  "excerpts": {
+    "spa/tests/benchmark-aec.c": [
+      {
+        "line": 152,
+        "excerpt": "\tdata->support[data->n_support++] = SPA_SUPPORT_INIT(SPA_TYPE_INTERFACE_LoopUtils, data->loop_utils);\n\n\t/* Use webrtc as default */\n\tif ((res = load_handle(data, &handle,\n\t\t\t\t\t\"aec/libspa-aec-webrtc.so\",\n\t\t\t\t\tSPA_NAME_AEC)) < 0)\n\t\treturn res;\n"
+      },
+      {
+        "line": 154,
+        "excerpt": "\t/* Use webrtc as default */\n\tif ((res = load_handle(data, &handle,\n\t\t\t\t\t\"aec/libspa-aec-webrtc.so\",\n\t\t\t\t\tSPA_NAME_AEC)) < 0)\n\t\treturn res;\n\n\tif ((res = spa_handle_get_interface(handle, SPA_TYPE_INTERFACE_AUDIO_AEC, &iface)) < 0) {\n\t\tspa_log_error(data->log, \"can't get %s interface %d\", SPA_TYPE_INTERFACE_AUDIO_AEC, res);"
+      },
+      {
+        "line": 299,
+        "excerpt": "static void usage(char *exe)\n{\n\tprintf(\"Usage: %s rec_file play_file out_file <\\\"aec args\\\">\\n\", basename(exe));\n}\n\nint main(int argc, char *argv[])\n{\n\tstruct data data = { 0, };"
+      },
+      {
+        "line": 311,
+        "excerpt": "\t\treturn res;\n\n\tif (argc < 4 || argc > 5) {\n\t\tusage(argv[0]);\n\t\treturn -1;\n\t}\n\n\tif (argc == 5) {"
+      }
+    ],
+    "spa/plugins/aec/meson.build": [
+      {
+        "line": 8,
+        "excerpt": "  install_dir : spa_plugindir / 'aec')\n\nif webrtc_dep.found()\n  aec_webrtc = shared_library('spa-aec-webrtc',\n    [ 'aec-webrtc.cpp' ],\n    include_directories : [ configinc ],\n    dependencies : [ spa_dep, webrtc_dep ],\n    install : true,"
+      }
+    ],
+    "pipewire-alsa/tests/test-pipewire-alsa-stress.c": [
+      {
+        "line": 16,
+        "excerpt": "#include <stdio.h>\n\n#define DEFAULT_PCM\t\t\"pipewire\"\n#define DEFAULT_RATE\t\t44100\n#define DEFAULT_CHANNELS\t2\n#define N_THREADS\t\t20\n\nstatic void *"
+      },
+      {
+        "line": 19,
+        "excerpt": "#define DEFAULT_RATE\t\t44100\n#define DEFAULT_CHANNELS\t2\n#define N_THREADS\t\t20\n\nstatic void *\nthread_func(void *data)\n{\n\tsnd_pcm_t *pcm = NULL;"
+      },
+      {
+        "line": 105,
+        "excerpt": "main(int argc, char *argv[])\n{\n\tpthread_t t[N_THREADS] = { 0 };\n\tlong n;\n\tint s;\n\n\t/* avoid rtkit in this test */\n\tsetenv(\"PIPEWIRE_CONFIG_NAME\", \"client.conf\", false);"
+      },
+      {
+        "line": 112,
+        "excerpt": "\tsetenv(\"PIPEWIRE_CONFIG_NAME\", \"client.conf\", false);\n\n\twhile (true) {\n\t\tfor (n=0; n < N_THREADS; n++) {\n\t\t\tif ((s = pthread_create(&(t[n]), NULL, thread_func, (void *)n)) != 0) {\n\t\t\t\tfprintf(stderr, \"pthread_create: %s\\n\", strerror(s));\n\t\t\t\texit(EXIT_FAILURE);\n\t\t\t}"
+      },
+      {
+        "line": 113,
+        "excerpt": "\n\twhile (true) {\n\t\tfor (n=0; n < N_THREADS; n++) {\n\t\t\tif ((s = pthread_create(&(t[n]), NULL, thread_func, (void *)n)) != 0) {\n\t\t\t\tfprintf(stderr, \"pthread_create: %s\\n\", strerror(s));\n\t\t\t\texit(EXIT_FAILURE);\n\t\t\t}\n\t\t\tprintf(\"created %ld\\n\", n);"
+      },
+      {
+        "line": 120,
+        "excerpt": "\t\t\tprintf(\"created %ld\\n\", n);\n\t\t}\n\t\tfor (n=0; n < N_THREADS; n++) {\n\t\t\tif (t[n] != 0 && (s = pthread_join(t[n], NULL)) != 0) {\n\t\t\t\tfprintf(stderr, \"pthread_join: %s\\n\", strerror(s));\n\t\t\t\texit(EXIT_FAILURE);\n\t\t\t}\n\t\t\tprintf(\"joined %ld\\n\", n);"
+      }
+    ]
+  }
+}

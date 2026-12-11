@@ -1,0 +1,32 @@
+{
+  "package": "rtkit",
+  "version": "0.14",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "commit": "6aa0dc14de399866805b9841617a1cea6998689c",
+  "spec_sha256": "55e559acbbbb4ccd15efd4804228b4af29db06a3288f6f7b6a707c05116aa277",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: nothing provides python(abi) = 3.14 needed by meson, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap)",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "rtkit",
+      "version": "0.14",
+      "release": "1.nor.it20261212off",
+      "arch": "x86_64",
+      "sha256": "7f9d98b31fd36b46f93e971275f096fc4be28ddbbe6071ffcee21887073972b5"
+    }
+  ],
+  "evidence": {
+    "scripts": "rtkit/x86_64-off/scripts",
+    "logs": "rtkit/x86_64-off/logs.tar.gz",
+    "installation": "rtkit/x86_64-off/installation.log",
+    "build": "rtkit/x86_64-off/build-logs.tar.gz"
+  }
+}

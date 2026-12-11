@@ -1,0 +1,1365 @@
+{
+  "package": "pipewire",
+  "version": "1.5.84",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "commit": "bb74102b8a1c663f3171e134b67b050cd7f7e5db",
+  "spec_sha256": "225ccbed4686cbc623039f43c75fd2517683fe701daa45c798544a5b7b218cb1",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: nothing provides python(abi) = 3.14 needed by meson, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap)",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS",
+  "smoke": "PASS",
+  "test_entry_count": 59,
+  "test_counts": {
+    "PASS": 22,
+    "BLOCKED_ENVIRONMENT": 36,
+    "FAIL": 1
+  },
+  "test_entries": [
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audioconvert/benchmark-fmt-ops.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audioconvert/benchmark-fmt-ops.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/benchmark-fmt-ops"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/benchmark-fmt-ops"
+      },
+      "exit_code": 0,
+      "seconds": 0.171,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00000.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audioconvert/benchmark-resample.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audioconvert/benchmark-resample.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/benchmark-resample"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/benchmark-resample"
+      },
+      "exit_code": 0,
+      "seconds": 0.625,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00001.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-audioadapter.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-audioadapter.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-audioadapter"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-audioadapter"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00002.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-audioconvert.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-audioconvert.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-audioconvert"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-audioconvert"
+      },
+      "exit_code": 0,
+      "seconds": 0.074,
+      "log": "entry-00003.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00003.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-channelmix.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-channelmix.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-channelmix"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-channelmix"
+      },
+      "exit_code": 0,
+      "seconds": 0.041,
+      "log": "entry-00004.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00004.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-fmt-ops.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-fmt-ops.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-fmt-ops"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-fmt-ops"
+      },
+      "exit_code": 0,
+      "seconds": 0.929,
+      "log": "entry-00005.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00005.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-peaks.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-peaks.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-peaks"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-peaks"
+      },
+      "exit_code": 0,
+      "seconds": 0.011,
+      "log": "entry-00006.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00006.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-resample-delay.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-resample-delay.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-resample-delay"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-resample-delay"
+      },
+      "exit_code": 0,
+      "seconds": 0.373,
+      "log": "entry-00007.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00007.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-resample.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audioconvert/test-resample.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-resample"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-resample"
+      },
+      "exit_code": 0,
+      "seconds": 1.381,
+      "log": "entry-00008.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00008.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audiomixer/benchmark-mix-ops.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audiomixer/benchmark-mix-ops.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audiomixer/benchmark-mix-ops"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audiomixer/benchmark-mix-ops"
+      },
+      "exit_code": 0,
+      "seconds": 0.037,
+      "log": "entry-00009.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00009.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/audiomixer/test-mix-ops.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/audiomixer/test-mix-ops.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/audiomixer/test-mix-ops"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/audiomixer/test-mix-ops"
+      },
+      "exit_code": 0,
+      "seconds": 0.008,
+      "log": "entry-00010.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00010.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/control/test-mixer-ump-sort.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/control/test-mixer-ump-sort.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/control/test-mixer-ump-sort"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/control/test-mixer-ump-sort"
+      },
+      "exit_code": 0,
+      "seconds": 0.011,
+      "log": "entry-00011.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00011.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/pw-test-cpp.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/pw-test-cpp.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/pw-test-cpp"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/pw-test-cpp"
+      },
+      "exit_code": 0,
+      "seconds": 0.01,
+      "log": "entry-00012.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00012.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/pw-test-endpoint.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/pw-test-endpoint.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/pw-test-endpoint"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/pw-test-endpoint"
+      },
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00013.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00013.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/pw-test-filter.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/pw-test-filter.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/pw-test-filter"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/pw-test-filter"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00014.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00014.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/pw-test-interfaces.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/pw-test-interfaces.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/pw-test-interfaces"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/pw-test-interfaces"
+      },
+      "exit_code": 0,
+      "seconds": 0.012,
+      "log": "entry-00015.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00015.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/pw-test-pipewire-alsa-stress.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/pw-test-pipewire-alsa-stress.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/pw-test-pipewire-alsa-stress"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running private PipeWire server and capture graph",
+        "controlled stress duration or completed-workload oracle for the upstream infinite loop"
+      ],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/pw-test-pipewire-alsa-stress"
+      },
+      "reason": "The upstream entry opens the PipeWire ALSA PCM in an unbounded 20-thread loop; a private capture graph and defined stress-duration/load oracle are required.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/pw-test-protocol-native.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/pw-test-protocol-native.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/pw-test-protocol-native"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/pw-test-protocol-native"
+      },
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00017.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00017.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/pw-test-security-context.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/pw-test-security-context.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/pw-test-security-context"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/pw-test-security-context"
+      },
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00018.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00018.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/pw-test-stream.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/pw-test-stream.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/pw-test-stream"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/pw-test-stream"
+      },
+      "exit_code": 0,
+      "seconds": 0.021,
+      "log": "entry-00019.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00019.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/spa-benchmark-aec.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/spa-benchmark-aec.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-aec"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-aec"
+      },
+      "exit_code": 254,
+      "seconds": 0.02,
+      "log": "entry-00020.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "diagnostic_tail": "can't load /usr/lib64/spa-0.2/aec/libspa-aec-webrtc.so: /usr/lib64/spa-0.2/aec/libspa-aec-webrtc.so: cannot open shared object file: No such file or directory",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00020.log",
+      "script_directory": "scripts",
+      "reason": "The benchmark hardcodes the WebRTC AEC plugin, which the unchanged SPEC disables; the plugin is absent from the RPM. Its installed descriptor also omits the required audio-file arguments.",
+      "final_status": "FAIL"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/spa-benchmark-dict.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/spa-benchmark-dict.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-dict"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-dict"
+      },
+      "exit_code": 0,
+      "seconds": 0.475,
+      "log": "entry-00021.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00021.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/spa-benchmark-pod.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/spa-benchmark-pod.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-pod"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-pod"
+      },
+      "exit_code": 0,
+      "seconds": 2.936,
+      "log": "entry-00022.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00022.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/pipewire-0.3/spa-stress-ringbuffer.test",
+      "path": "/usr/share/installed-tests/pipewire-0.3/spa-stress-ringbuffer.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/spa-stress-ringbuffer"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/pipewire-0.3/spa-stress-ringbuffer"
+      },
+      "exit_code": 0,
+      "seconds": 1.027,
+      "log": "entry-00023.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "658345984",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "log_archive_path": "runtime/entry-00023.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-capture",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-capture",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-capture"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for audio-capture",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-filter",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-filter",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-filter"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for audio-dsp-filter",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-sink",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-sink",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-sink"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for audio-dsp-sink",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-sink2",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-sink2",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-sink2"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for audio-dsp-sink2",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-src",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-src",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-src"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for audio-dsp-src",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for audio-src",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src-ring",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src-ring",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src-ring"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for audio-src-ring",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src-ring2",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src-ring2",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src-ring2"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for audio-src-ring2",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/bluez-session",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/bluez-session",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/bluez-session"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for bluez-session",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/export-sink",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/export-sink",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/export-sink"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for export-sink",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/export-source",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/export-source",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/export-source"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for export-source",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/export-spa",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/export-spa",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/export-spa"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for export-spa",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/export-spa-device",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/export-spa-device",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/export-spa-device"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for export-spa-device",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/gmain",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/gmain",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/gmain"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for gmain",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/internal",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/internal",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/internal"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for internal",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/jack/ump-source",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/jack/ump-source",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/jack/ump-source"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for ump-source",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/jack/video-dsp-play",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/jack/video-dsp-play",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/jack/video-dsp-play"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-dsp-play",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/local-v4l2",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/local-v4l2",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/local-v4l2"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for local-v4l2",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/midi-src",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/midi-src",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/midi-src"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for midi-src",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/adapter-control",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/adapter-control",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/adapter-control"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for adapter-control",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/example-control",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/example-control",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/example-control"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for example-control",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/local-v4l2",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/local-v4l2",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/local-v4l2"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for local-v4l2",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/local-videotestsrc",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/local-videotestsrc",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/spa/local-videotestsrc"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for local-videotestsrc",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-dsp-play",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-dsp-play",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-dsp-play"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-dsp-play",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-dsp-src",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-dsp-src",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-dsp-src"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-dsp-src",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-play",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-fixate",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-fixate",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-fixate"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-play-fixate",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-pull",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-pull",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-pull"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-play-pull",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-reneg",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-reneg",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-reneg"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-play-reneg",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-sync",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-sync",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-sync"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-play-sync",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-src",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-alloc",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-alloc",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-alloc"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-src-alloc",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-fixate",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-fixate",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-fixate"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-src-fixate",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-reneg",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-reneg",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-reneg"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-src-reneg",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-sync",
+      "path": "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-sync",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-sync"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "running PipeWire/media session",
+        "matching media source/sink/graph peer for video-src-sync",
+        "audio/video output observation or graph assertions"
+      ],
+      "reason": "Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available.",
+      "evidence_directory": "native/x86_64/results/x86_64/pipewire/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_ENVIRONMENT"
+    }
+  ],
+  "rpms": [
+    {
+      "name": "pipewire",
+      "version": "1.5.84",
+      "release": "1.nor.it20261212on",
+      "arch": "x86_64",
+      "sha256": "1d492c96cee7ef81e54d652de194d451bdc100d714c3134bf83266027b63b326"
+    },
+    {
+      "name": "pipewire-jack",
+      "version": "1.5.84",
+      "release": "1.nor.it20261212on",
+      "arch": "x86_64",
+      "sha256": "1cecb646da86a8e2a4ddee89c444f55921ae4c327d0fc2845859eaa9945a771c"
+    }
+  ],
+  "evidence": {
+    "scripts": "pipewire/x86_64-on/scripts",
+    "logs": "pipewire/x86_64-on/logs.tar.gz",
+    "installation": "pipewire/x86_64-on/installation.log",
+    "build": "pipewire/x86_64-on/build-logs.tar.gz"
+  }
+}

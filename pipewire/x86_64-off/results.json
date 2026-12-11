@@ -1,0 +1,39 @@
+{
+  "package": "pipewire",
+  "version": "1.5.84",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "commit": "bb74102b8a1c663f3171e134b67b050cd7f7e5db",
+  "spec_sha256": "225ccbed4686cbc623039f43c75fd2517683fe701daa45c798544a5b7b218cb1",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: nothing provides python(abi) = 3.14 needed by meson, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap)",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "pipewire",
+      "version": "1.5.84",
+      "release": "1.nor.it20261212off",
+      "arch": "x86_64",
+      "sha256": "37de9d8ba0bde6d8cbe4a67def455ef62e97cbe8efdc4624c538aa30b398a920"
+    },
+    {
+      "name": "pipewire-jack",
+      "version": "1.5.84",
+      "release": "1.nor.it20261212off",
+      "arch": "x86_64",
+      "sha256": "c019e21b922b73a58d9a2606fd30aeb310e6725bbb5d4a7bf9f721a09d9f659a"
+    }
+  ],
+  "evidence": {
+    "scripts": "pipewire/x86_64-off/scripts",
+    "logs": "pipewire/x86_64-off/logs.tar.gz",
+    "installation": "pipewire/x86_64-off/installation.log",
+    "build": "pipewire/x86_64-off/build-logs.tar.gz"
+  }
+}
