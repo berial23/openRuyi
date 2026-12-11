@@ -1,0 +1,81 @@
+{
+  "package": "systemd",
+  "version": "262.2",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "commit": "606b92e605d4868493a6a378dcd8622df666c194",
+  "spec_sha256": "cd32eb759a6f5dcf70beb55700b542371896258240cb16bda58f3ac051cac0ff",
+  "build_method": "OBS",
+  "OBS_status": "succeeded",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "systemd",
+      "version": "262.2",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "8badd18ae3b141a3c5319bfbb857e0e5aae7ddb94e24c02452b130e9d3c68112"
+    },
+    {
+      "name": "systemd-libs",
+      "version": "262.2",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "d1ecc751ea17c86f98235e70744a46f1b0e4a8c68fbda051d5daf22797a2c792"
+    },
+    {
+      "name": "systemd-networkd",
+      "version": "262.2",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "cf6004085a7c188edb80c072be52d648090cd1f9c4b19716d288d16886fc4f01"
+    },
+    {
+      "name": "systemd-pam",
+      "version": "262.2",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "ff620fa2ddff92e783bbafb7062f517f5e70c0fc362ff2485b5828587bb58f19"
+    },
+    {
+      "name": "systemd-resolved",
+      "version": "262.2",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "9460dcc24901295df0886e1b49c36057aafe3929ce49567056338be285b8a422"
+    },
+    {
+      "name": "systemd-rpm-macros",
+      "version": "262.2",
+      "release": "2.1.nor.it20261201off",
+      "arch": "noarch",
+      "sha256": "386b83d8226fe24647ac0f3bf2a4f341a98e05bf45f1153b8d8e8499b2e1acf5"
+    },
+    {
+      "name": "systemd-shared",
+      "version": "262.2",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "7f102a7eddfa5b99e347162816f640bc0cc0b82e6bb21a50d915a66e260fec12"
+    },
+    {
+      "name": "systemd-sysusers",
+      "version": "262.2",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "ff6aca1b961d7361d25f74ebcc69618081b9541bc02d99e51349856c239ef081"
+    }
+  ],
+  "evidence": {
+    "scripts": "systemd/riscv64-off/scripts",
+    "logs": "systemd/riscv64-off/logs.tar.gz",
+    "installation": "systemd/riscv64-off/installation.log",
+    "build": "systemd/riscv64-off/build-logs.tar.gz"
+  }
+}

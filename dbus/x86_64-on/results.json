@@ -1,0 +1,2161 @@
+{
+  "package": "dbus",
+  "version": "1.16.6",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "commit": "15b70e2bde11d2b505b111a9f9139427e517990a",
+  "spec_sha256": "2aba7efdebf532e8601b4e6026d047ec038637d3a7ef04b59866e38d92d9e824",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: Meson requires Python ABI 3.14; available OBS Python is 3.15",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS",
+  "smoke": "PASS",
+  "test_entry_count": 65,
+  "test_counts": {
+    "PASS_WITH_UPSTREAM_SKIPS": 14,
+    "SKIP_UPSTREAM": 6,
+    "PASS": 44,
+    "BLOCKED_MANUAL": 1
+  },
+  "test_entries": [
+    {
+      "name": "/usr/share/installed-tests/dbus/integration/transient-services.sh.test",
+      "path": "/usr/share/installed-tests/dbus/integration/transient-services.sh.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/integration/transient-services.sh",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "DBUS_SESSION_BUS_ADDRESS": "unix:path=/tmp/tester/run/bus"
+      },
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/integration/transient-services.sh --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.122,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "215093248",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/controls/x86_64/dbus/private-fixtures",
+      "log_archive_path": "runtime/private-fixtures/entry-00000.log",
+      "script_directory": "scripts/private-fixtures",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/integration/transient-services.sh_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/integration/transient-services.sh_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/integration/transient-services.sh",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "DBUS_SESSION_BUS_ADDRESS": "unix:path=/tmp/tester/run/bus"
+      },
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/integration/transient-services.sh --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.122,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "215093248",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/controls/x86_64/dbus/private-fixtures",
+      "log_archive_path": "runtime/private-fixtures/entry-00001.log",
+      "script_directory": "scripts/private-fixtures",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-apparmor-activation.sh.test",
+      "path": "/usr/share/installed-tests/dbus/test-apparmor-activation.sh.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-apparmor-activation.sh",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-apparmor-activation.sh --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.022,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00002.log",
+      "script_directory": "scripts",
+      "final_status": "SKIP_UPSTREAM"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-apparmor-activation.sh_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-apparmor-activation.sh_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-apparmor-activation.sh",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-apparmor-activation.sh --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00003.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00003.log",
+      "script_directory": "scripts",
+      "final_status": "SKIP_UPSTREAM"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-assertions.test",
+      "path": "/usr/share/installed-tests/dbus/test-assertions.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-assertions",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-assertions --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.025,
+      "log": "entry-00004.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00004.log",
+      "script_directory": "scripts",
+      "final_status": "SKIP_UPSTREAM"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-assertions_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-assertions_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-assertions",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-assertions --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00005.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00005.log",
+      "script_directory": "scripts",
+      "final_status": "SKIP_UPSTREAM"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-atomic.test",
+      "path": "/usr/share/installed-tests/dbus/test-atomic.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-atomic",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-atomic --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00006.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00006.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-atomic_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-atomic_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-atomic",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-atomic --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.019,
+      "log": "entry-00007.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00007.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-corrupt.test",
+      "path": "/usr/share/installed-tests/dbus/test-corrupt.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-corrupt",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-corrupt --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.075,
+      "log": "entry-00008.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00008.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-corrupt_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-corrupt_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-corrupt",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-corrupt --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.03,
+      "log": "entry-00009.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00009.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop.test",
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.072,
+      "log": "entry-00010.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00010.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.074,
+      "log": "entry-00011.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00011.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh.test",
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.173,
+      "log": "entry-00012.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00012.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.126,
+      "log": "entry-00013.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00013.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-dbus-daemon.test",
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-dbus-daemon",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.424,
+      "log": "entry-00014.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00014.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-dbus-daemon_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-dbus-daemon",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap"
+      },
+      "exit_code": 0,
+      "seconds": 7.491,
+      "log": "entry-00015.log",
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "212054016",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/controls/x86_64/dbus/fd-limits",
+      "log_archive_path": "runtime/fd-limits/entry-00015.log",
+      "script_directory": "scripts/fd-limits",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-desktop-file.test",
+      "path": "/usr/share/installed-tests/dbus/test-desktop-file.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-desktop-file",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-desktop-file --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00016.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00016.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-desktop-file_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-desktop-file_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-desktop-file",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-desktop-file --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00017.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00017.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-fdpass.test",
+      "path": "/usr/share/installed-tests/dbus/test-fdpass.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-fdpass",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-fdpass --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.072,
+      "log": "entry-00018.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00018.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-fdpass_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-fdpass_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-fdpass",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-fdpass --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.074,
+      "log": "entry-00019.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00019.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-hash.test",
+      "path": "/usr/share/installed-tests/dbus/test-hash.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-hash",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-hash --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.582,
+      "log": "entry-00020.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00020.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-hash_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-hash_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-hash",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-hash --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.676,
+      "log": "entry-00021.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00021.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-header-fields.test",
+      "path": "/usr/share/installed-tests/dbus/test-header-fields.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-header-fields",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-header-fields --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00022.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00022.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-header-fields_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-header-fields_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-header-fields",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-header-fields --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.076,
+      "log": "entry-00023.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00023.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-loopback.test",
+      "path": "/usr/share/installed-tests/dbus/test-loopback.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-loopback",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-loopback --tap"
+      },
+      "exit_code": 0,
+      "seconds": 1.215,
+      "log": "entry-00024.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00024.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-loopback_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-loopback_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-loopback",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-loopback --tap"
+      },
+      "exit_code": 0,
+      "seconds": 1.181,
+      "log": "entry-00025.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00025.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-marshal.test",
+      "path": "/usr/share/installed-tests/dbus/test-marshal.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-marshal",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-marshal --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.025,
+      "log": "entry-00026.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00026.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-marshal_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-marshal_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-marshal",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-marshal --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00027.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00027.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-message.test",
+      "path": "/usr/share/installed-tests/dbus/test-message.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-message",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-message --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00028.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00028.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-message_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-message_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-message",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-message --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.025,
+      "log": "entry-00029.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00029.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-misc-internals.test",
+      "path": "/usr/share/installed-tests/dbus/test-misc-internals.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-misc-internals",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-misc-internals --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.173,
+      "log": "entry-00030.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00030.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-misc-internals_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-misc-internals_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-misc-internals",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-misc-internals --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.174,
+      "log": "entry-00031.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00031.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-monitor.test",
+      "path": "/usr/share/installed-tests/dbus/test-monitor.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-monitor",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-monitor --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.224,
+      "log": "entry-00032.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00032.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-monitor_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-monitor_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-monitor",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-monitor --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.331,
+      "log": "entry-00033.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00033.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-printf.test",
+      "path": "/usr/share/installed-tests/dbus/test-printf.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-printf",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-printf --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00034.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00034.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-printf_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-printf_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-printf",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-printf --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00035.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00035.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-refs.test",
+      "path": "/usr/share/installed-tests/dbus/test-refs.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-refs",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-refs --tap"
+      },
+      "exit_code": 0,
+      "seconds": 1.128,
+      "log": "entry-00036.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "112"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00036.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-refs_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-refs_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-refs",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-refs --tap"
+      },
+      "exit_code": 0,
+      "seconds": 1.089,
+      "log": "entry-00037.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00037.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-relay.test",
+      "path": "/usr/share/installed-tests/dbus/test-relay.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-relay",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-relay --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.524,
+      "log": "entry-00038.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00038.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-relay_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-relay_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-relay",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-relay --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.678,
+      "log": "entry-00039.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00039.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-sd-activation.test",
+      "path": "/usr/share/installed-tests/dbus/test-sd-activation.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-sd-activation",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-sd-activation --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.026,
+      "log": "entry-00040.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00040.log",
+      "script_directory": "scripts",
+      "final_status": "SKIP_UPSTREAM"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-sd-activation_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-sd-activation_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-sd-activation",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-sd-activation --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.175,
+      "log": "entry-00041.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00041.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-server-oom.test",
+      "path": "/usr/share/installed-tests/dbus/test-server-oom.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-server-oom",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-server-oom --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.025,
+      "log": "entry-00042.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00042.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-server-oom_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-server-oom_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-server-oom",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-server-oom --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00043.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00043.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-shell.test",
+      "path": "/usr/share/installed-tests/dbus/test-shell.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-shell",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-shell --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.017,
+      "log": "entry-00044.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00044.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-shell_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-shell_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-shell",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-shell --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00045.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00045.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-strings.test",
+      "path": "/usr/share/installed-tests/dbus/test-strings.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-strings",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-strings --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00046.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00046.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-strings_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-strings_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-strings",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-strings --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.02,
+      "log": "entry-00047.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00047.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-syntax.test",
+      "path": "/usr/share/installed-tests/dbus/test-syntax.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-syntax",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-syntax --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.027,
+      "log": "entry-00048.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00048.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-syntax_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-syntax_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-syntax",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-syntax --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.017,
+      "log": "entry-00049.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00049.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-sysdeps.test",
+      "path": "/usr/share/installed-tests/dbus/test-sysdeps.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-sysdeps",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-sysdeps --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00050.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00050.log",
+      "script_directory": "scripts",
+      "final_status": "PASS_WITH_UPSTREAM_SKIPS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-sysdeps_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-sysdeps_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-sysdeps",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-sysdeps --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00051.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00051.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-syslog.test",
+      "path": "/usr/share/installed-tests/dbus/test-syslog.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-syslog",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-syslog --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.04,
+      "log": "entry-00052.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00052.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-syslog_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-syslog_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-syslog",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-syslog --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.026,
+      "log": "entry-00053.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00053.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-uid-permissions.test",
+      "path": "/usr/share/installed-tests/dbus/test-uid-permissions.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-uid-permissions",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-uid-permissions --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.019,
+      "log": "entry-00054.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00054.log",
+      "script_directory": "scripts",
+      "final_status": "SKIP_UPSTREAM"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-uid-permissions_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-uid-permissions_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-uid-permissions",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-uid-permissions --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.075,
+      "log": "entry-00055.log",
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "212324352",
+        "pids_peak": "9"
+      },
+      "evidence_directory": "native/x86_64/controls/x86_64/dbus/privileged-cases",
+      "log_archive_path": "runtime/privileged-cases/entry-00055.log",
+      "script_directory": "scripts/privileged-cases",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-userdb.test",
+      "path": "/usr/share/installed-tests/dbus/test-userdb.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-userdb",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-userdb --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00056.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00056.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-userdb_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-userdb_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-userdb",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-userdb --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.025,
+      "log": "entry-00057.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00057.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-variant.test",
+      "path": "/usr/share/installed-tests/dbus/test-variant.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "/usr/libexec/installed-tests/dbus/test-variant",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env /usr/libexec/installed-tests/dbus/test-variant --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00058.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00058.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus/test-variant_with_config.test",
+      "path": "/usr/share/installed-tests/dbus/test-variant_with_config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data",
+        "/usr/libexec/installed-tests/dbus/test-variant",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "output": "TAP",
+        "exec": "env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-variant --tap"
+      },
+      "exit_code": 0,
+      "seconds": 0.018,
+      "log": "entry-00059.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00059.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/dbus/manual-authz",
+      "path": "/usr/libexec/installed-tests/dbus/manual-authz",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/dbus/manual-authz"
+      ],
+      "status": "BLOCKED_MANUAL",
+      "prerequisites": [
+        "the upstream infinite authorization server has no finite self-check; clients with selected distinct UIDs, an authorization-policy scenario and an external allow/deny oracle are required",
+        "the ordinary session regression descriptors run separately with their own fixtures"
+      ],
+      "reason": "Upstream manual D-Bus integration diagnostic requires the upstream infinite authorization server has no finite self-check; clients with selected distinct UIDs, an authorization-policy scenario and an external allow/deny oracle are required.",
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "script_directory": "scripts",
+      "final_status": "BLOCKED_MANUAL"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/dbus/manual-backtrace",
+      "path": "/usr/libexec/installed-tests/dbus/manual-backtrace",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/dbus/manual-backtrace"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00061.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00061.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/dbus/manual-dir-iter",
+      "path": "/usr/libexec/installed-tests/dbus/manual-dir-iter",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/dbus/manual-dir-iter",
+        "/usr/libexec/installed-tests/dbus/data"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.009,
+      "log": "entry-00062.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00062.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/dbus/manual-tcp",
+      "path": "/usr/libexec/installed-tests/dbus/manual-tcp",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-c",
+        "import subprocess,sys;rc=0\nfor f in [\"ipv4\",\"ipv6\"]:\n print(\"ADDRESS FAMILY\",f,flush=True);r=subprocess.run([sys.argv[1],f]);rc=rc or r.returncode\nsys.exit(rc)",
+        "/usr/libexec/installed-tests/dbus/manual-tcp"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.58,
+      "log": "entry-00063.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00063.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    },
+    {
+      "name": "/usr/libexec/installed-tests/dbus/manual-test-thread-blocking",
+      "path": "/usr/libexec/installed-tests/dbus/manual-test-thread-blocking",
+      "kind": "native",
+      "command": [
+        "/usr/libexec/installed-tests/dbus/manual-test-thread-blocking"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "DBUS_TEST_DATA": "/usr/libexec/installed-tests/dbus/data",
+        "DBUS_TEST_EXEC": "/usr/libexec/installed-tests/dbus",
+        "DBUS_TEST_TIMEOUT_MULTIPLIER": "4"
+      },
+      "exit_code": 0,
+      "seconds": 9.098,
+      "log": "entry-00064.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "214835200",
+        "pids_peak": "131"
+      },
+      "evidence_directory": "native/x86_64/results/x86_64/dbus/ON",
+      "log_archive_path": "runtime/entry-00064.log",
+      "script_directory": "scripts",
+      "final_status": "PASS"
+    }
+  ],
+  "rpms": [
+    {
+      "name": "dbus",
+      "version": "1.16.6",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "d2c6f56c57a33299546b222304470937900997e9a7a4931749571ca5760347a9"
+    },
+    {
+      "name": "dbus-common",
+      "version": "1.16.6",
+      "release": "1.nor.it20261211on",
+      "arch": "noarch",
+      "sha256": "027d4b1a5d8c29ab23bc2827f4dec965c74317a3bb07e730905cf2e2d1eb3841"
+    },
+    {
+      "name": "dbus-tools",
+      "version": "1.16.6",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "81def504e9059cd9feed7153dbb4c0ac55f14c9a2128aa190f92317c7f3cee2d"
+    }
+  ],
+  "evidence": {
+    "scripts": "dbus/x86_64-on/scripts",
+    "logs": "dbus/x86_64-on/logs.tar.gz",
+    "installation": "dbus/x86_64-on/installation.log",
+    "build": "dbus/x86_64-on/build-logs.tar.gz"
+  }
+}

@@ -1,0 +1,2468 @@
+{
+  "package": "dbus",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/systemd-dbus-skill-submit-20261211T034519/validation/native-builds/x86_64/dbus/ON/manifest.json",
+  "source_mapping": {
+    "package": "dbus",
+    "commit": "15b70e2bde11d2b505b111a9f9139427e517990a",
+    "spec_sha256": "2aba7efdebf532e8601b4e6026d047ec038637d3a7ef04b59866e38d92d9e824",
+    "inputs": {
+      "dbus-1.16.6.tar.xz": "b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a",
+      "_service": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5",
+      "dbus.spec": "2aba7efdebf532e8601b4e6026d047ec038637d3a7ef04b59866e38d92d9e824"
+    }
+  },
+  "baseline_sha256": "07c12ae1fd2d4968d5c6aed89543fdfe77be7f633a633bcec3f3c2ea9fbc52b3",
+  "rpms": [
+    {
+      "name": "dbus",
+      "version": "1.16.6",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "d2c6f56c57a33299546b222304470937900997e9a7a4931749571ca5760347a9",
+      "rpm": "build/systemd-dbus-skill-submit-20261211T034519/validation/native-builds/x86_64/dbus/ON/rpms/dbus-1.16.6-1.nor.it20261211on.x86_64.rpm",
+      "file": "dbus-1.16.6-1.nor.it20261211on.x86_64.rpm"
+    },
+    {
+      "name": "dbus-common",
+      "version": "1.16.6",
+      "release": "1.nor.it20261211on",
+      "arch": "noarch",
+      "sha256": "027d4b1a5d8c29ab23bc2827f4dec965c74317a3bb07e730905cf2e2d1eb3841",
+      "rpm": "build/systemd-dbus-skill-submit-20261211T034519/validation/native-builds/x86_64/dbus/ON/rpms/dbus-common-1.16.6-1.nor.it20261211on.noarch.rpm",
+      "file": "dbus-common-1.16.6-1.nor.it20261211on.noarch.rpm"
+    },
+    {
+      "name": "dbus-tools",
+      "version": "1.16.6",
+      "release": "1.nor.it20261211on",
+      "arch": "x86_64",
+      "sha256": "81def504e9059cd9feed7153dbb4c0ac55f14c9a2128aa190f92317c7f3cee2d",
+      "rpm": "build/systemd-dbus-skill-submit-20261211T034519/validation/native-builds/x86_64/dbus/ON/rpms/dbus-tools-1.16.6-1.nor.it20261211on.x86_64.rpm",
+      "file": "dbus-tools-1.16.6-1.nor.it20261211on.x86_64.rpm"
+    }
+  ],
+  "test_payload": [
+    "/usr/libexec/installed-tests/dbus/data/auth/anonymous-client-successful.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/anonymous-server-successful.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/cancel.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/client-out-of-mechanisms.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/cookie-sha1-username.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/cookie-sha1.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-auto.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-failed.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-root.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-silly.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-successful.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-username.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/extra-bytes.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/fail-after-n-attempts.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/fallback.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/invalid-command-client.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/invalid-command.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/invalid-hex-encoding.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/auth/mechanisms.auth-script",
+    "/usr/libexec/installed-tests/dbus/data/dbus-installed-tests.aaprofile",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic-1.conf",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic-2.conf",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic.d/basic.conf",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/basic.d/basic.conf",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/entities-1.conf",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/entities-2.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/apparmor-bad-attribute.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/apparmor-bad-mode.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-attribute-2.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-attribute.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-element.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-limit.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/badselinux-1.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/badselinux-2.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-1.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-2.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-3.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/double-attribute.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/impossible-send.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/limit-no-name.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/ludicrous-limit.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/negative-limit.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/non-numeric-limit.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/not-well-formed.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-at-console.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-attribute.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-context.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-rule-attribute.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-contradiction.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-member-no-path.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-mixed.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-no-attributes.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-no-rule-attribute.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/send-and-receive.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/truncated-file.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/unknown-limit.conf",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/boolean-has-no-value.message-raw",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/fixed-array-not-divisible.message-raw",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/fixed-array-not-divisible.message-raw.hex",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/issue418.message-raw",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/issue418.message-raw.hex",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/mis-nested-sig.message-raw",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/mis-nested-sig.message-raw.hex",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/truncated-variant-sig.message-raw",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/truncated-variant-sig.message-raw.hex",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/zero-length-variant-sig.message-raw",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/zero-length-variant-sig.message-raw.hex",
+    "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoExec.service",
+    "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoService.service",
+    "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoUser.service",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/Readme.txt",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/bit-hashes.sha1",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/bit-messages.sha1",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/byte-hashes.sha1",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/byte-messages.sha1",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.ReceiveDenied.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.ReceiveDeniedByAppArmorLabel.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDenied.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByAppArmorLabel.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByAppArmorName.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByNonexistentAppArmorLabel.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.SendPrefixAllowed.internal.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.internal.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable1.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable2.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable3.service",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/org.freedesktop.systemd1.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/debug-allow-all-fail.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/debug-allow-all-pass.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/many-rules.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/no-activation.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/system.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/system.d/test.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/tmp-session-like-system.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/as-another-user.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/basic.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/basic.d/basic.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/check-own-rules.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/count-fds.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/debug-allow-all-sha1.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/debug-allow-all.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/entities.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/finite-timeout.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/forbidding.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/incoming-limit.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/limit-containers.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/listen-autolaunch-win.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/listen-unix-runtime.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/many-rules.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-completed-connections.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-connections-per-user.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-containers.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-match-rules-per-connection.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-names-per-connection.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-replies-per-connection.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/minimal.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/multi-user.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/pending-fd-timeout.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/send-destination-prefix-rules.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/session.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/standard-session-dirs.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/systemd-activation.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/tmp-session.conf",
+    "/usr/libexec/installed-tests/dbus/data/valid-messages/byteswap-fd-index.message-raw",
+    "/usr/libexec/installed-tests/dbus/data/valid-messages/byteswap-fd-index.message-raw.hex",
+    "/usr/libexec/installed-tests/dbus/data/valid-messages/minimal.message-raw",
+    "/usr/libexec/installed-tests/dbus/data/valid-messages/minimal.message-raw.hex",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteEchoService.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteSegfaultService.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteShellEchoServiceFail.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteShellEchoServiceSuccess.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuite.PrivServer.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteEchoService.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteForkingEchoService.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteSegfaultService.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteShellEchoServiceFail.service",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteShellEchoServiceSuccess.service",
+    "/usr/libexec/installed-tests/dbus/integration/transient-services.sh",
+    "/usr/libexec/installed-tests/dbus/manual-authz",
+    "/usr/libexec/installed-tests/dbus/manual-backtrace",
+    "/usr/libexec/installed-tests/dbus/manual-dir-iter",
+    "/usr/libexec/installed-tests/dbus/manual-tcp",
+    "/usr/libexec/installed-tests/dbus/manual-test-thread-blocking",
+    "/usr/libexec/installed-tests/dbus/test-apparmor-activation",
+    "/usr/libexec/installed-tests/dbus/test-apparmor-activation.sh",
+    "/usr/libexec/installed-tests/dbus/test-assertions",
+    "/usr/libexec/installed-tests/dbus/test-atomic",
+    "/usr/libexec/installed-tests/dbus/test-corrupt",
+    "/usr/libexec/installed-tests/dbus/test-dbus-daemon",
+    "/usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop",
+    "/usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh",
+    "/usr/libexec/installed-tests/dbus/test-desktop-file",
+    "/usr/libexec/installed-tests/dbus/test-fdpass",
+    "/usr/libexec/installed-tests/dbus/test-hash",
+    "/usr/libexec/installed-tests/dbus/test-header-fields",
+    "/usr/libexec/installed-tests/dbus/test-loopback",
+    "/usr/libexec/installed-tests/dbus/test-marshal",
+    "/usr/libexec/installed-tests/dbus/test-message",
+    "/usr/libexec/installed-tests/dbus/test-misc-internals",
+    "/usr/libexec/installed-tests/dbus/test-monitor",
+    "/usr/libexec/installed-tests/dbus/test-printf",
+    "/usr/libexec/installed-tests/dbus/test-refs",
+    "/usr/libexec/installed-tests/dbus/test-relay",
+    "/usr/libexec/installed-tests/dbus/test-sd-activation",
+    "/usr/libexec/installed-tests/dbus/test-server-oom",
+    "/usr/libexec/installed-tests/dbus/test-service",
+    "/usr/libexec/installed-tests/dbus/test-shell",
+    "/usr/libexec/installed-tests/dbus/test-sleep-forever",
+    "/usr/libexec/installed-tests/dbus/test-strings",
+    "/usr/libexec/installed-tests/dbus/test-syntax",
+    "/usr/libexec/installed-tests/dbus/test-sysdeps",
+    "/usr/libexec/installed-tests/dbus/test-syslog",
+    "/usr/libexec/installed-tests/dbus/test-uid-permissions",
+    "/usr/libexec/installed-tests/dbus/test-userdb",
+    "/usr/libexec/installed-tests/dbus/test-variant",
+    "/usr/share/installed-tests/dbus/integration/transient-services.sh.test",
+    "/usr/share/installed-tests/dbus/integration/transient-services.sh_with_config.test",
+    "/usr/share/installed-tests/dbus/test-apparmor-activation.sh.test",
+    "/usr/share/installed-tests/dbus/test-apparmor-activation.sh_with_config.test",
+    "/usr/share/installed-tests/dbus/test-assertions.test",
+    "/usr/share/installed-tests/dbus/test-assertions_with_config.test",
+    "/usr/share/installed-tests/dbus/test-atomic.test",
+    "/usr/share/installed-tests/dbus/test-atomic_with_config.test",
+    "/usr/share/installed-tests/dbus/test-corrupt.test",
+    "/usr/share/installed-tests/dbus/test-corrupt_with_config.test",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop.test",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop_with_config.test",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh.test",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh_with_config.test",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon.test",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon_with_config.test",
+    "/usr/share/installed-tests/dbus/test-desktop-file.test",
+    "/usr/share/installed-tests/dbus/test-desktop-file_with_config.test",
+    "/usr/share/installed-tests/dbus/test-fdpass.test",
+    "/usr/share/installed-tests/dbus/test-fdpass_with_config.test",
+    "/usr/share/installed-tests/dbus/test-hash.test",
+    "/usr/share/installed-tests/dbus/test-hash_with_config.test",
+    "/usr/share/installed-tests/dbus/test-header-fields.test",
+    "/usr/share/installed-tests/dbus/test-header-fields_with_config.test",
+    "/usr/share/installed-tests/dbus/test-loopback.test",
+    "/usr/share/installed-tests/dbus/test-loopback_with_config.test",
+    "/usr/share/installed-tests/dbus/test-marshal.test",
+    "/usr/share/installed-tests/dbus/test-marshal_with_config.test",
+    "/usr/share/installed-tests/dbus/test-message.test",
+    "/usr/share/installed-tests/dbus/test-message_with_config.test",
+    "/usr/share/installed-tests/dbus/test-misc-internals.test",
+    "/usr/share/installed-tests/dbus/test-misc-internals_with_config.test",
+    "/usr/share/installed-tests/dbus/test-monitor.test",
+    "/usr/share/installed-tests/dbus/test-monitor_with_config.test",
+    "/usr/share/installed-tests/dbus/test-printf.test",
+    "/usr/share/installed-tests/dbus/test-printf_with_config.test",
+    "/usr/share/installed-tests/dbus/test-refs.test",
+    "/usr/share/installed-tests/dbus/test-refs_with_config.test",
+    "/usr/share/installed-tests/dbus/test-relay.test",
+    "/usr/share/installed-tests/dbus/test-relay_with_config.test",
+    "/usr/share/installed-tests/dbus/test-sd-activation.test",
+    "/usr/share/installed-tests/dbus/test-sd-activation_with_config.test",
+    "/usr/share/installed-tests/dbus/test-server-oom.test",
+    "/usr/share/installed-tests/dbus/test-server-oom_with_config.test",
+    "/usr/share/installed-tests/dbus/test-shell.test",
+    "/usr/share/installed-tests/dbus/test-shell_with_config.test",
+    "/usr/share/installed-tests/dbus/test-strings.test",
+    "/usr/share/installed-tests/dbus/test-strings_with_config.test",
+    "/usr/share/installed-tests/dbus/test-syntax.test",
+    "/usr/share/installed-tests/dbus/test-syntax_with_config.test",
+    "/usr/share/installed-tests/dbus/test-sysdeps.test",
+    "/usr/share/installed-tests/dbus/test-sysdeps_with_config.test",
+    "/usr/share/installed-tests/dbus/test-syslog.test",
+    "/usr/share/installed-tests/dbus/test-syslog_with_config.test",
+    "/usr/share/installed-tests/dbus/test-uid-permissions.test",
+    "/usr/share/installed-tests/dbus/test-uid-permissions_with_config.test",
+    "/usr/share/installed-tests/dbus/test-userdb.test",
+    "/usr/share/installed-tests/dbus/test-userdb_with_config.test",
+    "/usr/share/installed-tests/dbus/test-variant.test",
+    "/usr/share/installed-tests/dbus/test-variant_with_config.test"
+  ],
+  "test_owners": {
+    "/usr/libexec/installed-tests/dbus/data/auth/anonymous-client-successful.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/anonymous-server-successful.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/cancel.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/client-out-of-mechanisms.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/cookie-sha1-username.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/cookie-sha1.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-auto.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-failed.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-root.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-silly.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-successful.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/external-username.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/extra-bytes.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/fail-after-n-attempts.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/fallback.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/invalid-command-client.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/invalid-command.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/invalid-hex-encoding.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/auth/mechanisms.auth-script": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/dbus-installed-tests.aaprofile": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic-1.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic-2.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic.d/basic.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/basic.d/basic.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/entities-1.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/entities-2.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/apparmor-bad-attribute.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/apparmor-bad-mode.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-attribute-2.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-attribute.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-element.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-limit.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/badselinux-1.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/badselinux-2.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-1.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-2.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-3.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/double-attribute.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/impossible-send.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/limit-no-name.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/ludicrous-limit.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/negative-limit.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/non-numeric-limit.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/not-well-formed.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-at-console.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-attribute.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-context.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-rule-attribute.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-contradiction.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-member-no-path.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-mixed.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-no-attributes.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-no-rule-attribute.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/send-and-receive.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/truncated-file.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-config-files/unknown-limit.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/boolean-has-no-value.message-raw": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/fixed-array-not-divisible.message-raw": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/fixed-array-not-divisible.message-raw.hex": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/issue418.message-raw": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/issue418.message-raw.hex": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/mis-nested-sig.message-raw": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/mis-nested-sig.message-raw.hex": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/truncated-variant-sig.message-raw": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/truncated-variant-sig.message-raw.hex": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/zero-length-variant-sig.message-raw": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-messages/zero-length-variant-sig.message-raw.hex": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoExec.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoService.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoUser.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/Readme.txt": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/bit-hashes.sha1": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/bit-messages.sha1": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/byte-hashes.sha1": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/sha-1/byte-messages.sha1": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.ReceiveDenied.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.ReceiveDeniedByAppArmorLabel.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDenied.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByAppArmorLabel.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByAppArmorName.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByNonexistentAppArmorLabel.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.SendPrefixAllowed.internal.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.internal.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable1.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable2.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable3.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/systemd-activation/org.freedesktop.systemd1.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/debug-allow-all-fail.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/debug-allow-all-pass.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/many-rules.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/no-activation.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/system.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/system.d/test.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/tmp-session-like-system.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/as-another-user.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/basic.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/basic.d/basic.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/check-own-rules.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/count-fds.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/debug-allow-all-sha1.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/debug-allow-all.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/entities.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/finite-timeout.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/forbidding.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/incoming-limit.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/limit-containers.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/listen-autolaunch-win.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/listen-unix-runtime.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/many-rules.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-completed-connections.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-connections-per-user.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-containers.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-match-rules-per-connection.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-names-per-connection.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-replies-per-connection.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/minimal.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/multi-user.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/pending-fd-timeout.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/send-destination-prefix-rules.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/session.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/standard-session-dirs.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/systemd-activation.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-config-files/tmp-session.conf": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-messages/byteswap-fd-index.message-raw": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-messages/byteswap-fd-index.message-raw.hex": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-messages/minimal.message-raw": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-messages/minimal.message-raw.hex": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteEchoService.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteSegfaultService.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteShellEchoServiceFail.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteShellEchoServiceSuccess.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuite.PrivServer.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteEchoService.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteForkingEchoService.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteSegfaultService.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteShellEchoServiceFail.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteShellEchoServiceSuccess.service": "dbus",
+    "/usr/libexec/installed-tests/dbus/integration/transient-services.sh": "dbus",
+    "/usr/libexec/installed-tests/dbus/manual-authz": "dbus",
+    "/usr/libexec/installed-tests/dbus/manual-backtrace": "dbus",
+    "/usr/libexec/installed-tests/dbus/manual-dir-iter": "dbus",
+    "/usr/libexec/installed-tests/dbus/manual-tcp": "dbus",
+    "/usr/libexec/installed-tests/dbus/manual-test-thread-blocking": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-apparmor-activation": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-apparmor-activation.sh": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-assertions": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-atomic": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-corrupt": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-dbus-daemon": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-desktop-file": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-fdpass": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-hash": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-header-fields": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-loopback": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-marshal": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-message": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-misc-internals": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-monitor": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-printf": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-refs": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-relay": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-sd-activation": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-server-oom": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-service": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-shell": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-sleep-forever": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-strings": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-syntax": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-sysdeps": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-syslog": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-uid-permissions": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-userdb": "dbus",
+    "/usr/libexec/installed-tests/dbus/test-variant": "dbus",
+    "/usr/share/installed-tests/dbus/integration/transient-services.sh.test": "dbus",
+    "/usr/share/installed-tests/dbus/integration/transient-services.sh_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-apparmor-activation.sh.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-apparmor-activation.sh_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-assertions.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-assertions_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-atomic.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-atomic_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-corrupt.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-corrupt_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-dbus-daemon_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-desktop-file.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-desktop-file_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-fdpass.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-fdpass_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-hash.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-hash_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-header-fields.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-header-fields_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-loopback.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-loopback_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-marshal.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-marshal_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-message.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-message_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-misc-internals.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-misc-internals_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-monitor.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-monitor_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-printf.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-printf_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-refs.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-refs_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-relay.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-relay_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-sd-activation.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-sd-activation_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-server-oom.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-server-oom_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-shell.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-shell_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-strings.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-strings_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-syntax.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-syntax_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-sysdeps.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-sysdeps_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-syslog.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-syslog_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-uid-permissions.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-uid-permissions_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-userdb.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-userdb_with_config.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-variant.test": "dbus",
+    "/usr/share/installed-tests/dbus/test-variant_with_config.test": "dbus"
+  },
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/bin/dbus-launch",
+      "mode": 32768,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/bin/dbus-launch.nox11",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/03/2158221b08f83bd7b2fa9083ff2617bed12aaf",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/0d/e8846eca7f030931f72d9099f3da96d883eda7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/0e/b3563205558a3fa70d9e72d30b02ff1b4547df",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/0f/ee66f5a091aa1279c67057e859c59a0df565b5",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/10/20b759e6fa9418456082d54bab0d4f96026c2f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/13/1326e36901eb9452de3fb82ccf6436b2e26f1f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/14/a69c0e226ab20527b8ef83d6bce0bf4197801f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/25/3d995ab03da59bcce5b8aaa57acb171dd1b912",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/2f/988fe3aa7c535e2f62194c6346202dec6360bb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/30/126369ee1f33321c859061f753aace81e33f75",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/34/2bf95a64a5680bbaf7c49f0c8a3e3da2b00cca",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/44/553d093a85fe2af59dcf942b5cf21405ea320b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/48/14d4aa4ba16434e3f8d0619d6850c30a8cb917",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/51/95277aff7f11ba952e2903d0126386b5e7e807",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/58/5814503c7fa6c6ae566a72e75f5711f9f4dccc",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/5d/88fcbc8ff0a1522cfb1f306a6e06f4c8c8256e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/66/ace8ed8e194a4629c6047ddce7ba1246ed7754",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/69/3cc412374ce52b5dab610e81c83e3a09256e36",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/72/0879bdaef9ec4629d8053ccc8252df86aadc05",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/89/f93b11bf629453effff03b3187f8d4b7cdd7f5",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/92/6c552f715f47a7b6803ce9adb808ae2970e7f7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/99/02514b8b5a92a8d44d03b009cb6a32f026b0dd",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/a9/390bc628ffc224e7bb0cc6ca3727b32b3ee60c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/ac/b9ee8eda886b9d15d6063b30dcc2e661ac0f73",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/ad/5afdff30c496a1167527b927b8e84057acbfb6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/bf/c475ae93533f6eb19038f18115b3d47b3a8123",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/c2/fcc7dc5c04919a18f46e23f406c074a8656cd5",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/cd/a2315adb28cb8dfefa31d23ba4715de20cb36d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/cf/d4ecf72f0beca952ab5de12e45f7243fb02579",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/d0/a3c606bbc2ba5d67a59a1b8b87c7e227002714",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/d0/ca1035822a141bf546da4457deec83a07d0d68",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/d6/8f11ecf3268bb04fbfecd3f647b386bb70b180",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/df/e573a2b891953ea0fc8baf350dbb91c8c0d102",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/f2/96bbeed4929eb6150cf04f08fece029c12f8a2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/f6/8c34f5d940ef5cf33592b700fa5ffa74ed77a3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/f7/4498d76213b7d0c71b961c4e62063ec880d8dd",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/f8/8b323220987b5e30502fb25334e0807c6d500c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib/.build-id/fe/74b2ef0375fd6fb013f6abfe2566cea0b8208b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib64/libdbus-1.so.3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/lib64/libdbus-1.so.3.38.5",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/dbus-daemon-launch-helper",
+      "mode": 35304,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/anonymous-client-successful.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/anonymous-server-successful.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/cancel.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/client-out-of-mechanisms.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/cookie-sha1-username.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/cookie-sha1.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/external-auto.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/external-failed.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/external-root.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/external-silly.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/external-successful.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/external-username.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/extra-bytes.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/fail-after-n-attempts.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/fallback.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/invalid-command-client.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/invalid-command.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/invalid-hex-encoding.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/auth/mechanisms.auth-script",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/dbus-installed-tests.aaprofile",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic-1.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic-2.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic.d/basic.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/basic.d/basic.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/entities-1.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/entities-2.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/apparmor-bad-attribute.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/apparmor-bad-mode.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-attribute-2.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-attribute.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-element.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-limit.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/badselinux-1.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/badselinux-2.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-1.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-2.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-3.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/double-attribute.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/impossible-send.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/limit-no-name.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/ludicrous-limit.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/negative-limit.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/non-numeric-limit.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/not-well-formed.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-at-console.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-attribute.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-context.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-rule-attribute.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-contradiction.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-member-no-path.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-mixed.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-no-attributes.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-no-rule-attribute.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/send-and-receive.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/truncated-file.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-config-files/unknown-limit.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/boolean-has-no-value.message-raw",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/fixed-array-not-divisible.message-raw",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/fixed-array-not-divisible.message-raw.hex",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/issue418.message-raw",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/issue418.message-raw.hex",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/mis-nested-sig.message-raw",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/mis-nested-sig.message-raw.hex",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/truncated-variant-sig.message-raw",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/truncated-variant-sig.message-raw.hex",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/zero-length-variant-sig.message-raw",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-messages/zero-length-variant-sig.message-raw.hex",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoExec.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoService.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoUser.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/sha-1/Readme.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/sha-1/bit-hashes.sha1",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/sha-1/bit-messages.sha1",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/sha-1/byte-hashes.sha1",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/sha-1/byte-messages.sha1",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.ReceiveDenied.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.ReceiveDeniedByAppArmorLabel.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDenied.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByAppArmorLabel.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByAppArmorName.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByNonexistentAppArmorLabel.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.SendPrefixAllowed.internal.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.internal.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable1.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable2.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable3.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/systemd-activation/org.freedesktop.systemd1.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/debug-allow-all-fail.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/debug-allow-all-pass.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/many-rules.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/no-activation.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/system.conf",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/system.d/test.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/tmp-session-like-system.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/as-another-user.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/basic.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/basic.d/basic.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/check-own-rules.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/count-fds.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/debug-allow-all-sha1.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/debug-allow-all.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/entities.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/finite-timeout.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/forbidding.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/incoming-limit.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/limit-containers.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/listen-autolaunch-win.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/listen-unix-runtime.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/many-rules.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-completed-connections.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-connections-per-user.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-containers.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-match-rules-per-connection.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-names-per-connection.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-replies-per-connection.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/minimal.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/multi-user.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/pending-fd-timeout.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/send-destination-prefix-rules.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/session.conf",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/standard-session-dirs.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/systemd-activation.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-config-files/tmp-session.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-messages/byteswap-fd-index.message-raw",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-messages/byteswap-fd-index.message-raw.hex",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-messages/minimal.message-raw",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-messages/minimal.message-raw.hex",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteEchoService.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteSegfaultService.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteShellEchoServiceFail.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteShellEchoServiceSuccess.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuite.PrivServer.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteEchoService.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteForkingEchoService.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteSegfaultService.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteShellEchoServiceFail.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteShellEchoServiceSuccess.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/integration/transient-services.sh",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/manual-authz",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/manual-backtrace",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/manual-dir-iter",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/manual-tcp",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/manual-test-thread-blocking",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-apparmor-activation",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-apparmor-activation.sh",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-assertions",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-atomic",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-corrupt",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-dbus-daemon",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-desktop-file",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-fdpass",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-hash",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-header-fields",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-loopback",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-marshal",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-message",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-misc-internals",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-monitor",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-printf",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-refs",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-relay",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-sd-activation",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-server-oom",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-service",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-shell",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-sleep-forever",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-strings",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-syntax",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-sysdeps",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-syslog",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-uid-permissions",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-userdb",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/dbus/test-variant",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/AUTHORS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/NEWS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/README",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/diagram.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/diagram.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/examples/GetAllMatchRules.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/examples/example-session-disable-stats.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/examples/example-system-enable-stats.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/examples/example-system-hardening-without-traditional-activation.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/index.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/doc/dbus/system-activation.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/integration/transient-services.sh.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/integration/transient-services.sh_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-apparmor-activation.sh.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-apparmor-activation.sh_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-assertions.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-assertions_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-atomic.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-atomic_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-corrupt.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-corrupt_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-dbus-daemon_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-desktop-file.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-desktop-file_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-fdpass.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-fdpass_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-hash.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-hash_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-header-fields.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-header-fields_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-loopback.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-loopback_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-marshal.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-marshal_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-message.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-message_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-misc-internals.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-misc-internals_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-monitor.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-monitor_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-printf.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-printf_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-refs.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-refs_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-relay.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-relay_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-sd-activation.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-sd-activation_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-server-oom.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-server-oom_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-shell.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-shell_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-strings.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-strings_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-syntax.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-syntax_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-sysdeps.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-sysdeps_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-syslog.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-syslog_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-uid-permissions.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-uid-permissions_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-userdb.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-userdb_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-variant.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus/test-variant_with_config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/usr/share/licenses/dbus/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus"
+    },
+    {
+      "path": "/etc/dbus-1/session.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/etc/dbus-1/system.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/lib/systemd/system/dbus.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/lib/systemd/system/dbus.socket",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/lib/systemd/system/multi-user.target.wants/dbus.service",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/lib/systemd/system/sockets.target.wants/dbus.socket",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/lib/systemd/user/dbus.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/lib/systemd/user/dbus.socket",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/lib/systemd/user/sockets.target.wants/dbus.socket",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/lib/tmpfiles.d/dbus.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/share/dbus-1/session.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/share/dbus-1/system.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/share/xml/dbus-1/busconfig.dtd",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/share/xml/dbus-1/catalog.xml",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/share/xml/dbus-1/introspect.dtd",
+      "mode": 33188,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/var/lib/dbus/machine-id",
+      "mode": 32768,
+      "directory": false,
+      "owner": "dbus-common"
+    },
+    {
+      "path": "/usr/bin/dbus-cleanup-sockets",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/bin/dbus-daemon",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/bin/dbus-monitor",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/bin/dbus-run-session",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/bin/dbus-send",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/bin/dbus-test-tool",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/bin/dbus-update-activation-environment",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/bin/dbus-uuidgen",
+      "mode": 33261,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/lib/.build-id/0b/28d9a38df16efc8a0bdc6cd44313f2d3dd6efd",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/lib/.build-id/15/75ef1c7f114fc52f330b8e67870a394d6e3248",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/lib/.build-id/27/89bb16e858658045b6ae5823220c201a3ddcd3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/lib/.build-id/41/fdd79a79f6d175934d090415991a374e51f452",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/lib/.build-id/ae/b1d4ebf739416007a817f03ce99847d37db59a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/lib/.build-id/b4/93385b16cc05f8b73a8021c606b8281cd1bebc",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/lib/.build-id/db/a30d7fb9a631aee96757cfb398886a168c4011",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-tools"
+    },
+    {
+      "path": "/usr/lib/.build-id/e2/aeba4c689d64bc6e018ab7df4860893ee76bfc",
+      "mode": 41471,
+      "directory": false,
+      "owner": "dbus-tools"
+    }
+  ],
+  "additional_test_roots": [
+    "/usr/libexec/installed-tests/dbus/",
+    "/usr/share/installed-tests/dbus/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Native isolated openRuyi container; exact current-source RPMs, full installed entry inventory. No host packages modified."
+}

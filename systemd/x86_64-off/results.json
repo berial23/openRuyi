@@ -1,0 +1,81 @@
+{
+  "package": "systemd",
+  "version": "262.2",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "commit": "606b92e605d4868493a6a378dcd8622df666c194",
+  "spec_sha256": "cd32eb759a6f5dcf70beb55700b542371896258240cb16bda58f3ac051cac0ff",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: Meson requires Python ABI 3.14; available OBS Python is 3.15",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "systemd",
+      "version": "262.2",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "09f2ebb960d980b56cfa93f71525dc1b305d24064436a290cc2b3b216be332ce"
+    },
+    {
+      "name": "systemd-libs",
+      "version": "262.2",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "c37083e3ed46577ab0a06b94ceb2f52302d82a2aab7aa41bc4604bbb967aef9e"
+    },
+    {
+      "name": "systemd-networkd",
+      "version": "262.2",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "986d307020270dfbca70257759e2824b027222c95a7b9b7fdc7d6afd351d4bff"
+    },
+    {
+      "name": "systemd-pam",
+      "version": "262.2",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "5ce89c7c7b8d87dea9efd665a250f313681480aff669a0cf948e6fe2b3642fb6"
+    },
+    {
+      "name": "systemd-resolved",
+      "version": "262.2",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "1fba019e5911e391746a50015ca05b9bee098d1eb54f16b20b402b4afba79f82"
+    },
+    {
+      "name": "systemd-rpm-macros",
+      "version": "262.2",
+      "release": "1.nor.it20261211off",
+      "arch": "noarch",
+      "sha256": "ffa1f2fdeb2ec15a4777e95f71c949a3e8547ca867f65a7f08becced04fb6e3e"
+    },
+    {
+      "name": "systemd-shared",
+      "version": "262.2",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "0d58785c6507033fcc2bd5f2dc01e1ab6a0ebe2c86dc55a73231cc9aa4592cfe"
+    },
+    {
+      "name": "systemd-sysusers",
+      "version": "262.2",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "4da007d97e31d53b0ba4d9c03ba41e313baef2b7b74cf713e2604f6d3fbe5e23"
+    }
+  ],
+  "evidence": {
+    "scripts": "systemd/x86_64-off/scripts",
+    "logs": "systemd/x86_64-off/logs.tar.gz",
+    "installation": "systemd/x86_64-off/installation.log",
+    "build": "systemd/x86_64-off/build-logs.tar.gz"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "package": "dbus",
+  "version": "1.16.6",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "commit": "15b70e2bde11d2b505b111a9f9139427e517990a",
+  "spec_sha256": "2aba7efdebf532e8601b4e6026d047ec038637d3a7ef04b59866e38d92d9e824",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: Meson requires Python ABI 3.14; available OBS Python is 3.15",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "dbus",
+      "version": "1.16.6",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "784a83eb37255b2431d9f14ed3defb96e66095eb64e366d069170c6671c8d405"
+    },
+    {
+      "name": "dbus-common",
+      "version": "1.16.6",
+      "release": "1.nor.it20261211off",
+      "arch": "noarch",
+      "sha256": "4139c7bed34efc792fcceca7167525d9979d653e107d9712607b1a7871c9966d"
+    },
+    {
+      "name": "dbus-tools",
+      "version": "1.16.6",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "b25b414c3d4da321d35fe1f66bed7578dad87369e6bc2f6745c170431c1f531b"
+    }
+  ],
+  "evidence": {
+    "scripts": "dbus/x86_64-off/scripts",
+    "logs": "dbus/x86_64-off/logs.tar.gz",
+    "installation": "dbus/x86_64-off/installation.log",
+    "build": "dbus/x86_64-off/build-logs.tar.gz"
+  }
+}

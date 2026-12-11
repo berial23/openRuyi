@@ -1,0 +1,46 @@
+{
+  "package": "dbus",
+  "version": "1.16.6",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "commit": "15b70e2bde11d2b505b111a9f9139427e517990a",
+  "spec_sha256": "2aba7efdebf532e8601b4e6026d047ec038637d3a7ef04b59866e38d92d9e824",
+  "build_method": "OBS",
+  "OBS_status": "succeeded",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "dbus",
+      "version": "1.16.6",
+      "release": "1.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "d2a7195df0b7243e1b0d6683f215a05bb0736cf34e0fa7c69e06348d660fd40f"
+    },
+    {
+      "name": "dbus-common",
+      "version": "1.16.6",
+      "release": "1.1.nor.it20261201off",
+      "arch": "noarch",
+      "sha256": "e5d326d08ee587d2894d6dbc59afb93f21ab4a07a4604e2ba0bc1b74cca369e5"
+    },
+    {
+      "name": "dbus-tools",
+      "version": "1.16.6",
+      "release": "1.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "86276283f274a221de2a755097f4e60f2f1ef52c53f20102f7324b596c193ca1"
+    }
+  ],
+  "evidence": {
+    "scripts": "dbus/riscv64-off/scripts",
+    "logs": "dbus/riscv64-off/logs.tar.gz",
+    "installation": "dbus/riscv64-off/installation.log",
+    "build": "dbus/riscv64-off/build-logs.tar.gz"
+  }
+}

@@ -1,0 +1,449 @@
+COMMAND: ["dnf", "-y", "--setopt=install_weak_deps=False", "--setopt=localpkg_gpgcheck=False", "--setopt=optional_metadata_types=filelists", "--refresh", "install", "/bundle/rpms/dbus-1.16.6-1.nor.it20261211on.x86_64.rpm", "/bundle/rpms/dbus-common-1.16.6-1.nor.it20261211on.noarch.rpm", "/bundle/rpms/dbus-tools-1.16.6-1.nor.it20261211on.x86_64.rpm"]
+EXIT: 0
+Updating and loading repositories:
+ openruyi Base                          100% |  15.0 KiB/s |   1.6 KiB |  00m00s
+Repositories loaded.
+Package                   Arch   Version                     Repository              Size
+Upgrading:
+ systemd-libs             x86_64 0:262.2-29.5.or             Base                 2.4 MiB
+   replacing systemd-libs x86_64 0:262.2-29.1.or             openruyi-bootstrap   2.4 MiB
+Installing:
+ dbus                     x86_64 0:1.16.6-1.nor.it20261211on @commandline         2.4 MiB
+ dbus-common              noarch 0:1.16.6-1.nor.it20261211on @commandline        16.0 KiB
+ dbus-tools               x86_64 0:1.16.6-1.nor.it20261211on @commandline       358.1 KiB
+Installing dependencies:
+ audit                    x86_64 0:4.2.1-9.2.or              Base                 1.0 MiB
+ dbus-broker              x86_64 0:37-7.2.or                 Base               236.9 KiB
+ gawk                     x86_64 0:5.4.0-7.71.or             Base                 3.2 MiB
+ libcap-ng                x86_64 0:0.8.5-4.110.or            Base                66.5 KiB
+ mpfr                     x86_64 0:4.2.2-3.97.or             Base               799.5 KiB
+ systemd                  x86_64 0:262.2-29.5.or             Base                11.7 MiB
+ systemd-pam              x86_64 0:262.2-29.5.or             Base                 1.3 MiB
+ systemd-shared           x86_64 0:262.2-29.5.or             Base                 8.2 MiB
+ systemd-sysusers         x86_64 0:262.2-29.5.or             Base                75.8 KiB
+ update-alternatives      x86_64 0:1.33-12.17.or             Base                64.5 KiB
+
+Transaction Summary:
+ Installing:        13 packages
+ Upgrading:          1 package
+ Replacing:          1 package
+
+Total size of inbound packages is 12 MiB. Need to download 11 MiB.
+After this operation, 29 MiB extra will be used (install 32 MiB, remove 2 MiB).
+[ 1/11] dbus-broker-0:37-7.2.or.x86_64  100% | 483.9 KiB/s | 121.5 KiB |  00m00s
+[ 2/11] update-alternatives-0:1.33-12.1 100% | 138.1 KiB/s |  38.9 KiB |  00m00s
+[ 3/11] libcap-ng-0:0.8.5-4.110.or.x86_ 100% | 556.3 KiB/s |  31.7 KiB |  00m00s
+[ 4/11] audit-0:4.2.1-9.2.or.x86_64     100% |   1.4 MiB/s | 391.9 KiB |  00m00s
+[ 5/11] systemd-pam-0:262.2-29.5.or.x86 100% |   1.3 MiB/s | 510.3 KiB |  00m00s
+[ 6/11] systemd-sysusers-0:262.2-29.5.o 100% | 165.3 KiB/s |  40.2 KiB |  00m00s
+[ 7/11] systemd-0:262.2-29.5.or.x86_64  100% |   2.7 MiB/s |   4.0 MiB |  00m01s
+[ 8/11] gawk-0:5.4.0-7.71.or.x86_64     100% |   3.0 MiB/s |   1.6 MiB |  00m01s
+[ 9/11] mpfr-0:4.2.2-3.97.or.x86_64     100% |   2.9 MiB/s | 388.3 KiB |  00m00s
+[10/11] systemd-libs-0:262.2-29.5.or.x8 100% |   3.3 MiB/s |   1.0 MiB |  00m00s
+[11/11] systemd-shared-0:262.2-29.5.or. 100% | 735.8 KiB/s |   3.2 MiB |  00m04s
+--------------------------------------------------------------------------------
+[11/11] Total                           100% |   2.2 MiB/s |  11.2 MiB |  00m05s
+Running transaction
+[ 1/17] Verify package files            100% | 175.0   B/s |  14.0   B |  00m00s
+[ 2/17] Prepare transaction             100% | 428.0   B/s |  15.0   B |  00m00s
+[ 3/17] Upgrading systemd-libs-0:262.2- 100% |  71.1 MiB/s |   2.4 MiB |  00m00s
+[ 4/17] Installing systemd-shared-0:262 100% | 160.9 MiB/s |   8.2 MiB |  00m00s
+[ 5/17] Installing libcap-ng-0:0.8.5-4. 100% |   4.8 MiB/s |  68.2 KiB |  00m00s
+[ 6/17] Installing systemd-sysusers-0:2 100% |   4.7 MiB/s |  77.5 KiB |  00m00s
+[ 7/17] Installing mpfr-0:4.2.2-3.97.or 100% |  55.9 MiB/s | 800.8 KiB |  00m00s
+[ 8/17] Installing gawk-0:5.4.0-7.71.or 100% |  75.0 MiB/s |   3.2 MiB |  00m00s
+[ 9/17] Installing audit-0:4.2.1-9.2.or 100% |  21.8 MiB/s |   1.0 MiB |  00m00s
+[10/17] Installing dbus-broker-0:37-7.2 100% |  14.5 MiB/s | 237.8 KiB |  00m00s
+[11/17] Installing systemd-pam-0:262.2- 100% |  58.9 MiB/s |   1.3 MiB |  00m00s
+[12/17] Installing update-alternatives- 100% |   4.3 MiB/s |  66.1 KiB |  00m00s
+[13/17] Installing systemd-0:262.2-29.5 100% |  16.7 MiB/s |  11.9 MiB |  00m01s
+>>> Running %post scriptlet: systemd-0:262.2-29.5.or.x86_64
+>>> Finished %post scriptlet: systemd-0:262.2-29.5.or.x86_64
+>>> Scriptlet output:
+>>> Creating group 'empower' with GID 999.
+>>> Creating group 'clock' with GID 998.
+>>> Creating group 'systemd-journal' with GID 997.
+>>> Creating group 'systemd-coredump' with GID 996.
+>>> Creating user 'systemd-coredump' (systemd Core Dumper) with UID 996 and GID 996.
+>>> Creating group 'systemd-imds' with GID 995.
+>>> Creating user 'systemd-imds' (systemd Instance Metadata) with UID 995 and GID 995.
+>>> Creating group 'systemd-oom' with GID 994.
+>>> Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 994 and GID 994.
+>>> 
+[14/17] Installing dbus-tools-0:1.16.6- 100% |  13.6 MiB/s | 361.8 KiB |  00m00s
+[15/17] Installing dbus-0:1.16.6-1.nor. 100% |  15.7 MiB/s |   2.5 MiB |  00m00s
+[16/17] Installing dbus-common-0:1.16.6 100% | 287.8 KiB/s |  19.6 KiB |  00m00s
+[17/17] Removing systemd-libs-0:262.2-2 100% |  48.0   B/s |  14.0   B |  00m00s
+Warning: skipped OpenPGP checks for 3 packages from repository: @commandline
+Complete!
+
+
+COMMAND: ["rpm", "-q", "--qf", "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n", "dbus", "dbus-common", "dbus-tools"]
+EXIT: 0
+dbus-1.16.6-1.nor.it20261211on.x86_64
+dbus-common-1.16.6-1.nor.it20261211on.noarch
+dbus-tools-1.16.6-1.nor.it20261211on.x86_64
+
+
+COMMAND: ["dnf", "check"]
+EXIT: 0
+
+
+COMMAND: ["rpm", "-qa", "--qf", "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"]
+EXIT: 0
+gpg-pubkey 0:51101b1408f35f75be9c12807447da4c8d2e5d3a-6a5041a5.(none)
+gpg-pubkey 0:0ecf7bb14ffa0e0f280c91833db57260939a6f60-6a59e7fe.(none)
+publicsuffix-list 0:20260701-6.9.or.x86_64
+openruyi-release 0:2-11.9.or.x86_64
+setup 0:2.15-11.30.or.noarch
+filesystem 0:3.18-16.18.or.x86_64
+glibc 0:2.44+git20261107.c5c6fc6f449d-26.3.or.x86_64
+zlib-ng-compat 0:2.3.3-10.57.or.x86_64
+libgcc-s 0:16.2.0-16.4.or.x86_64
+libstdc++ 0:16.2.0-16.4.or.x86_64
+libgpg-error 0:1.61-6.2.or.x86_64
+ncurses 0:6.5-9.46.or.x86_64
+bash 0:5.3.3-9.3.or.x86_64
+bzip2 0:1.0.8-3.107.or.x86_64
+zstd 0:1.5.7-5.7.or.x86_64
+readline 0:8.3-5.72.or.x86_64
+xz 0:5.8.4-7.3.or.x86_64
+sqlite 0:3.54.1-11.2.or.x86_64
+libxml2 0:2.14.5-8.70.or.x86_64
+pcre2 0:10.49-15.2.or.x86_64
+libselinux 0:3.10-8.84.or.x86_64
+libassuan 0:3.0.2-6.2.or.x86_64
+gmp 0:6.3.0-3.105.or.x86_64
+fmt 0:12.1.0-7.18.or.x86_64
+libffi 0:3.8.0-8.10.or.x86_64
+libunistring 0:1.4.2-6.10.or.x86_64
+libidn2 0:2.3.8-6.8.or.x86_64
+nettle 0:3.10.2-3.104.or.x86_64
+libgcrypt 0:1.12.4-5.2.or.x86_64
+attr 0:2.6.0-9.2.or.x86_64
+acl 0:2.3.2-10.75.or.x86_64
+libcap 0:2.76-5.123.or.x86_64
+json-c 0:0.19-8.1.or.x86_64
+libtasn1 0:4.21.0-6.86.or.x86_64
+p11-kit 0:0.26.5-10.79.or.x86_64
+libuuid 0:2.42.4-17.2.or.x86_64
+libeconf 0:0.7.8-4.129.or.x86_64
+libblkid 0:2.42.4-17.2.or.x86_64
+libmount 0:2.42.4-17.2.or.x86_64
+glib 0:2.87.1-17.1.or.x86_64
+gnutls-libs 0:3.8.13-11.56.or.x86_64
+coreutils 0:9.11-13.80.or.x86_64
+sed 0:4.9-3.114.or.x86_64
+libpsl 0:0.21.5-4.134.or.x86_64
+sdbus-cpp 0:2.1.0-4.45.or.x86_64
+pinentry 0:1.3.2-5.17.or.x86_64
+gpgme 0:2.3.1-8.1.or.x86_64
+findutils 0:4.10.0-3.107.or.x86_64
+grep 0:3.12-3.31.or.x86_64
+ca-certificates 0:20251015-3.114.or.x86_64
+ca-certificates-mozilla 0:2.92-6.2.or.x86_64
+python-pip-wheel 0:26.2.2-11.2.or.noarch
+lua 0:5.4.8-6.75.or.x86_64
+tzdata 0:2026f-10.1.or.x86_64
+libksba 0:1.8.1-6.2.or.x86_64
+libgomp 0:16.2.0-16.4.or.x86_64
+popt 0:1.19-5.2.or.x86_64
+npth 0:1.8-5.2.or.x86_64
+gnupg 0:2.5.24-17.2.or.x86_64
+lz4 0:1.10.0-8.76.or.x86_64
+libsmartcols 0:2.42.4-17.2.or.x86_64
+expat 0:2.11.0-16.1.or.x86_64
+gdbm-libs 0:1.26-4.103.or.x86_64
+mpdecimal 0:4.0.1-5.2.or.x86_64
+jitterentropy 0:3.6.3-3.106.or.x86_64
+openssl 0:4.1.0-22.1.or.x86_64
+libarchive 0:3.8.9-9.4.or.x86_64
+rpm 0:6.0.1-22.1.or.x86_64
+rpm-config-openruyi 0:20251216-41.1.or.noarch
+libsolv 0:0.7.37-10.29.or.x86_64
+python3-libs 0:3.14.9-16.1.or.x86_64
+nghttp2 0:1.69.0-8.75.or.x86_64
+curl 0:8.23.0-14.1.or.x86_64
+zchunk 0:1.5.3-5.62.or.x86_64
+librepo 0:1.21.1-7.4.or.x86_64
+libdnf5 0:5.4.2.0-13.1.or.x86_64
+libdnf5-cli 0:5.4.2.0-13.1.or.x86_64
+dnf5 0:5.4.2.0-13.1.or.x86_64
+python3 0:3.14.9-16.1.or.x86_64
+openruyi-repos 0:4-6.2.or.x86_64
+systemd-libs 0:262.2-29.5.or.x86_64
+systemd-shared 0:262.2-29.5.or.x86_64
+libcap-ng 0:0.8.5-4.110.or.x86_64
+systemd-sysusers 0:262.2-29.5.or.x86_64
+mpfr 0:4.2.2-3.97.or.x86_64
+gawk 0:5.4.0-7.71.or.x86_64
+audit 0:4.2.1-9.2.or.x86_64
+dbus-broker 0:37-7.2.or.x86_64
+systemd-pam 0:262.2-29.5.or.x86_64
+update-alternatives 0:1.33-12.17.or.x86_64
+systemd 0:262.2-29.5.or.x86_64
+dbus-tools 0:1.16.6-1.nor.it20261211on.x86_64
+dbus 0:1.16.6-1.nor.it20261211on.x86_64
+dbus-common 0:1.16.6-1.nor.it20261211on.noarch
+
+
+COMMAND: ["rpm", "-qf", "--qf", "%{NAME}\n", "/usr/libexec/installed-tests/dbus/data/auth/anonymous-client-successful.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/anonymous-server-successful.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/cancel.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/client-out-of-mechanisms.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/cookie-sha1-username.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/cookie-sha1.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/external-auto.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/external-failed.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/external-root.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/external-silly.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/external-successful.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/external-username.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/extra-bytes.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/fail-after-n-attempts.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/fallback.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/invalid-command-client.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/invalid-command.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/invalid-hex-encoding.auth-script", "/usr/libexec/installed-tests/dbus/data/auth/mechanisms.auth-script", "/usr/libexec/installed-tests/dbus/data/dbus-installed-tests.aaprofile", "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic-1.conf", "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic-2.conf", "/usr/libexec/installed-tests/dbus/data/equiv-config-files/basic/basic.d/basic.conf", "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/basic.d/basic.conf", "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/entities-1.conf", "/usr/libexec/installed-tests/dbus/data/equiv-config-files/entities/entities-2.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/apparmor-bad-attribute.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/apparmor-bad-mode.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-attribute-2.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-attribute.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-element.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/bad-limit.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/badselinux-1.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/badselinux-2.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-1.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-2.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/circular-3.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/double-attribute.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/impossible-send.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/limit-no-name.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/ludicrous-limit.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/negative-limit.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/non-numeric-limit.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/not-well-formed.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-at-console.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-attribute.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-context.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-bad-rule-attribute.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-contradiction.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-member-no-path.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-mixed.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-no-attributes.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/policy-no-rule-attribute.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/send-and-receive.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/truncated-file.conf", "/usr/libexec/installed-tests/dbus/data/invalid-config-files/unknown-limit.conf", "/usr/libexec/installed-tests/dbus/data/invalid-messages/boolean-has-no-value.message-raw", "/usr/libexec/installed-tests/dbus/data/invalid-messages/fixed-array-not-divisible.message-raw", "/usr/libexec/installed-tests/dbus/data/invalid-messages/fixed-array-not-divisible.message-raw.hex", "/usr/libexec/installed-tests/dbus/data/invalid-messages/issue418.message-raw", "/usr/libexec/installed-tests/dbus/data/invalid-messages/issue418.message-raw.hex", "/usr/libexec/installed-tests/dbus/data/invalid-messages/mis-nested-sig.message-raw", "/usr/libexec/installed-tests/dbus/data/invalid-messages/mis-nested-sig.message-raw.hex", "/usr/libexec/installed-tests/dbus/data/invalid-messages/truncated-variant-sig.message-raw", "/usr/libexec/installed-tests/dbus/data/invalid-messages/truncated-variant-sig.message-raw.hex", "/usr/libexec/installed-tests/dbus/data/invalid-messages/zero-length-variant-sig.message-raw", "/usr/libexec/installed-tests/dbus/data/invalid-messages/zero-length-variant-sig.message-raw.hex", "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoExec.service", "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoService.service", "/usr/libexec/installed-tests/dbus/data/invalid-service-files-system/org.freedesktop.DBus.TestSuiteNoUser.service", "/usr/libexec/installed-tests/dbus/data/sha-1/Readme.txt", "/usr/libexec/installed-tests/dbus/data/sha-1/bit-hashes.sha1", "/usr/libexec/installed-tests/dbus/data/sha-1/bit-messages.sha1", "/usr/libexec/installed-tests/dbus/data/sha-1/byte-hashes.sha1", "/usr/libexec/installed-tests/dbus/data/sha-1/byte-messages.sha1", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.ReceiveDenied.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.ReceiveDeniedByAppArmorLabel.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDenied.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByAppArmorLabel.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByAppArmorName.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendDeniedByNonexistentAppArmorLabel.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.SendPrefixAllowed.internal.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.internal.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SendPrefixDenied.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable1.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable2.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/com.example.SystemdActivatable3.service", "/usr/libexec/installed-tests/dbus/data/systemd-activation/org.freedesktop.systemd1.service", "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/debug-allow-all-fail.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/debug-allow-all-pass.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/many-rules.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/no-activation.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/system.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/system.d/test.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files-system/tmp-session-like-system.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/as-another-user.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/basic.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/basic.d/basic.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/check-own-rules.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/count-fds.conf"]
+EXIT: 0
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+
+
+COMMAND: ["rpm", "-qf", "--qf", "%{NAME}\n", "/usr/libexec/installed-tests/dbus/data/valid-config-files/debug-allow-all-sha1.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/debug-allow-all.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/entities.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/finite-timeout.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/forbidding.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/incoming-limit.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/limit-containers.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/listen-autolaunch-win.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/listen-unix-runtime.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/many-rules.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-completed-connections.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-connections-per-user.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-containers.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-match-rules-per-connection.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-names-per-connection.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/max-replies-per-connection.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/minimal.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/multi-user.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/pending-fd-timeout.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/send-destination-prefix-rules.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/session.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/standard-session-dirs.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/systemd-activation.conf", "/usr/libexec/installed-tests/dbus/data/valid-config-files/tmp-session.conf", "/usr/libexec/installed-tests/dbus/data/valid-messages/byteswap-fd-index.message-raw", "/usr/libexec/installed-tests/dbus/data/valid-messages/byteswap-fd-index.message-raw.hex", "/usr/libexec/installed-tests/dbus/data/valid-messages/minimal.message-raw", "/usr/libexec/installed-tests/dbus/data/valid-messages/minimal.message-raw.hex", "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteEchoService.service", "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteSegfaultService.service", "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteShellEchoServiceFail.service", "/usr/libexec/installed-tests/dbus/data/valid-service-files-system/org.freedesktop.DBus.TestSuiteShellEchoServiceSuccess.service", "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuite.PrivServer.service", "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteEchoService.service", "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteForkingEchoService.service", "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteSegfaultService.service", "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteShellEchoServiceFail.service", "/usr/libexec/installed-tests/dbus/data/valid-service-files/org.freedesktop.DBus.TestSuiteShellEchoServiceSuccess.service", "/usr/libexec/installed-tests/dbus/integration/transient-services.sh", "/usr/libexec/installed-tests/dbus/manual-authz", "/usr/libexec/installed-tests/dbus/manual-backtrace", "/usr/libexec/installed-tests/dbus/manual-dir-iter", "/usr/libexec/installed-tests/dbus/manual-tcp", "/usr/libexec/installed-tests/dbus/manual-test-thread-blocking", "/usr/libexec/installed-tests/dbus/test-apparmor-activation", "/usr/libexec/installed-tests/dbus/test-apparmor-activation.sh", "/usr/libexec/installed-tests/dbus/test-assertions", "/usr/libexec/installed-tests/dbus/test-atomic", "/usr/libexec/installed-tests/dbus/test-corrupt", "/usr/libexec/installed-tests/dbus/test-dbus-daemon", "/usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop", "/usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh", "/usr/libexec/installed-tests/dbus/test-desktop-file", "/usr/libexec/installed-tests/dbus/test-fdpass", "/usr/libexec/installed-tests/dbus/test-hash", "/usr/libexec/installed-tests/dbus/test-header-fields", "/usr/libexec/installed-tests/dbus/test-loopback", "/usr/libexec/installed-tests/dbus/test-marshal", "/usr/libexec/installed-tests/dbus/test-message", "/usr/libexec/installed-tests/dbus/test-misc-internals", "/usr/libexec/installed-tests/dbus/test-monitor", "/usr/libexec/installed-tests/dbus/test-printf", "/usr/libexec/installed-tests/dbus/test-refs", "/usr/libexec/installed-tests/dbus/test-relay", "/usr/libexec/installed-tests/dbus/test-sd-activation", "/usr/libexec/installed-tests/dbus/test-server-oom", "/usr/libexec/installed-tests/dbus/test-service", "/usr/libexec/installed-tests/dbus/test-shell", "/usr/libexec/installed-tests/dbus/test-sleep-forever", "/usr/libexec/installed-tests/dbus/test-strings", "/usr/libexec/installed-tests/dbus/test-syntax", "/usr/libexec/installed-tests/dbus/test-sysdeps", "/usr/libexec/installed-tests/dbus/test-syslog", "/usr/libexec/installed-tests/dbus/test-uid-permissions", "/usr/libexec/installed-tests/dbus/test-userdb", "/usr/libexec/installed-tests/dbus/test-variant", "/usr/share/installed-tests/dbus/integration/transient-services.sh.test", "/usr/share/installed-tests/dbus/integration/transient-services.sh_with_config.test", "/usr/share/installed-tests/dbus/test-apparmor-activation.sh.test", "/usr/share/installed-tests/dbus/test-apparmor-activation.sh_with_config.test", "/usr/share/installed-tests/dbus/test-assertions.test", "/usr/share/installed-tests/dbus/test-assertions_with_config.test", "/usr/share/installed-tests/dbus/test-atomic.test", "/usr/share/installed-tests/dbus/test-atomic_with_config.test", "/usr/share/installed-tests/dbus/test-corrupt.test", "/usr/share/installed-tests/dbus/test-corrupt_with_config.test", "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop.test", "/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop_with_config.test", "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh.test", "/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh_with_config.test", "/usr/share/installed-tests/dbus/test-dbus-daemon.test", "/usr/share/installed-tests/dbus/test-dbus-daemon_with_config.test", "/usr/share/installed-tests/dbus/test-desktop-file.test", "/usr/share/installed-tests/dbus/test-desktop-file_with_config.test", "/usr/share/installed-tests/dbus/test-fdpass.test", "/usr/share/installed-tests/dbus/test-fdpass_with_config.test", "/usr/share/installed-tests/dbus/test-hash.test", "/usr/share/installed-tests/dbus/test-hash_with_config.test", "/usr/share/installed-tests/dbus/test-header-fields.test", "/usr/share/installed-tests/dbus/test-header-fields_with_config.test"]
+EXIT: 0
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+
+
+COMMAND: ["rpm", "-qf", "--qf", "%{NAME}\n", "/usr/share/installed-tests/dbus/test-loopback.test", "/usr/share/installed-tests/dbus/test-loopback_with_config.test", "/usr/share/installed-tests/dbus/test-marshal.test", "/usr/share/installed-tests/dbus/test-marshal_with_config.test", "/usr/share/installed-tests/dbus/test-message.test", "/usr/share/installed-tests/dbus/test-message_with_config.test", "/usr/share/installed-tests/dbus/test-misc-internals.test", "/usr/share/installed-tests/dbus/test-misc-internals_with_config.test", "/usr/share/installed-tests/dbus/test-monitor.test", "/usr/share/installed-tests/dbus/test-monitor_with_config.test", "/usr/share/installed-tests/dbus/test-printf.test", "/usr/share/installed-tests/dbus/test-printf_with_config.test", "/usr/share/installed-tests/dbus/test-refs.test", "/usr/share/installed-tests/dbus/test-refs_with_config.test", "/usr/share/installed-tests/dbus/test-relay.test", "/usr/share/installed-tests/dbus/test-relay_with_config.test", "/usr/share/installed-tests/dbus/test-sd-activation.test", "/usr/share/installed-tests/dbus/test-sd-activation_with_config.test", "/usr/share/installed-tests/dbus/test-server-oom.test", "/usr/share/installed-tests/dbus/test-server-oom_with_config.test", "/usr/share/installed-tests/dbus/test-shell.test", "/usr/share/installed-tests/dbus/test-shell_with_config.test", "/usr/share/installed-tests/dbus/test-strings.test", "/usr/share/installed-tests/dbus/test-strings_with_config.test", "/usr/share/installed-tests/dbus/test-syntax.test", "/usr/share/installed-tests/dbus/test-syntax_with_config.test", "/usr/share/installed-tests/dbus/test-sysdeps.test", "/usr/share/installed-tests/dbus/test-sysdeps_with_config.test", "/usr/share/installed-tests/dbus/test-syslog.test", "/usr/share/installed-tests/dbus/test-syslog_with_config.test", "/usr/share/installed-tests/dbus/test-uid-permissions.test", "/usr/share/installed-tests/dbus/test-uid-permissions_with_config.test", "/usr/share/installed-tests/dbus/test-userdb.test", "/usr/share/installed-tests/dbus/test-userdb_with_config.test", "/usr/share/installed-tests/dbus/test-variant.test", "/usr/share/installed-tests/dbus/test-variant_with_config.test"]
+EXIT: 0
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+dbus
+
+
+COMMAND: ["rpm", "-V", "dbus", "dbus-common", "dbus-tools"]
+EXIT: 0
+
+
+COMMAND: ["/usr/bin/dbus-run-session", "--", "/usr/bin/dbus-send", "--session", "--print-reply", "--dest=org.freedesktop.DBus", "/org/freedesktop/DBus", "org.freedesktop.DBus.ListNames"]
+EXIT: 0
+method return time=1796963897.211454 sender=org.freedesktop.DBus -> destination=:1.0 serial=3 reply_serial=2
+   array [
+      string "org.freedesktop.DBus"
+      string ":1.0"
+   ]
+

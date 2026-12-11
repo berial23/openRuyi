@@ -1,0 +1,382 @@
+COMMAND: ["dnf", "-y", "--setopt=install_weak_deps=False", "--setopt=localpkg_gpgcheck=False", "--setopt=optional_metadata_types=filelists", "--refresh", "install", "/bundle/rpms/systemd-262.2-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/systemd-libs-262.2-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/systemd-networkd-262.2-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/systemd-pam-262.2-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/systemd-resolved-262.2-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/systemd-rpm-macros-262.2-1.nor.it20261211off.noarch.rpm", "/bundle/rpms/systemd-shared-262.2-1.nor.it20261211off.x86_64.rpm", "/bundle/rpms/systemd-sysusers-262.2-1.nor.it20261211off.x86_64.rpm", "dbus-tools", "diffutils", "cryptsetup-libs", "elfutils", "libarchive", "libpwquality", "libmicrohttpd", "kmod-libs", "libseccomp", "cpio", "kbd", "libcap-progs", "python-pytest"]
+EXIT: 0
+Updating and loading repositories:
+ openruyi Base                          100% |  14.0 KiB/s |   1.6 KiB |  00m00s
+Repositories loaded.
+Package "libarchive-3.8.9-9.4.or.x86_64" is already installed.
+
+Package                       Arch   Version                     Repository              Size
+Downgrading:
+ systemd-libs                 x86_64 0:262.2-1.nor.it20261211off @commandline         2.4 MiB
+   replacing systemd-libs     x86_64 0:262.2-29.1.or             openruyi-bootstrap   2.4 MiB
+Upgrading:
+ libarchive                   x86_64 0:3.8.9-9.5.or              Base               973.9 KiB
+   replacing libarchive       x86_64 0:3.8.9-9.4.or              openruyi-bootstrap 973.9 KiB
+ libblkid                     x86_64 0:2.42.4-17.5.or            Base               263.0 KiB
+   replacing libblkid         x86_64 0:2.42.4-17.2.or            openruyi-bootstrap 263.0 KiB
+ libcap                       x86_64 0:2.78-9.1.or               Base               103.5 KiB
+   replacing libcap           x86_64 0:2.76-5.123.or             openruyi-bootstrap 103.5 KiB
+ libmount                     x86_64 0:2.42.4-17.5.or            Base               378.8 KiB
+   replacing libmount         x86_64 0:2.42.4-17.2.or            openruyi-bootstrap 378.8 KiB
+ libsmartcols                 x86_64 0:2.42.4-17.5.or            Base               162.2 KiB
+   replacing libsmartcols     x86_64 0:2.42.4-17.2.or            openruyi-bootstrap 162.2 KiB
+ libuuid                      x86_64 0:2.42.4-17.5.or            Base                56.5 KiB
+   replacing libuuid          x86_64 0:2.42.4-17.2.or            openruyi-bootstrap  56.5 KiB
+Installing:
+ cpio                         x86_64 0:2.15-3.27.or              Base               294.1 KiB
+ cryptsetup-libs              x86_64 0:2.8.6-7.89.or             Base               677.8 KiB
+ dbus-tools                   x86_64 0:1.16.2-18.1.or            Base               358.0 KiB
+ diffutils                    x86_64 0:3.12-4.28.or              Base               409.5 KiB
+ elfutils                     x86_64 0:0.196-18.40.or            Base                 4.5 MiB
+ kbd                          x86_64 0:2.9.0-8.20.or             Base                 2.4 MiB
+ kmod-libs                    x86_64 0:34.2-5.3.or               Base               136.0 KiB
+ libcap-progs                 x86_64 0:2.78-9.1.or               Base               125.8 KiB
+ libmicrohttpd                x86_64 0:1.0.2-4.127.or            Base               270.2 KiB
+ libpwquality                 x86_64 0:1.4.5-10.83.or            Base               110.4 KiB
+ libseccomp                   x86_64 0:2.6.1-8.70.or             Base               215.6 KiB
+ python-pytest                noarch 0:9.0.3-1.115.or            Base                 3.1 MiB
+ systemd                      x86_64 0:262.2-1.nor.it20261211off @commandline        11.7 MiB
+ systemd-networkd             x86_64 0:262.2-1.nor.it20261211off @commandline       232.1 KiB
+ systemd-pam                  x86_64 0:262.2-1.nor.it20261211off @commandline         1.3 MiB
+ systemd-resolved             x86_64 0:262.2-1.nor.it20261211off @commandline       536.5 KiB
+ systemd-rpm-macros           noarch 0:262.2-1.nor.it20261211off @commandline         8.1 KiB
+ systemd-shared               x86_64 0:262.2-1.nor.it20261211off @commandline         8.2 MiB
+ systemd-sysusers             x86_64 0:262.2-1.nor.it20261211off @commandline        75.8 KiB
+Installing dependencies:
+ audit                        x86_64 0:4.2.1-9.2.or              Base                 1.0 MiB
+ authselect                   x86_64 0:1.6.1-13.11.or            Base               226.5 KiB
+ cracklib                     x86_64 0:2.10.3-5.2.or             Base                 9.0 MiB
+ dbus                         x86_64 0:1.16.2-18.1.or            Base               616.5 KiB
+ dbus-broker                  x86_64 0:37-7.2.or                 Base               236.9 KiB
+ dbus-common                  noarch 0:1.16.2-18.1.or            Base                16.0 KiB
+ device-mapper                x86_64 0:1.02.209-6.100.or         Base               325.6 KiB
+ device-mapper-libs           x86_64 0:1.02.209-6.100.or         Base               417.7 KiB
+ file                         x86_64 0:5.47-6.63.or              Base                10.4 MiB
+ gawk                         x86_64 0:5.4.0-7.71.or             Base                 3.2 MiB
+ gzip                         x86_64 0:1.14-4.111.or             Base               380.8 KiB
+ libcap-ng                    x86_64 0:0.8.5-4.110.or            Base                66.5 KiB
+ libelf                       x86_64 0:0.196-18.40.or            Base               122.3 KiB
+ libfdisk                     x86_64 0:2.42.4-17.5.or            Base               374.3 KiB
+ liblastlog2                  x86_64 0:2.42.4-17.5.or            Base                36.7 KiB
+ libudev-zero                 x86_64 0:1.0.5-5.2.or              Base                42.9 KiB
+ libxcrypt                    x86_64 0:4.5.2-7.18.or             Base               279.3 KiB
+ mpfr                         x86_64 0:4.2.2-3.97.or             Base               799.5 KiB
+ openruyi-authselect-profiles noarch 0:1.6.1-13.11.or            Base                 2.7 KiB
+ pam                          x86_64 0:1.7.1-11.88.or            Base                 1.1 MiB
+ python-iniconfig             noarch 0:2.3.0-5.110.or            Base                43.0 KiB
+ python-packaging             noarch 0:25.0-5.4.or               Base               524.7 KiB
+ python-pluggy                noarch 0:1.6.0-4.116.or            Base               149.6 KiB
+ python-pygments              noarch 0:2.20.0-6.109.or           Base                 8.4 MiB
+ update-alternatives          x86_64 0:1.33-12.17.or             Base                64.5 KiB
+ util-linux                   x86_64 0:2.42.4-17.5.or            Base                 5.1 MiB
+
+Transaction Summary:
+ Installing:        45 packages
+ Upgrading:          6 packages
+ Replacing:          7 packages
+ Downgrading:        1 package
+
+Total size of inbound packages is 28 MiB. Need to download 19 MiB.
+After this operation, 78 MiB extra will be used (install 82 MiB, remove 4 MiB).
+[ 1/44] cryptsetup-libs-0:2.8.6-7.89.or 100% |   1.1 MiB/s | 328.0 KiB |  00m00s
+[ 2/44] diffutils-0:3.12-4.28.or.x86_64 100% | 780.3 KiB/s | 209.9 KiB |  00m00s
+[ 3/44] libpwquality-0:1.4.5-10.83.or.x 100% | 992.4 KiB/s |  54.6 KiB |  00m00s
+[ 4/44] libmicrohttpd-0:1.0.2-4.127.or. 100% |   2.9 MiB/s | 140.6 KiB |  00m00s
+[ 5/44] elfutils-0:0.196-18.40.or.x86_6 100% |   7.6 MiB/s |   1.0 MiB |  00m00s
+[ 6/44] kmod-libs-0:34.2-5.3.or.x86_64  100% |   1.7 MiB/s |  74.8 KiB |  00m00s
+[ 7/44] libseccomp-0:2.6.1-8.70.or.x86_ 100% |   1.8 MiB/s |  83.3 KiB |  00m00s
+[ 8/44] cpio-0:2.15-3.27.or.x86_64      100% |   2.3 MiB/s | 139.7 KiB |  00m00s
+[ 9/44] libcap-progs-0:2.78-9.1.or.x86_ 100% |   1.2 MiB/s |  57.2 KiB |  00m00s
+[10/44] kbd-0:2.9.0-8.20.or.x86_64      100% |  15.2 MiB/s |   1.4 MiB |  00m00s
+[11/44] audit-0:4.2.1-9.2.or.x86_64     100% |   6.7 MiB/s | 391.9 KiB |  00m00s
+[12/44] dbus-tools-0:1.16.2-18.1.or.x86 100% | 286.1 KiB/s | 145.9 KiB |  00m01s
+[13/44] dbus-0:1.16.2-18.1.or.x86_64    100% |   5.7 MiB/s | 314.2 KiB |  00m00s
+[14/44] device-mapper-libs-0:1.02.209-6 100% |   3.4 MiB/s | 202.9 KiB |  00m00s
+[15/44] libcap-ng-0:0.8.5-4.110.or.x86_ 100% | 262.1 KiB/s |  31.7 KiB |  00m00s
+[16/44] libelf-0:0.196-18.40.or.x86_64  100% |   1.2 MiB/s |  64.2 KiB |  00m00s
+[17/44] python-pytest-0:9.0.3-1.115.or. 100% |   3.9 MiB/s |   1.0 MiB |  00m00s
+[18/44] pam-0:1.7.1-11.88.or.x86_64     100% |   5.3 MiB/s | 306.5 KiB |  00m00s
+[19/44] python-iniconfig-0:2.3.0-5.110. 100% | 589.1 KiB/s |  25.3 KiB |  00m00s
+[20/44] python-packaging-0:25.0-5.4.or. 100% |   3.0 MiB/s | 167.8 KiB |  00m00s
+[21/44] python-pluggy-0:1.6.0-4.116.or. 100% |   1.2 MiB/s |  59.2 KiB |  00m00s
+[22/44] python-pygments-0:2.20.0-6.109. 100% |  18.2 MiB/s |   2.7 MiB |  00m00s
+[23/44] dbus-broker-0:37-7.2.or.x86_64  100% |   2.6 MiB/s | 121.5 KiB |  00m00s
+[24/44] dbus-common-0:1.16.2-18.1.or.no 100% | 307.5 KiB/s |  15.1 KiB |  00m00s
+[25/44] update-alternatives-0:1.33-12.1 100% | 734.6 KiB/s |  38.9 KiB |  00m00s
+[26/44] device-mapper-0:1.02.209-6.100. 100% |   2.6 MiB/s | 141.8 KiB |  00m00s
+[27/44] gzip-0:1.14-4.111.or.x86_64     100% |   3.7 MiB/s | 183.9 KiB |  00m00s
+[28/44] gawk-0:5.4.0-7.71.or.x86_64     100% |   3.8 MiB/s |   1.6 MiB |  00m00s
+[29/44] libxcrypt-0:4.5.2-7.18.or.x86_6 100% |   2.7 MiB/s | 133.8 KiB |  00m00s
+[30/44] openruyi-authselect-profiles-0: 100% | 223.8 KiB/s |  10.5 KiB |  00m00s
+[31/44] mpfr-0:4.2.2-3.97.or.x86_64     100% |   6.7 MiB/s | 388.3 KiB |  00m00s
+[32/44] authselect-0:1.6.1-13.11.or.x86 100% |   2.0 MiB/s |  88.4 KiB |  00m00s
+[33/44] libudev-zero-0:1.0.5-5.2.or.x86 100% | 620.4 KiB/s |  25.4 KiB |  00m00s
+[34/44] file-0:5.47-6.63.or.x86_64      100% |   5.5 MiB/s | 532.2 KiB |  00m00s
+[35/44] libfdisk-0:2.42.4-17.5.or.x86_6 100% |   2.6 MiB/s | 182.9 KiB |  00m00s
+[36/44] liblastlog2-0:2.42.4-17.5.or.x8 100% | 449.9 KiB/s |  19.8 KiB |  00m00s
+[37/44] libarchive-0:3.8.9-9.5.or.x86_6 100% |   7.7 MiB/s | 481.6 KiB |  00m00s
+[38/44] libcap-0:2.78-9.1.or.x86_64     100% |   1.1 MiB/s |  50.1 KiB |  00m00s
+[39/44] util-linux-0:2.42.4-17.5.or.x86 100% |   3.9 MiB/s |   1.9 MiB |  00m00s
+[40/44] libblkid-0:2.42.4-17.5.or.x86_6 100% |   2.4 MiB/s | 138.6 KiB |  00m00s
+[41/44] libsmartcols-0:2.42.4-17.5.or.x 100% |   1.5 MiB/s |  85.5 KiB |  00m00s
+[42/44] libmount-0:2.42.4-17.5.or.x86_6 100% |   2.0 MiB/s | 190.9 KiB |  00m00s
+[43/44] libuuid-0:2.42.4-17.5.or.x86_64 100% | 593.7 KiB/s |  30.9 KiB |  00m00s
+[44/44] cracklib-0:2.10.3-5.2.or.x86_64 100% |   1.0 MiB/s |   4.4 MiB |  00m04s
+--------------------------------------------------------------------------------
+[44/44] Total                           100% |   3.9 MiB/s |  19.4 MiB |  00m05s
+Running transaction
+[ 1/61] Verify package files            100% | 272.0   B/s |  52.0   B |  00m00s
+[ 2/61] Prepare transaction             100% |   1.2 KiB/s |  59.0   B |  00m00s
+[ 3/61] Downgrading systemd-libs-0:262. 100% |  80.6 MiB/s |   2.4 MiB |  00m00s
+[ 4/61] Upgrading libuuid-0:2.42.4-17.5 100% |   6.2 MiB/s |  57.5 KiB |  00m00s
+[ 5/61] Upgrading libblkid-0:2.42.4-17. 100% |  23.4 MiB/s | 263.9 KiB |  00m00s
+[ 6/61] Installing systemd-shared-0:262 100% | 170.9 MiB/s |   8.2 MiB |  00m00s
+[ 7/61] Installing libcap-ng-0:0.8.5-4. 100% |   6.7 MiB/s |  68.2 KiB |  00m00s
+[ 8/61] Installing libudev-zero-0:1.0.5 100% |   3.9 MiB/s |  44.1 KiB |  00m00s
+[ 9/61] Installing libxcrypt-0:4.5.2-7. 100% |  25.0 MiB/s | 281.2 KiB |  00m00s
+[10/61] Installing systemd-pam-0:262.2- 100% |  92.6 MiB/s |   1.3 MiB |  00m00s
+[11/61] Installing systemd-sysusers-0:2 100% |   7.6 MiB/s |  77.6 KiB |  00m00s
+[12/61] Installing libfdisk-0:2.42.4-17 100% |  33.3 MiB/s | 375.1 KiB |  00m00s
+[13/61] Upgrading libmount-0:2.42.4-17. 100% |  41.2 MiB/s | 379.6 KiB |  00m00s
+[14/61] Upgrading libsmartcols-0:2.42.4 100% |  19.9 MiB/s | 162.9 KiB |  00m00s
+[15/61] Upgrading libcap-0:2.78-9.1.or. 100% |   9.4 MiB/s | 105.6 KiB |  00m00s
+[16/61] Installing file-0:5.47-6.63.or. 100% | 267.6 MiB/s |  10.4 MiB |  00m00s
+[17/61] Installing mpfr-0:4.2.2-3.97.or 100% |  65.2 MiB/s | 800.8 KiB |  00m00s
+[18/61] Installing gawk-0:5.4.0-7.71.or 100% |  73.3 MiB/s |   3.2 MiB |  00m00s
+[19/61] Installing audit-0:4.2.1-9.2.or 100% |   6.8 MiB/s |   1.0 MiB |  00m00s
+[20/61] Installing dbus-broker-0:37-7.2 100% |   9.7 MiB/s | 237.8 KiB |  00m00s
+[21/61] Installing authselect-0:1.6.1-1 100% |   6.0 MiB/s | 234.5 KiB |  00m00s
+[22/61] Installing gzip-0:1.14-4.111.or 100% |   8.4 MiB/s | 386.1 KiB |  00m00s
+[23/61] Installing cracklib-0:2.10.3-5. 100% |  75.2 MiB/s |   9.0 MiB |  00m00s
+[24/61] Installing libpwquality-0:1.4.5 100% | 861.3 KiB/s | 114.6 KiB |  00m00s
+[25/61] Installing openruyi-authselect- 100% |  97.2 KiB/s |   4.7 KiB |  00m00s
+[26/61] Installing pam-0:1.7.1-11.88.or 100% |  15.4 MiB/s |   1.1 MiB |  00m00s
+[27/61] Installing liblastlog2-0:2.42.4 100% | 612.5 KiB/s |  38.0 KiB |  00m00s
+[28/61] Installing util-linux-0:2.42.4- 100% |  24.2 MiB/s |   5.2 MiB |  00m00s
+[29/61] Installing update-alternatives- 100% |   2.8 MiB/s |  66.1 KiB |  00m00s
+[30/61] Installing dbus-tools-0:1.16.2- 100% |  17.7 MiB/s | 361.7 KiB |  00m00s
+[31/61] Installing systemd-0:262.2-1.no 100% |   8.8 MiB/s |  11.9 MiB |  00m01s
+>>> Running %post scriptlet: systemd-0:262.2-1.nor.it20261211off.x86_64
+>>> Finished %post scriptlet: systemd-0:262.2-1.nor.it20261211off.x86_64
+>>> Scriptlet output:
+>>> Creating group 'empower' with GID 999.
+>>> Creating group 'clock' with GID 998.
+>>> Creating group 'systemd-journal' with GID 997.
+>>> Creating group 'systemd-coredump' with GID 996.
+>>> Creating user 'systemd-coredump' (systemd Core Dumper) with UID 996 and GID 996.
+>>> Creating group 'systemd-imds' with GID 995.
+>>> Creating user 'systemd-imds' (systemd Instance Metadata) with UID 995 and GID 995.
+>>> Creating group 'systemd-oom' with GID 994.
+>>> Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 994 and GID 994.
+>>> 
+[32/61] Installing dbus-0:1.16.2-18.1.o 100% |  10.6 MiB/s | 620.5 KiB |  00m00s
+[33/61] Installing dbus-common-0:1.16.2 100% | 611.5 KiB/s |  19.6 KiB |  00m00s
+[34/61] Installing device-mapper-0:1.02 100% |  18.9 MiB/s | 328.6 KiB |  00m00s
+[35/61] Installing device-mapper-libs-0 100% |  15.7 MiB/s | 418.9 KiB |  00m00s
+[36/61] Installing python-pygments-0:2. 100% |  26.9 MiB/s |   8.6 MiB |  00m00s
+[37/61] Installing python-pluggy-0:1.6. 100% |   7.9 MiB/s | 154.5 KiB |  00m00s
+[38/61] Installing python-packaging-0:2 100% |  18.0 MiB/s | 534.1 KiB |  00m00s
+[39/61] Installing python-iniconfig-0:2 100% |   2.8 MiB/s |  46.5 KiB |  00m00s
+[40/61] Installing libelf-0:0.196-18.40 100% |  10.0 MiB/s | 123.1 KiB |  00m00s
+[41/61] Installing elfutils-0:0.196-18. 100% |  87.1 MiB/s |   4.5 MiB |  00m00s
+[42/61] Installing python-pytest-0:9.0. 100% |  43.7 MiB/s |   3.1 MiB |  00m00s
+[43/61] Installing cryptsetup-libs-0:2. 100% |  55.3 MiB/s | 679.4 KiB |  00m00s
+[44/61] Installing systemd-networkd-0:2 100% |   5.6 MiB/s | 240.1 KiB |  00m00s
+>>> Running %post scriptlet: systemd-networkd-0:262.2-1.nor.it20261211off.x86_64
+>>> Finished %post scriptlet: systemd-networkd-0:262.2-1.nor.it20261211off.x86_64
+>>> Scriptlet output:
+>>> Created symlink '/etc/systemd/system/dbus-org.freedesktop.network1.service' → '/usr/lib/systemd/system/systemd-networkd.service'.
+>>> Created symlink '/etc/systemd/system/multi-user.target.wants/systemd-networkd.service' → '/usr/lib/systemd/system/systemd-networkd.service'.
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/systemd-networkd.socket' → '/usr/lib/systemd/system/systemd-networkd.socket'.
+>>> Failed to enable auxiliary unit systemd-networkd-varlink.socket, ignoring.
+>>> Failed to enable auxiliary unit systemd-networkd-varlink-metrics.socket, ignoring.
+>>> Created symlink '/etc/systemd/system/sockets.target.wants/systemd-networkd-resolve-hook.socket' → '/usr/lib/systemd/system/systemd-networkd-resolve-hook.socket'.
+>>> Created symlink '/etc/systemd/system/sysinit.target.wants/systemd-network-generator.service' → '/usr/lib/systemd/system/systemd-network-generator.service'.
+>>> Created symlink '/etc/systemd/system/network-online.target.wants/systemd-networkd-wait-online.service' → '/usr/lib/systemd/system/systemd-networkd-wait-online.service'.
+>>> 
+[45/61] Installing systemd-resolved-0:2 100% |  12.0 MiB/s | 540.7 KiB |  00m00s
+[46/61] Installing kbd-0:2.9.0-8.20.or. 100% |  11.0 MiB/s |   2.5 MiB |  00m00s
+[47/61] Installing libcap-progs-0:2.78- 100% |   9.0 MiB/s | 128.9 KiB |  00m00s
+[48/61] Upgrading libarchive-0:3.8.9-9. 100% |  73.3 MiB/s | 975.3 KiB |  00m00s
+[49/61] Installing systemd-rpm-macros-0 100% |   1.0 MiB/s |   8.4 KiB |  00m00s
+[50/61] Installing cpio-0:2.15-3.27.or. 100% |  10.0 MiB/s | 295.8 KiB |  00m00s
+[51/61] Installing libseccomp-0:2.6.1-8 100% |   8.5 MiB/s | 217.1 KiB |  00m00s
+[52/61] Installing kmod-libs-0:34.2-5.3 100% |   2.9 MiB/s | 137.1 KiB |  00m00s
+[53/61] Installing libmicrohttpd-0:1.0. 100% |  14.7 MiB/s | 271.4 KiB |  00m00s
+[54/61] Installing diffutils-0:3.12-4.2 100% |  22.4 MiB/s | 413.1 KiB |  00m00s
+[55/61] Removing libmount-0:2.42.4-17.2 100% | 416.0   B/s |   5.0   B |  00m00s
+[56/61] Removing libblkid-0:2.42.4-17.2 100% | 363.0   B/s |   4.0   B |  00m00s
+[57/61] Removing libuuid-0:2.42.4-17.2. 100% | 583.0   B/s |   7.0   B |  00m00s
+[58/61] Removing systemd-libs-0:262.2-2 100% |   1.0 KiB/s |  14.0   B |  00m00s
+[59/61] Removing libsmartcols-0:2.42.4- 100% | 400.0   B/s |   4.0   B |  00m00s
+[60/61] Removing libcap-0:2.76-5.123.or 100% |   1.0 KiB/s |  14.0   B |  00m00s
+[61/61] Removing libarchive-0:3.8.9-9.4 100% |  21.0   B/s |   9.0   B |  00m00s
+>>> Running %triggerin scriptlet: systemd-0:262.2-1.nor.it20261211off.x86_64
+>>> Finished %triggerin scriptlet: systemd-0:262.2-1.nor.it20261211off.x86_64
+>>> Scriptlet output:
+>>> Creating group 'systemd-network' with GID 993.
+>>> Creating user 'systemd-network' (systemd Network Management) with UID 993 and GID 993.
+>>> Creating group 'systemd-resolve' with GID 992.
+>>> Creating user 'systemd-resolve' (systemd Resolver) with UID 992 and GID 992.
+>>> 
+Warning: skipped OpenPGP checks for 8 packages from repository: @commandline
+Complete!
+
+
+COMMAND: ["rpm", "-q", "--qf", "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n", "systemd", "systemd-libs", "systemd-networkd", "systemd-pam", "systemd-resolved", "systemd-rpm-macros", "systemd-shared", "systemd-sysusers"]
+EXIT: 0
+systemd-262.2-1.nor.it20261211off.x86_64
+systemd-libs-262.2-1.nor.it20261211off.x86_64
+systemd-networkd-262.2-1.nor.it20261211off.x86_64
+systemd-pam-262.2-1.nor.it20261211off.x86_64
+systemd-resolved-262.2-1.nor.it20261211off.x86_64
+systemd-rpm-macros-262.2-1.nor.it20261211off.noarch
+systemd-shared-262.2-1.nor.it20261211off.x86_64
+systemd-sysusers-262.2-1.nor.it20261211off.x86_64
+
+
+COMMAND: ["dnf", "check"]
+EXIT: 0
+
+
+COMMAND: ["rpm", "-qa", "--qf", "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"]
+EXIT: 0
+gpg-pubkey 0:51101b1408f35f75be9c12807447da4c8d2e5d3a-6a5041a5.(none)
+gpg-pubkey 0:0ecf7bb14ffa0e0f280c91833db57260939a6f60-6a59e7fe.(none)
+publicsuffix-list 0:20260701-6.9.or.x86_64
+openruyi-release 0:2-11.9.or.x86_64
+setup 0:2.15-11.30.or.noarch
+filesystem 0:3.18-16.18.or.x86_64
+glibc 0:2.44+git20261107.c5c6fc6f449d-26.3.or.x86_64
+zlib-ng-compat 0:2.3.3-10.57.or.x86_64
+libgcc-s 0:16.2.0-16.4.or.x86_64
+libstdc++ 0:16.2.0-16.4.or.x86_64
+libgpg-error 0:1.61-6.2.or.x86_64
+ncurses 0:6.5-9.46.or.x86_64
+bash 0:5.3.3-9.3.or.x86_64
+bzip2 0:1.0.8-3.107.or.x86_64
+zstd 0:1.5.7-5.7.or.x86_64
+readline 0:8.3-5.72.or.x86_64
+xz 0:5.8.4-7.3.or.x86_64
+sqlite 0:3.54.1-11.2.or.x86_64
+libxml2 0:2.14.5-8.70.or.x86_64
+pcre2 0:10.49-15.2.or.x86_64
+libselinux 0:3.10-8.84.or.x86_64
+libassuan 0:3.0.2-6.2.or.x86_64
+gmp 0:6.3.0-3.105.or.x86_64
+fmt 0:12.1.0-7.18.or.x86_64
+diffutils 0:3.12-4.28.or.x86_64
+libffi 0:3.8.0-8.10.or.x86_64
+libunistring 0:1.4.2-6.10.or.x86_64
+libidn2 0:2.3.8-6.8.or.x86_64
+nettle 0:3.10.2-3.104.or.x86_64
+libgcrypt 0:1.12.4-5.2.or.x86_64
+attr 0:2.6.0-9.2.or.x86_64
+acl 0:2.3.2-10.75.or.x86_64
+cpio 0:2.15-3.27.or.x86_64
+json-c 0:0.19-8.1.or.x86_64
+libtasn1 0:4.21.0-6.86.or.x86_64
+p11-kit 0:0.26.5-10.79.or.x86_64
+libseccomp 0:2.6.1-8.70.or.x86_64
+libeconf 0:0.7.8-4.129.or.x86_64
+kmod-libs 0:34.2-5.3.or.x86_64
+libmicrohttpd 0:1.0.2-4.127.or.x86_64
+glib 0:2.87.1-17.1.or.x86_64
+gnutls-libs 0:3.8.13-11.56.or.x86_64
+coreutils 0:9.11-13.80.or.x86_64
+sed 0:4.9-3.114.or.x86_64
+libpsl 0:0.21.5-4.134.or.x86_64
+sdbus-cpp 0:2.1.0-4.45.or.x86_64
+pinentry 0:1.3.2-5.17.or.x86_64
+gpgme 0:2.3.1-8.1.or.x86_64
+findutils 0:4.10.0-3.107.or.x86_64
+grep 0:3.12-3.31.or.x86_64
+ca-certificates 0:20251015-3.114.or.x86_64
+ca-certificates-mozilla 0:2.92-6.2.or.x86_64
+python-pip-wheel 0:26.2.2-11.2.or.noarch
+lua 0:5.4.8-6.75.or.x86_64
+tzdata 0:2026f-10.1.or.x86_64
+libksba 0:1.8.1-6.2.or.x86_64
+libgomp 0:16.2.0-16.4.or.x86_64
+popt 0:1.19-5.2.or.x86_64
+npth 0:1.8-5.2.or.x86_64
+gnupg 0:2.5.24-17.2.or.x86_64
+lz4 0:1.10.0-8.76.or.x86_64
+expat 0:2.11.0-16.1.or.x86_64
+gdbm-libs 0:1.26-4.103.or.x86_64
+mpdecimal 0:4.0.1-5.2.or.x86_64
+jitterentropy 0:3.6.3-3.106.or.x86_64
+openssl 0:4.1.0-22.1.or.x86_64
+rpm 0:6.0.1-22.1.or.x86_64
+rpm-config-openruyi 0:20251216-41.1.or.noarch
+libsolv 0:0.7.37-10.29.or.x86_64
+python3-libs 0:3.14.9-16.1.or.x86_64
+nghttp2 0:1.69.0-8.75.or.x86_64
+curl 0:8.23.0-14.1.or.x86_64
+zchunk 0:1.5.3-5.62.or.x86_64
+librepo 0:1.21.1-7.4.or.x86_64
+libdnf5 0:5.4.2.0-13.1.or.x86_64
+libdnf5-cli 0:5.4.2.0-13.1.or.x86_64
+dnf5 0:5.4.2.0-13.1.or.x86_64
+python3 0:3.14.9-16.1.or.x86_64
+openruyi-repos 0:4-6.2.or.x86_64
+systemd-libs 0:262.2-1.nor.it20261211off.x86_64
+libuuid 0:2.42.4-17.5.or.x86_64
+libblkid 0:2.42.4-17.5.or.x86_64
+systemd-shared 0:262.2-1.nor.it20261211off.x86_64
+libcap-ng 0:0.8.5-4.110.or.x86_64
+libudev-zero 0:1.0.5-5.2.or.x86_64
+libxcrypt 0:4.5.2-7.18.or.x86_64
+systemd-pam 0:262.2-1.nor.it20261211off.x86_64
+systemd-sysusers 0:262.2-1.nor.it20261211off.x86_64
+libfdisk 0:2.42.4-17.5.or.x86_64
+libmount 0:2.42.4-17.5.or.x86_64
+libsmartcols 0:2.42.4-17.5.or.x86_64
+libcap 0:2.78-9.1.or.x86_64
+file 0:5.47-6.63.or.x86_64
+mpfr 0:4.2.2-3.97.or.x86_64
+gawk 0:5.4.0-7.71.or.x86_64
+audit 0:4.2.1-9.2.or.x86_64
+dbus-broker 0:37-7.2.or.x86_64
+authselect 0:1.6.1-13.11.or.x86_64
+gzip 0:1.14-4.111.or.x86_64
+cracklib 0:2.10.3-5.2.or.x86_64
+libpwquality 0:1.4.5-10.83.or.x86_64
+openruyi-authselect-profiles 0:1.6.1-13.11.or.noarch
+pam 0:1.7.1-11.88.or.x86_64
+liblastlog2 0:2.42.4-17.5.or.x86_64
+util-linux 0:2.42.4-17.5.or.x86_64
+update-alternatives 0:1.33-12.17.or.x86_64
+dbus-tools 0:1.16.2-18.1.or.x86_64
+systemd 0:262.2-1.nor.it20261211off.x86_64
+dbus 0:1.16.2-18.1.or.x86_64
+dbus-common 0:1.16.2-18.1.or.noarch
+device-mapper 0:1.02.209-6.100.or.x86_64
+device-mapper-libs 0:1.02.209-6.100.or.x86_64
+python-pygments 0:2.20.0-6.109.or.noarch
+python-pluggy 0:1.6.0-4.116.or.noarch
+python-packaging 0:25.0-5.4.or.noarch
+python-iniconfig 0:2.3.0-5.110.or.noarch
+libelf 0:0.196-18.40.or.x86_64
+elfutils 0:0.196-18.40.or.x86_64
+python-pytest 0:9.0.3-1.115.or.noarch
+cryptsetup-libs 0:2.8.6-7.89.or.x86_64
+systemd-networkd 0:262.2-1.nor.it20261211off.x86_64
+systemd-resolved 0:262.2-1.nor.it20261211off.x86_64
+kbd 0:2.9.0-8.20.or.x86_64
+libcap-progs 0:2.78-9.1.or.x86_64
+libarchive 0:3.8.9-9.5.or.x86_64
+systemd-rpm-macros 0:262.2-1.nor.it20261211off.noarch
+
+
+COMMAND: ["/usr/bin/systemctl", "--version"]
+EXIT: 0
+systemd 262 (262.2)
++PAM +AUDIT -SELINUX -APPARMOR +IMA +IPE -SMACK +SECCOMP +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS -FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT -QRENCODE -TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -BTF -XKBCOMMON +UTMP +LIBARCHIVE
+
+
+COMMAND: ["/usr/bin/systemd-analyze", "--version"]
+EXIT: 0
+systemd 262 (262.2)
++PAM +AUDIT -SELINUX -APPARMOR +IMA +IPE -SMACK +SECCOMP +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS -FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT -QRENCODE -TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -BTF -XKBCOMMON +UTMP +LIBARCHIVE
+
