@@ -1,0 +1,178 @@
+COMMAND: ["dnf", "-y", "--setopt=install_weak_deps=False", "--setopt=localpkg_gpgcheck=False", "--setopt=optional_metadata_types=filelists", "--refresh", "install", "/bundle/rpms/libdrm-2.4.134-3.1.nor.it20261201on.riscv64.rpm"]
+EXIT: 0
+Updating and loading repositories:
+ openruyi Base                          100% |  16.0 MiB/s |  23.4 MiB |  00m01s
+Repositories loaded.
+Package             Arch    Version                        Repository        Size
+Installing:
+ libdrm             riscv64 0:2.4.134-3.1.nor.it20261201on @commandline 945.7 KiB
+Installing dependencies:
+ hwdata             noarch  0:0.407-9.11.or                Base           9.9 MiB
+ libpciaccess       riscv64 0:0.18-5.32.or                 Base          38.6 KiB
+ libpkgconf8        riscv64 0:3.0.11-9.1.or                Base         102.4 KiB
+ pkgconf            riscv64 0:3.0.11-9.1.or                Base         203.0 KiB
+ pkgconf-m4         noarch  0:3.0.11-9.1.or                Base          14.3 KiB
+ pkgconf-pkg-config riscv64 0:3.0.11-9.1.or                Base           1.3 KiB
+
+Transaction Summary:
+ Installing:         7 packages
+
+Total size of inbound packages is 3 MiB. Need to download 2 MiB.
+After this operation, 11 MiB extra will be used (install 11 MiB, remove 0 B).
+[1/6] pkgconf-pkg-config-0:3.0.11-9.1.o 100% | 396.7 KiB/s |   9.1 KiB |  00m00s
+[2/6] libpciaccess-0:0.18-5.32.or.riscv 100% | 643.9 KiB/s |  27.0 KiB |  00m00s
+[3/6] pkgconf-m4-0:3.0.11-9.1.or.noarch 100% | 527.4 KiB/s |  14.2 KiB |  00m00s
+[4/6] pkgconf-0:3.0.11-9.1.or.riscv64   100% |   1.5 MiB/s | 105.0 KiB |  00m00s
+[5/6] libpkgconf8-0:3.0.11-9.1.or.riscv 100% |   1.1 MiB/s |  58.7 KiB |  00m00s
+[6/6] hwdata-0:0.407-9.11.or.noarch     100% |  11.0 MiB/s |   2.2 MiB |  00m00s
+--------------------------------------------------------------------------------
+[6/6] Total                             100% |  10.6 MiB/s |   2.4 MiB |  00m00s
+Running transaction
+[1/9] Verify package files              100% | 466.0   B/s |   7.0   B |  00m00s
+[2/9] Prepare transaction               100% | 145.0   B/s |   7.0   B |  00m00s
+[3/9] Installing libpkgconf8-0:3.0.11-9 100% |   5.1 MiB/s | 103.5 KiB |  00m00s
+[4/9] Installing pkgconf-0:3.0.11-9.1.o 100% |   7.8 MiB/s | 207.5 KiB |  00m00s
+[5/9] Installing pkgconf-m4-0:3.0.11-9. 100% |   1.0 MiB/s |  15.1 KiB |  00m00s
+[6/9] Installing pkgconf-pkg-config-0:3 100% | 100.0 KiB/s |   2.2 KiB |  00m00s
+[7/9] Installing hwdata-0:0.407-9.11.or 100% | 157.3 MiB/s |   9.9 MiB |  00m00s
+[8/9] Installing libpciaccess-0:0.18-5. 100% |   1.5 MiB/s |  40.0 KiB |  00m00s
+[9/9] Installing libdrm-0:2.4.134-3.1.n 100% |  10.6 KiB/s | 951.5 KiB |  01m29s
+Warning: skipped OpenPGP checks for 1 package from repository: @commandline
+Complete!
+
+
+COMMAND: ["rpm", "-q", "--qf", "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n", "libdrm"]
+EXIT: 0
+libdrm-2.4.134-3.1.nor.it20261201on.riscv64
+
+
+COMMAND: ["dnf", "check"]
+EXIT: 0
+
+
+COMMAND: ["rpm", "-qa", "--qf", "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"]
+EXIT: 0
+python-unversioned-command 0:3.14.9-14.2.or.noarch
+gpgme 0:2.3.1-8.1.or.riscv64
+openssl 0:4.1.0-22.1.or.riscv64
+jitterentropy 0:3.6.3-3.31.or.riscv64
+libgomp 0:16.2.0-16.3.or.riscv64
+pkgconf-pkg-config 0:3.0.11-9.1.or.riscv64
+hwdata 0:0.407-9.11.or.noarch
+libpciaccess 0:0.18-5.32.or.riscv64
+npth 0:1.8-5.2.or.riscv64
+libarchive 0:3.8.9-9.4.or.riscv64
+publicsuffix-list 0:20260701-6.9.or.riscv64
+openruyi-repos 0:4-6.2.or.riscv64
+curl 0:8.23.0-14.1.or.riscv64
+libblkid 0:2.42.4-17.2.or.riscv64
+libsmartcols 0:2.42.4-17.2.or.riscv64
+libuuid 0:2.42.4-17.2.or.riscv64
+gnupg 0:2.5.24-17.2.or.riscv64
+libmount 0:2.42.4-17.2.or.riscv64
+tzdata 0:2026f-10.1.or.riscv64
+glib 0:2.87.1-17.1.or.riscv64
+openssl-3 0:3.6.5-2.1.or.riscv64
+zchunk 0:1.5.3-5.41.or.riscv64
+gpg-pubkey 0:0ecf7bb14ffa0e0f280c91833db57260939a6f60-6a59e7fe.(none)
+nghttp2 0:1.69.0-8.13.or.riscv64
+python-pip-wheel 0:26.2.2-11.2.or.noarch
+librepo 0:1.21.1-7.4.or.riscv64
+openruyi-release 0:2-11.8.or.riscv64
+setup 0:2.15-11.22.or.noarch
+libstdc++ 0:16.2.0-16.3.or.riscv64
+libgpg-error 0:1.61-6.2.or.riscv64
+pkgconf 0:3.0.11-9.1.or.riscv64
+libdnf5-cli 0:5.4.2.0-13.1.or.riscv64
+pkgconf-m4 0:3.0.11-9.1.or.noarch
+libdnf5 0:5.4.2.0-13.1.or.riscv64
+dnf5 0:5.4.2.0-13.1.or.riscv64
+glibc-locale-base 0:2.44+git20261107.c5c6fc6f449d-26.3.or.riscv64
+glibc 0:2.44+git20261107.c5c6fc6f449d-26.3.or.riscv64
+libgcc-s 0:16.2.0-16.3.or.riscv64
+zlib-ng-compat 0:2.3.3-10.10.or.riscv64
+expat 0:2.11.0-16.1.or.riscv64
+gpg-pubkey 0:51101b1408f35f75be9c12807447da4c8d2e5d3a-6a5041a5.(none)
+python3 0:3.14.9-14.2.or.riscv64
+libpkgconf8 0:3.0.11-9.1.or.riscv64
+rpm 0:6.0.1-20.3.or.riscv64
+popt 0:1.19-5.2.or.riscv64
+libdrm 0:2.4.134-3.1.nor.it20261201on.riscv64
+libassuan 0:3.0.2-6.2.or.riscv64
+fmt 0:12.1.0-7.10.or.riscv64
+gmp 0:6.3.0-3.36.or.riscv64
+bash 0:5.3.3-9.3.or.riscv64
+bzip2 0:1.0.8-3.28.or.riscv64
+zstd 0:1.5.7-5.5.or.riscv64
+mpdecimal 0:4.0.1-5.2.or.riscv64
+libsolv 0:0.7.37-10.19.or.riscv64
+rpm-config-openruyi 0:20251216-41.1.or.noarch
+pcre2 0:10.49-15.2.or.riscv64
+xz 0:5.8.4-7.3.or.riscv64
+libunistring 0:1.4.2-6.9.or.riscv64
+libidn2 0:2.3.8-6.7.or.riscv64
+systemd-libs 0:261.1-25.2.or.riscv64
+sqlite 0:3.54.1-11.2.or.riscv64
+nettle 0:3.10.2-3.27.or.riscv64
+libgcrypt 0:1.12.4-5.2.or.riscv64
+attr 0:2.6.0-9.2.or.riscv64
+acl 0:2.3.2-10.9.or.riscv64
+json-c 0:0.19-8.1.or.riscv64
+libcap 0:2.76-5.29.or.riscv64
+libeconf 0:0.7.8-4.40.or.riscv64
+libffi 0:3.8.0-8.3.or.riscv64
+libtasn1 0:4.21.0-6.12.or.riscv64
+p11-kit 0:0.26.5-10.7.or.riscv64
+gnutls-libs 0:3.8.13-11.18.or.riscv64
+sed 0:4.9-3.27.or.riscv64
+sdbus-cpp 0:2.1.0-4.28.or.riscv64
+libpsl 0:0.21.5-4.57.or.riscv64
+findutils 0:4.10.0-3.29.or.riscv64
+lz4 0:1.10.0-8.8.or.riscv64
+ncurses 0:6.5-9.5.or.riscv64
+readline 0:8.3-5.6.or.riscv64
+libxml2 0:2.14.5-8.14.or.riscv64
+libselinux 0:3.10-8.14.or.riscv64
+python3-libs 0:3.14.9-14.2.or.riscv64
+filesystem 0:3.18-16.10.or.riscv64
+coreutils 0:9.11-13.10.or.riscv64
+grep 0:3.12-3.21.or.riscv64
+ca-certificates 0:20251015-3.34.or.riscv64
+ca-certificates-mozilla 0:2.92-6.2.or.riscv64
+lua 0:5.4.8-6.12.or.riscv64
+pinentry 0:1.3.2-5.10.or.riscv64
+gdbm-libs 0:1.26-4.30.or.riscv64
+libksba 0:1.8.1-6.2.or.riscv64
+
+
+COMMAND: ["rpm", "-qf", "--qf", "%{NAME}\n", "/usr/bin/amdgpu_stress", "/usr/bin/drmdevice", "/usr/bin/etnaviv_2d_test", "/usr/bin/etnaviv_bo_cache_test", "/usr/bin/etnaviv_cmd_stream_test", "/usr/bin/exynos_fimg2d_event", "/usr/bin/exynos_fimg2d_perf", "/usr/bin/exynos_fimg2d_test", "/usr/bin/modeprint", "/usr/bin/modetest", "/usr/bin/proptest", "/usr/bin/tegra-gr2d-fill", "/usr/bin/tegra-openclose", "/usr/bin/tegra-syncpt-timeout", "/usr/bin/tegra-syncpt-wait", "/usr/bin/tegra-vic-blit", "/usr/bin/tegra-vic-clear", "/usr/bin/tegra-vic-flip", "/usr/bin/vbltest"]
+EXIT: 0
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+libdrm
+
+
+COMMAND: ["rpm", "-V", "libdrm"]
+EXIT: 0
+
+
+COMMAND: ["python3", "-c", "import ctypes; ctypes.CDLL(\"libdrm.so.2\"); print(\"libdrm load OK\")"]
+EXIT: 0
+libdrm load OK
+

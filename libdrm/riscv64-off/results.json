@@ -1,0 +1,32 @@
+{
+  "package": "libdrm",
+  "version": "2.4.134",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "commit": "66bf3b1dccf5cfe230ce96bd406a67393af82d64",
+  "spec_sha256": "376591e882d15085e4fd810f194a218c9b93ed6dd3a149b05ff25c9622a452cf",
+  "build_method": "OBS",
+  "OBS_status": "succeeded",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "libdrm",
+      "version": "2.4.134",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "7b87888401cfe6f541ce1b9965bf2935997e2e47b1c9b880d1d6f10c9f311781"
+    }
+  ],
+  "evidence": {
+    "scripts": "libdrm/riscv64-off/scripts",
+    "logs": "libdrm/riscv64-off/logs.tar.gz",
+    "installation": "libdrm/riscv64-off/installation.log",
+    "build": "libdrm/riscv64-off/build-logs.tar.gz"
+  }
+}

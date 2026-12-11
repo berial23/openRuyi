@@ -1,0 +1,32 @@
+{
+  "package": "libdrm",
+  "version": "2.4.134",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "commit": "66bf3b1dccf5cfe230ce96bd406a67393af82d64",
+  "spec_sha256": "376591e882d15085e4fd810f194a218c9b93ed6dd3a149b05ff25c9622a452cf",
+  "build_method": "native openRuyi container rpmbuild",
+  "OBS_status": "unresolvable: nothing provides python(abi) = 3.14 needed by meson, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap)",
+  "build": "PASS",
+  "installation": "PASS",
+  "payload": "PASS_ABSENT",
+  "smoke": "PASS",
+  "test_entry_count": 0,
+  "test_counts": {},
+  "test_entries": [],
+  "rpms": [
+    {
+      "name": "libdrm",
+      "version": "2.4.134",
+      "release": "1.nor.it20261211off",
+      "arch": "x86_64",
+      "sha256": "1b66533af96edf7efeeb8932077e6c1ea3739f266b9d0848750951ae8ade874f"
+    }
+  ],
+  "evidence": {
+    "scripts": "libdrm/x86_64-off/scripts",
+    "logs": "libdrm/x86_64-off/logs.tar.gz",
+    "installation": "libdrm/x86_64-off/installation.log",
+    "build": "libdrm/x86_64-off/build-logs.tar.gz"
+  }
+}
