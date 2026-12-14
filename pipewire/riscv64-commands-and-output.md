@@ -2,15 +2,264 @@
 
 [Return to the reviewer report](README.md#test-results).
 
-Every executed installed-test entry is recorded below, including its exact arguments, environment, final result, exit status, prerequisites and the complete output excerpt retained in the original report. No entry is hidden behind numbered pages. The main report separately lists every unexecuted entry, candidate command and missing prerequisite; those entries have no process output.
+This architecture log includes every installed entry: successful commands, upstream skips, failures, hardware-limited probes and commands not run because prerequisites were missing. Recorded output is retained when a process ran; entries not executed explicitly have no process output. No result is hidden behind numbered pages.
 
-**23 executed entries:** 22 passed; 1 failed.
+**59 installed entries:** 22 passed; 36 environment prerequisites missing; 1 failed.
+
+Recorded process runs: **23** (including **0** prerequisite-limited probes); not executed: **36**.
 
 Execution UID: **2000** unless an entry explicitly records another UID.
 
-## Individual command records
+## Skipped, prerequisite-limited and failed entries
 
-Expand a named entry to read its command and output. Failed entries are expanded by default.
+36 environment prerequisites missing; 1 failed.
+
+### Executed commands with upstream skips or failures
+
+Each record below shows its command, full arguments, raw exit and corresponding captured output.
+
+<a id="command-20"></a>
+
+<details open>
+<summary>spa-benchmark-aec.test — FAIL (exit 254)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/pipewire-0.3/spa-benchmark-aec.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;exec&quot;: &quot;/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-aec&quot;}</code>
+
+Cannot load aec/libspa-aec-webrtc.so: the original SPEC disables WebRTC AEC. The descriptor also omits the required recording/playback/output arguments.
+
+**Command and arguments:**
+
+```sh
+/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-aec
+```
+
+**Output:**
+
+```text
+can't load /usr/lib64/spa-0.2/aec/libspa-aec-webrtc.so: /usr/lib64/spa-0.2/aec/libspa-aec-webrtc.so: cannot open shared object file: No such file or directory
+```
+
+</details>
+
+<details>
+<summary>All prerequisite-limited and manual entries — commands, reasons and output status</summary>
+
+### Not executed: missing prerequisites or manual scenarios
+
+Every entry below was **not executed**. Its recorded candidate command (or suite-definition file) and missing prerequisites are retained. **Exit code: not applicable; output: no process output was produced.**
+
+**1 entries — Environment prerequisites missing:** Needs a private PipeWire capture graph and a defined stress duration/workload oracle; the upstream program runs 20 threads indefinitely.
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/share/installed-tests/pipewire-0.3/pw-test-pipewire-alsa-stress.test</code><br><code>/usr/libexec/installed-tests/pipewire-0.3/pw-test-pipewire-alsa-stress</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for audio-capture; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/audio-capture</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for audio-dsp-filter; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-filter</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for audio-dsp-sink; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-sink</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for audio-dsp-sink2; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-sink2</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for audio-dsp-src; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/audio-dsp-src</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for audio-src; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for audio-src-ring; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src-ring</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for audio-src-ring2; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/audio-src-ring2</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for bluez-session; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/bluez-session</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for export-sink; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/export-sink</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for export-source; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/export-source</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for export-spa; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/export-spa</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for export-spa-device; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/export-spa-device</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for gmain; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/gmain</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for internal; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/internal</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for ump-source; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/jack/ump-source</code> |
+
+**2 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-dsp-play; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/jack/video-dsp-play</code> |
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-dsp-play</code> |
+
+**2 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for local-v4l2; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/local-v4l2</code> |
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/spa/local-v4l2</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for midi-src; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/midi-src</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for adapter-control; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/spa/adapter-control</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for example-control; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/spa/example-control</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for local-videotestsrc; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/spa/local-videotestsrc</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-dsp-src; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-dsp-src</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-play; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-play</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-play-fixate; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-fixate</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-play-pull; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-pull</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-play-reneg; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-reneg</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-play-sync; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-play-sync</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-src; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-src</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-src-alloc; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-alloc</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-src-fixate; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-fixate</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-src-reneg; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-reneg</code> |
+
+**1 entries — Environment prerequisites missing:** Continuous PipeWire example is an integration stimulus, not a finite self-check; no configured media graph/peer is available. Required setup: running PipeWire/media session; matching media source/sink/graph peer for video-src-sync; audio/video output observation or graph assertions
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/pipewire-0.3/examples/video-src-sync</code> |
+
+</details>
+
+## Passed command records
+
+The original successful command records and their output excerpts are retained below.
 
 <a id="command-1"></a>
 
@@ -634,30 +883,6 @@ destroy
 
 </details>
 
-<a id="command-20"></a>
-
-<details open>
-<summary>spa-benchmark-aec.test — FAIL (exit 254)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/pipewire-0.3/spa-benchmark-aec.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;exec&quot;: &quot;/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-aec&quot;}</code>
-
-Cannot load aec/libspa-aec-webrtc.so: the original SPEC disables WebRTC AEC. The descriptor also omits the required recording/playback/output arguments.
-
-**Command and arguments:**
-
-```sh
-/usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-aec
-```
-
-**Output:**
-
-```text
-can't load /usr/lib64/spa-0.2/aec/libspa-aec-webrtc.so: /usr/lib64/spa-0.2/aec/libspa-aec-webrtc.so: cannot open shared object file: No such file or directory
-```
-
-</details>
-
 <a id="command-21"></a>
 
 <details>
@@ -743,4 +968,4 @@ read 1004005296, written 1004012604
 
 </details>
 
-[Saved scripts, complete logs and original filename mapping](appendix.md).
+[Saved scripts and complete original logs](appendix.md).

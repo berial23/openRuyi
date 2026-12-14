@@ -2,9 +2,11 @@
 
 [Return to the reviewer report](README.md#test-results).
 
-Every executed installed-test entry is recorded below, including its exact arguments, environment, final result, exit status, prerequisites and the complete output excerpt retained in the original report. No entry is hidden behind numbered pages. The main report separately lists every unexecuted entry, candidate command and missing prerequisite; those entries have no process output.
+This architecture log includes every installed entry: successful commands, upstream skips, failures, hardware-limited probes and commands not run because prerequisites were missing. Recorded output is retained when a process ran; entries not executed explicitly have no process output. No result is hidden behind numbered pages.
 
-**64 executed entries:** 14 passed with upstream skips; 6 skipped by upstream; 43 passed; 1 failed.
+**65 installed entries:** 14 passed with upstream skips; 6 skipped by upstream; 43 passed; 1 manual interaction required; 1 failed.
+
+Recorded process runs: **64** (including **0** prerequisite-limited probes); not executed: **1**.
 
 Execution UID: **2000** unless an entry explicitly records another UID.
 
@@ -30,13 +32,17 @@ Repeated overrides are defined once; each command names its environment below.
 }
 ```
 
-## Individual command records
+## Skipped, prerequisite-limited and failed entries
 
-Expand a named entry to read its command and output. Failed entries are expanded by default.
+14 passed with upstream skips; 6 skipped by upstream; 1 manual interaction required; 1 failed.
+
+### Executed commands with upstream skips or failures
+
+Each record below shows its command, full arguments, raw exit and corresponding captured output.
 
 <a id="command-1"></a>
 
-<details>
+<details open>
 <summary>transient-services.sh.test — PASS + upstream skips (exit 0)</summary>
 
 - File / descriptor: <code>/usr/share/installed-tests/dbus/integration/transient-services.sh.test</code>
@@ -74,7 +80,7 @@ ok 2 # SKIP session bus does not appear to be managed by systemd
 
 <a id="command-2"></a>
 
-<details>
+<details open>
 <summary>transient-services.sh_with_config.test — PASS + upstream skips (exit 0)</summary>
 
 - File / descriptor: <code>/usr/share/installed-tests/dbus/integration/transient-services.sh_with_config.test</code>
@@ -112,7 +118,7 @@ ok 2 # SKIP session bus does not appear to be managed by systemd
 
 <a id="command-3"></a>
 
-<details>
+<details open>
 <summary>test-apparmor-activation.sh.test — UPSTREAM SKIP (exit 0)</summary>
 
 - File / descriptor: <code>/usr/share/installed-tests/dbus/test-apparmor-activation.sh.test</code>
@@ -142,7 +148,7 @@ env /usr/libexec/installed-tests/dbus/test-apparmor-activation.sh --tap
 
 <a id="command-4"></a>
 
-<details>
+<details open>
 <summary>test-apparmor-activation.sh_with_config.test — UPSTREAM SKIP (exit 0)</summary>
 
 - File / descriptor: <code>/usr/share/installed-tests/dbus/test-apparmor-activation.sh_with_config.test</code>
@@ -172,7 +178,7 @@ env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec
 
 <a id="command-5"></a>
 
-<details>
+<details open>
 <summary>test-assertions.test — UPSTREAM SKIP (exit 0)</summary>
 
 - File / descriptor: <code>/usr/share/installed-tests/dbus/test-assertions.test</code>
@@ -213,7 +219,7 @@ ok 5 /assertions/assert_error_xor_false # SKIP Assertions or checks disabled
 
 <a id="command-6"></a>
 
-<details>
+<details open>
 <summary>test-assertions_with_config.test — UPSTREAM SKIP (exit 0)</summary>
 
 - File / descriptor: <code>/usr/share/installed-tests/dbus/test-assertions_with_config.test</code>
@@ -254,7 +260,7 @@ ok 5 /assertions/assert_error_xor_false # SKIP Assertions or checks disabled
 
 <a id="command-7"></a>
 
-<details>
+<details open>
 <summary>test-atomic.test — PASS + upstream skips (exit 0)</summary>
 
 - File / descriptor: <code>/usr/share/installed-tests/dbus/test-atomic.test</code>
@@ -293,7 +299,7 @@ ok 3 - atomic_set_[non]zero
 
 <a id="command-8"></a>
 
-<details>
+<details open>
 <summary>test-atomic_with_config.test — PASS + upstream skips (exit 0)</summary>
 
 - File / descriptor: <code>/usr/share/installed-tests/dbus/test-atomic_with_config.test</code>
@@ -329,6 +335,730 @@ ok 3 - atomic_set_[non]zero
 ```
 
 </details>
+
+<a id="command-15"></a>
+
+<details open>
+<summary>test-dbus-daemon.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-dbus-daemon.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap&quot;}</code>
+
+15 × DBUS_TEST_DATA not set
+1 × Cannot test, only uid 0 is expected to raise fd limit
+
+**Command and arguments:**
+
+```sh
+env /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap
+```
+
+**Output:**
+
+```text
+TAP version 14
+# random seed: R02Sd61f010b2e3723913be5fc171e132026
+1..37
+# Resetting test timeout (reference: 0x2af0ec1030; factor: 1)
+# ProcessID of this process is 123
+# UnixUserID of this process is 2000
+# UnixGroupIDs of this process present (1 groups)
+# LinuxSecurityLabel of this process is kernel
+ok 20 /properties/get-invalid-path
+ok 21 /properties/get-invalid
+ok 22 /properties/get-all-invalid-iface
+ok 23 /properties/get-all-invalid-path
+ok 24 /properties/set-invalid-iface
+ok 25 /properties/set-invalid-path
+ok 26 /properties/set-invalid
+ok 27 /properties/set
+ok 28 /properties/features
+ok 29 /properties/interfaces
+ok 30 /properties/get-all
+ok 31 /policy/count-fds # SKIP DBUS_TEST_DATA not set
+ok 32 /system-policy/reply-matching # SKIP DBUS_TEST_DATA not set
+ok 33 /system-policy/allow-signals # SKIP DBUS_TEST_DATA not set
+ok 34 /system-policy/send-destination/prefix # SKIP DBUS_TEST_DATA not set
+ok 35 /fd-limit/session # SKIP Cannot test, only uid 0 is expected to raise fd limit
+ok 36 /fd-limit/system # SKIP DBUS_TEST_DATA not set
+ok 37 /activation/forking # SKIP DBUS_TEST_DATA not set
+# Resetting test timeout (reference: 0x2af0ec1f80; factor: 1)
+# Time since timeout reset 0x2af0ec1f80: 0.006 seconds
+# Resetting test timeout (reference: 0x2af107cce0; factor: 1)
+# set DBUS_TEST_DATA to a directory containing valid-config-files/as-another-user.conf
+# Time since timeout reset 0x2af107cce0: 0.000 seconds
+# End of fd-limit tests
+# Start of activation tests
+# Resetting test timeout (reference: 0x2af10810a0; factor: 1)
+# set DBUS_TEST_DATA to a directory containing valid-config-files/tmp-session.conf
+# Time since timeout reset 0x2af10810a0: 0.000 seconds
+# End of activation tests
+```
+
+**Upstream skip messages:**
+
+```text
+15 × DBUS_TEST_DATA not set
+1 × Cannot test, only uid 0 is expected to raise fd limit
+```
+
+</details>
+
+<a id="command-16"></a>
+
+<details open>
+<summary>test-dbus-daemon_with_config.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-dbus-daemon_with_config.test</code>
+- Execution UID: 0
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap&quot;}</code>
+
+1 × Cannot test, uid 0 is immune to this limit
+
+**Command and arguments:**
+
+```sh
+env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap
+```
+
+**Output:**
+
+```text
+TAP version 14
+# random seed: R02Sdef274e922abd68e63b5c205dcc628fa
+1..37
+# Resetting test timeout (reference: 0x2ad20a6f80; factor: 1)
+dbus[62]: Unable to set up transient service directory: XDG_RUNTIME_DIR "/tmp/tester/run" is owned by uid 2000, not our uid 0
+# ProcessID of this process is 61
+# UnixUserID of this process is 0
+# UnixGroupIDs of this process present (1 groups)
+ok 20 /properties/get-invalid-path
+ok 21 /properties/get-invalid
+ok 22 /properties/get-all-invalid-iface
+ok 23 /properties/get-all-invalid-path
+ok 24 /properties/set-invalid-iface
+ok 25 /properties/set-invalid-path
+ok 26 /properties/set-invalid
+ok 27 /properties/set
+ok 28 /properties/features
+ok 29 /properties/interfaces
+ok 30 /properties/get-all
+ok 31 /policy/count-fds
+ok 32 /system-policy/reply-matching
+ok 33 /system-policy/allow-signals
+ok 34 /system-policy/send-destination/prefix
+ok 35 /fd-limit/session
+ok 36 /fd-limit/system
+ok 37 /activation/forking
+# owner of "org.freedesktop.DBus.TestSuiteForkingEchoService": "" -> ":1.6"
+Echo service echoed string: "counter 7"
+# owner of "org.freedesktop.DBus.TestSuiteForkingEchoService": ":1.6" -> ""
+# owner of ":1.6": ":1.6" -> ""
+dbus-daemon[101]: [session uid=0 pid=101 pidfd=4] Activating service name='org.freedesktop.DBus.TestSuiteForkingEchoService' requested by ':1.0' (uid=0 pid=61 comm="/usr/libexec/installed-tests/dbus/test-dbus-daemon" label="kernel")
+# owner of ":1.7": "" -> ":1.7"
+dbus-daemon[101]: [session uid=0 pid=101 pidfd=4] Successfully activated service 'org.freedesktop.DBus.TestSuiteForkingEchoService'
+# owner of "org.freedesktop.DBus.TestSuiteForkingEchoService": "" -> ":1.7"
+Echo service echoed string: "counter 9"
+# owner of "org.freedesktop.DBus.TestSuiteForkingEchoService": ":1.7" -> ""
+# Time since timeout reset 0x2ad20c8540: 6.036 seconds
+# slow test /activation/forking executed in 6.04 secs
+# End of activation tests
+```
+
+**Upstream skip messages:**
+
+```text
+1 × Cannot test, uid 0 is immune to this limit
+```
+
+</details>
+
+<a id="command-21"></a>
+
+<details open>
+<summary>test-hash.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-hash.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-hash --tap&quot;}</code>
+
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation)
+
+**Command and arguments:**
+
+```sh
+env /usr/libexec/installed-tests/dbus/test-hash --tap
+```
+
+**Output:**
+
+```text
+# No test data!
+ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+# Running test: hash
+# Computing test hash keys...
+# ... done.
+ok 2 - hash
+# hash test took 2 seconds
+ok 3 # SKIP unable to determine whether hash leaked memory (not compiled with memory instrumentation)
+# 1 tests passed (2 skipped)
+1..3
+```
+
+**Upstream skip messages:**
+
+```text
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation)
+```
+
+</details>
+
+<a id="command-22"></a>
+
+<details open>
+<summary>test-hash_with_config.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-hash_with_config.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-hash --tap&quot;}</code>
+
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation)
+
+**Command and arguments:**
+
+```sh
+env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-hash --tap
+```
+
+**Output:**
+
+```text
+# Test data in /usr/libexec/installed-tests/dbus/data
+ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+# Running test: hash
+# Computing test hash keys...
+# ... done.
+ok 2 - hash
+# hash test took 1 seconds
+ok 3 # SKIP unable to determine whether hash leaked memory (not compiled with memory instrumentation)
+# 1 tests passed (2 skipped)
+1..3
+```
+
+**Upstream skip messages:**
+
+```text
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation)
+```
+
+</details>
+
+<a id="command-31"></a>
+
+<details open>
+<summary>test-misc-internals.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-misc-internals.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-misc-internals --tap&quot;}</code>
+
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
+
+**Command and arguments:**
+
+```sh
+env /usr/libexec/installed-tests/dbus/test-misc-internals --tap
+```
+
+**Output:**
+
+```text
+# No test data!
+ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+# Running test: misc
+ok 2 - misc
+# misc test took 0 seconds
+ok 3 # SKIP unable to determine whether misc leaked memory (not compiled with memory instrumentation)
+# Running test: address
+ok 4 - address
+ok 5 # SKIP unable to determine whether address leaked memory (not compiled with memory instrumentation)
+ok 6 - server
+ok 7 # SKIP unable to determine whether server leaked memory (not compiled with memory instrumentation)
+ok 8 - signature
+ok 9 # SKIP unable to determine whether signature leaked memory (not compiled with memory instrumentation)
+ok 10 - mem-pool
+ok 11 # SKIP unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
+ok 12 - list
+ok 13 # SKIP unable to determine whether list leaked memory (not compiled with memory instrumentation)
+# Invocation was OK: yes
+ok 14 - userdb
+ok 15 # SKIP unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
+# 7 tests passed (8 skipped)
+# Running test: userdb
+#     Current user: tester homedir: /tmp/tester gids:
+# - 2000
+# Is Console user: 0
+# Is Console user 4711: 0
+# userdb test took 0 seconds
+1..15
+# removed test socket directory /tmp/dbus-test-OMucEn
+```
+
+**Upstream skip messages:**
+
+```text
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
+```
+
+</details>
+
+<a id="command-32"></a>
+
+<details open>
+<summary>test-misc-internals_with_config.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-misc-internals_with_config.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-misc-internals --tap&quot;}</code>
+
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
+
+**Command and arguments:**
+
+```sh
+env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-misc-internals --tap
+```
+
+**Output:**
+
+```text
+# Test data in /usr/libexec/installed-tests/dbus/data
+ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+# Running test: misc
+ok 2 - misc
+# misc test took 0 seconds
+ok 3 # SKIP unable to determine whether misc leaked memory (not compiled with memory instrumentation)
+# Running test: address
+ok 4 - address
+ok 5 # SKIP unable to determine whether address leaked memory (not compiled with memory instrumentation)
+ok 6 - server
+ok 7 # SKIP unable to determine whether server leaked memory (not compiled with memory instrumentation)
+ok 8 - signature
+ok 9 # SKIP unable to determine whether signature leaked memory (not compiled with memory instrumentation)
+ok 10 - mem-pool
+ok 11 # SKIP unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
+ok 12 - list
+ok 13 # SKIP unable to determine whether list leaked memory (not compiled with memory instrumentation)
+# Invocation was OK: yes
+ok 14 - userdb
+ok 15 # SKIP unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
+# 7 tests passed (8 skipped)
+# Running test: userdb
+#     Current user: tester homedir: /tmp/tester gids:
+# - 2000
+# Is Console user: 0
+# Is Console user 4711: 0
+# userdb test took 0 seconds
+1..15
+# removed test socket directory /tmp/dbus-test-TRnsUn
+```
+
+**Upstream skip messages:**
+
+```text
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
+```
+
+</details>
+
+<a id="command-33"></a>
+
+<details open>
+<summary>test-monitor.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-monitor.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-monitor --tap&quot;}</code>
+
+6 × DBUS_TEST_DATA not set
+
+**Command and arguments:**
+
+```sh
+env /usr/libexec/installed-tests/dbus/test-monitor --tap
+```
+
+**Output:**
+
+```text
+TAP version 14
+# random seed: R02S58b2beedae6f22415f2cfea988e983d3
+1..19
+# Start of monitor tests
+# Monitor received message:
+# ../test/monitor.c:382: message type 4 (signal)
+# 	from: org.freedesktop.DBus
+# 	to: :1.0
+ok 2 /monitor/become
+ok 3 /monitor/broadcast
+ok 4 /monitor/forbidden-broadcast # SKIP DBUS_TEST_DATA not set
+ok 5 /monitor/forbidden-name-owner-changed # SKIP DBUS_TEST_DATA not set
+ok 6 /monitor/unicast-signal
+ok 7 /monitor/forbidden # SKIP DBUS_TEST_DATA not set
+ok 8 /monitor/method-call
+ok 9 /monitor/forbidden-method # SKIP DBUS_TEST_DATA not set
+ok 10 /monitor/forbidden-reply # SKIP DBUS_TEST_DATA not set
+ok 11 /monitor/dbus-daemon
+ok 12 /monitor/selective
+ok 13 /monitor/well-known-destination
+ok 14 /monitor/unique-destination
+ok 15 /monitor/wildcard
+ok 16 /monitor/no-rule
+ok 17 /monitor/eavesdrop
+ok 18 /monitor/no-eavesdrop
+ok 19 /monitor/activation # SKIP DBUS_TEST_DATA not set
+# 	from: :1.1
+# 	to: :1.2
+# 	path: /foo
+# 	interface: com.example.bar
+# 	member: UnicastSignal3
+# 	signature: 
+# 	error name: (null)
+# 	serial number: 4
+# 	in reply to: 0
+dbus-daemon[242]: [session uid=2000 pid=242 pidfd=4] Monitoring connection :1.0 closed.
+# set DBUS_TEST_DATA to a directory containing valid-config-files/systemd-activation.conf
+# End of monitor tests
+```
+
+**Upstream skip messages:**
+
+```text
+6 × DBUS_TEST_DATA not set
+```
+
+</details>
+
+<a id="command-41"></a>
+
+<details open>
+<summary>test-sd-activation.test — UPSTREAM SKIP (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-sd-activation.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-sd-activation --tap&quot;}</code>
+
+8 × DBUS_TEST_DATA not set
+
+**Command and arguments:**
+
+```sh
+env /usr/libexec/installed-tests/dbus/test-sd-activation --tap
+```
+
+**Output:**
+
+```text
+TAP version 14
+# random seed: R02S77172e0fd166d01d553ccd59d4517dab
+1..8
+# Start of sd-activation tests
+# set DBUS_TEST_DATA to a directory containing valid-config-files/systemd-activation.conf
+ok 1 /sd-activation/activation # SKIP DBUS_TEST_DATA not set
+ok 2 /sd-activation/uae # SKIP DBUS_TEST_DATA not set
+ok 3 /sd-activation/deny-send/com.example.SendDenied # SKIP DBUS_TEST_DATA not set
+ok 4 /sd-activation/deny-send/com.example.SendPrefixDenied # SKIP DBUS_TEST_DATA not set
+ok 5 /sd-activation/deny-send/com.example.SendPrefixDenied.internal # SKIP DBUS_TEST_DATA not set
+ok 6 /sd-activation/deny-receive/com.example.ReceiveDenied # SKIP DBUS_TEST_DATA not set
+ok 7 /sd-activation/transient-services/later # SKIP DBUS_TEST_DATA not set
+ok 8 /sd-activation/transient-services/in-advance # SKIP DBUS_TEST_DATA not set
+# End of deny-send tests
+# Start of deny-receive tests
+# End of deny-receive tests
+# Start of transient-services tests
+# End of transient-services tests
+# End of sd-activation tests
+```
+
+**Upstream skip messages:**
+
+```text
+8 × DBUS_TEST_DATA not set
+```
+
+</details>
+
+<a id="command-47"></a>
+
+<details open>
+<summary>test-strings.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-strings.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-strings --tap&quot;}</code>
+
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
+
+**Command and arguments:**
+
+```sh
+env /usr/libexec/installed-tests/dbus/test-strings --tap
+```
+
+**Output:**
+
+```text
+# No test data!
+ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+# Running test: skip_blank
+ok 2 - skip_blank
+# skip_blank test took 0 seconds
+ok 3 # SKIP unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
+# 1 tests passed (2 skipped)
+1..3
+```
+
+**Upstream skip messages:**
+
+```text
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
+```
+
+</details>
+
+<a id="command-48"></a>
+
+<details open>
+<summary>test-strings_with_config.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-strings_with_config.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-strings --tap&quot;}</code>
+
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
+
+**Command and arguments:**
+
+```sh
+env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-strings --tap
+```
+
+**Output:**
+
+```text
+# Test data in /usr/libexec/installed-tests/dbus/data
+ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+# Running test: skip_blank
+ok 2 - skip_blank
+# skip_blank test took 0 seconds
+ok 3 # SKIP unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
+# 1 tests passed (2 skipped)
+1..3
+```
+
+**Upstream skip messages:**
+
+```text
+1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
+1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
+```
+
+</details>
+
+<a id="command-51"></a>
+
+<details open>
+<summary>test-sysdeps.test — PASS + upstream skips (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-sysdeps.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-sysdeps --tap&quot;}</code>
+
+1 × DBUS_TEST_EXEC not set
+
+**Command and arguments:**
+
+```sh
+env /usr/libexec/installed-tests/dbus/test-sysdeps --tap
+```
+
+**Output:**
+
+```text
+TAP version 14
+# random seed: R02S15cf57a71281ca8db7f0a8bf88736dac
+1..6
+# Start of sysdeps tests
+ok 1 /sysdeps/command_for_pid # SKIP DBUS_TEST_EXEC not set
+ok 2 /sysdeps/close_all
+ok 3 /sysdeps/poll_invalid
+# Obtained high fd 1024
+ok 4 /sysdeps/poll_high_fd
+ok 5 /sysdeps/poll_negative
+ok 6 /sysdeps/set_all_close_on_exec
+# _dbus_poll() is implemented in terms of poll()
+# 1 event(s) ready immediately
+# A copy of stdout was ready
+# End of sysdeps tests
+```
+
+**Upstream skip messages:**
+
+```text
+1 × DBUS_TEST_EXEC not set
+```
+
+</details>
+
+<a id="command-55"></a>
+
+<details open>
+<summary>test-uid-permissions.test — UPSTREAM SKIP (exit 0)</summary>
+
+- File / descriptor: <code>/usr/share/installed-tests/dbus/test-uid-permissions.test</code>
+- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-uid-permissions --tap&quot;}</code>
+
+4 × DBUS_TEST_DATA not set
+
+**Command and arguments:**
+
+```sh
+env /usr/libexec/installed-tests/dbus/test-uid-permissions --tap
+```
+
+**Output:**
+
+```text
+TAP version 14
+# random seed: R02S2e1243ab0b25a2903ebaecb0c203395d
+1..4
+# Start of uid-permissions tests
+# Start of uae tests
+# set DBUS_TEST_DATA to a directory containing valid-config-files/multi-user.conf
+ok 1 /uid-permissions/uae/other # SKIP DBUS_TEST_DATA not set
+# End of uae tests
+ok 2 /uid-permissions/monitor/root # SKIP DBUS_TEST_DATA not set
+ok 3 /uid-permissions/monitor/messagebus # SKIP DBUS_TEST_DATA not set
+ok 4 /uid-permissions/monitor/other # SKIP DBUS_TEST_DATA not set
+# Start of monitor tests
+# End of monitor tests
+# End of uid-permissions tests
+```
+
+**Upstream skip messages:**
+
+```text
+4 × DBUS_TEST_DATA not set
+```
+
+</details>
+
+<a id="command-64"></a>
+
+<details open>
+<summary>manual-test-thread-blocking — FAIL (exit -6)</summary>
+
+- Environment: **E2**
+
+SIGABRT: threaded reply latency 13,527,365 µs exceeded the fixed 10,000,000 µs assertion.
+
+**Command and arguments:**
+
+```sh
+/usr/libexec/installed-tests/dbus/manual-test-thread-blocking
+```
+
+**Output:**
+
+```text
+TAP version 14
+# random seed: R02S849aa4945174c1811adaffe2f7cbf31f
+1..1
+# Bug Reference: https://bugs.freedesktop.org/show_bug.cgi?id=102839
+# Resetting test timeout (reference: 0x2b1474a220; factor: 1)
+# thread 0x2b1474c570: 0/1000
+# thread 0x2b1474c710: 0/1000
+# thread 0x2b1474c8b0: 0/1000
+ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527365 <= 10000000)
+ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527345 <= 10000000)
+not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527365 <= 10000000)
+Bail out!
+ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527453 <= 10000000)
+not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527345 <= 10000000)
+ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527784 <= 10000000)
+not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527453 <= 10000000)
+not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527784 <= 10000000)
+**
+```
+
+</details>
+
+<details>
+<summary>All prerequisite-limited and manual entries — commands, reasons and output status</summary>
+
+### Not executed: missing prerequisites or manual scenarios
+
+Every entry below was **not executed**. Its recorded candidate command (or suite-definition file) and missing prerequisites are retained. **Exit code: not applicable; output: no process output was produced.**
+
+**1 entries — Manual interaction required:** Upstream manual D-Bus integration diagnostic requires the upstream infinite authorization server has no finite self-check; clients with selected distinct UIDs, an authorization-policy scenario and an external allow/deny oracle are required. Required setup: the ordinary session regression descriptors run separately with their own fixtures
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/libexec/installed-tests/dbus/manual-authz</code> |
+
+</details>
+
+## Build-time skipped and failed checks
+
+<details>
+<summary>tests ON — build-time skipped/failed checks</summary>
+
+**Recorded build-check invocation:**
+
+```sh
+/usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+```
+
+**Recorded skipped/failed case output:**
+
+```text
+[  491s]  5/28 dbus - dbus:assertions                        SKIP             0.03s   0 subtests passed
+[  497s] 21/28 runs-dbus-daemon - dbus:uid-permissions       SKIP             0.02s   0 subtests passed
+```
+
+These are the preserved build-runner records. A separate per-case command/stdout was not retained for these build-time skips; no per-case invocation or output is reconstructed.
+
+</details>
+
+## Passed command records
+
+The original successful command records and their output excerpts are retained below.
 
 <a id="command-9"></a>
 
@@ -520,143 +1250,6 @@ method return time=1796963796.058242 sender=org.freedesktop.DBus -> destination=
 
 </details>
 
-<a id="command-15"></a>
-
-<details>
-<summary>test-dbus-daemon.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-dbus-daemon.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap&quot;}</code>
-
-15 × DBUS_TEST_DATA not set
-1 × Cannot test, only uid 0 is expected to raise fd limit
-
-**Command and arguments:**
-
-```sh
-env /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap
-```
-
-**Output:**
-
-```text
-TAP version 14
-# random seed: R02Sd61f010b2e3723913be5fc171e132026
-1..37
-# Resetting test timeout (reference: 0x2af0ec1030; factor: 1)
-# ProcessID of this process is 123
-# UnixUserID of this process is 2000
-# UnixGroupIDs of this process present (1 groups)
-# LinuxSecurityLabel of this process is kernel
-ok 20 /properties/get-invalid-path
-ok 21 /properties/get-invalid
-ok 22 /properties/get-all-invalid-iface
-ok 23 /properties/get-all-invalid-path
-ok 24 /properties/set-invalid-iface
-ok 25 /properties/set-invalid-path
-ok 26 /properties/set-invalid
-ok 27 /properties/set
-ok 28 /properties/features
-ok 29 /properties/interfaces
-ok 30 /properties/get-all
-ok 31 /policy/count-fds # SKIP DBUS_TEST_DATA not set
-ok 32 /system-policy/reply-matching # SKIP DBUS_TEST_DATA not set
-ok 33 /system-policy/allow-signals # SKIP DBUS_TEST_DATA not set
-ok 34 /system-policy/send-destination/prefix # SKIP DBUS_TEST_DATA not set
-ok 35 /fd-limit/session # SKIP Cannot test, only uid 0 is expected to raise fd limit
-ok 36 /fd-limit/system # SKIP DBUS_TEST_DATA not set
-ok 37 /activation/forking # SKIP DBUS_TEST_DATA not set
-# Resetting test timeout (reference: 0x2af0ec1f80; factor: 1)
-# Time since timeout reset 0x2af0ec1f80: 0.006 seconds
-# Resetting test timeout (reference: 0x2af107cce0; factor: 1)
-# set DBUS_TEST_DATA to a directory containing valid-config-files/as-another-user.conf
-# Time since timeout reset 0x2af107cce0: 0.000 seconds
-# End of fd-limit tests
-# Start of activation tests
-# Resetting test timeout (reference: 0x2af10810a0; factor: 1)
-# set DBUS_TEST_DATA to a directory containing valid-config-files/tmp-session.conf
-# Time since timeout reset 0x2af10810a0: 0.000 seconds
-# End of activation tests
-```
-
-**Upstream skip messages:**
-
-```text
-15 × DBUS_TEST_DATA not set
-1 × Cannot test, only uid 0 is expected to raise fd limit
-```
-
-</details>
-
-<a id="command-16"></a>
-
-<details>
-<summary>test-dbus-daemon_with_config.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-dbus-daemon_with_config.test</code>
-- Execution UID: 0
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap&quot;}</code>
-
-1 × Cannot test, uid 0 is immune to this limit
-
-**Command and arguments:**
-
-```sh
-env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap
-```
-
-**Output:**
-
-```text
-TAP version 14
-# random seed: R02Sdef274e922abd68e63b5c205dcc628fa
-1..37
-# Resetting test timeout (reference: 0x2ad20a6f80; factor: 1)
-dbus[62]: Unable to set up transient service directory: XDG_RUNTIME_DIR "/tmp/tester/run" is owned by uid 2000, not our uid 0
-# ProcessID of this process is 61
-# UnixUserID of this process is 0
-# UnixGroupIDs of this process present (1 groups)
-ok 20 /properties/get-invalid-path
-ok 21 /properties/get-invalid
-ok 22 /properties/get-all-invalid-iface
-ok 23 /properties/get-all-invalid-path
-ok 24 /properties/set-invalid-iface
-ok 25 /properties/set-invalid-path
-ok 26 /properties/set-invalid
-ok 27 /properties/set
-ok 28 /properties/features
-ok 29 /properties/interfaces
-ok 30 /properties/get-all
-ok 31 /policy/count-fds
-ok 32 /system-policy/reply-matching
-ok 33 /system-policy/allow-signals
-ok 34 /system-policy/send-destination/prefix
-ok 35 /fd-limit/session
-ok 36 /fd-limit/system
-ok 37 /activation/forking
-# owner of "org.freedesktop.DBus.TestSuiteForkingEchoService": "" -> ":1.6"
-Echo service echoed string: "counter 7"
-# owner of "org.freedesktop.DBus.TestSuiteForkingEchoService": ":1.6" -> ""
-# owner of ":1.6": ":1.6" -> ""
-dbus-daemon[101]: [session uid=0 pid=101 pidfd=4] Activating service name='org.freedesktop.DBus.TestSuiteForkingEchoService' requested by ':1.0' (uid=0 pid=61 comm="/usr/libexec/installed-tests/dbus/test-dbus-daemon" label="kernel")
-# owner of ":1.7": "" -> ":1.7"
-dbus-daemon[101]: [session uid=0 pid=101 pidfd=4] Successfully activated service 'org.freedesktop.DBus.TestSuiteForkingEchoService'
-# owner of "org.freedesktop.DBus.TestSuiteForkingEchoService": "" -> ":1.7"
-Echo service echoed string: "counter 9"
-# owner of "org.freedesktop.DBus.TestSuiteForkingEchoService": ":1.7" -> ""
-# Time since timeout reset 0x2ad20c8540: 6.036 seconds
-# slow test /activation/forking executed in 6.04 secs
-# End of activation tests
-```
-
-**Upstream skip messages:**
-
-```text
-1 × Cannot test, uid 0 is immune to this limit
-```
-
-</details>
-
 <a id="command-17"></a>
 
 <details>
@@ -837,88 +1430,6 @@ ok 15 /odd-limit/plus2
 # End of flood tests
 # Start of odd-limit tests
 # End of odd-limit tests
-```
-
-</details>
-
-<a id="command-21"></a>
-
-<details>
-<summary>test-hash.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-hash.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-hash --tap&quot;}</code>
-
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation)
-
-**Command and arguments:**
-
-```sh
-env /usr/libexec/installed-tests/dbus/test-hash --tap
-```
-
-**Output:**
-
-```text
-# No test data!
-ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-# Running test: hash
-# Computing test hash keys...
-# ... done.
-ok 2 - hash
-# hash test took 2 seconds
-ok 3 # SKIP unable to determine whether hash leaked memory (not compiled with memory instrumentation)
-# 1 tests passed (2 skipped)
-1..3
-```
-
-**Upstream skip messages:**
-
-```text
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation)
-```
-
-</details>
-
-<a id="command-22"></a>
-
-<details>
-<summary>test-hash_with_config.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-hash_with_config.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-hash --tap&quot;}</code>
-
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation)
-
-**Command and arguments:**
-
-```sh
-env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-hash --tap
-```
-
-**Output:**
-
-```text
-# Test data in /usr/libexec/installed-tests/dbus/data
-ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-# Running test: hash
-# Computing test hash keys...
-# ... done.
-ok 2 - hash
-# hash test took 1 seconds
-ok 3 # SKIP unable to determine whether hash leaked memory (not compiled with memory instrumentation)
-# 1 tests passed (2 skipped)
-1..3
-```
-
-**Upstream skip messages:**
-
-```text
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation)
 ```
 
 </details>
@@ -1265,217 +1776,6 @@ ok 13 /message/invalid/zero-length-variant-sig
 
 </details>
 
-<a id="command-31"></a>
-
-<details>
-<summary>test-misc-internals.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-misc-internals.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-misc-internals --tap&quot;}</code>
-
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
-
-**Command and arguments:**
-
-```sh
-env /usr/libexec/installed-tests/dbus/test-misc-internals --tap
-```
-
-**Output:**
-
-```text
-# No test data!
-ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-# Running test: misc
-ok 2 - misc
-# misc test took 0 seconds
-ok 3 # SKIP unable to determine whether misc leaked memory (not compiled with memory instrumentation)
-# Running test: address
-ok 4 - address
-ok 5 # SKIP unable to determine whether address leaked memory (not compiled with memory instrumentation)
-ok 6 - server
-ok 7 # SKIP unable to determine whether server leaked memory (not compiled with memory instrumentation)
-ok 8 - signature
-ok 9 # SKIP unable to determine whether signature leaked memory (not compiled with memory instrumentation)
-ok 10 - mem-pool
-ok 11 # SKIP unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
-ok 12 - list
-ok 13 # SKIP unable to determine whether list leaked memory (not compiled with memory instrumentation)
-# Invocation was OK: yes
-ok 14 - userdb
-ok 15 # SKIP unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
-# 7 tests passed (8 skipped)
-# Running test: userdb
-#     Current user: tester homedir: /tmp/tester gids:
-# - 2000
-# Is Console user: 0
-# Is Console user 4711: 0
-# userdb test took 0 seconds
-1..15
-# removed test socket directory /tmp/dbus-test-OMucEn
-```
-
-**Upstream skip messages:**
-
-```text
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
-```
-
-</details>
-
-<a id="command-32"></a>
-
-<details>
-<summary>test-misc-internals_with_config.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-misc-internals_with_config.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-misc-internals --tap&quot;}</code>
-
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
-
-**Command and arguments:**
-
-```sh
-env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-misc-internals --tap
-```
-
-**Output:**
-
-```text
-# Test data in /usr/libexec/installed-tests/dbus/data
-ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-# Running test: misc
-ok 2 - misc
-# misc test took 0 seconds
-ok 3 # SKIP unable to determine whether misc leaked memory (not compiled with memory instrumentation)
-# Running test: address
-ok 4 - address
-ok 5 # SKIP unable to determine whether address leaked memory (not compiled with memory instrumentation)
-ok 6 - server
-ok 7 # SKIP unable to determine whether server leaked memory (not compiled with memory instrumentation)
-ok 8 - signature
-ok 9 # SKIP unable to determine whether signature leaked memory (not compiled with memory instrumentation)
-ok 10 - mem-pool
-ok 11 # SKIP unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
-ok 12 - list
-ok 13 # SKIP unable to determine whether list leaked memory (not compiled with memory instrumentation)
-# Invocation was OK: yes
-ok 14 - userdb
-ok 15 # SKIP unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
-# 7 tests passed (8 skipped)
-# Running test: userdb
-#     Current user: tester homedir: /tmp/tester gids:
-# - 2000
-# Is Console user: 0
-# Is Console user 4711: 0
-# userdb test took 0 seconds
-1..15
-# removed test socket directory /tmp/dbus-test-TRnsUn
-```
-
-**Upstream skip messages:**
-
-```text
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation)
-```
-
-</details>
-
-<a id="command-33"></a>
-
-<details>
-<summary>test-monitor.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-monitor.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-monitor --tap&quot;}</code>
-
-6 × DBUS_TEST_DATA not set
-
-**Command and arguments:**
-
-```sh
-env /usr/libexec/installed-tests/dbus/test-monitor --tap
-```
-
-**Output:**
-
-```text
-TAP version 14
-# random seed: R02S58b2beedae6f22415f2cfea988e983d3
-1..19
-# Start of monitor tests
-# Monitor received message:
-# ../test/monitor.c:382: message type 4 (signal)
-# 	from: org.freedesktop.DBus
-# 	to: :1.0
-ok 2 /monitor/become
-ok 3 /monitor/broadcast
-ok 4 /monitor/forbidden-broadcast # SKIP DBUS_TEST_DATA not set
-ok 5 /monitor/forbidden-name-owner-changed # SKIP DBUS_TEST_DATA not set
-ok 6 /monitor/unicast-signal
-ok 7 /monitor/forbidden # SKIP DBUS_TEST_DATA not set
-ok 8 /monitor/method-call
-ok 9 /monitor/forbidden-method # SKIP DBUS_TEST_DATA not set
-ok 10 /monitor/forbidden-reply # SKIP DBUS_TEST_DATA not set
-ok 11 /monitor/dbus-daemon
-ok 12 /monitor/selective
-ok 13 /monitor/well-known-destination
-ok 14 /monitor/unique-destination
-ok 15 /monitor/wildcard
-ok 16 /monitor/no-rule
-ok 17 /monitor/eavesdrop
-ok 18 /monitor/no-eavesdrop
-ok 19 /monitor/activation # SKIP DBUS_TEST_DATA not set
-# 	from: :1.1
-# 	to: :1.2
-# 	path: /foo
-# 	interface: com.example.bar
-# 	member: UnicastSignal3
-# 	signature: 
-# 	error name: (null)
-# 	serial number: 4
-# 	in reply to: 0
-dbus-daemon[242]: [session uid=2000 pid=242 pidfd=4] Monitoring connection :1.0 closed.
-# set DBUS_TEST_DATA to a directory containing valid-config-files/systemd-activation.conf
-# End of monitor tests
-```
-
-**Upstream skip messages:**
-
-```text
-6 × DBUS_TEST_DATA not set
-```
-
-</details>
-
 <a id="command-34"></a>
 
 <details>
@@ -1761,54 +2061,6 @@ ok 8 /limit/unix
 
 </details>
 
-<a id="command-41"></a>
-
-<details>
-<summary>test-sd-activation.test — UPSTREAM SKIP (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-sd-activation.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-sd-activation --tap&quot;}</code>
-
-8 × DBUS_TEST_DATA not set
-
-**Command and arguments:**
-
-```sh
-env /usr/libexec/installed-tests/dbus/test-sd-activation --tap
-```
-
-**Output:**
-
-```text
-TAP version 14
-# random seed: R02S77172e0fd166d01d553ccd59d4517dab
-1..8
-# Start of sd-activation tests
-# set DBUS_TEST_DATA to a directory containing valid-config-files/systemd-activation.conf
-ok 1 /sd-activation/activation # SKIP DBUS_TEST_DATA not set
-ok 2 /sd-activation/uae # SKIP DBUS_TEST_DATA not set
-ok 3 /sd-activation/deny-send/com.example.SendDenied # SKIP DBUS_TEST_DATA not set
-ok 4 /sd-activation/deny-send/com.example.SendPrefixDenied # SKIP DBUS_TEST_DATA not set
-ok 5 /sd-activation/deny-send/com.example.SendPrefixDenied.internal # SKIP DBUS_TEST_DATA not set
-ok 6 /sd-activation/deny-receive/com.example.ReceiveDenied # SKIP DBUS_TEST_DATA not set
-ok 7 /sd-activation/transient-services/later # SKIP DBUS_TEST_DATA not set
-ok 8 /sd-activation/transient-services/in-advance # SKIP DBUS_TEST_DATA not set
-# End of deny-send tests
-# Start of deny-receive tests
-# End of deny-receive tests
-# Start of transient-services tests
-# End of transient-services tests
-# End of sd-activation tests
-```
-
-**Upstream skip messages:**
-
-```text
-8 × DBUS_TEST_DATA not set
-```
-
-</details>
-
 <a id="command-42"></a>
 
 <details>
@@ -1998,84 +2250,6 @@ ok 11
 
 </details>
 
-<a id="command-47"></a>
-
-<details>
-<summary>test-strings.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-strings.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-strings --tap&quot;}</code>
-
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
-
-**Command and arguments:**
-
-```sh
-env /usr/libexec/installed-tests/dbus/test-strings --tap
-```
-
-**Output:**
-
-```text
-# No test data!
-ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-# Running test: skip_blank
-ok 2 - skip_blank
-# skip_blank test took 0 seconds
-ok 3 # SKIP unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
-# 1 tests passed (2 skipped)
-1..3
-```
-
-**Upstream skip messages:**
-
-```text
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
-```
-
-</details>
-
-<a id="command-48"></a>
-
-<details>
-<summary>test-strings_with_config.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-strings_with_config.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-strings --tap&quot;}</code>
-
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
-
-**Command and arguments:**
-
-```sh
-env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-strings --tap
-```
-
-**Output:**
-
-```text
-# Test data in /usr/libexec/installed-tests/dbus/data
-ok 1 # SKIP unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-# Running test: skip_blank
-ok 2 - skip_blank
-# skip_blank test took 0 seconds
-ok 3 # SKIP unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
-# 1 tests passed (2 skipped)
-1..3
-```
-
-**Upstream skip messages:**
-
-```text
-1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)
-1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation)
-```
-
-</details>
-
 <a id="command-49"></a>
 
 <details>
@@ -2138,50 +2312,6 @@ ok 6 /syntax/signature
 ok 7 /syntax/single-signature
 ok 8 /syntax/utf8
 # End of syntax tests
-```
-
-</details>
-
-<a id="command-51"></a>
-
-<details>
-<summary>test-sysdeps.test — PASS + upstream skips (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-sysdeps.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-sysdeps --tap&quot;}</code>
-
-1 × DBUS_TEST_EXEC not set
-
-**Command and arguments:**
-
-```sh
-env /usr/libexec/installed-tests/dbus/test-sysdeps --tap
-```
-
-**Output:**
-
-```text
-TAP version 14
-# random seed: R02S15cf57a71281ca8db7f0a8bf88736dac
-1..6
-# Start of sysdeps tests
-ok 1 /sysdeps/command_for_pid # SKIP DBUS_TEST_EXEC not set
-ok 2 /sysdeps/close_all
-ok 3 /sysdeps/poll_invalid
-# Obtained high fd 1024
-ok 4 /sysdeps/poll_high_fd
-ok 5 /sysdeps/poll_negative
-ok 6 /sysdeps/set_all_close_on_exec
-# _dbus_poll() is implemented in terms of poll()
-# 1 event(s) ready immediately
-# A copy of stdout was ready
-# End of sysdeps tests
-```
-
-**Upstream skip messages:**
-
-```text
-1 × DBUS_TEST_EXEC not set
 ```
 
 </details>
@@ -2272,49 +2402,6 @@ TAP version 14
 # Start of syslog tests
 ok 1 /syslog/normal
 # End of syslog tests
-```
-
-</details>
-
-<a id="command-55"></a>
-
-<details>
-<summary>test-uid-permissions.test — UPSTREAM SKIP (exit 0)</summary>
-
-- File / descriptor: <code>/usr/share/installed-tests/dbus/test-uid-permissions.test</code>
-- Installed descriptor: <code>{&quot;type&quot;: &quot;session&quot;, &quot;output&quot;: &quot;TAP&quot;, &quot;exec&quot;: &quot;env /usr/libexec/installed-tests/dbus/test-uid-permissions --tap&quot;}</code>
-
-4 × DBUS_TEST_DATA not set
-
-**Command and arguments:**
-
-```sh
-env /usr/libexec/installed-tests/dbus/test-uid-permissions --tap
-```
-
-**Output:**
-
-```text
-TAP version 14
-# random seed: R02S2e1243ab0b25a2903ebaecb0c203395d
-1..4
-# Start of uid-permissions tests
-# Start of uae tests
-# set DBUS_TEST_DATA to a directory containing valid-config-files/multi-user.conf
-ok 1 /uid-permissions/uae/other # SKIP DBUS_TEST_DATA not set
-# End of uae tests
-ok 2 /uid-permissions/monitor/root # SKIP DBUS_TEST_DATA not set
-ok 3 /uid-permissions/monitor/messagebus # SKIP DBUS_TEST_DATA not set
-ok 4 /uid-permissions/monitor/other # SKIP DBUS_TEST_DATA not set
-# Start of monitor tests
-# End of monitor tests
-# End of uid-permissions tests
-```
-
-**Upstream skip messages:**
-
-```text
-4 × DBUS_TEST_DATA not set
 ```
 
 </details>
@@ -2586,44 +2673,4 @@ ADDRESS FAMILY ipv4
 
 </details>
 
-<a id="command-64"></a>
-
-<details open>
-<summary>manual-test-thread-blocking — FAIL (exit -6)</summary>
-
-- Environment: **E2**
-
-SIGABRT: threaded reply latency 13,527,365 µs exceeded the fixed 10,000,000 µs assertion.
-
-**Command and arguments:**
-
-```sh
-/usr/libexec/installed-tests/dbus/manual-test-thread-blocking
-```
-
-**Output:**
-
-```text
-TAP version 14
-# random seed: R02S849aa4945174c1811adaffe2f7cbf31f
-1..1
-# Bug Reference: https://bugs.freedesktop.org/show_bug.cgi?id=102839
-# Resetting test timeout (reference: 0x2b1474a220; factor: 1)
-# thread 0x2b1474c570: 0/1000
-# thread 0x2b1474c710: 0/1000
-# thread 0x2b1474c8b0: 0/1000
-ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527365 <= 10000000)
-ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527345 <= 10000000)
-not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527365 <= 10000000)
-Bail out!
-ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527453 <= 10000000)
-not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527345 <= 10000000)
-ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527784 <= 10000000)
-not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527453 <= 10000000)
-not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527784 <= 10000000)
-**
-```
-
-</details>
-
-[Saved scripts, complete logs and original filename mapping](appendix.md).
+[Saved scripts and complete original logs](appendix.md).

@@ -2,7 +2,7 @@
   "packages": [
     {
       "package": "systemd",
-      "main_report_bytes": 397896,
+      "main_report_bytes": 398469,
       "unique_test_entries": 810,
       "architecture_test_entries": 1620,
       "installed_paths_documented": 4878,
@@ -41,7 +41,7 @@
     },
     {
       "package": "dbus",
-      "main_report_bytes": 51632,
+      "main_report_bytes": 52205,
       "unique_test_entries": 65,
       "architecture_test_entries": 130,
       "installed_paths_documented": 476,
@@ -80,7 +80,7 @@
     },
     {
       "package": "libdrm",
-      "main_report_bytes": 13949,
+      "main_report_bytes": 14576,
       "unique_test_entries": 19,
       "architecture_test_entries": 38,
       "installed_paths_documented": 38,
@@ -119,7 +119,7 @@
     },
     {
       "package": "mesa",
-      "main_report_bytes": 17141,
+      "main_report_bytes": 17497,
       "unique_test_entries": 9,
       "architecture_test_entries": 9,
       "installed_paths_documented": 10,
@@ -158,7 +158,7 @@
     },
     {
       "package": "rtkit",
-      "main_report_bytes": 8902,
+      "main_report_bytes": 9475,
       "unique_test_entries": 1,
       "architecture_test_entries": 2,
       "installed_paths_documented": 2,
@@ -197,7 +197,7 @@
     },
     {
       "package": "pipewire",
-      "main_report_bytes": 43393,
+      "main_report_bytes": 43966,
       "unique_test_entries": 59,
       "architecture_test_entries": 118,
       "installed_paths_documented": 170,
@@ -298,6 +298,187 @@
       "architecture": "riscv64",
       "entries_with_complete_original_output_excerpt": 23,
       "file": "pipewire/riscv64-commands-and-output.md"
+    }
+  ],
+  "architecture_log_exception_coverage": [
+    {
+      "package": "systemd",
+      "architecture": "x86_64",
+      "entries": 810,
+      "executed_original_records": 394,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 416,
+      "exception_counts": {
+        "BLOCKED_ENVIRONMENT": 399,
+        "BLOCKED_MANUAL": 16,
+        "BLOCKED_HARDWARE": 1,
+        "SKIP_UPSTREAM": 19,
+        "PASS_WITH_UPSTREAM_SKIPS": 19
+      },
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "systemd/x86_64-commands-and-output.md",
+      "bytes": 395797
+    },
+    {
+      "package": "systemd",
+      "architecture": "riscv64",
+      "entries": 810,
+      "executed_original_records": 394,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 416,
+      "exception_counts": {
+        "BLOCKED_ENVIRONMENT": 399,
+        "BLOCKED_MANUAL": 16,
+        "BLOCKED_HARDWARE": 1,
+        "SKIP_UPSTREAM": 19,
+        "PASS_WITH_UPSTREAM_SKIPS": 19
+      },
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "systemd/riscv64-commands-and-output.md",
+      "bytes": 397973
+    },
+    {
+      "package": "dbus",
+      "architecture": "x86_64",
+      "entries": 65,
+      "executed_original_records": 64,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 1,
+      "exception_counts": {
+        "PASS_WITH_UPSTREAM_SKIPS": 14,
+        "SKIP_UPSTREAM": 6,
+        "BLOCKED_MANUAL": 1
+      },
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "dbus/x86_64-commands-and-output.md",
+      "bytes": 93907
+    },
+    {
+      "package": "dbus",
+      "architecture": "riscv64",
+      "entries": 65,
+      "executed_original_records": 64,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 1,
+      "exception_counts": {
+        "PASS_WITH_UPSTREAM_SKIPS": 14,
+        "SKIP_UPSTREAM": 6,
+        "BLOCKED_MANUAL": 1,
+        "FAIL": 1
+      },
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "dbus/riscv64-commands-and-output.md",
+      "bytes": 94703
+    },
+    {
+      "package": "libdrm",
+      "architecture": "x86_64",
+      "entries": 19,
+      "executed_original_records": 3,
+      "attempted_hardware_probes": 1,
+      "not_executed_with_reason": 15,
+      "exception_counts": {
+        "BLOCKED_HARDWARE": 15,
+        "BLOCKED_MANUAL": 1
+      },
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "libdrm/x86_64-commands-and-output.md",
+      "bytes": 8271
+    },
+    {
+      "package": "libdrm",
+      "architecture": "riscv64",
+      "entries": 19,
+      "executed_original_records": 3,
+      "attempted_hardware_probes": 1,
+      "not_executed_with_reason": 15,
+      "exception_counts": {
+        "BLOCKED_HARDWARE": 15,
+        "BLOCKED_MANUAL": 1
+      },
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "libdrm/riscv64-commands-and-output.md",
+      "bytes": 8014
+    },
+    {
+      "package": "mesa",
+      "architecture": "x86_64",
+      "entries": 9,
+      "executed_original_records": 0,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 9,
+      "exception_counts": {
+        "BLOCKED_HARDWARE": 9
+      },
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "mesa/x86_64-commands-and-output.md",
+      "bytes": 5044
+    },
+    {
+      "package": "mesa",
+      "architecture": "riscv64",
+      "entries": 0,
+      "executed_original_records": 0,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 0,
+      "exception_counts": {},
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "mesa/riscv64-commands-and-output.md",
+      "bytes": 7246
+    },
+    {
+      "package": "rtkit",
+      "architecture": "x86_64",
+      "entries": 1,
+      "executed_original_records": 1,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 0,
+      "exception_counts": {},
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "rtkit/x86_64-commands-and-output.md",
+      "bytes": 1439
+    },
+    {
+      "package": "rtkit",
+      "architecture": "riscv64",
+      "entries": 1,
+      "executed_original_records": 1,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 0,
+      "exception_counts": {},
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "rtkit/riscv64-commands-and-output.md",
+      "bytes": 1440
+    },
+    {
+      "package": "pipewire",
+      "architecture": "x86_64",
+      "entries": 59,
+      "executed_original_records": 23,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 36,
+      "exception_counts": {
+        "BLOCKED_ENVIRONMENT": 36,
+        "FAIL": 1
+      },
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "pipewire/x86_64-commands-and-output.md",
+      "bytes": 46651
+    },
+    {
+      "package": "pipewire",
+      "architecture": "riscv64",
+      "entries": 59,
+      "executed_original_records": 23,
+      "attempted_hardware_probes": 0,
+      "not_executed_with_reason": 36,
+      "exception_counts": {
+        "BLOCKED_ENVIRONMENT": 36,
+        "FAIL": 1
+      },
+      "all_exception_commands_and_available_output_in_architecture_log": true,
+      "document": "pipewire/riscv64-commands-and-output.md",
+      "bytes": 46199
     }
   ]
 }

@@ -2848,7 +2848,7 @@ Exit: **0**.
 
 ## Installed-test commands and results
 
-The complete command/result comparison remains below. **Individual command records, with all original output excerpts:** [x86_64: every command, argument and output](x86_64-commands-and-output.md) · [riscv64: every command, argument and output](riscv64-commands-and-output.md). These documents contain all executed entries for that architecture on one page; expand a named entry in place.
+The complete command/result comparison remains below. **Individual command records, with all original output excerpts:** [x86_64: every command, argument and output](x86_64-commands-and-output.md) · [riscv64: every command, argument and output](riscv64-commands-and-output.md). These architecture logs include skipped and failed command/output records, attempted prerequisite-limited probes, and every unexecuted candidate command with its reason and explicit output status.
 
 <details>
 <summary>x86_64 — failure output and explicit output checks</summary>

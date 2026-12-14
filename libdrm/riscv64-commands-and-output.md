@@ -2,15 +2,143 @@
 
 [Return to the reviewer report](README.md#test-results).
 
-Every executed installed-test entry is recorded below, including its exact arguments, environment, final result, exit status, prerequisites and the complete output excerpt retained in the original report. No entry is hidden behind numbered pages. The main report separately lists every unexecuted entry, candidate command and missing prerequisite; those entries have no process output.
+This architecture log includes every installed entry: successful commands, upstream skips, failures, hardware-limited probes and commands not run because prerequisites were missing. Recorded output is retained when a process ran; entries not executed explicitly have no process output. No result is hidden behind numbered pages.
 
-**3 executed entries:** 3 passed.
+**19 installed entries:** 15 hardware prerequisites missing; 3 passed; 1 manual interaction required.
+
+Recorded process runs: **4** (including **1** prerequisite-limited probes); not executed: **15**.
 
 Execution UID: **0** unless an entry explicitly records another UID.
 
-## Individual command records
+## Skipped, prerequisite-limited and failed entries
 
-Expand a named entry to read its command and output. Failed entries are expanded by default.
+15 hardware prerequisites missing; 1 manual interaction required.
+
+### Attempted prerequisite-limited probe
+
+<a id="probe-vbltest"></a>
+
+<details open>
+<summary>vbltest — hardware-limited probe (exit 255)</summary>
+
+- Installed entry: <code>/usr/bin/vbltest</code>
+- Final assessment: **Hardware prerequisites missing**
+- Attempt: **probe executed**; raw exit code: **255**
+
+- Execution UID: **0**
+
+The accessible DRM card failed the actual `drmWaitVBlank` ioctl; opening the device is insufficient for a working VBlank test. The recorded process failure is retained with the hardware-limited final assessment.
+
+**Command and arguments:**
+
+```sh
+/usr/bin/vbltest
+```
+
+**Recorded output:**
+
+```text
+trying to open device '/dev/dri/card0'... done
+opened device `SpacemiT SoC DRM driver` on driver `spacemit` (version 1.0.0 at 0)
+drmWaitVBlank (relative) failed ret: -1
+```
+
+</details>
+
+<details>
+<summary>All prerequisite-limited and manual entries — commands, reasons and output status</summary>
+
+### Not executed: missing prerequisites or manual scenarios
+
+Every entry below was **not executed**. Its recorded candidate command (or suite-definition file) and missing prerequisites are retained. **Exit code: not applicable; output: no process output was produced.**
+
+**1 entries — Hardware prerequisites missing:** No accessible AMD AMDGPU device with a matching driver; actual card/permission probe is recorded in drm_environment. Required setup: AMD AMDGPU DRM device and matching kernel driver; read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/bin/amdgpu_stress</code> |
+
+**3 entries — Hardware prerequisites missing:** No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment. Required setup: Vivante etnaviv DRM device and matching kernel driver; read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/bin/etnaviv_2d_test</code> |
+| <code>/usr/bin/etnaviv_bo_cache_test</code> |
+| <code>/usr/bin/etnaviv_cmd_stream_test</code> |
+
+**3 entries — Hardware prerequisites missing:** No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment. Required setup: Samsung Exynos FIMD/G2D DRM device and matching kernel driver; read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/bin/exynos_fimg2d_event</code> |
+| <code>/usr/bin/exynos_fimg2d_perf</code> |
+| <code>/usr/bin/exynos_fimg2d_test</code> |
+
+**1 entries — Manual interaction required:** Property mutation test needs an operator-selected DRM object/property/value and an exclusive disposable display configuration. Required setup: DRM object ID, property ID and valid property value for the selected connector/CRTC; exclusive display access and observation of the requested change
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/bin/proptest</code> |
+
+**7 entries — Hardware prerequisites missing:** No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment. Required setup: NVIDIA Tegra DRM/VIC DRM device and matching kernel driver; read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/bin/tegra-gr2d-fill</code> |
+| <code>/usr/bin/tegra-openclose</code> |
+| <code>/usr/bin/tegra-syncpt-timeout</code> |
+| <code>/usr/bin/tegra-syncpt-wait</code> |
+| <code>/usr/bin/tegra-vic-blit</code> |
+| <code>/usr/bin/tegra-vic-clear</code> |
+| <code>/usr/bin/tegra-vic-flip</code> |
+
+</details>
+
+## Build-time skipped and failed checks
+
+<details>
+<summary>tests OFF — build-time skipped/failed checks</summary>
+
+**Recorded build-check invocation:**
+
+```sh
+/usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+```
+
+**Recorded skipped/failed case output:**
+
+```text
+[  168s] 17/20 libdrm:drmdevice               SKIP            0.02s   exit status 77
+[  168s] 19/20 libdrm:threaded                SKIP            0.29s   exit status 77
+```
+
+These are the preserved build-runner records. A separate per-case command/stdout was not retained for these build-time skips; no per-case invocation or output is reconstructed.
+
+</details>
+
+<details>
+<summary>tests ON — build-time skipped/failed checks</summary>
+
+**Recorded build-check invocation:**
+
+```sh
+/usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+```
+
+**Recorded skipped/failed case output:**
+
+```text
+[  143s] 17/20 libdrm:drmdevice               SKIP            0.01s   exit status 77
+[  143s] 19/20 libdrm:threaded                SKIP            0.28s   exit status 77
+```
+
+These are the preserved build-runner records. A separate per-case command/stdout was not retained for these build-time skips; no per-case invocation or output is reconstructed.
+
+</details>
+
+## Passed command records
+
+The original successful command records and their output excerpts are retained below.
 
 <a id="command-1"></a>
 
@@ -121,4 +249,4 @@ id	encoder	status		name		size (mm)	modes	encoders
 
 </details>
 
-[Saved scripts, complete logs and original filename mapping](appendix.md).
+[Saved scripts and complete original logs](appendix.md).

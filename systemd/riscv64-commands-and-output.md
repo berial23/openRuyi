@@ -2,9 +2,11 @@
 
 [Return to the reviewer report](README.md#test-results).
 
-Every executed installed-test entry is recorded below, including its exact arguments, environment, final result, exit status, prerequisites and the complete output excerpt retained in the original report. No entry is hidden behind numbered pages. The main report separately lists every unexecuted entry, candidate command and missing prerequisite; those entries have no process output.
+This architecture log includes every installed entry: successful commands, upstream skips, failures, hardware-limited probes and commands not run because prerequisites were missing. Recorded output is retained when a process ran; entries not executed explicitly have no process output. No result is hidden behind numbered pages.
 
-**394 executed entries:** 356 passed; 19 skipped by upstream; 19 passed with upstream skips.
+**810 installed entries:** 399 environment prerequisites missing; 16 manual interaction required; 356 passed; 1 hardware prerequisites missing; 19 skipped by upstream; 19 passed with upstream skips.
+
+Recorded process runs: **394** (including **0** prerequisite-limited probes); not executed: **416**.
 
 Execution UID: **0** unless an entry explicitly records another UID.
 
@@ -35,9 +37,2150 @@ Repeated overrides are defined once; each command names its environment below.
 }
 ```
 
-## Individual command records
+## Skipped, prerequisite-limited and failed entries
 
-Expand a named entry to read its command and output. Failed entries are expanded by default.
+399 environment prerequisites missing; 16 manual interaction required; 1 hardware prerequisites missing; 19 skipped by upstream; 19 passed with upstream skips.
+
+### Executed commands with upstream skips or failures
+
+Each record below shows its command, full arguments, raw exit and corresponding captured output.
+
+<a id="command-22"></a>
+
+<details open>
+<summary>test-barrier — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-barrier: slow tests are disabled, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-barrier
+```
+
+**Output:**
+
+```text
+test-barrier: slow tests are disabled, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-barrier: slow tests are disabled, skipping tests.
+```
+
+</details>
+
+<a id="command-29"></a>
+
+<details open>
+<summary>test-boot-timestamps — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-boot-timestamps: access to firmware variables not possible, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-boot-timestamps
+```
+
+**Output:**
+
+```text
+Failed to read ACPI FPDT: No such file or directory
+Found container virtualization podman.
+Failed to read EFI loader data: Operation not supported
+Failed to read variables: Operation not supported
+test-boot-timestamps: access to firmware variables not possible, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-boot-timestamps: access to firmware variables not possible, skipping tests.
+```
+
+</details>
+
+<a id="command-32"></a>
+
+<details open>
+<summary>test-bpf-devices — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-bpf-devices: Failed to prepare cgroup subtree, skipping tests: Read-only file system
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-bpf-devices
+```
+
+**Output:**
+
+```text
+Bus n/a: changing state UNSET → OPENING
+sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
+Bus n/a: changing state OPENING → AUTHENTICATING
+Bus n/a: changing state AUTHENTICATING → HELLO
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
+Got message type=method_return sender=org.freedesktop.DBus destination=:1.0 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
+Bus n/a: changing state HELLO → RUNNING
+Sent message type=method_call sender=n/a destination=org.freedesktop.systemd1 path=/org/freedesktop/systemd1 interface=org.freedesktop.systemd1.Manager member=StartTransientUnit cookie=3 reply_cookie=0 signature=ssa(sv)a(sa(sv)) error-name=n/a error-message=n/a
+Got message type=error sender=org.freedesktop.DBus destination=:1.0 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
+Failed to start transient scope unit: The permission of the setuid helper is not correct
+Bus n/a: changing state RUNNING → CLOSED
+Couldn't allocate a scope unit for this test, proceeding without.
+test-bpf-devices: Failed to prepare cgroup subtree, skipping tests: Read-only file system
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-bpf-devices: Failed to prepare cgroup subtree, skipping tests: Read-only file system
+```
+
+</details>
+
+<a id="command-33"></a>
+
+<details open>
+<summary>test-bpf-firewall — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-bpf-firewall: test-bpf-firewall fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-bpf-firewall
+```
+
+**Output:**
+
+```text
+Found container virtualization podman.
+test-bpf-firewall: test-bpf-firewall fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-bpf-firewall: test-bpf-firewall fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
+```
+
+</details>
+
+<a id="command-34"></a>
+
+<details open>
+<summary>test-bpf-foreign-programs — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-bpf-foreign-programs: test-bpf fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-bpf-foreign-programs
+```
+
+**Output:**
+
+```text
+Found container virtualization podman.
+test-bpf-foreign-programs: test-bpf fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-bpf-foreign-programs: test-bpf fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
+```
+
+</details>
+
+<a id="command-35"></a>
+
+<details open>
+<summary>test-bpf-restrict-fs — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-bpf-restrict-fs: LSM BPF hooks are not supported, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-bpf-restrict-fs
+```
+
+**Output:**
+
+```text
+Bus n/a: changing state UNSET → OPENING
+sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
+Bus n/a: changing state OPENING → AUTHENTICATING
+Bus n/a: changing state AUTHENTICATING → HELLO
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
+Got message type=method_return sender=org.freedesktop.DBus destination=:1.1 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
+Bus n/a: changing state HELLO → RUNNING
+Failed to determine whether '/run/credentials/proc-scsi.mount' is the root file system: No such file or directory
+proc-scsi.mount: Changed dead -> mounted
+Failed to determine whether '/run/credentials/bundle.mount' is the root file system: No such file or directory
+bundle.mount: Changed dead -> mounted
+Failed to determine whether '/run/credentials/sys-firmware.mount' is the root file system: No such file or directory
+sys-firmware.mount: Changed dead -> mounted
+Failed to determine whether '/run/credentials/tmp.mount' is the root file system: No such file or directory
+tmp.mount: Changed dead -> mounted
+Failed to determine whether '/run/credentials/proc-keys.mount' is the root file system: No such file or directory
+proc-keys.mount: Changed dead -> mounted
+test-bpf-restrict-fs: LSM BPF hooks are not supported, skipping tests.
+Failed to determine whether '/tmp/systemd-temporary-mNH8Xh/generator' is the root file system: No such file or directory
+Failed to determine whether '/tmp/systemd-temporary-mNH8Xh/generator.early' is the root file system: No such file or directory
+Failed to determine whether '/tmp/systemd-temporary-mNH8Xh/generator.late' is the root file system: No such file or directory
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-bpf-restrict-fs: LSM BPF hooks are not supported, skipping tests.
+```
+
+</details>
+
+<a id="command-36"></a>
+
+<details open>
+<summary>test-btrfs — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-btrfs: /var/tmp is not on btrfs, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-btrfs
+```
+
+**Output:**
+
+```text
+test-btrfs: /var/tmp is not on btrfs, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-btrfs: /var/tmp is not on btrfs, skipping tests.
+```
+
+</details>
+
+<a id="command-39"></a>
+
+<details open>
+<summary>test-bus-chat — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × test-bus-chat: Running with dbus-daemon, which doesn't support fd passing with truncation, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-bus-chat
+```
+
+**Output:**
+
+```text
+/* test_chat */
+Peer ID is a39fcc324b85d0cc9186c0dc6b1b7dfe.
+Unique ID: :1.0
+Can send file handles: 1
+Initialized...
+server: Got message! member=NameAcquired pid=134 label=kernel
+server: Match triggered! destination=n/a interface=org.freedesktop.DBus member=NameOwnerChanged
+[root] root
+  [type]
+    [value] <4>
+      [interface]
+        [value] <org.freedesktop.DBus>
+          [member]
+            [value] <NameOwnerChanged>
+              [leaf] 0x2aaad3d4ea/(nil)
+        [value] <foo.bar>
+            [value] <NotifyTo>
+            [value] <Notify>
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-bus-chat: Running with dbus-daemon, which doesn't support fd passing with truncation, skipping tests.
+```
+
+</details>
+
+<a id="command-64"></a>
+
+<details open>
+<summary>test-cgroup-mask — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+The recorded output reports an upstream skip.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-cgroup-mask
+```
+
+**Output:**
+
+```text
+/* test_cgroup_device_permissions */
+/* test_cg_mask_to_string */
+/* systemd not booted, skipping test_cgroup_mask */
+```
+
+</details>
+
+<a id="command-65"></a>
+
+<details open>
+<summary>test-cgroup-setup — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × test-cgroup-setup: test_cg_create: Failed to create cgroup /test-a, skipping tests: Read-only file system
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-cgroup-setup
+```
+
+**Output:**
+
+```text
+/* test_cg_create */
+Paths for test:
+/test-a
+/test-b
+Failed to trim cgroup '/test-a': Read-only file system
+Failed to trim cgroup '/test-b': Read-only file system
+test-cgroup-setup: test_cg_create: Failed to create cgroup /test-a, skipping tests: Read-only file system
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-cgroup-setup: test_cg_create: Failed to create cgroup /test-a, skipping tests: Read-only file system
+```
+
+</details>
+
+<a id="command-66"></a>
+
+<details open>
+<summary>test-cgroup-util — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × test-cgroup-util: /init.scope/cpu.stat not accessible, skipping tests: No such file or directory
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-cgroup-util
+```
+
+**Output:**
+
+```text
+/* test_cgroupid */
+/* test_bfq_weight_conversion */
+/* test_cg_get_keyed_attribute */
+test-cgroup-util: /init.scope/cpu.stat not accessible, skipping tests: No such file or directory
+/* systemd not booted, skipping test_mask_supported */
+/* test_shift_path */
+/* test_slice_to_path */
+unit: foobar.slice
+check_p_g_u: /system.slice/getty####@tty6.service/xxx → (null) -6 expected (null) -6
+check_p_g_u: /system.slice/system-waldo.slice/foobar.service/sdfdsaf → foobar.service 0 expected foobar.service 0
+check_p_g_u: /system.slice/system-waldo.slice/_cpu.service/sdfdsaf → cpu.service 0 expected cpu.service 0
+check_p_g_u: /user.slice/user-1000.slice/user@1000.service/server.service → user@1000.service 0 expected user@1000.service 0
+check_p_g_u: /user.slice/user-1000.slice/user@.service/server.service → (null) -6 expected (null) -6
+check_p_d_u: getty@tty2.service → getty@tty2.service 0 expected getty@tty2.service 0
+check_p_d_u: getty@tty2.service/ → getty@tty2.service 0 expected getty@tty2.service 0
+check_p_d_u: getty@tty2.service/xxx → getty@tty2.service 0 expected getty@tty2.service 0
+check_p_d_u: getty@.service/ → (null) -6 expected (null) -6
+check_p_d_u: getty@.service → (null) -6 expected (null) -6
+check_p_d_u: getty.service → getty.service 0 expected getty.service 0
+check_p_d_u: getty → (null) -6 expected (null) -6
+check_p_d_u: getty/waldo → (null) -6 expected (null) -6
+check_p_d_u: _cpu.service → cpu.service 0 expected cpu.service 0
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-cgroup-util: /init.scope/cpu.stat not accessible, skipping tests: No such file or directory
+```
+
+</details>
+
+<a id="command-80"></a>
+
+<details open>
+<summary>test-copy — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-copy: /var/tmp: fs-verity is not supported here, skipping tests: Inappropriate ioctl for device
+1 × test-copy: slow tests are disabled, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-copy
+```
+
+**Output:**
+
+```text
+/* test_copy_times_clamp */
+/* test_copy_with_verity */
+test-copy: /var/tmp: fs-verity is not supported here, skipping tests: Inappropriate ioctl for device
+/* test_copy_verify_linked */
+/* test_copy_lock */
+/* test_copy_holes_with_gaps */
+/* test_copy_holes */
+/* test_copy_proc */
+test_copy_bytes_regular_file_one max_bytes=32000
+/* test_copy_bytes */
+/* test_copy_tree_fifo_chmod_symlink_race */
+test-copy: slow tests are disabled, skipping tests.
+/* test_copy_tree_at_symlink */
+/* test_copy_tree */
+Failed to determine whether '/tmp/test-copy_tree-copy/' is the root file system: No such file or directory
+Failed to determine whether '/tmp/test-copy_tree/' is the root file system: No such file or directory
+denycontents is in the denylist, not recursing
+ignore/file is in the denylist, ignoring
+/* test_copy_file_fd */
+/* test_copy_tree_replace_dirs */
+/* test_copy_tree_replace_file */
+/* test_copy_file */
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-copy: /var/tmp: fs-verity is not supported here, skipping tests: Inappropriate ioctl for device
+1 × test-copy: slow tests are disabled, skipping tests.
+```
+
+</details>
+
+<a id="command-93"></a>
+
+<details open>
+<summary>test-devnum-util — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × Device /dev/null cannot be resolved, skipping test
+1 × Device /dev/zero cannot be resolved, skipping test
+1 × Device /dev/full cannot be resolved, skipping test
+1 × Device /dev/random cannot be resolved, skipping test
+1 × Device /dev/urandom cannot be resolved, skipping test
+1 × Device /dev/tty cannot be resolved, skipping test
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-devnum-util
+```
+
+**Output:**
+
+```text
+/* test_devnum_to_ptr */
+/* test_devnum_format_str */
+/* test_device_path_make_canonical */
+Device /dev/null cannot be resolved, skipping test
+Device /dev/zero cannot be resolved, skipping test
+Device /dev/full cannot be resolved, skipping test
+Device /dev/random cannot be resolved, skipping test
+Device /dev/urandom cannot be resolved, skipping test
+Device /dev/tty cannot be resolved, skipping test
+/* test_device_major_minor_valid */
+/* test_parse_devnum */
+```
+
+**Upstream skip messages:**
+
+```text
+1 × Device /dev/null cannot be resolved, skipping test
+1 × Device /dev/zero cannot be resolved, skipping test
+1 × Device /dev/full cannot be resolved, skipping test
+1 × Device /dev/random cannot be resolved, skipping test
+1 × Device /dev/urandom cannot be resolved, skipping test
+1 × Device /dev/tty cannot be resolved, skipping test
+```
+
+</details>
+
+<a id="command-136"></a>
+
+<details open>
+<summary>test-execute — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-execute: /sys is mounted read-only, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-execute
+```
+
+**Output:**
+
+```text
+Bus n/a: changing state UNSET → OPENING
+sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
+Bus n/a: changing state OPENING → AUTHENTICATING
+Bus n/a: changing state AUTHENTICATING → HELLO
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
+Got message type=method_return sender=org.freedesktop.DBus destination=:1.5 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
+Bus n/a: changing state HELLO → RUNNING
+Sent message type=method_call sender=n/a destination=org.freedesktop.systemd1 path=/org/freedesktop/systemd1 interface=org.freedesktop.systemd1.Manager member=StartTransientUnit cookie=3 reply_cookie=0 signature=ssa(sv)a(sa(sv)) error-name=n/a error-message=n/a
+Got message type=error sender=org.freedesktop.DBus destination=:1.5 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
+Failed to start transient scope unit: The permission of the setuid helper is not correct
+Bus n/a: changing state RUNNING → CLOSED
+Couldn't allocate a scope unit for this test, proceeding without.
+test-execute: /sys is mounted read-only, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-execute: /sys is mounted read-only, skipping tests.
+```
+
+</details>
+
+<a id="command-185"></a>
+
+<details open>
+<summary>test-journal-flush — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+2 × test-journal-flush: No journal entry found, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-journal-flush
+```
+
+**Output:**
+
+```text
+/* test_journal_flush_compact */
+test-journal-flush: No journal entry found, skipping tests.
+/* test_journal_flush */
+```
+
+**Upstream skip messages:**
+
+```text
+2 × test-journal-flush: No journal entry found, skipping tests.
+```
+
+</details>
+
+<a id="command-200"></a>
+
+<details open>
+<summary>test-kexec — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × test-kexec: No kernel image found on this system, skipping tests: No such file or directory
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-kexec
+```
+
+**Output:**
+
+```text
+/* test_system_kernel */
+test-kexec: No kernel image found on this system, skipping tests: No such file or directory
+/* test_zboot_synthetic */
+Loaded shared library 'libz.so.1' via dlopen().
+gzip compression finished (512 -> 26 bytes, 5.1%)
+Detected ZBOOT image '/tmp/test-kexec-zboot.BmKFZa' (compression=gzip, offset=64, size=26)
+/* test_gzip_round_trip */
+gzip compression finished (4096 -> 40 bytes, 1.0%)
+Detected gzip-compressed kernel '/tmp/test-kexec-gz.FlO0l8', decompressing.
+gzip decompression finished (40 -> 4096 bytes, 10240.0%)
+/* test_passthrough_unrecognized */
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-kexec: No kernel image found on this system, skipping tests: No such file or directory
+```
+
+</details>
+
+<a id="command-211"></a>
+
+<details open>
+<summary>test-load-fragment — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+The recorded output reports an upstream skip.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-load-fragment
+```
+
+**Output:**
+
+```text
+Failed to start transient scope unit: The permission of the setuid helper is not correct
+Couldn't allocate a scope unit for this test, proceeding without.
+/* test_config_parse_rlimit */
+fake:1: Failed to parse LimitNOFILE=10:20:30, ignoring: Invalid argument
+fake:1: Failed to parse LimitNOFILE=wat:wat, ignoring: Invalid argument
+fake:1: Failed to parse LimitNOFILE=66:wat, ignoring: Invalid argument
+fake:1: Soft resource limit chosen higher than hard limit, ignoring: 200:100
+/* test_config_parse_capability_set */
+FinalKillSignal=SIGNAL
+WatchdogSignal=SIGNAL
+RuntimeMaxSec=SECONDS
+RuntimeRandomizedExtraSec=SECONDS
+TimeoutStopSec=SECONDS
+OOMPolicy=OTHER
+
+[Install]
+Alias=OTHER
+WantedBy=OTHER
+RequiredBy=OTHER
+UpheldBy=OTHER
+Also=OTHER
+DefaultInstance=OTHER
+```
+
+</details>
+
+<a id="command-214"></a>
+
+<details open>
+<summary>test-localed-util — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+2 × test-localed-util: keymaps are not installed, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-localed-util
+```
+
+**Output:**
+
+```text
+Reading /usr/lib/systemd/tests/unit-tests/systemd-runtest.env failed, ignoring: No such file or directory
+/* test_x11_context_normalize */
+/* test_x11_convert_to_vconsole */
+/* test empty layout (:) */
+/* test leading-comma layout */
+/* test without variant, new mapping (es:) */
+Found legacy keymap es with score 12
+/* test with unknown variant, new mapping (es:foobar) */
+/* test leading-dash keymap */
+/* test with known variant, new mapping (es:dvorak) */
+/* test with old mapping (fr:latin9) */
+/* test with a compound mapping (ru,us) */
+/* test with a simple mapping (us) */
+/* test with a converted keymap (gh:) */
+test-localed-util: keymaps are not installed, skipping tests.
+/* test_find_legacy_keymap */
+Found legacy keymap pl2 with score 12
+Found legacy keymap pl2 with score 7
+/* test_find_converted_keymap */
+/* test_find_language_fallback */
+```
+
+**Upstream skip messages:**
+
+```text
+2 × test-localed-util: keymaps are not installed, skipping tests.
+```
+
+</details>
+
+<a id="command-222"></a>
+
+<details open>
+<summary>test-loop-util — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+5 × Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
+2 × Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, skipping tests.
+1 × Fri 2026-12-11 04:40:48 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-loop-util
+```
+
+**Output:**
+
+```text
+Fri 2026-12-11 04:40:47 UTC (1277) /* test_partscan_required_for_nested_mbr */
+Fri 2026-12-11 04:40:47 UTC (1277) Found container virtualization podman.
+Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
+Fri 2026-12-11 04:40:47 UTC (1277) /* test_partscan_required_for_nested_gpt */
+Fri 2026-12-11 04:40:47 UTC (1277) /* test_partscan_not_needed_without_partition_table */
+Fri 2026-12-11 04:40:47 UTC (1277) /* test_partscan_required */
+Fri 2026-12-11 04:40:48 UTC (1277) Found for designator swap: encrypted+encryptedwithintegrity+unprotected+unused.
+Fri 2026-12-11 04:40:48 UTC (1277) Found for designator root-verity: absent.
+Fri 2026-12-11 04:40:48 UTC (1277) Found for designator usr-verity: absent.
+Fri 2026-12-11 04:40:48 UTC (1277) Found for designator root-verity-sig: absent.
+Fri 2026-12-11 04:40:48 UTC (1277) Found for designator usr-verity-sig: absent.
+Fri 2026-12-11 04:40:48 UTC (1277) Found for designator tmp: absent.
+Fri 2026-12-11 04:40:48 UTC (1277) Found for designator var: absent.
+Fri 2026-12-11 04:40:48 UTC (1277) Failed to flush block device cache, ignoring: Inappropriate ioctl for device
+Fri 2026-12-11 04:40:48 UTC (1277) No type detected on partition /var/tmp/.#sfdisk35f454e2c430456c4
+Fri 2026-12-11 04:40:48 UTC (1277) No type detected on partition /var/tmp/.#sfdisk35f454e2c430456c5
+Fri 2026-12-11 04:40:48 UTC (1277) No type detected on partition /var/tmp/.#sfdisk35f454e2c430456c3
+Fri 2026-12-11 04:40:48 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+5 × Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
+2 × Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, skipping tests.
+1 × Fri 2026-12-11 04:40:48 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
+```
+
+</details>
+
+<a id="command-240"></a>
+
+<details open>
+<summary>test-namespace — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × test-namespace: not in initial user namespace or missing CAP_SYS_ADMIN, skipping tests.
+1 × test-namespace: in container, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-namespace
+```
+
+**Output:**
+
+```text
+/* test_detach_mount_namespace_harder */
+/* test_namespace_get_leader */
+PID hierarchy: 1330 ← 1333 ← 1334
+/* test_process_is_owned_by_uid */
+/* test_namespace_open_by_id */
+test-namespace: not in initial user namespace or missing CAP_SYS_ADMIN, skipping tests.
+/* test_userns_get_base_uid */
+/* test_namespace_is_init */
+In root namespace of type 'net': yes
+In root namespace of type 'mnt': don't know
+In root namespace of type 'pid': no
+In root namespace of type 'user': yes
+In root namespace of type 'uts': no
+In root namespace of type 'time': yes
+/* test_idmapping_supported */
+/* test_protect_kernel_logs */
+test-namespace: in container, skipping tests.
+/* test_fd_is_namespace */
+/* test_ipcns */
+/* test_netns */
+/* test_tmpdir */
+/* test_namespace_cleanup_tmpdir */
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-namespace: not in initial user namespace or missing CAP_SYS_ADMIN, skipping tests.
+1 × test-namespace: in container, skipping tests.
+```
+
+</details>
+
+<a id="command-256"></a>
+
+<details open>
+<summary>test-nsresource — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × test-nsresource: systemd-nsresourced cannot be reached, skipping tests: No such file or directory
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-nsresource
+```
+
+**Output:**
+
+```text
+/* test_delegatetap */
+Successfully forked off '(sd-mkuserns)' as PID 1957.
+PR_SET_MM_ARG_START failed: Operation not permitted
+json-stream: Failed to connect to /run/systemd/io.systemd.NamespaceResource: No such file or directory
+Failed to connect to namespace resource manager: No such file or directory
+test-nsresource: systemd-nsresourced cannot be reached, skipping tests: No such file or directory
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-nsresource: systemd-nsresourced cannot be reached, skipping tests: No such file or directory
+```
+
+</details>
+
+<a id="command-262"></a>
+
+<details open>
+<summary>test-oomd-util — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+2 × test-oomd-util: system does not support pressure, skipping tests.
+1 × test-oomd-util: Failed to enter a test cgroup scope, skipping tests: Read-only file system
+1 × test-oomd-util: Failed to enter cgroup root, skipping tests: Read-only file system
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-oomd-util
+```
+
+**Output:**
+
+```text
+/* test_oomd_fetch_cgroup_oom_preference */
+test-oomd-util: system does not support pressure, skipping tests.
+/* test_oomd_sort_cgroups */
+Failed to get owner/group from /boop.slice: No such file or directory
+Failed to get owner/group from /herp.slice: No such file or directory
+Failed to get owner/group from /herp.slice/derp.scope/sheep.service: No such file or directory
+Failed to get owner/group from /omitted.slice: No such file or directory
+Failed to get owner/group from /avoid.slice: No such file or directory
+Bus n/a: changing state OPENING → AUTHENTICATING
+Bus n/a: changing state AUTHENTICATING → HELLO
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
+Got message type=method_return sender=org.freedesktop.DBus destination=:1.7 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
+Bus n/a: changing state HELLO → RUNNING
+Sent message type=method_call sender=n/a destination=org.freedesktop.systemd1 path=/org/freedesktop/systemd1 interface=org.freedesktop.systemd1.Manager member=StartTransientUnit cookie=3 reply_cookie=0 signature=ssa(sv)a(sa(sv)) error-name=n/a error-message=n/a
+Got message type=error sender=org.freedesktop.DBus destination=:1.7 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
+Failed to start transient scope unit: The permission of the setuid helper is not correct
+Bus n/a: changing state RUNNING → CLOSED
+Couldn't allocate a scope unit for this test, proceeding without.
+test-oomd-util: Failed to enter a test cgroup scope, skipping tests: Read-only file system
+test-oomd-util: Failed to enter cgroup root, skipping tests: Read-only file system
+/* test_oomd_cgroup_kill */
+```
+
+**Upstream skip messages:**
+
+```text
+2 × test-oomd-util: system does not support pressure, skipping tests.
+1 × test-oomd-util: Failed to enter a test cgroup scope, skipping tests: Read-only file system
+1 × test-oomd-util: Failed to enter cgroup root, skipping tests: Read-only file system
+```
+
+</details>
+
+<a id="command-270"></a>
+
+<details open>
+<summary>test-parse-util — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × test-parse-util: locale de_DE.utf8 not found, skipping tests: No such file or directory
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-parse-util
+```
+
+**Output:**
+
+```text
+/* test_safe_atolli */
+/* test_safe_atou_bounded */
+/* test_parse_range */
+/* test_parse_size_si */
+/* test_parse_size_iec */
+/* test_parse_mode */
+/* test_parse_pid */
+/* test_parse_boolean */
+/* test_parse_errno */
+/* test_parse_nice */
+/* test_safe_atod */
+test-parse-util: locale de_DE.utf8 not found, skipping tests: No such file or directory
+/* test_safe_atoux64 */
+/* test_safe_atoi64 */
+/* test_safe_atou64 */
+/* test_safe_atoux16 */
+/* test_safe_atoi16 */
+/* test_safe_atou16 */
+/* test_parse_capability_set */
+/* test_nft_identifier_valid */
+/* test_parse_loadavg_fixed_point */
+/* test_parse_mtu */
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-parse-util: locale de_DE.utf8 not found, skipping tests: No such file or directory
+```
+
+</details>
+
+<a id="command-271"></a>
+
+<details open>
+<summary>test-path — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-path: Failed to start service path-directorynotempty.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-mycustomunit.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-modified.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-changed.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-existsglob.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-exists.service: failed/resources, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-path
+```
+
+**Output:**
+
+```text
+/* test_path_makedirectory_directorymode */
+Failed to start transient scope unit: The permission of the setuid helper is not correct
+Couldn't allocate a scope unit for this test, proceeding without.
+/* test_path_directorynotempty */
+line 339: path-directorynotempty.path: state = running; result = success (left: 29998540)
+line 339: path-directorynotempty.service: state = dead; result = success
+/* test_path_exists */
+line 162: path-exists.path: state = running; result = success (left: 29998561)
+line 162: path-exists.service: state = dead; result = success
+-.slice: Failed to enable/disable controllers on cgroup /, ignoring: Read-only file system
+app.slice: Failed to create cgroup /app.slice: Read-only file system
+path-exists.service: Failed to spawn 'start' task: Read-only file system
+path-exists.service: Failed with result 'resources'.
+line 162: path-exists.path: state = running; result = success (left: 29997614)
+line 162: path-exists.service: state = failed; result = resources
+test-path: Failed to start service path-exists.service: failed/resources, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-path: Failed to start service path-directorynotempty.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-mycustomunit.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-modified.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-changed.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-existsglob.service: failed/resources, skipping tests.
+1 × test-path: Failed to start service path-exists.service: failed/resources, skipping tests.
+```
+
+</details>
+
+<a id="command-274"></a>
+
+<details open>
+<summary>test-pe-binary — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-pe-binary: slow tests disabled, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-pe-binary
+```
+
+**Output:**
+
+```text
+/* test_uki_hash_empty_pe_does_not_reject */
+Loaded shared library 'libcrypto.so.4' via dlopen().
+/* test_uki_hash_one_bad_among_many_rejected */
+Hashing 16 @ 408 → 424
+Section .linux with SHA256 is 374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb.
+Hashing 0 @ 0 → 0
+Section VirtualSize exceeds SizeOfRawData by 67108865 bytes (cap 67108864); refusing to hash.
+/* test_uki_hash_canonical_42344_reproducer_pattern */
+/* test_pe_load_sections_multi_all_valid */
+/* test_pe_load_sections_zero_sections */
+/* test_pe_load_sections_uint32_overflow_sum */
+PE section raw data exceeds file size.
+/* test_pe_load_sections_size_zero_pointer_zero */
+/* test_pe_load_sections_size_zero_with_huge_pointer */
+/* test_pe_load_sections_pointer_way_past_eof */
+/* test_pe_load_sections_section_past_eof_by_one */
+/* test_pe_load_sections_section_exactly_fills_file */
+/* test_pe_load_sections_valid_in_bounds */
+/* test_pe_load_headers_optional_header_too_small */
+Optional header too small.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-pe-binary: slow tests disabled, skipping tests.
+```
+
+</details>
+
+<a id="command-280"></a>
+
+<details open>
+<summary>test-pressure — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+3 × test-pressure: can't issue transient unit call, skipping tests: Input/output error
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-pressure
+```
+
+**Output:**
+
+```text
+/* test_real_io_pressure */
+Bus n/a: changing state UNSET → OPENING
+sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
+Bus n/a: changing state OPENING → AUTHENTICATING
+Bus n/a: changing state AUTHENTICATING → HELLO
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
+Got message type=method_return sender=org.freedesktop.DBus destination=:1.15 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
+Got message type=error sender=org.freedesktop.DBus destination=:1.17 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
+test-pressure: can't issue transient unit call, skipping tests: Input/output error
+Bus n/a: changing state RUNNING → CLOSED
+/* test_fake_io_pressure */
+pressure event: fifo event source
+pressure event: socket event source
+/* test_fake_cpu_pressure */
+/* test_fake_memory_pressure */
+Trimmed 3.9K from memory pool 0x3fb1c92c20. (0B left)
+Trimmed 3.9K from memory pool 0x3fb1c92c40. (0B left)
+```
+
+**Upstream skip messages:**
+
+```text
+3 × test-pressure: can't issue transient unit call, skipping tests: Input/output error
+```
+
+</details>
+
+<a id="command-286"></a>
+
+<details open>
+<summary>test-procfs-util — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-procfs-util: can't set tasks limit, skipping tests: Read-only file system
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-procfs-util
+```
+
+**Output:**
+
+```text
+Current system CPU time: 2d 4h 54min 58.680000s
+Current CPU ticks: user=13999053 nice=420 system=4700256 idle=1069696201 iowait=910696 irq=235399 softirq=114740 steal=0
+Current memory usage: 694.7M
+Current number of tasks: 245
+kernel.pid_max: 4194304
+kernel.threads-max: 256991
+Limit of tasks: 256991
+Reducing limit by one to 256990…
+test-procfs-util: can't set tasks limit, skipping tests: Read-only file system
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-procfs-util: can't set tasks limit, skipping tests: Read-only file system
+```
+
+</details>
+
+<a id="command-290"></a>
+
+<details open>
+<summary>test-qmp-client-qemu — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+3 × test-qmp-client-qemu: QEMU not found, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-qmp-client-qemu
+```
+
+**Output:**
+
+```text
+/* test_qmp_client_qemu_add_fd */
+test-qmp-client-qemu: QEMU not found, skipping tests.
+/* test_qmp_client_qemu_query_status */
+/* test_qmp_client_qemu_handshake_and_schema */
+```
+
+**Upstream skip messages:**
+
+```text
+3 × test-qmp-client-qemu: QEMU not found, skipping tests.
+```
+
+</details>
+
+<a id="command-291"></a>
+
+<details open>
+<summary>test-qrcode-util — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × [0;1;39mtest-qrcode-util: not supported, skipping tests.[0m
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-qrcode-util
+```
+
+**Output:**
+
+```text
+[0;1;39mtest-qrcode-util: not supported, skipping tests.[0m
+```
+
+**Upstream skip messages:**
+
+```text
+1 × [0;1;39mtest-qrcode-util: not supported, skipping tests.[0m
+```
+
+</details>
+
+<a id="command-296"></a>
+
+<details open>
+<summary>test-recurse-dir — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-recurse-dir: nftw mountpoint detection produces false-positives on overlayfs, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-recurse-dir
+```
+
+**Output:**
+
+```text
+/* test_must_be_flags */
+test-recurse-dir: nftw mountpoint detection produces false-positives on overlayfs, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-recurse-dir: nftw mountpoint detection produces false-positives on overlayfs, skipping tests.
+```
+
+</details>
+
+<a id="command-298"></a>
+
+<details open>
+<summary>test-reread-partition-table — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × test-reread-partition-table: test not available in container, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-reread-partition-table
+```
+
+**Output:**
+
+```text
+/* test_rereadpt */
+Found container virtualization podman.
+test-reread-partition-table: test not available in container, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-reread-partition-table: test not available in container, skipping tests.
+```
+
+</details>
+
+<a id="command-311"></a>
+
+<details open>
+<summary>test-sd-device-monitor — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-sd-device-monitor: Running in container, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-sd-device-monitor
+```
+
+**Output:**
+
+```text
+test-sd-device-monitor: Running in container, skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-sd-device-monitor: Running in container, skipping tests.
+```
+
+</details>
+
+<a id="command-316"></a>
+
+<details open>
+<summary>test-seccomp — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+1 × (memory-deny-write-execute): shmat() is already disabled, skipping tests: Permission denied
+3 × test-seccomp: Running in container, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-seccomp
+```
+
+**Output:**
+
+```text
+/* test_seccomp_suppress_sync */
+Loaded shared library 'libseccomp.so.2' via dlopen().
+Successfully forked off '(suppress-sync)' as PID 2126.
+Skipping PR_SET_MM, as we don't have privileges.
+Failed to add filter for system call sync_file_range2, ignoring: Numerical argument out of domain
+Failed to add filter for open: Numerical argument out of domain
+'(suppress-sync)' succeeded.
+seccomp-arch: mips64-n32 → 0xa0000008 → mips64-n32
+seccomp-arch: mips-le → 0x40000008 → mips-le
+seccomp-arch: mips64-le → 0xc0000008 → mips64-le
+seccomp-arch: mips64-le-n32 → 0xe0000008 → mips64-le-n32
+seccomp-arch: parisc → 0xf → parisc
+seccomp-arch: parisc64 → 0x8000000f → parisc64
+seccomp-arch: ppc → 0x14 → ppc
+seccomp-arch: ppc64 → 0x80000015 → ppc64
+seccomp-arch: ppc64-le → 0xc0000015 → ppc64-le
+seccomp-arch: riscv64 → 0xc00000f3 → riscv64
+seccomp-arch: s390 → 0x16 → s390
+seccomp-arch: s390x → 0x80000016 → s390x
+/* test_seccomp_arch_to_string */
+/* test_parse_syscall_and_errno */
+```
+
+**Upstream skip messages:**
+
+```text
+1 × (memory-deny-write-execute): shmat() is already disabled, skipping tests: Permission denied
+3 × test-seccomp: Running in container, skipping tests.
+```
+
+</details>
+
+<a id="command-347"></a>
+
+<details open>
+<summary>test-time-util — PASS + upstream skips (exit 0)</summary>
+
+- Environment: **E1**
+
+2 × test-time-util: slow tests are disabled, skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-time-util
+```
+
+**Output:**
+
+```text
+realtime=1796964082918731
+monotonic=1358740352853
+boottime=1358740352853
+/* test_parse_birth_date */
+/* test_parse_calendar_date */
+/* test_mktime_or_timegm_usec */
+/* test_timezone_offset_change */
+TZ=Africa/Casablanca, tzname[0]=+00, tzname[1]=+00
+/* test_usec_sub_unsigned */
+/* test_usec_add */
+/* test_get_timezones */
+/* test_timezone_is_valid */
+/* test_verify_timezone */
+/* test_format_timespan */
+/* test_format_timespan_accuracy accuracy=1 */
+/* test_format_timespan_accuracy accuracy=1000 */
+/* test_format_timespan_accuracy accuracy=1000000 */
+/* test_parse_nsec */
+/* test_parse_time */
+/* test_parse_sec_def_infinity */
+/* test_parse_sec_fix_0 */
+/* test_parse_sec */
+```
+
+**Upstream skip messages:**
+
+```text
+2 × test-time-util: slow tests are disabled, skipping tests.
+```
+
+</details>
+
+<a id="command-360"></a>
+
+<details open>
+<summary>test-udev.py — UPSTREAM SKIP (exit 77)</summary>
+
+- File / descriptor: <code>/usr/lib/systemd/tests/unit-tests/test-udev.py</code>
+- Environment: **E1**
+
+The recorded output reports an upstream skip.
+
+**Command and arguments:**
+
+```sh
+python3 /usr/lib/systemd/tests/unit-tests/test-udev.py
+```
+
+**Output:**
+
+```text
+Running in a container, skipping the test
+```
+
+</details>
+
+<a id="command-367"></a>
+
+<details open>
+<summary>test-unit-name — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+The recorded output reports an upstream skip.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-unit-name
+```
+
+**Output:**
+
+```text
+Failed to start transient scope unit: The permission of the setuid helper is not correct
+Couldn't allocate a scope unit for this test, proceeding without.
+/* test_unit_name_prefix_equal */
+/* test_unit_name_from_dbus_path */
+/* test_unit_name_to_prefix */
+/* test_unit_name_path_unescape */
+/* test_unit_name_template */
+/* test_unit_name_escape */
+-.mount
+/
+n/a
+foo-bar.mount
+/foo/bar
+waldoaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa_7736d9ed33c2ec55.mount
+foo@waldo.service
+```
+
+</details>
+
+<a id="command-387"></a>
+
+<details open>
+<summary>test-watch-pid — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-watch-pid: cgroupfs not available, skipping tests: Read-only file system
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-watch-pid
+```
+
+**Output:**
+
+```text
+Bus n/a: changing state UNSET → OPENING
+sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
+Bus n/a: changing state OPENING → AUTHENTICATING
+Bus n/a: changing state AUTHENTICATING → HELLO
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
+Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
+Got message type=method_return sender=org.freedesktop.DBus destination=:1.21 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
+Bus n/a: changing state HELLO → RUNNING
+Sent message type=method_call sender=n/a destination=org.freedesktop.systemd1 path=/org/freedesktop/systemd1 interface=org.freedesktop.systemd1.Manager member=StartTransientUnit cookie=3 reply_cookie=0 signature=ssa(sv)a(sa(sv)) error-name=n/a error-message=n/a
+Got message type=error sender=org.freedesktop.DBus destination=:1.21 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
+Failed to start transient scope unit: The permission of the setuid helper is not correct
+Bus n/a: changing state RUNNING → CLOSED
+Couldn't allocate a scope unit for this test, proceeding without.
+test-watch-pid: cgroupfs not available, skipping tests: Read-only file system
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-watch-pid: cgroupfs not available, skipping tests: Read-only file system
+```
+
+</details>
+
+<a id="command-392"></a>
+
+<details open>
+<summary>test-console-stdio — UPSTREAM SKIP (exit 77)</summary>
+
+- Environment: **E1**
+
+1 × test-console-stdio: Set SYSTEMD_TEST_CONSOLE=1 on a dedicated inactive VT., skipping tests.
+
+**Command and arguments:**
+
+```sh
+/usr/lib/systemd/tests/unit-tests/unsafe/test-console-stdio
+```
+
+**Output:**
+
+```text
+/* test_make_console_stdio */
+test-console-stdio: Set SYSTEMD_TEST_CONSOLE=1 on a dedicated inactive VT., skipping tests.
+```
+
+**Upstream skip messages:**
+
+```text
+1 × test-console-stdio: Set SYSTEMD_TEST_CONSOLE=1 on a dedicated inactive VT., skipping tests.
+```
+
+</details>
+
+<details>
+<summary>All prerequisite-limited and manual entries — commands, reasons and output status</summary>
+
+### Not executed: missing prerequisites or manual scenarios
+
+Every entry below was **not executed**. Its recorded candidate command (or suite-definition file) and missing prerequisites are retained. **Exit code: not applicable; output: no process output was produced.**
+
+**73 entries — Environment prerequisites missing:** This installed integration entry must run in a disposable booted systemd test image; this private container does not boot systemd as PID 1 and has no delegated system cgroup/device namespace. Required setup: Booted disposable VM/image with systemd PID 1; mkosi/integration wrapper and matching systemd image; delegated cgroup v2 and virtual block/network devices; TPM tests additionally need swtpm/TPM
+
+These are suite definitions; an executable integration-harness invocation was not recorded.
+
+| Installed suite-definition file — not launched |
+|---|
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-01-BASIC/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-02-UNITTESTS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-03-JOBS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-04-JOURNAL/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-05-RLIMITS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-06-SELINUX/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-07-PID1/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-08-INITRD/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-09-REBOOT/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-10-MOUNT/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-13-NSPAWN/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-15-DROPIN/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-16-EXTEND-TIMEOUT/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-17-UDEV/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-18-FAILUREACTION/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-19-CGROUP/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-21-DFUZZER/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-22-TMPFILES/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-23-UNIT-FILE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-24-CRYPTSETUP/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-25-IMPORT/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-26-SYSTEMCTL/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-29-PORTABLE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-30-ONCLOCKCHANGE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-31-DEVICE-ENUMERATION/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-32-OOMPOLICY/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-34-DYNAMICUSERMIGRATE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-35-LOGIN/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-36-NUMAPOLICY/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-38-FREEZER/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-43-PRIVATEUSER-UNPRIV/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-44-LOG-NAMESPACE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-45-TIMEDATE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-46-HOMED/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-50-DISSECT/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-52-HONORFIRSTSHUTDOWN/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-53-TIMER/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-54-CREDS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-55-OOMD/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-58-REPART/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-59-RELOADING-RESTART/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-60-MOUNT-RATELIMIT/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-62-RESTRICT-IFACES/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-63-PATH/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-64-UDEV-STORAGE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-65-ANALYZE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-66-DEVICE-ISOLATION/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-67-INTEGRITY/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-68-PROPAGATE-EXIT-STATUS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-69-SHUTDOWN/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-70-TPM2/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-71-HOSTNAME/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-72-SYSUPDATE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-73-LOCALE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-74-AUX-UTILS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-75-RESOLVED/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-78-SIGQUEUE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-79-PRESSURE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-80-NOTIFYACCESS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-81-GENERATORS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-82-SOFTREBOOT/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-84-STORAGETM/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-85-NETWORK/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-86-MULTI-PROFILE-UKI/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-87-AUX-UTILS-VM/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-88-UPGRADE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-89-RESOLVED-MDNS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-90-RESTRICT-FSACCESS/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-91-LIVEUPDATE/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-92-TPM2-SWTPM/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-93-CLONESETUP/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-94-COCO/meson.build</code> |
+| <code>/usr/lib/systemd/tests/integration-tests/TEST-95-DBUS-RECONNECT/meson.build</code> |
+
+**324 entries — Environment prerequisites missing:** This installed integration entry must run in a disposable booted systemd test image; this private container does not boot systemd as PID 1 and has no delegated system cgroup/device namespace. Required setup: Booted disposable VM/image with systemd PID 1; mkosi/integration wrapper and matching systemd image; delegated cgroup v2 and virtual block/network devices; TPM tests additionally need swtpm/TPM
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>sh /usr/lib/systemd/tests/integration-tests/TEST-23-UNIT-FILE/TEST-23-UNIT-FILE.units/TEST-23-UNIT-FILE-ExtraFileDescriptors-child.sh</code> |
+| <code>sh /usr/lib/systemd/tests/integration-tests/TEST-23-UNIT-FILE/TEST-23-UNIT-FILE.units/TEST-23-UNIT-FILE-oneshot-restartforce.sh</code> |
+| <code>sh /usr/lib/systemd/tests/integration-tests/TEST-23-UNIT-FILE/TEST-23-UNIT-FILE.units/TEST-23-UNIT-FILE-openfile-child.sh</code> |
+| <code>sh /usr/lib/systemd/tests/integration-tests/TEST-23-UNIT-FILE/TEST-23-UNIT-FILE.units/TEST-23-UNIT-FILE-short-lived.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-01-BASIC.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-02-UNITTESTS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-03-JOBS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.LogFilterPatterns.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.SYSTEMD_JOURNAL_COMPRESS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.bsod.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.cat.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.corrupted-journals.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.fss.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.invocation.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.journal-append.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.journal-corrupt.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.journal-gatewayd.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.journal-remote.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.journal.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.journalctl-metrics.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.journalctl-varlink.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.reload.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.stopped-socket-activation.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-04-JOURNAL.stream-restore.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-05-RLIMITS.effective-limit.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-05-RLIMITS.rlimit.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-05-RLIMITS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-06-SELINUX.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.DeferReactivation.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.alias-corruption.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.alias-rename.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.attach_processes.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.concurrency.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.delegate-namespaces.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.exec-context.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.exec-deserialization.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.exec-timestamps.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-14566.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-16115.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-1981.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-2467.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-27953.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-30412.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-3166.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-3171.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-31752.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-33672.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-34104.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-35882.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-38320.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-40916.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-43645.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.issue-43700.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.main-PID-change.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.mask.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.mount-invalid-chars.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.mqueue-ownership.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.multi-units-transaction.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.nft.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.poll-limit.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.pr-31351.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.prefix-shell.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.private-bpf.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.private-network.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.private-pids.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.private-users.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.protect-control-groups.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.protect-hostname.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.quota.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.reload-count.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.reloading-signal.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.socket-defer.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.socket-final-sigterm.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.socket-max-connection.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.socket-on-failure.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.socket-pass-fds.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.start-limit.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.startv.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.subgroup-kill.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.thp-disable.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.transaction-collect-garbage.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.transient-unit-container.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.transient.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.type-exec-parallel.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.user-namespace-path.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-07-PID1.working-directory.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-08-INITRD.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-09-REBOOT.journal.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-09-REBOOT.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-10-MOUNT.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-13-NSPAWN.importctl.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-13-NSPAWN.machined.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-13-NSPAWN.nspawn-oci.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-13-NSPAWN.nspawn.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-13-NSPAWN.nss-mymachines.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-13-NSPAWN.pull-oci.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-13-NSPAWN.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-13-NSPAWN.unpriv.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-15-DROPIN.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-16-EXTEND-TIMEOUT.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.IMPORT.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.SYSTEMD_ALIAS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.SYSTEMD_WANTS-escape.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.SYSTEMD_WANTS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.SYSTEMD_WANTS_vs_StopWhenUnneeded.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.TAG.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.buffer-size.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.credentials.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.database.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.diskseq.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.failed-event.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.global-property.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.hwdb.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.irq-affinity.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.issue-43442.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.link-property.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.loop-own.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.netif-INTERFACE-property.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.netif-altname.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.owner-and-mode.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.queued-events-serialization.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.rename-netif.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.sanity-check.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.symlink-query.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.verify.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-17-UDEV.watch.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-18-FAILUREACTION.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-19-CGROUP.ExitType-cgroup.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-19-CGROUP.IPAddressAllow-Deny.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-19-CGROUP.SocketBindAllow-Deny.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-19-CGROUP.abort-on-cgroup-creation-failure.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-19-CGROUP.cleanup-slice.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-19-CGROUP.delegate.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-19-CGROUP.keyed-properties.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-19-CGROUP.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-19-CGROUP.tasks-max-scale.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-21-DFUZZER.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.01.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.02.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.03.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.04.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.05.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.06.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.07.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.08.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.09.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.10.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.11.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.12.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.13.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.14.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.15.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.16.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.17.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.18.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.19.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.20.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.21.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.22.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.23.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-22-TMPFILES.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.ExecReload.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.ExecStopPost.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.ExtraFileDescriptors.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.JoinsNamespaceOf.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.RuntimeDirectory.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.StandardOutput.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.Upholds.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.clean-unit.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.exec-command-ex.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.oneshot-restart.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.openfile.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.percentj-wantedby.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.runtime-bind-paths.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.start-stop-no-reload.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.statedir.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.success-failure.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.type-exec.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.utmp.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.verify-unit-files.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-23-UNIT-FILE.whoami.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-24-CRYPTSETUP.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-25-IMPORT.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-26-SYSTEMCTL.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-29-PORTABLE.directory.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-29-PORTABLE.image.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-29-PORTABLE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-29-PORTABLE.user.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-30-ONCLOCKCHANGE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-31-DEVICE-ENUMERATION.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-32-OOMPOLICY.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-34-DYNAMICUSERMIGRATE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-35-LOGIN.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-36-NUMAPOLICY.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-38-FREEZER.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-43-PRIVATEUSER-UNPRIV.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-44-LOG-NAMESPACE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-45-TIMEDATE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-46-HOMED.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-50-DISSECT.DDI.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-50-DISSECT.dissect.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-50-DISSECT.encrypted.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-50-DISSECT.mountfsd.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-50-DISSECT.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-50-DISSECT.sysext.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-50-DISSECT.usr-gpt-auto-generator.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-52-HONORFIRSTSHUTDOWN.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-53-TIMER.RandomizedDelaySec-persistent.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-53-TIMER.RandomizedDelaySec-reload.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-53-TIMER.clock-change.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-53-TIMER.issue-16347.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-53-TIMER.restart-trigger.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-53-TIMER.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-54-CREDS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-55-OOMD.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-58-REPART.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-59-RELOADING-RESTART.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-60-MOUNT-RATELIMIT.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-62-RESTRICT-IFACES.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-63-PATH.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-64-UDEV-STORAGE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-65-ANALYZE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-66-DEVICE-ISOLATION.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-67-INTEGRITY.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-68-PROPAGATE-EXIT-STATUS.sh</code> |
+| <code>python3 /usr/lib/systemd/tests/testdata/units/TEST-69-SHUTDOWN.py</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.creds.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.cryptenroll.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.cryptsetup-measure.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.cryptsetup.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.measure.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.nvpcr.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.pcrextend.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.pcrlock.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.report-sign.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-70-TPM2.tpm2-setup.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-71-HOSTNAME.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-72-SYSUPDATE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-73-LOCALE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.ask-password.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.battery-check.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.busctl.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.capsule.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.cgls.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.cgtop.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.delta.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.detect-virt.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.escape.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.firstboot.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.id128.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.imds.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.introspect-cli.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.keyutil.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.machine-id-setup.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.machine-tags.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.mount.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.mute-console.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.network-generator.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.networkctl.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.path.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.pty-forward.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.report.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.run.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.sbsign.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.socket-activate.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.socket-proxyd.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.socket-xattr.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.ssh.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.sysusers.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.userdbctl.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.varlinkctl-job.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.varlinkctl-list-sockets.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.varlinkctl-metrics.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.varlinkctl-network.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.varlinkctl-unit.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.varlinkctl.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-74-AUX-UTILS.vpick.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-75-RESOLVED.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-78-SIGQUEUE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-79-PRESSURE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-80-NOTIFYACCESS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-81-GENERATORS.debug-generator.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-81-GENERATORS.environment-d-generator.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-81-GENERATORS.fstab-generator.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-81-GENERATORS.getty-generator.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-81-GENERATORS.run-generator.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-81-GENERATORS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-81-GENERATORS.system-update-generator.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-82-SOFTREBOOT.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-84-STORAGETM.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-86-MULTI-PROFILE-UKI.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.bind-volume.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.bootctl.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.coredump.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.detect-virt.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.modules-load.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.mount.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.pstore.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.replace-storage.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.storagectl.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.sysctl.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.sysinstall.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.validatefs.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.vmspawn-drives.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.vmspawn-nvram.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-87-AUX-UTILS-VM.vmspawn.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-88-UPGRADE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-89-RESOLVED-MDNS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-90-RESTRICT-FSACCESS.config.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-90-RESTRICT-FSACCESS.dm-verity-keyring.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-90-RESTRICT-FSACCESS.enforce.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-90-RESTRICT-FSACCESS.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-91-LIVEUPDATE.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-92-TPM2-SWTPM.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-93-CLONESETUP.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-94-COCO.sh</code> |
+| <code>sh /usr/lib/systemd/tests/testdata/units/TEST-95-DBUS-RECONNECT.sh</code> |
+
+**1 entries — Manual interaction required:** Upstream manual-test entry: network interface name and IPv4 address in an isolated address-conflict scenario. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-acd</code> |
+
+**4 entries — Manual interaction required:** Upstream manual-test entry: booted logind/homed session, an interactive terminal and operator responses. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-ask-password-api</code> |
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-homectl-prompts</code> |
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-inhibit</code> |
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-session-properties</code> |
+
+**1 entries — Manual interaction required:** Upstream manual-test entry: BPF LSM-capable kernel, privileged isolated policy and an attach/check/mmap target path. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-bpf-restrict-fsaccess</code> |
+
+**1 entries — Environment prerequisites missing:** Required fixture/environment: quota-enabled disposable filesystem, a selected user and known quota limits; this container overlay has no quota test filesystem.
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-display-quota</code> |
+
+**1 entries — Environment prerequisites missing:** Required fixture/environment: a booted systemd-resolved service with DNSSEC enabled on system D-Bus and reachable upstream public DNSSEC test domains.
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-dnssec-complex</code> |
+
+**1 entries — Manual interaction required:** Upstream manual-test entry: a supervising systemd service with NOTIFY_SOCKET and a store/check/listen/exit scenario. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-fdstore</code> |
+
+**1 entries — Manual interaction required:** Upstream manual-test entry: a booted homed service on system D-Bus and disposable home/credential setup. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-homed-regression-31896</code> |
+
+**3 entries — Manual interaction required:** Upstream manual-test entry: isolated network interface/peer and explicit network address or packet scenario. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-ipv4ll-manual</code> |
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-ndisc-send</code> |
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-netlink-manual</code> |
+
+**1 entries — Manual interaction required:** Upstream manual-test entry: a booted disposable live-update environment and store/check mode. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-luo</code> |
+
+**1 entries — Manual interaction required:** Upstream manual-test entry: an isolated nftables namespace, family/table/set and all six command arguments. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-nft-set</code> |
+
+**1 entries — Manual interaction required:** Upstream manual-test entry: disposable chroot/project trees and namespace privileges. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-ns</code> |
+
+**1 entries — Manual interaction required:** Upstream manual-test entry: input QCOW2 and reference raw image paths. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-qcow2</code> |
+
+**1 entries — Hardware prerequisites missing:** Required fixture/environment: a disposable partitioned block device and permission to issue BLKRRPART; no disposable block device is exposed.
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-reread-partition-table-manual</code> |
+
+**1 entries — Manual interaction required:** Upstream manual-test entry: a selected device/syspath and corresponding udev rules. Required setup: The previous default invocation, where attempted, remains in historical evidence
+
+| Candidate command and arguments — not executed |
+|---|
+| <code>/usr/lib/systemd/tests/unit-tests/manual/test-udev-rule-runner</code> |
+
+</details>
+
+## Build-time skipped and failed checks
+
+<details>
+<summary>tests OFF — build-time skipped/failed checks</summary>
+
+**Recorded build-check invocation:**
+
+```sh
+/usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+```
+
+**Recorded skipped/failed case output:**
+
+```text
+[ 1876s]  719/1952 ukify - systemd:test-ukify                                               SKIP             0.30s   exit status 77
+[ 1887s] 1111/1952 test - systemd:test-acl-util                                             SKIP             0.04s   exit status 77
+[ 1887s] 1113/1952 test - systemd:test-boot-timestamps                                      SKIP             0.03s   exit status 77
+[ 1887s] 1114/1952 test - systemd:test-btrfs                                                SKIP             0.03s   exit status 77
+[ 1891s] 1129/1952 test - systemd:test-loopback                                             SKIP             0.03s   exit status 77
+[ 1892s] 1135/1952 test - systemd:test-pe-binary                                            SKIP             0.05s   exit status 77
+[ 1892s] 1150/1952 core - systemd:test-bpf-devices                                          SKIP             0.04s   exit status 77
+[ 1892s] 1152/1952 core - systemd:test-bpf-firewall                                         SKIP             0.06s   exit status 77
+[ 1892s] 1153/1952 core - systemd:test-bpf-foreign-programs                                 SKIP             0.06s   exit status 77
+[ 1892s] 1154/1952 core - systemd:test-bpf-restrict-fs                                      SKIP             0.06s   exit status 77
+[ 1892s] 1156/1952 core - systemd:test-cgroup-mask                                          SKIP             0.06s   exit status 77
+[ 1892s] 1157/1952 core - systemd:test-chown-rec                                            SKIP             0.06s   exit status 77
+[ 1892s] 1160/1952 core - systemd:test-engine                                               SKIP             0.06s   exit status 77
+[ 1892s] 1162/1952 core - systemd:test-execute                                              SKIP             0.06s   exit status 77
+[ 1892s] 1164/1952 core - systemd:test-load-fragment                                        SKIP             0.03s   exit status 77
+[ 1897s] 1168/1952 core - systemd:test-namespace                                            SKIP             0.07s   exit status 77
+[ 1897s] 1169/1952 core - systemd:test-path                                                 SKIP             0.05s   exit status 77
+[ 1897s] 1170/1952 core - systemd:test-sched-prio                                           SKIP             0.09s   exit status 77
+[ 1897s] 1171/1952 core - systemd:test-unit-name                                            SKIP             0.08s   exit status 77
+[ 1897s] 1173/1952 core - systemd:test-unit-serialize                                       SKIP             0.12s   exit status 77
+[ 1897s] 1177/1952 core - systemd:test-watch-pid                                            SKIP             0.09s   exit status 77
+[ 1897s] 1187/1952 libsystemd - systemd:test-bus-creds                                      SKIP             0.06s   exit status 77
+[ 1898s] 1190/1952 libsystemd - systemd:test-bus-match                                      SKIP             0.07s   exit status 77
+[ 1898s] 1193/1952 libsystemd - systemd:test-sd-device-monitor                              SKIP             0.06s   exit status 77
+[ 1899s] 1208/1952 libsystemd - systemd:test-login                                          SKIP             0.04s   exit status 77
+[ 1900s] 1223/1952 test - systemd:test-barrier                                              SKIP             0.37s   exit status 77
+[ 1901s] 1235/1952 test - systemd:test-cgroup-setup                                         SKIP             0.11s   exit status 77
+[ 1901s] 1243/1952 test - systemd:test-copy                                                 SKIP             0.08s   exit status 77
+[ 1901s] 1247/1952 test - systemd:test-dev-setup                                            SKIP             0.04s   exit status 77
+[ 1903s] 1289/1952 test - systemd:test-firewall-util                                        SKIP             1.04s   exit status 77
+[ 1904s] 1342/1952 test - systemd:test-procfs-util                                          SKIP             0.07s   exit status 77
+[ 1906s] 1396/1952 libsystemd - systemd:test-bus-cleanup                                    SKIP             0.05s   exit status 77
+[ 1906s] 1397/1952 libsystemd - systemd:test-bus-marshal                                    SKIP             0.05s   exit status 77
+[ 1906s] 1403/1952 libsystemd - systemd:test-bus-track                                      SKIP             0.05s   exit status 77
+[ 1917s] 1532/1952 boot - systemd:test-bootctl-json                                         SKIP             0.05s   exit status 77
+[ 1920s] 1540/1952 udev - systemd:test-udev                                                 SKIP             0.33s   exit status 77
+[ 1921s] 1545/1952 dist - systemd:parse-hwdb                                                SKIP             0.15s   exit status 77
+```
+
+These are the preserved build-runner records. A separate per-case command/stdout was not retained for these build-time skips; no per-case invocation or output is reconstructed.
+
+</details>
+
+<details>
+<summary>tests ON — build-time skipped/failed checks</summary>
+
+**Recorded build-check invocation:**
+
+```sh
+/usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+```
+
+**Recorded skipped/failed case output:**
+
+```text
+[ 1928s]  718/1952 ukify - systemd:test-ukify                                               SKIP             0.29s   exit status 77
+[ 1939s] 1111/1952 test - systemd:test-acl-util                                             SKIP             0.04s   exit status 77
+[ 1939s] 1113/1952 test - systemd:test-boot-timestamps                                      SKIP             0.03s   exit status 77
+[ 1939s] 1114/1952 test - systemd:test-btrfs                                                SKIP             0.03s   exit status 77
+[ 1943s] 1129/1952 test - systemd:test-loopback                                             SKIP             0.03s   exit status 77
+[ 1943s] 1135/1952 test - systemd:test-pe-binary                                            SKIP             0.05s   exit status 77
+[ 1943s] 1150/1952 core - systemd:test-bpf-devices                                          SKIP             0.05s   exit status 77
+[ 1943s] 1152/1952 core - systemd:test-bpf-firewall                                         SKIP             0.06s   exit status 77
+[ 1943s] 1153/1952 core - systemd:test-bpf-foreign-programs                                 SKIP             0.07s   exit status 77
+[ 1943s] 1154/1952 core - systemd:test-bpf-restrict-fs                                      SKIP             0.06s   exit status 77
+[ 1944s] 1156/1952 core - systemd:test-cgroup-mask                                          SKIP             0.06s   exit status 77
+[ 1944s] 1157/1952 core - systemd:test-chown-rec                                            SKIP             0.06s   exit status 77
+[ 1944s] 1160/1952 core - systemd:test-engine                                               SKIP             0.07s   exit status 77
+[ 1944s] 1162/1952 core - systemd:test-execute                                              SKIP             0.06s   exit status 77
+[ 1944s] 1164/1952 core - systemd:test-load-fragment                                        SKIP             0.03s   exit status 77
+[ 1948s] 1168/1952 core - systemd:test-namespace                                            SKIP             0.07s   exit status 77
+[ 1948s] 1169/1952 core - systemd:test-path                                                 SKIP             0.05s   exit status 77
+[ 1948s] 1170/1952 core - systemd:test-sched-prio                                           SKIP             0.09s   exit status 77
+[ 1948s] 1171/1952 core - systemd:test-unit-name                                            SKIP             0.08s   exit status 77
+[ 1948s] 1173/1952 core - systemd:test-unit-serialize                                       SKIP             0.12s   exit status 77
+[ 1949s] 1177/1952 core - systemd:test-watch-pid                                            SKIP             0.09s   exit status 77
+[ 1949s] 1187/1952 libsystemd - systemd:test-bus-creds                                      SKIP             0.06s   exit status 77
+[ 1949s] 1190/1952 libsystemd - systemd:test-bus-match                                      SKIP             0.07s   exit status 77
+[ 1949s] 1193/1952 libsystemd - systemd:test-sd-device-monitor                              SKIP             0.07s   exit status 77
+[ 1950s] 1208/1952 libsystemd - systemd:test-login                                          SKIP             0.03s   exit status 77
+[ 1952s] 1223/1952 test - systemd:test-barrier                                              SKIP             0.37s   exit status 77
+[ 1952s] 1235/1952 test - systemd:test-cgroup-setup                                         SKIP             0.11s   exit status 77
+[ 1952s] 1243/1952 test - systemd:test-copy                                                 SKIP             0.08s   exit status 77
+[ 1952s] 1247/1952 test - systemd:test-dev-setup                                            SKIP             0.04s   exit status 77
+[ 1954s] 1289/1952 test - systemd:test-firewall-util                                        SKIP             1.04s   exit status 77
+[ 1956s] 1342/1952 test - systemd:test-procfs-util                                          SKIP             0.07s   exit status 77
+[ 1957s] 1396/1952 libsystemd - systemd:test-bus-cleanup                                    SKIP             0.05s   exit status 77
+[ 1957s] 1397/1952 libsystemd - systemd:test-bus-marshal                                    SKIP             0.05s   exit status 77
+[ 1957s] 1403/1952 libsystemd - systemd:test-bus-track                                      SKIP             0.05s   exit status 77
+[ 1968s] 1532/1952 boot - systemd:test-bootctl-json                                         SKIP             0.05s   exit status 77
+[ 1971s] 1539/1952 udev - systemd:test-udev                                                 SKIP             0.32s   exit status 77
+[ 1972s] 1546/1952 dist - systemd:parse-hwdb                                                SKIP             0.16s   exit status 77
+```
+
+These are the preserved build-runner records. A separate per-case command/stdout was not retained for these build-time skips; no per-case invocation or output is reconstructed.
+
+</details>
+
+## Passed command records
+
+The original successful command records and their output excerpts are retained below.
 
 <a id="command-1"></a>
 
@@ -806,35 +2949,6 @@ Successfully forked off '(sd-sync)' as PID 184.
 
 </details>
 
-<a id="command-22"></a>
-
-<details>
-<summary>test-barrier — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-barrier: slow tests are disabled, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-barrier
-```
-
-**Output:**
-
-```text
-test-barrier: slow tests are disabled, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-barrier: slow tests are disabled, skipping tests.
-```
-
-</details>
-
 <a id="command-23"></a>
 
 <details>
@@ -991,39 +3105,6 @@ Found block device '/dev/loop0' which we cannot open, skipping: No such file or 
 
 </details>
 
-<a id="command-29"></a>
-
-<details>
-<summary>test-boot-timestamps — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-boot-timestamps: access to firmware variables not possible, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-boot-timestamps
-```
-
-**Output:**
-
-```text
-Failed to read ACPI FPDT: No such file or directory
-Found container virtualization podman.
-Failed to read EFI loader data: Operation not supported
-Failed to read variables: Operation not supported
-test-boot-timestamps: access to firmware variables not possible, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-boot-timestamps: access to firmware variables not possible, skipping tests.
-```
-
-</details>
-
 <a id="command-30"></a>
 
 <details>
@@ -1062,187 +3143,6 @@ test-boot-timestamps: access to firmware variables not possible, skipping tests.
 
 ```text
 /* test_boot_entry_commit_filename */
-```
-
-</details>
-
-<a id="command-32"></a>
-
-<details>
-<summary>test-bpf-devices — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-bpf-devices: Failed to prepare cgroup subtree, skipping tests: Read-only file system
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-bpf-devices
-```
-
-**Output:**
-
-```text
-Bus n/a: changing state UNSET → OPENING
-sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
-Bus n/a: changing state OPENING → AUTHENTICATING
-Bus n/a: changing state AUTHENTICATING → HELLO
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
-Got message type=method_return sender=org.freedesktop.DBus destination=:1.0 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
-Bus n/a: changing state HELLO → RUNNING
-Sent message type=method_call sender=n/a destination=org.freedesktop.systemd1 path=/org/freedesktop/systemd1 interface=org.freedesktop.systemd1.Manager member=StartTransientUnit cookie=3 reply_cookie=0 signature=ssa(sv)a(sa(sv)) error-name=n/a error-message=n/a
-Got message type=error sender=org.freedesktop.DBus destination=:1.0 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
-Failed to start transient scope unit: The permission of the setuid helper is not correct
-Bus n/a: changing state RUNNING → CLOSED
-Couldn't allocate a scope unit for this test, proceeding without.
-test-bpf-devices: Failed to prepare cgroup subtree, skipping tests: Read-only file system
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-bpf-devices: Failed to prepare cgroup subtree, skipping tests: Read-only file system
-```
-
-</details>
-
-<a id="command-33"></a>
-
-<details>
-<summary>test-bpf-firewall — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-bpf-firewall: test-bpf-firewall fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-bpf-firewall
-```
-
-**Output:**
-
-```text
-Found container virtualization podman.
-test-bpf-firewall: test-bpf-firewall fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-bpf-firewall: test-bpf-firewall fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
-```
-
-</details>
-
-<a id="command-34"></a>
-
-<details>
-<summary>test-bpf-foreign-programs — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-bpf-foreign-programs: test-bpf fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-bpf-foreign-programs
-```
-
-**Output:**
-
-```text
-Found container virtualization podman.
-test-bpf-foreign-programs: test-bpf fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-bpf-foreign-programs: test-bpf fails inside LXC and Docker containers: https://github.com/systemd/systemd/issues/9666, skipping tests.
-```
-
-</details>
-
-<a id="command-35"></a>
-
-<details>
-<summary>test-bpf-restrict-fs — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-bpf-restrict-fs: LSM BPF hooks are not supported, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-bpf-restrict-fs
-```
-
-**Output:**
-
-```text
-Bus n/a: changing state UNSET → OPENING
-sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
-Bus n/a: changing state OPENING → AUTHENTICATING
-Bus n/a: changing state AUTHENTICATING → HELLO
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
-Got message type=method_return sender=org.freedesktop.DBus destination=:1.1 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
-Bus n/a: changing state HELLO → RUNNING
-Failed to determine whether '/run/credentials/proc-scsi.mount' is the root file system: No such file or directory
-proc-scsi.mount: Changed dead -> mounted
-Failed to determine whether '/run/credentials/bundle.mount' is the root file system: No such file or directory
-bundle.mount: Changed dead -> mounted
-Failed to determine whether '/run/credentials/sys-firmware.mount' is the root file system: No such file or directory
-sys-firmware.mount: Changed dead -> mounted
-Failed to determine whether '/run/credentials/tmp.mount' is the root file system: No such file or directory
-tmp.mount: Changed dead -> mounted
-Failed to determine whether '/run/credentials/proc-keys.mount' is the root file system: No such file or directory
-proc-keys.mount: Changed dead -> mounted
-test-bpf-restrict-fs: LSM BPF hooks are not supported, skipping tests.
-Failed to determine whether '/tmp/systemd-temporary-mNH8Xh/generator' is the root file system: No such file or directory
-Failed to determine whether '/tmp/systemd-temporary-mNH8Xh/generator.early' is the root file system: No such file or directory
-Failed to determine whether '/tmp/systemd-temporary-mNH8Xh/generator.late' is the root file system: No such file or directory
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-bpf-restrict-fs: LSM BPF hooks are not supported, skipping tests.
-```
-
-</details>
-
-<a id="command-36"></a>
-
-<details>
-<summary>test-btrfs — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-btrfs: /var/tmp is not on btrfs, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-btrfs
-```
-
-**Output:**
-
-```text
-test-btrfs: /var/tmp is not on btrfs, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-btrfs: /var/tmp is not on btrfs, skipping tests.
 ```
 
 </details>
@@ -1296,52 +3196,6 @@ Not run from build dir.
 "user@[::1:" → -22, "n/a"
 "user@" → -22, "n/a"
 "user@@" → -22, "n/a"
-```
-
-</details>
-
-<a id="command-39"></a>
-
-<details>
-<summary>test-bus-chat — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × test-bus-chat: Running with dbus-daemon, which doesn't support fd passing with truncation, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-bus-chat
-```
-
-**Output:**
-
-```text
-/* test_chat */
-Peer ID is a39fcc324b85d0cc9186c0dc6b1b7dfe.
-Unique ID: :1.0
-Can send file handles: 1
-Initialized...
-server: Got message! member=NameAcquired pid=134 label=kernel
-server: Match triggered! destination=n/a interface=org.freedesktop.DBus member=NameOwnerChanged
-[root] root
-  [type]
-    [value] <4>
-      [interface]
-        [value] <org.freedesktop.DBus>
-          [member]
-            [value] <NameOwnerChanged>
-              [leaf] 0x2aaad3d4ea/(nil)
-        [value] <foo.bar>
-            [value] <NotifyTo>
-            [value] <Notify>
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-bus-chat: Running with dbus-daemon, which doesn't support fd passing with truncation, skipping tests.
 ```
 
 </details>
@@ -2150,116 +4004,6 @@ should be reported to its vendor as a bug.
 
 </details>
 
-<a id="command-64"></a>
-
-<details>
-<summary>test-cgroup-mask — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-The recorded output reports an upstream skip.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-cgroup-mask
-```
-
-**Output:**
-
-```text
-/* test_cgroup_device_permissions */
-/* test_cg_mask_to_string */
-/* systemd not booted, skipping test_cgroup_mask */
-```
-
-</details>
-
-<a id="command-65"></a>
-
-<details>
-<summary>test-cgroup-setup — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × test-cgroup-setup: test_cg_create: Failed to create cgroup /test-a, skipping tests: Read-only file system
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-cgroup-setup
-```
-
-**Output:**
-
-```text
-/* test_cg_create */
-Paths for test:
-/test-a
-/test-b
-Failed to trim cgroup '/test-a': Read-only file system
-Failed to trim cgroup '/test-b': Read-only file system
-test-cgroup-setup: test_cg_create: Failed to create cgroup /test-a, skipping tests: Read-only file system
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-cgroup-setup: test_cg_create: Failed to create cgroup /test-a, skipping tests: Read-only file system
-```
-
-</details>
-
-<a id="command-66"></a>
-
-<details>
-<summary>test-cgroup-util — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × test-cgroup-util: /init.scope/cpu.stat not accessible, skipping tests: No such file or directory
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-cgroup-util
-```
-
-**Output:**
-
-```text
-/* test_cgroupid */
-/* test_bfq_weight_conversion */
-/* test_cg_get_keyed_attribute */
-test-cgroup-util: /init.scope/cpu.stat not accessible, skipping tests: No such file or directory
-/* systemd not booted, skipping test_mask_supported */
-/* test_shift_path */
-/* test_slice_to_path */
-unit: foobar.slice
-check_p_g_u: /system.slice/getty####@tty6.service/xxx → (null) -6 expected (null) -6
-check_p_g_u: /system.slice/system-waldo.slice/foobar.service/sdfdsaf → foobar.service 0 expected foobar.service 0
-check_p_g_u: /system.slice/system-waldo.slice/_cpu.service/sdfdsaf → cpu.service 0 expected cpu.service 0
-check_p_g_u: /user.slice/user-1000.slice/user@1000.service/server.service → user@1000.service 0 expected user@1000.service 0
-check_p_g_u: /user.slice/user-1000.slice/user@.service/server.service → (null) -6 expected (null) -6
-check_p_d_u: getty@tty2.service → getty@tty2.service 0 expected getty@tty2.service 0
-check_p_d_u: getty@tty2.service/ → getty@tty2.service 0 expected getty@tty2.service 0
-check_p_d_u: getty@tty2.service/xxx → getty@tty2.service 0 expected getty@tty2.service 0
-check_p_d_u: getty@.service/ → (null) -6 expected (null) -6
-check_p_d_u: getty@.service → (null) -6 expected (null) -6
-check_p_d_u: getty.service → getty.service 0 expected getty.service 0
-check_p_d_u: getty → (null) -6 expected (null) -6
-check_p_d_u: getty/waldo → (null) -6 expected (null) -6
-check_p_d_u: _cpu.service → cpu.service 0 expected cpu.service 0
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-cgroup-util: /init.scope/cpu.stat not accessible, skipping tests: No such file or directory
-```
-
-</details>
-
 <a id="command-67"></a>
 
 <details>
@@ -2622,58 +4366,6 @@ filename:1: Failed to parse lvalue=garbage, ignoring: Invalid argument
 /* test_config_parse_path */
 filename:1: lvalue= path is not absolute, ignoring: not_absolute/path
 filename:1: String is not UTF-8 clean, ignoring assignment: /path/�
-```
-
-</details>
-
-<a id="command-80"></a>
-
-<details>
-<summary>test-copy — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-copy: /var/tmp: fs-verity is not supported here, skipping tests: Inappropriate ioctl for device
-1 × test-copy: slow tests are disabled, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-copy
-```
-
-**Output:**
-
-```text
-/* test_copy_times_clamp */
-/* test_copy_with_verity */
-test-copy: /var/tmp: fs-verity is not supported here, skipping tests: Inappropriate ioctl for device
-/* test_copy_verify_linked */
-/* test_copy_lock */
-/* test_copy_holes_with_gaps */
-/* test_copy_holes */
-/* test_copy_proc */
-test_copy_bytes_regular_file_one max_bytes=32000
-/* test_copy_bytes */
-/* test_copy_tree_fifo_chmod_symlink_race */
-test-copy: slow tests are disabled, skipping tests.
-/* test_copy_tree_at_symlink */
-/* test_copy_tree */
-Failed to determine whether '/tmp/test-copy_tree-copy/' is the root file system: No such file or directory
-Failed to determine whether '/tmp/test-copy_tree/' is the root file system: No such file or directory
-denycontents is in the denylist, not recursing
-ignore/file is in the denylist, ignoring
-/* test_copy_file_fd */
-/* test_copy_tree_replace_dirs */
-/* test_copy_tree_replace_file */
-/* test_copy_file */
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-copy: /var/tmp: fs-verity is not supported here, skipping tests: Inappropriate ioctl for device
-1 × test-copy: slow tests are disabled, skipping tests.
 ```
 
 </details>
@@ -3059,55 +4751,6 @@ lo: test level=6: Success
 lo: test level=6 errno=EUCLEAN: Structure needs cleaning
 lo: test level=6 errno=0: Success
 lo: test level=6 errno=S(ENODATA).
-```
-
-</details>
-
-<a id="command-93"></a>
-
-<details>
-<summary>test-devnum-util — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × Device /dev/null cannot be resolved, skipping test
-1 × Device /dev/zero cannot be resolved, skipping test
-1 × Device /dev/full cannot be resolved, skipping test
-1 × Device /dev/random cannot be resolved, skipping test
-1 × Device /dev/urandom cannot be resolved, skipping test
-1 × Device /dev/tty cannot be resolved, skipping test
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-devnum-util
-```
-
-**Output:**
-
-```text
-/* test_devnum_to_ptr */
-/* test_devnum_format_str */
-/* test_device_path_make_canonical */
-Device /dev/null cannot be resolved, skipping test
-Device /dev/zero cannot be resolved, skipping test
-Device /dev/full cannot be resolved, skipping test
-Device /dev/random cannot be resolved, skipping test
-Device /dev/urandom cannot be resolved, skipping test
-Device /dev/tty cannot be resolved, skipping test
-/* test_device_major_minor_valid */
-/* test_parse_devnum */
-```
-
-**Upstream skip messages:**
-
-```text
-1 × Device /dev/null cannot be resolved, skipping test
-1 × Device /dev/zero cannot be resolved, skipping test
-1 × Device /dev/full cannot be resolved, skipping test
-1 × Device /dev/random cannot be resolved, skipping test
-1 × Device /dev/urandom cannot be resolved, skipping test
-1 × Device /dev/tty cannot be resolved, skipping test
 ```
 
 </details>
@@ -4541,48 +6184,6 @@ job-working-directory: error retrieving current directory: getcwd: cannot access
 '/tmp/test-exec-util.hi.XeoOj0a/script2' succeeded.
 '/tmp/test-exec-util.lo.XJ1YtYu/script' succeeded.
 '(test)' succeeded.
-```
-
-</details>
-
-<a id="command-136"></a>
-
-<details>
-<summary>test-execute — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-execute: /sys is mounted read-only, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-execute
-```
-
-**Output:**
-
-```text
-Bus n/a: changing state UNSET → OPENING
-sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
-Bus n/a: changing state OPENING → AUTHENTICATING
-Bus n/a: changing state AUTHENTICATING → HELLO
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
-Got message type=method_return sender=org.freedesktop.DBus destination=:1.5 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
-Bus n/a: changing state HELLO → RUNNING
-Sent message type=method_call sender=n/a destination=org.freedesktop.systemd1 path=/org/freedesktop/systemd1 interface=org.freedesktop.systemd1.Manager member=StartTransientUnit cookie=3 reply_cookie=0 signature=ssa(sv)a(sa(sv)) error-name=n/a error-message=n/a
-Got message type=error sender=org.freedesktop.DBus destination=:1.5 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
-Failed to start transient scope unit: The permission of the setuid helper is not correct
-Bus n/a: changing state RUNNING → CLOSED
-Couldn't allocate a scope unit for this test, proceeding without.
-test-execute: /sys is mounted read-only, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-execute: /sys is mounted read-only, skipping tests.
 ```
 
 </details>
@@ -6073,37 +7674,6 @@ testing user-65535.journal
 
 </details>
 
-<a id="command-185"></a>
-
-<details>
-<summary>test-journal-flush — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-2 × test-journal-flush: No journal entry found, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-journal-flush
-```
-
-**Output:**
-
-```text
-/* test_journal_flush_compact */
-test-journal-flush: No journal entry found, skipping tests.
-/* test_journal_flush */
-```
-
-**Upstream skip messages:**
-
-```text
-2 × test-journal-flush: No journal entry found, skipping tests.
-```
-
-</details>
-
 <a id="command-186"></a>
 
 <details>
@@ -6543,45 +8113,6 @@ Found keymap: windowkeys
 
 </details>
 
-<a id="command-200"></a>
-
-<details>
-<summary>test-kexec — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × test-kexec: No kernel image found on this system, skipping tests: No such file or directory
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-kexec
-```
-
-**Output:**
-
-```text
-/* test_system_kernel */
-test-kexec: No kernel image found on this system, skipping tests: No such file or directory
-/* test_zboot_synthetic */
-Loaded shared library 'libz.so.1' via dlopen().
-gzip compression finished (512 -> 26 bytes, 5.1%)
-Detected ZBOOT image '/tmp/test-kexec-zboot.BmKFZa' (compression=gzip, offset=64, size=26)
-/* test_gzip_round_trip */
-gzip compression finished (4096 -> 40 bytes, 1.0%)
-Detected gzip-compressed kernel '/tmp/test-kexec-gz.FlO0l8', decompressing.
-gzip decompression finished (40 -> 4096 bytes, 10240.0%)
-/* test_passthrough_unrecognized */
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-kexec: No kernel image found on this system, skipping tests: No such file or directory
-```
-
-</details>
-
 <a id="command-201"></a>
 
 <details>
@@ -6913,50 +8444,6 @@ LLDP Rx: One or more mandatory TLV missing in datagram. Ignoring.
 
 </details>
 
-<a id="command-211"></a>
-
-<details>
-<summary>test-load-fragment — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-The recorded output reports an upstream skip.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-load-fragment
-```
-
-**Output:**
-
-```text
-Failed to start transient scope unit: The permission of the setuid helper is not correct
-Couldn't allocate a scope unit for this test, proceeding without.
-/* test_config_parse_rlimit */
-fake:1: Failed to parse LimitNOFILE=10:20:30, ignoring: Invalid argument
-fake:1: Failed to parse LimitNOFILE=wat:wat, ignoring: Invalid argument
-fake:1: Failed to parse LimitNOFILE=66:wat, ignoring: Invalid argument
-fake:1: Soft resource limit chosen higher than hard limit, ignoring: 200:100
-/* test_config_parse_capability_set */
-FinalKillSignal=SIGNAL
-WatchdogSignal=SIGNAL
-RuntimeMaxSec=SECONDS
-RuntimeRandomizedExtraSec=SECONDS
-TimeoutStopSec=SECONDS
-OOMPolicy=OTHER
-
-[Install]
-Alias=OTHER
-WantedBy=OTHER
-RequiredBy=OTHER
-UpheldBy=OTHER
-Also=OTHER
-DefaultInstance=OTHER
-```
-
-</details>
-
 <a id="command-212"></a>
 
 <details>
@@ -7030,54 +8517,6 @@ windowkeys
 C.UTF-8
 en_US.UTF-8
 zh_CN.UTF-8
-```
-
-</details>
-
-<a id="command-214"></a>
-
-<details>
-<summary>test-localed-util — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-2 × test-localed-util: keymaps are not installed, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-localed-util
-```
-
-**Output:**
-
-```text
-Reading /usr/lib/systemd/tests/unit-tests/systemd-runtest.env failed, ignoring: No such file or directory
-/* test_x11_context_normalize */
-/* test_x11_convert_to_vconsole */
-/* test empty layout (:) */
-/* test leading-comma layout */
-/* test without variant, new mapping (es:) */
-Found legacy keymap es with score 12
-/* test with unknown variant, new mapping (es:foobar) */
-/* test leading-dash keymap */
-/* test with known variant, new mapping (es:dvorak) */
-/* test with old mapping (fr:latin9) */
-/* test with a compound mapping (ru,us) */
-/* test with a simple mapping (us) */
-/* test with a converted keymap (gh:) */
-test-localed-util: keymaps are not installed, skipping tests.
-/* test_find_legacy_keymap */
-Found legacy keymap pl2 with score 12
-Found legacy keymap pl2 with score 7
-/* test_find_converted_keymap */
-/* test_find_language_fallback */
-```
-
-**Upstream skip messages:**
-
-```text
-2 × test-localed-util: keymaps are not installed, skipping tests.
 ```
 
 </details>
@@ -7279,56 +8718,6 @@ user_state: 6 → (null) → -22
 
 ```text
 /* test_session_id_valid */
-```
-
-</details>
-
-<a id="command-222"></a>
-
-<details>
-<summary>test-loop-util — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-5 × Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
-2 × Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, skipping tests.
-1 × Fri 2026-12-11 04:40:48 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-loop-util
-```
-
-**Output:**
-
-```text
-Fri 2026-12-11 04:40:47 UTC (1277) /* test_partscan_required_for_nested_mbr */
-Fri 2026-12-11 04:40:47 UTC (1277) Found container virtualization podman.
-Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
-Fri 2026-12-11 04:40:47 UTC (1277) /* test_partscan_required_for_nested_gpt */
-Fri 2026-12-11 04:40:47 UTC (1277) /* test_partscan_not_needed_without_partition_table */
-Fri 2026-12-11 04:40:47 UTC (1277) /* test_partscan_required */
-Fri 2026-12-11 04:40:48 UTC (1277) Found for designator swap: encrypted+encryptedwithintegrity+unprotected+unused.
-Fri 2026-12-11 04:40:48 UTC (1277) Found for designator root-verity: absent.
-Fri 2026-12-11 04:40:48 UTC (1277) Found for designator usr-verity: absent.
-Fri 2026-12-11 04:40:48 UTC (1277) Found for designator root-verity-sig: absent.
-Fri 2026-12-11 04:40:48 UTC (1277) Found for designator usr-verity-sig: absent.
-Fri 2026-12-11 04:40:48 UTC (1277) Found for designator tmp: absent.
-Fri 2026-12-11 04:40:48 UTC (1277) Found for designator var: absent.
-Fri 2026-12-11 04:40:48 UTC (1277) Failed to flush block device cache, ignoring: Inappropriate ioctl for device
-Fri 2026-12-11 04:40:48 UTC (1277) No type detected on partition /var/tmp/.#sfdisk35f454e2c430456c4
-Fri 2026-12-11 04:40:48 UTC (1277) No type detected on partition /var/tmp/.#sfdisk35f454e2c430456c5
-Fri 2026-12-11 04:40:48 UTC (1277) No type detected on partition /var/tmp/.#sfdisk35f454e2c430456c3
-Fri 2026-12-11 04:40:48 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-5 × Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
-2 × Fri 2026-12-11 04:40:47 UTC (1277) test-loop-util: Test not supported in a container/chroot, skipping tests.
-1 × Fri 2026-12-11 04:40:48 UTC (1277) test-loop-util: Test not supported in a container/chroot, requires udev/uevent notifications, skipping tests.
 ```
 
 </details>
@@ -7787,58 +9176,6 @@ mnt ids of /dev is 341.
 
 ```text
 /* test_mstack */
-```
-
-</details>
-
-<a id="command-240"></a>
-
-<details>
-<summary>test-namespace — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × test-namespace: not in initial user namespace or missing CAP_SYS_ADMIN, skipping tests.
-1 × test-namespace: in container, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-namespace
-```
-
-**Output:**
-
-```text
-/* test_detach_mount_namespace_harder */
-/* test_namespace_get_leader */
-PID hierarchy: 1330 ← 1333 ← 1334
-/* test_process_is_owned_by_uid */
-/* test_namespace_open_by_id */
-test-namespace: not in initial user namespace or missing CAP_SYS_ADMIN, skipping tests.
-/* test_userns_get_base_uid */
-/* test_namespace_is_init */
-In root namespace of type 'net': yes
-In root namespace of type 'mnt': don't know
-In root namespace of type 'pid': no
-In root namespace of type 'user': yes
-In root namespace of type 'uts': no
-In root namespace of type 'time': yes
-/* test_idmapping_supported */
-/* test_protect_kernel_logs */
-test-namespace: in container, skipping tests.
-/* test_fd_is_namespace */
-/* test_ipcns */
-/* test_netns */
-/* test_tmpdir */
-/* test_namespace_cleanup_tmpdir */
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-namespace: not in initial user namespace or missing CAP_SYS_ADMIN, skipping tests.
-1 × test-namespace: in container, skipping tests.
 ```
 
 </details>
@@ -8360,40 +9697,6 @@ timezone_mode: 6 → (null) → -22
 
 </details>
 
-<a id="command-256"></a>
-
-<details>
-<summary>test-nsresource — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × test-nsresource: systemd-nsresourced cannot be reached, skipping tests: No such file or directory
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-nsresource
-```
-
-**Output:**
-
-```text
-/* test_delegatetap */
-Successfully forked off '(sd-mkuserns)' as PID 1957.
-PR_SET_MM_ARG_START failed: Operation not permitted
-json-stream: Failed to connect to /run/systemd/io.systemd.NamespaceResource: No such file or directory
-Failed to connect to namespace resource manager: No such file or directory
-test-nsresource: systemd-nsresourced cannot be reached, skipping tests: No such file or directory
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-nsresource: systemd-nsresourced cannot be reached, skipping tests: No such file or directory
-```
-
-</details>
-
 <a id="command-257"></a>
 
 <details>
@@ -8515,60 +9818,6 @@ Reading passwd entries from /etc/passwd...
 name_to_uid_offline: root → 0: Success
 Reading group entries from /etc/group...
 name_to_gid_offline: root → 0: Success
-```
-
-</details>
-
-<a id="command-262"></a>
-
-<details>
-<summary>test-oomd-util — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-2 × test-oomd-util: system does not support pressure, skipping tests.
-1 × test-oomd-util: Failed to enter a test cgroup scope, skipping tests: Read-only file system
-1 × test-oomd-util: Failed to enter cgroup root, skipping tests: Read-only file system
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-oomd-util
-```
-
-**Output:**
-
-```text
-/* test_oomd_fetch_cgroup_oom_preference */
-test-oomd-util: system does not support pressure, skipping tests.
-/* test_oomd_sort_cgroups */
-Failed to get owner/group from /boop.slice: No such file or directory
-Failed to get owner/group from /herp.slice: No such file or directory
-Failed to get owner/group from /herp.slice/derp.scope/sheep.service: No such file or directory
-Failed to get owner/group from /omitted.slice: No such file or directory
-Failed to get owner/group from /avoid.slice: No such file or directory
-Bus n/a: changing state OPENING → AUTHENTICATING
-Bus n/a: changing state AUTHENTICATING → HELLO
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
-Got message type=method_return sender=org.freedesktop.DBus destination=:1.7 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
-Bus n/a: changing state HELLO → RUNNING
-Sent message type=method_call sender=n/a destination=org.freedesktop.systemd1 path=/org/freedesktop/systemd1 interface=org.freedesktop.systemd1.Manager member=StartTransientUnit cookie=3 reply_cookie=0 signature=ssa(sv)a(sa(sv)) error-name=n/a error-message=n/a
-Got message type=error sender=org.freedesktop.DBus destination=:1.7 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
-Failed to start transient scope unit: The permission of the setuid helper is not correct
-Bus n/a: changing state RUNNING → CLOSED
-Couldn't allocate a scope unit for this test, proceeding without.
-test-oomd-util: Failed to enter a test cgroup scope, skipping tests: Read-only file system
-test-oomd-util: Failed to enter cgroup root, skipping tests: Read-only file system
-/* test_oomd_cgroup_kill */
-```
-
-**Upstream skip messages:**
-
-```text
-2 × test-oomd-util: system does not support pressure, skipping tests.
-1 × test-oomd-util: Failed to enter a test cgroup scope, skipping tests: Read-only file system
-1 × test-oomd-util: Failed to enter cgroup root, skipping tests: Read-only file system
 ```
 
 </details>
@@ -8809,110 +10058,6 @@ test_valid_item: "ipv6:tcp:0" ok
 
 </details>
 
-<a id="command-270"></a>
-
-<details>
-<summary>test-parse-util — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × test-parse-util: locale de_DE.utf8 not found, skipping tests: No such file or directory
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-parse-util
-```
-
-**Output:**
-
-```text
-/* test_safe_atolli */
-/* test_safe_atou_bounded */
-/* test_parse_range */
-/* test_parse_size_si */
-/* test_parse_size_iec */
-/* test_parse_mode */
-/* test_parse_pid */
-/* test_parse_boolean */
-/* test_parse_errno */
-/* test_parse_nice */
-/* test_safe_atod */
-test-parse-util: locale de_DE.utf8 not found, skipping tests: No such file or directory
-/* test_safe_atoux64 */
-/* test_safe_atoi64 */
-/* test_safe_atou64 */
-/* test_safe_atoux16 */
-/* test_safe_atoi16 */
-/* test_safe_atou16 */
-/* test_parse_capability_set */
-/* test_nft_identifier_valid */
-/* test_parse_loadavg_fixed_point */
-/* test_parse_mtu */
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-parse-util: locale de_DE.utf8 not found, skipping tests: No such file or directory
-```
-
-</details>
-
-<a id="command-271"></a>
-
-<details>
-<summary>test-path — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-path: Failed to start service path-directorynotempty.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-mycustomunit.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-modified.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-changed.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-existsglob.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-exists.service: failed/resources, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-path
-```
-
-**Output:**
-
-```text
-/* test_path_makedirectory_directorymode */
-Failed to start transient scope unit: The permission of the setuid helper is not correct
-Couldn't allocate a scope unit for this test, proceeding without.
-/* test_path_directorynotempty */
-line 339: path-directorynotempty.path: state = running; result = success (left: 29998540)
-line 339: path-directorynotempty.service: state = dead; result = success
-/* test_path_exists */
-line 162: path-exists.path: state = running; result = success (left: 29998561)
-line 162: path-exists.service: state = dead; result = success
--.slice: Failed to enable/disable controllers on cgroup /, ignoring: Read-only file system
-app.slice: Failed to create cgroup /app.slice: Read-only file system
-path-exists.service: Failed to spawn 'start' task: Read-only file system
-path-exists.service: Failed with result 'resources'.
-line 162: path-exists.path: state = running; result = success (left: 29997614)
-line 162: path-exists.service: state = failed; result = resources
-test-path: Failed to start service path-exists.service: failed/resources, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-path: Failed to start service path-directorynotempty.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-mycustomunit.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-modified.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-changed.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-existsglob.service: failed/resources, skipping tests.
-1 × test-path: Failed to start service path-exists.service: failed/resources, skipping tests.
-```
-
-</details>
-
 <a id="command-272"></a>
 
 <details>
@@ -8983,54 +10128,6 @@ default user PATH: /usr/local/bin:/usr/bin
 /usr/lib/systemd/tests/unit-tests/test-path-util
 /usr/bin/sh
 /tmp/test-BcTad0
-```
-
-</details>
-
-<a id="command-274"></a>
-
-<details>
-<summary>test-pe-binary — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-pe-binary: slow tests disabled, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-pe-binary
-```
-
-**Output:**
-
-```text
-/* test_uki_hash_empty_pe_does_not_reject */
-Loaded shared library 'libcrypto.so.4' via dlopen().
-/* test_uki_hash_one_bad_among_many_rejected */
-Hashing 16 @ 408 → 424
-Section .linux with SHA256 is 374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb.
-Hashing 0 @ 0 → 0
-Section VirtualSize exceeds SizeOfRawData by 67108865 bytes (cap 67108864); refusing to hash.
-/* test_uki_hash_canonical_42344_reproducer_pattern */
-/* test_pe_load_sections_multi_all_valid */
-/* test_pe_load_sections_zero_sections */
-/* test_pe_load_sections_uint32_overflow_sum */
-PE section raw data exceeds file size.
-/* test_pe_load_sections_size_zero_pointer_zero */
-/* test_pe_load_sections_size_zero_with_huge_pointer */
-/* test_pe_load_sections_pointer_way_past_eof */
-/* test_pe_load_sections_section_past_eof_by_one */
-/* test_pe_load_sections_section_exactly_fills_file */
-/* test_pe_load_sections_valid_in_bounds */
-/* test_pe_load_headers_optional_header_too_small */
-Optional header too small.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-pe-binary: slow tests disabled, skipping tests.
 ```
 
 </details>
@@ -9182,52 +10279,6 @@ Successfully forked off '(test-pidref-kill)' as PID 2022.
 
 ```text
 /* test_build_password_packet */
-```
-
-</details>
-
-<a id="command-280"></a>
-
-<details>
-<summary>test-pressure — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-3 × test-pressure: can't issue transient unit call, skipping tests: Input/output error
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-pressure
-```
-
-**Output:**
-
-```text
-/* test_real_io_pressure */
-Bus n/a: changing state UNSET → OPENING
-sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
-Bus n/a: changing state OPENING → AUTHENTICATING
-Bus n/a: changing state AUTHENTICATING → HELLO
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
-Got message type=method_return sender=org.freedesktop.DBus destination=:1.15 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
-Got message type=error sender=org.freedesktop.DBus destination=:1.17 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
-test-pressure: can't issue transient unit call, skipping tests: Input/output error
-Bus n/a: changing state RUNNING → CLOSED
-/* test_fake_io_pressure */
-pressure event: fifo event source
-pressure event: socket event source
-/* test_fake_cpu_pressure */
-/* test_fake_memory_pressure */
-Trimmed 3.9K from memory pool 0x3fb1c92c20. (0B left)
-Trimmed 3.9K from memory pool 0x3fb1c92c40. (0B left)
-```
-
-**Upstream skip messages:**
-
-```text
-3 × test-pressure: can't issue transient unit call, skipping tests: Input/output error
 ```
 
 </details>
@@ -9400,43 +10451,6 @@ PID2039 $PATH: '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'
 
 </details>
 
-<a id="command-286"></a>
-
-<details>
-<summary>test-procfs-util — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-procfs-util: can't set tasks limit, skipping tests: Read-only file system
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-procfs-util
-```
-
-**Output:**
-
-```text
-Current system CPU time: 2d 4h 54min 58.680000s
-Current CPU ticks: user=13999053 nice=420 system=4700256 idle=1069696201 iowait=910696 irq=235399 softirq=114740 steal=0
-Current memory usage: 694.7M
-Current number of tasks: 245
-kernel.pid_max: 4194304
-kernel.threads-max: 256991
-Limit of tasks: 256991
-Reducing limit by one to 256990…
-test-procfs-util: can't set tasks limit, skipping tests: Read-only file system
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-procfs-util: can't set tasks limit, skipping tests: Read-only file system
-```
-
-</details>
-
 <a id="command-287"></a>
 
 <details>
@@ -9511,67 +10525,6 @@ mock: json-stream: Sending message: {"return":{},"id":4}
 mock: Fiber finished executing
 json-stream: Received message: {"return":{},"id":4}
 client: Fiber finished executing
-```
-
-</details>
-
-<a id="command-290"></a>
-
-<details>
-<summary>test-qmp-client-qemu — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-3 × test-qmp-client-qemu: QEMU not found, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-qmp-client-qemu
-```
-
-**Output:**
-
-```text
-/* test_qmp_client_qemu_add_fd */
-test-qmp-client-qemu: QEMU not found, skipping tests.
-/* test_qmp_client_qemu_query_status */
-/* test_qmp_client_qemu_handshake_and_schema */
-```
-
-**Upstream skip messages:**
-
-```text
-3 × test-qmp-client-qemu: QEMU not found, skipping tests.
-```
-
-</details>
-
-<a id="command-291"></a>
-
-<details>
-<summary>test-qrcode-util — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × [0;1;39mtest-qrcode-util: not supported, skipping tests.[0m
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-qrcode-util
-```
-
-**Output:**
-
-```text
-[0;1;39mtest-qrcode-util: not supported, skipping tests.[0m
-```
-
-**Upstream skip messages:**
-
-```text
-1 × [0;1;39mtest-qrcode-util: not supported, skipping tests.[0m
 ```
 
 </details>
@@ -9683,36 +10636,6 @@ raw_clone: 0 getpid()→2073 getpid()→2073
 
 </details>
 
-<a id="command-296"></a>
-
-<details>
-<summary>test-recurse-dir — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-recurse-dir: nftw mountpoint detection produces false-positives on overlayfs, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-recurse-dir
-```
-
-**Output:**
-
-```text
-/* test_must_be_flags */
-test-recurse-dir: nftw mountpoint detection produces false-positives on overlayfs, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-recurse-dir: nftw mountpoint detection produces false-positives on overlayfs, skipping tests.
-```
-
-</details>
-
 <a id="command-297"></a>
 
 <details>
@@ -9732,37 +10655,6 @@ test-recurse-dir: nftw mountpoint detection produces false-positives on overlayf
 /* test_replace_var */
 ABCFFFFABCFFFFABC
 @@@foobar@xyz<<<HALLO>>>foobar@test@@testtest<<<TEST>>>...@@@
-```
-
-</details>
-
-<a id="command-298"></a>
-
-<details>
-<summary>test-reread-partition-table — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × test-reread-partition-table: test not available in container, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-reread-partition-table
-```
-
-**Output:**
-
-```text
-/* test_rereadpt */
-Found container virtualization podman.
-test-reread-partition-table: test not available in container, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-reread-partition-table: test not available in container, skipping tests.
 ```
 
 </details>
@@ -10149,35 +11041,6 @@ test_sd_device_one(/sys/devices/virtual/workqueue/writeback)
 
 </details>
 
-<a id="command-311"></a>
-
-<details>
-<summary>test-sd-device-monitor — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-sd-device-monitor: Running in container, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-sd-device-monitor
-```
-
-**Output:**
-
-```text
-test-sd-device-monitor: Running in container, skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-sd-device-monitor: Running in container, skipping tests.
-```
-
-</details>
-
 <a id="command-312"></a>
 
 <details>
@@ -10296,57 +11159,6 @@ sd_pid_get_cgroup(0) → /
 76: "/tmp/tester/.config/credstore.encrypted/suffix:/tmp/tester/run/credstore.encrypted/suffix:/tmp/tester/.local/lib/credstore.encrypted/suffix"
 77: "/tmp/tester"
 77: "/tmp/tester/suffix"
-```
-
-</details>
-
-<a id="command-316"></a>
-
-<details>
-<summary>test-seccomp — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-1 × (memory-deny-write-execute): shmat() is already disabled, skipping tests: Permission denied
-3 × test-seccomp: Running in container, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-seccomp
-```
-
-**Output:**
-
-```text
-/* test_seccomp_suppress_sync */
-Loaded shared library 'libseccomp.so.2' via dlopen().
-Successfully forked off '(suppress-sync)' as PID 2126.
-Skipping PR_SET_MM, as we don't have privileges.
-Failed to add filter for system call sync_file_range2, ignoring: Numerical argument out of domain
-Failed to add filter for open: Numerical argument out of domain
-'(suppress-sync)' succeeded.
-seccomp-arch: mips64-n32 → 0xa0000008 → mips64-n32
-seccomp-arch: mips-le → 0x40000008 → mips-le
-seccomp-arch: mips64-le → 0xc0000008 → mips64-le
-seccomp-arch: mips64-le-n32 → 0xe0000008 → mips64-le-n32
-seccomp-arch: parisc → 0xf → parisc
-seccomp-arch: parisc64 → 0x8000000f → parisc64
-seccomp-arch: ppc → 0x14 → ppc
-seccomp-arch: ppc64 → 0x80000015 → ppc64
-seccomp-arch: ppc64-le → 0xc0000015 → ppc64-le
-seccomp-arch: riscv64 → 0xc00000f3 → riscv64
-seccomp-arch: s390 → 0x16 → s390
-seccomp-arch: s390x → 0x80000016 → s390x
-/* test_seccomp_arch_to_string */
-/* test_parse_syscall_and_errno */
-```
-
-**Upstream skip messages:**
-
-```text
-1 × (memory-deny-write-execute): shmat() is already disabled, skipping tests: Permission denied
-3 × test-seccomp: Running in container, skipping tests.
 ```
 
 </details>
@@ -11289,56 +12101,6 @@ Hello world
 
 </details>
 
-<a id="command-347"></a>
-
-<details>
-<summary>test-time-util — PASS + upstream skips (exit 0)</summary>
-
-- Environment: **E1**
-
-2 × test-time-util: slow tests are disabled, skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-time-util
-```
-
-**Output:**
-
-```text
-realtime=1796964082918731
-monotonic=1358740352853
-boottime=1358740352853
-/* test_parse_birth_date */
-/* test_parse_calendar_date */
-/* test_mktime_or_timegm_usec */
-/* test_timezone_offset_change */
-TZ=Africa/Casablanca, tzname[0]=+00, tzname[1]=+00
-/* test_usec_sub_unsigned */
-/* test_usec_add */
-/* test_get_timezones */
-/* test_timezone_is_valid */
-/* test_verify_timezone */
-/* test_format_timespan */
-/* test_format_timespan_accuracy accuracy=1 */
-/* test_format_timespan_accuracy accuracy=1000 */
-/* test_format_timespan_accuracy accuracy=1000000 */
-/* test_parse_nsec */
-/* test_parse_time */
-/* test_parse_sec_def_infinity */
-/* test_parse_sec_fix_0 */
-/* test_parse_sec */
-```
-
-**Upstream skip messages:**
-
-```text
-2 × test-time-util: slow tests are disabled, skipping tests.
-```
-
-</details>
-
 <a id="command-348"></a>
 
 <details>
@@ -11680,30 +12442,6 @@ bbb
 
 </details>
 
-<a id="command-360"></a>
-
-<details>
-<summary>test-udev.py — UPSTREAM SKIP (exit 77)</summary>
-
-- File / descriptor: <code>/usr/lib/systemd/tests/unit-tests/test-udev.py</code>
-- Environment: **E1**
-
-The recorded output reports an upstream skip.
-
-**Command and arguments:**
-
-```sh
-python3 /usr/lib/systemd/tests/unit-tests/test-udev.py
-```
-
-**Output:**
-
-```text
-Running in a container, skipping the test
-```
-
-</details>
-
 <a id="command-361"></a>
 
 <details>
@@ -11882,43 +12620,6 @@ Cache rebuild skipped based on mtime.
 /path/a.service: symlink target name type "b@.service" does not match source, rejecting.
 /path/a@.slice: symlinks are not allowed for units of this type, rejecting.
 /path/a.slice: symlinks are not allowed for units of this type, rejecting.
-```
-
-</details>
-
-<a id="command-367"></a>
-
-<details>
-<summary>test-unit-name — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-The recorded output reports an upstream skip.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-unit-name
-```
-
-**Output:**
-
-```text
-Failed to start transient scope unit: The permission of the setuid helper is not correct
-Couldn't allocate a scope unit for this test, proceeding without.
-/* test_unit_name_prefix_equal */
-/* test_unit_name_from_dbus_path */
-/* test_unit_name_to_prefix */
-/* test_unit_name_path_unescape */
-/* test_unit_name_template */
-/* test_unit_name_escape */
--.mount
-/
-n/a
-foo-bar.mount
-/foo/bar
-waldoaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa_7736d9ed33c2ec55.mount
-foo@waldo.service
 ```
 
 </details>
@@ -12569,48 +13270,6 @@ Found entry '/tmp/Opcj9o/foo.v/quux_1_s390.raw' but previously found entry '/tmp
 
 </details>
 
-<a id="command-387"></a>
-
-<details>
-<summary>test-watch-pid — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-watch-pid: cgroupfs not available, skipping tests: Read-only file system
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/test-watch-pid
-```
-
-**Output:**
-
-```text
-Bus n/a: changing state UNSET → OPENING
-sd-bus: starting bus by connecting to /tmp/tester/private-system-bus...
-Bus n/a: changing state OPENING → AUTHENTICATING
-Bus n/a: changing state AUTHENTICATING → HELLO
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=Hello cookie=1 reply_cookie=0 signature=n/a error-name=n/a error-message=n/a
-Sent message type=method_call sender=n/a destination=org.freedesktop.DBus path=/org/freedesktop/DBus interface=org.freedesktop.DBus member=AddMatch cookie=2 reply_cookie=0 signature=s error-name=n/a error-message=n/a
-Got message type=method_return sender=org.freedesktop.DBus destination=:1.21 path=n/a interface=n/a member=n/a  cookie=1 reply_cookie=1 signature=s error-name=n/a error-message=n/a
-Bus n/a: changing state HELLO → RUNNING
-Sent message type=method_call sender=n/a destination=org.freedesktop.systemd1 path=/org/freedesktop/systemd1 interface=org.freedesktop.systemd1.Manager member=StartTransientUnit cookie=3 reply_cookie=0 signature=ssa(sv)a(sa(sv)) error-name=n/a error-message=n/a
-Got message type=error sender=org.freedesktop.DBus destination=:1.21 path=n/a interface=n/a member=n/a  cookie=4 reply_cookie=3 signature=s error-name=org.freedesktop.DBus.Error.Spawn.PermissionsInvalid error-message=The permission of the setuid helper is not correct
-Failed to start transient scope unit: The permission of the setuid helper is not correct
-Bus n/a: changing state RUNNING → CLOSED
-Couldn't allocate a scope unit for this test, proceeding without.
-test-watch-pid: cgroupfs not available, skipping tests: Read-only file system
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-watch-pid: cgroupfs not available, skipping tests: Read-only file system
-```
-
-</details>
-
 <a id="command-388"></a>
 
 <details>
@@ -12709,36 +13368,6 @@ In: '/bin/ls foo~', out: '/bin/ls foo~', expected: '/bin/ls foo~'
 
 </details>
 
-<a id="command-392"></a>
-
-<details>
-<summary>test-console-stdio — UPSTREAM SKIP (exit 77)</summary>
-
-- Environment: **E1**
-
-1 × test-console-stdio: Set SYSTEMD_TEST_CONSOLE=1 on a dedicated inactive VT., skipping tests.
-
-**Command and arguments:**
-
-```sh
-/usr/lib/systemd/tests/unit-tests/unsafe/test-console-stdio
-```
-
-**Output:**
-
-```text
-/* test_make_console_stdio */
-test-console-stdio: Set SYSTEMD_TEST_CONSOLE=1 on a dedicated inactive VT., skipping tests.
-```
-
-**Upstream skip messages:**
-
-```text
-1 × test-console-stdio: Set SYSTEMD_TEST_CONSOLE=1 on a dedicated inactive VT., skipping tests.
-```
-
-</details>
-
 <a id="command-393"></a>
 
 <details>
@@ -12784,4 +13413,4 @@ Failed to ping watchdog: No such file or directory
 
 </details>
 
-[Saved scripts, complete logs and original filename mapping](appendix.md).
+[Saved scripts and complete original logs](appendix.md).

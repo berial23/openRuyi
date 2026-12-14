@@ -266,7 +266,7 @@ Exit: **0**.
 
 ## Installed-test commands and results
 
-The complete command/result comparison remains below. **Individual command records, with all original output excerpts:** [x86_64: every command, argument and output](x86_64-commands-and-output.md) · [riscv64: every command, argument and output](riscv64-commands-and-output.md). These documents contain all executed entries for that architecture on one page; expand a named entry in place.
+The complete command/result comparison remains below. **Individual command records, with all original output excerpts:** [x86_64: every command, argument and output](x86_64-commands-and-output.md) · [riscv64: every command, argument and output](riscv64-commands-and-output.md). These architecture logs include skipped and failed command/output records, attempted prerequisite-limited probes, and every unexecuted candidate command with its reason and explicit output status.
 
 Successful commands and upstream skips are itemized below; full captured output is retained in the optional appendix.
 
@@ -281,7 +281,7 @@ The columns below contain the **actual recorded commands and arguments**, includ
 | <code>/usr/bin/modetest</code> | x86_64: <code>/usr/bin/modetest -M vmwgfx -c</code><br>riscv64: <code>/usr/bin/modetest -M spacemit -c</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
 
 <details>
-<summary>NOT RUN: hardware — 15 named entries</summary>
+<summary>Hardware-limited — 15 named entries, including a recorded probe</summary>
 
 **1 entries — prerequisite:** No accessible AMD AMDGPU device with a matching driver; actual card/permission probe is recorded in drm_environment. Required setup: AMD AMDGPU DRM device and matching kernel driver; read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC
 
@@ -317,11 +317,11 @@ The columns below contain the **actual recorded commands and arguments**, includ
 | <code>/usr/bin/tegra-vic-clear</code> | <code>/usr/bin/tegra-vic-clear</code> | NOT RUN: hardware | NOT RUN: hardware |
 | <code>/usr/bin/tegra-vic-flip</code> | <code>/usr/bin/tegra-vic-flip</code> | NOT RUN: hardware | NOT RUN: hardware |
 
-**1 entries — prerequisite:** The accessible vmwgfx card fails the actual drmWaitVBlank ioctl; opening/enumerating the node does not provide a working VBlank test target. Required setup: active CRTC/display with working VBlank interrupts; DRM driver/card supporting drmWaitVBlank; actual failed ioctl output retained
+**1 entries — prerequisite:** The accessible DRM card fails the actual drmWaitVBlank ioctl; opening/enumerating the node does not provide a working VBlank test target. Required setup: active CRTC/display with working VBlank interrupts; DRM driver/card supporting drmWaitVBlank; actual failed ioctl output retained
 
 | Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
 |---|---|---|---|
-| <code>/usr/bin/vbltest</code> | <code>/usr/bin/vbltest</code> | NOT RUN: hardware | NOT RUN: hardware |
+| <code>/usr/bin/vbltest</code> | <code>/usr/bin/vbltest</code> | Hardware-limited; probe exit 255 | Hardware-limited; probe exit 255 |
 
 </details>
 

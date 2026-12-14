@@ -2,13 +2,19 @@
 
 [Return to the reviewer report](README.md#test-results).
 
-Every executed installed-test entry is recorded below, including its exact arguments, environment, final result, exit status, prerequisites and the complete output excerpt retained in the original report. No entry is hidden behind numbered pages. The main report separately lists every unexecuted entry, candidate command and missing prerequisite; those entries have no process output.
+This architecture log includes every installed entry: successful commands, upstream skips, failures, hardware-limited probes and commands not run because prerequisites were missing. Recorded output is retained when a process ran; entries not executed explicitly have no process output. No result is hidden behind numbered pages.
 
-**1 executed entries:** 1 passed.
+**1 installed entries:** 1 passed.
 
-## Individual command records
+Recorded process runs: **1** (including **0** prerequisite-limited probes); not executed: **0**.
 
-Expand a named entry to read its command and output. Failed entries are expanded by default.
+## Skipped, prerequisite-limited and failed entries
+
+**No skipped, failed or prerequisite-limited installed entries were recorded for this architecture.**
+
+## Passed command records
+
+The original successful command records and their output excerpts are retained below.
 
 <a id="command-1"></a>
 
@@ -41,4 +47,4 @@ after realtime:
 
 </details>
 
-[Saved scripts, complete logs and original filename mapping](appendix.md).
+[Saved scripts and complete original logs](appendix.md).

@@ -318,7 +318,7 @@ Installation / payload / smoke: **NOT RUN — build failed**.
 
 ## Installed-test commands and results
 
-No installed-test process ran in the ON profiles; all candidate commands and missing prerequisites are listed below.
+**Architecture logs, including unexecuted commands and build-time skips/failures:** [x86_64 log](x86_64-commands-and-output.md) · [riscv64 log](riscv64-commands-and-output.md).
 
 [riscv64 ON: build commands and failing check output](riscv64-build-output.md).
 
