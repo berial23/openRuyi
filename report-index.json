@@ -2,573 +2,240 @@
   "packages": [
     {
       "package": "systemd",
-      "version": "262.2",
-      "PR_url": "https://github.com/openRuyi-Project/openRuyi/pull/2003",
-      "PR_head": "ae67239371cdd010bb151537708911c22328df61",
-      "tested_commits": [
-        "606b92e605d4868493a6a378dcd8622df666c194"
+      "main_report_bytes": 397896,
+      "unique_test_entries": 810,
+      "architecture_test_entries": 1620,
+      "installed_paths_documented": 4878,
+      "profiles": [
+        {
+          "package": "systemd",
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 3,
+          "build": "PASS"
+        },
+        {
+          "package": "systemd",
+          "architecture": "x86_64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 3,
+          "build": "PASS"
+        },
+        {
+          "package": "systemd",
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 3,
+          "build": "PASS"
+        },
+        {
+          "package": "systemd",
+          "architecture": "riscv64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 3,
+          "build": "PASS"
+        }
       ],
-      "current_PR_package_matches_tested_inputs": true
+      "same_page_command_tables": true,
+      "same_page_full_file_names": true
     },
     {
       "package": "dbus",
-      "version": "1.16.6",
-      "PR_url": "https://github.com/openRuyi-Project/openRuyi/pull/2002",
-      "PR_head": "773e40a2ce5cfe6d54b14248ad3289f1d224825e",
-      "tested_commits": [
-        "15b70e2bde11d2b505b111a9f9139427e517990a"
+      "main_report_bytes": 51632,
+      "unique_test_entries": 65,
+      "architecture_test_entries": 130,
+      "installed_paths_documented": 476,
+      "profiles": [
+        {
+          "package": "dbus",
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "dbus",
+          "architecture": "x86_64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "dbus",
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "dbus",
+          "architecture": "riscv64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        }
       ],
-      "current_PR_package_matches_tested_inputs": true
+      "same_page_command_tables": true,
+      "same_page_full_file_names": true
     },
     {
       "package": "libdrm",
-      "version": "2.4.134",
-      "PR_url": "https://github.com/openRuyi-Project/openRuyi/pull/2099",
-      "PR_head": "fc22ac1a4561443d22af57972facd005439bad05",
-      "tested_commits": [
-        "66bf3b1dccf5cfe230ce96bd406a67393af82d64"
+      "main_report_bytes": 13949,
+      "unique_test_entries": 19,
+      "architecture_test_entries": 38,
+      "installed_paths_documented": 38,
+      "profiles": [
+        {
+          "package": "libdrm",
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "libdrm",
+          "architecture": "x86_64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "libdrm",
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "libdrm",
+          "architecture": "riscv64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        }
       ],
-      "current_PR_package_matches_tested_inputs": true
+      "same_page_command_tables": true,
+      "same_page_full_file_names": true
     },
     {
       "package": "mesa",
-      "version": "26.3.1",
-      "PR_url": "https://github.com/openRuyi-Project/openRuyi/pull/2100",
-      "PR_head": "2545a548efc51ec89d49df9fd85a5f1f8bd09e67",
-      "tested_commits": [
-        "78a3c527b4561326d06fee310ec4cf1482487cec"
+      "main_report_bytes": 17141,
+      "unique_test_entries": 9,
+      "architecture_test_entries": 9,
+      "installed_paths_documented": 10,
+      "profiles": [
+        {
+          "package": "mesa",
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "mesa",
+          "architecture": "x86_64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "mesa",
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "mesa",
+          "architecture": "riscv64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 0,
+          "build": "FAIL"
+        }
       ],
-      "current_PR_package_matches_tested_inputs": true
+      "same_page_command_tables": true,
+      "same_page_full_file_names": true
     },
     {
       "package": "rtkit",
-      "version": "0.14",
-      "PR_url": "https://github.com/openRuyi-Project/openRuyi/pull/2101",
-      "PR_head": "b9c1785805d4fbdcf828088584d350690d6f94a4",
-      "tested_commits": [
-        "6aa0dc14de399866805b9841617a1cea6998689c"
+      "main_report_bytes": 8902,
+      "unique_test_entries": 1,
+      "architecture_test_entries": 2,
+      "installed_paths_documented": 2,
+      "profiles": [
+        {
+          "package": "rtkit",
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "rtkit",
+          "architecture": "x86_64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "rtkit",
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "rtkit",
+          "architecture": "riscv64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        }
       ],
-      "current_PR_package_matches_tested_inputs": true
+      "same_page_command_tables": true,
+      "same_page_full_file_names": true
     },
     {
       "package": "pipewire",
-      "version": "1.5.84",
-      "PR_url": "https://github.com/openRuyi-Project/openRuyi/pull/2102",
-      "PR_head": "f7f02d924bb16cba6dcaebc03f9fd7c24c670314",
-      "tested_commits": [
-        "bb74102b8a1c663f3171e134b67b050cd7f7e5db"
+      "main_report_bytes": 43393,
+      "unique_test_entries": 59,
+      "architecture_test_entries": 118,
+      "installed_paths_documented": 170,
+      "profiles": [
+        {
+          "package": "pipewire",
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "pipewire",
+          "architecture": "x86_64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "pipewire",
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        },
+        {
+          "package": "pipewire",
+          "architecture": "riscv64",
+          "mode": "ON",
+          "installation_and_smoke_commands": 2,
+          "build": "PASS"
+        }
       ],
-      "current_PR_package_matches_tested_inputs": true
+      "same_page_command_tables": true,
+      "same_page_full_file_names": true
     }
   ],
-  "profiles": [
-    {
-      "package": "systemd",
-      "architecture": "x86_64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 2439
-      },
-      "phase_commands_documented": 8,
-      "archive_members_documented": 81,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "systemd",
-      "architecture": "x86_64",
-      "mode": "ON",
-      "entries_expected": 810,
-      "entries_documented": 810,
-      "final_counts": {
-        "BLOCKED_ENVIRONMENT": 399,
-        "BLOCKED_MANUAL": 16,
-        "PASS": 356,
-        "BLOCKED_HARDWARE": 1,
-        "SKIP_UPSTREAM": 19,
-        "PASS_WITH_UPSTREAM_SKIPS": 19
-      },
-      "files": {
-        "installed_files": 2439,
-        "listed_files": 2439,
-        "groups": {
-          "data-or-configuration": 1471,
-          "suite-definition": 73,
-          "integration-harness-or-helper": 68,
-          "symlink": 81,
-          "test-entry": 737,
-          "integration-unit-payload-helper": 4,
-          "helper": 5
-        }
-      },
-      "phase_commands_documented": 62,
-      "archive_members_documented": 541,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "systemd",
-      "architecture": "riscv64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 2439
-      },
-      "phase_commands_documented": 8,
-      "archive_members_documented": 25,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "systemd",
-      "architecture": "riscv64",
-      "mode": "ON",
-      "entries_expected": 810,
-      "entries_documented": 810,
-      "final_counts": {
-        "BLOCKED_ENVIRONMENT": 399,
-        "BLOCKED_MANUAL": 16,
-        "PASS": 356,
-        "BLOCKED_HARDWARE": 1,
-        "SKIP_UPSTREAM": 19,
-        "PASS_WITH_UPSTREAM_SKIPS": 19
-      },
-      "files": {
-        "installed_files": 2439,
-        "listed_files": 2439,
-        "groups": {
-          "data-or-configuration": 1471,
-          "suite-definition": 73,
-          "integration-harness-or-helper": 68,
-          "symlink": 81,
-          "test-entry": 737,
-          "integration-unit-payload-helper": 4,
-          "helper": 5
-        }
-      },
-      "phase_commands_documented": 67,
-      "archive_members_documented": 636,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "dbus",
-      "architecture": "x86_64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 236
-      },
-      "phase_commands_documented": 7,
-      "archive_members_documented": 44,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "dbus",
-      "architecture": "x86_64",
-      "mode": "ON",
-      "entries_expected": 65,
-      "entries_documented": 65,
-      "final_counts": {
-        "PASS_WITH_UPSTREAM_SKIPS": 14,
-        "SKIP_UPSTREAM": 6,
-        "PASS": 44,
-        "BLOCKED_MANUAL": 1
-      },
-      "files": {
-        "installed_files": 238,
-        "listed_files": 238,
-        "groups": {
-          "helper": 5,
-          "data-or-configuration": 136,
-          "symlink": 2,
-          "descriptor-program": 30,
-          "test-entry": 5,
-          "descriptor": 60
-        }
-      },
-      "phase_commands_documented": 15,
-      "archive_members_documented": 201,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "dbus",
-      "architecture": "riscv64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 236
-      },
-      "phase_commands_documented": 7,
-      "archive_members_documented": 23,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "dbus",
-      "architecture": "riscv64",
-      "mode": "ON",
-      "entries_expected": 65,
-      "entries_documented": 65,
-      "final_counts": {
-        "PASS_WITH_UPSTREAM_SKIPS": 14,
-        "SKIP_UPSTREAM": 6,
-        "PASS": 43,
-        "BLOCKED_MANUAL": 1,
-        "FAIL": 1
-      },
-      "files": {
-        "installed_files": 238,
-        "listed_files": 238,
-        "groups": {
-          "helper": 5,
-          "data-or-configuration": 136,
-          "symlink": 2,
-          "descriptor-program": 30,
-          "test-entry": 5,
-          "descriptor": 60
-        }
-      },
-      "phase_commands_documented": 15,
-      "archive_members_documented": 206,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "libdrm",
-      "architecture": "x86_64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 19
-      },
-      "phase_commands_documented": 7,
-      "archive_members_documented": 65,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "libdrm",
-      "architecture": "x86_64",
-      "mode": "ON",
-      "entries_expected": 19,
-      "entries_documented": 19,
-      "final_counts": {
-        "BLOCKED_HARDWARE": 15,
-        "PASS": 3,
-        "BLOCKED_MANUAL": 1
-      },
-      "files": {
-        "installed_files": 19,
-        "listed_files": 19,
-        "groups": {
-          "test-entry": 19
-        }
-      },
-      "phase_commands_documented": 11,
-      "archive_members_documented": 75,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "libdrm",
-      "architecture": "riscv64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 19
-      },
-      "phase_commands_documented": 7,
-      "archive_members_documented": 23,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "libdrm",
-      "architecture": "riscv64",
-      "mode": "ON",
-      "entries_expected": 19,
-      "entries_documented": 19,
-      "final_counts": {
-        "BLOCKED_HARDWARE": 15,
-        "PASS": 3,
-        "BLOCKED_MANUAL": 1
-      },
-      "files": {
-        "installed_files": 19,
-        "listed_files": 19,
-        "groups": {
-          "test-entry": 19
-        }
-      },
-      "phase_commands_documented": 11,
-      "archive_members_documented": 31,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "mesa",
-      "architecture": "x86_64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 10
-      },
-      "phase_commands_documented": 9,
-      "archive_members_documented": 67,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "mesa",
-      "architecture": "x86_64",
-      "mode": "ON",
-      "entries_expected": 9,
-      "entries_documented": 9,
-      "final_counts": {
-        "BLOCKED_HARDWARE": 9
-      },
-      "files": {
-        "installed_files": 10,
-        "listed_files": 10,
-        "groups": {
-          "test-entry": 9,
-          "data-or-configuration": 1
-        }
-      },
-      "phase_commands_documented": 13,
-      "archive_members_documented": 73,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "mesa",
-      "architecture": "riscv64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 0
-      },
-      "phase_commands_documented": 9,
-      "archive_members_documented": 67,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "mesa",
-      "architecture": "riscv64",
-      "mode": "ON",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0
-      },
-      "phase_commands_documented": 0,
-      "archive_members_documented": 57,
-      "build": "FAIL",
-      "installation": "NOT RUN"
-    },
-    {
-      "package": "rtkit",
-      "architecture": "x86_64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 1
-      },
-      "phase_commands_documented": 7,
-      "archive_members_documented": 66,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "rtkit",
-      "architecture": "x86_64",
-      "mode": "ON",
-      "entries_expected": 1,
-      "entries_documented": 1,
-      "final_counts": {
-        "PASS": 1
-      },
-      "files": {
-        "installed_files": 1,
-        "listed_files": 1,
-        "groups": {
-          "test-entry": 1
-        }
-      },
-      "phase_commands_documented": 13,
-      "archive_members_documented": 78,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "rtkit",
-      "architecture": "riscv64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 1
-      },
-      "phase_commands_documented": 7,
-      "archive_members_documented": 24,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "rtkit",
-      "architecture": "riscv64",
-      "mode": "ON",
-      "entries_expected": 1,
-      "entries_documented": 1,
-      "final_counts": {
-        "PASS": 1
-      },
-      "files": {
-        "installed_files": 1,
-        "listed_files": 1,
-        "groups": {
-          "test-entry": 1
-        }
-      },
-      "phase_commands_documented": 13,
-      "archive_members_documented": 36,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "pipewire",
-      "architecture": "x86_64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 83
-      },
-      "phase_commands_documented": 7,
-      "archive_members_documented": 67,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "pipewire",
-      "architecture": "x86_64",
-      "mode": "ON",
-      "entries_expected": 59,
-      "entries_documented": 59,
-      "final_counts": {
-        "PASS": 22,
-        "BLOCKED_ENVIRONMENT": 36,
-        "FAIL": 1
-      },
-      "files": {
-        "installed_files": 85,
-        "listed_files": 85,
-        "groups": {
-          "loadable-library-or-configuration": 2,
-          "descriptor-program": 24,
-          "test-entry": 35,
-          "descriptor": 24
-        }
-      },
-      "phase_commands_documented": 11,
-      "archive_members_documented": 96,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "pipewire",
-      "architecture": "riscv64",
-      "mode": "OFF",
-      "entries_expected": 0,
-      "entries_documented": 0,
-      "final_counts": {},
-      "files": {
-        "installed_files": 0,
-        "listed_files": 0,
-        "absence_paths": 83
-      },
-      "phase_commands_documented": 7,
-      "archive_members_documented": 26,
-      "build": "PASS",
-      "installation": "PASS"
-    },
-    {
-      "package": "pipewire",
-      "architecture": "riscv64",
-      "mode": "ON",
-      "entries_expected": 59,
-      "entries_documented": 59,
-      "final_counts": {
-        "PASS": 22,
-        "BLOCKED_ENVIRONMENT": 36,
-        "FAIL": 1
-      },
-      "files": {
-        "installed_files": 85,
-        "listed_files": 85,
-        "groups": {
-          "loadable-library-or-configuration": 2,
-          "descriptor-program": 24,
-          "test-entry": 35,
-          "descriptor": 24
-        }
-      },
-      "phase_commands_documented": 11,
-      "archive_members_documented": 55,
-      "build": "PASS",
-      "installation": "PASS"
-    }
-  ],
-  "reports_only": true,
-  "test_results_changed": false,
-  "package_files_changed": false
+  "package_files_changed": false,
+  "tests_rerun": false,
+  "test_results_changed": false
 }
