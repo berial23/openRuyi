@@ -2,7 +2,7 @@
 
 Add `%bcond tests 0` to make upstream test installation optional for libdrm 2.4.134, disabled by default. RPMs were built and installed with tests ON and OFF on both x86_64 and riscv64. The macro controls `-Dinstall-test-programs` and the test-program file list in the main package. Existing `-Dtests=true` build-time checks remain enabled in both modes.
 
-The conclusions, environments, commands, file names and failure reasons are on this page. Long lists expand **in place**; no archive download is needed.
+This page shows conclusions, environments, file names and every command/result. The individual-command documents retain the original detailed output excerpts, one document per architecture. Long lists expand in place; no archive download is needed.
 
 [Results](#results) · [Findings](#findings) · [Environment](#environment) · [Installed files](#installed-files) · [Commands and results](#test-results)
 
@@ -265,6 +265,8 @@ Exit: **0**.
 <a id="test-results"></a>
 
 ## Installed-test commands and results
+
+The complete command/result comparison remains below. **Individual command records, with all original output excerpts:** [x86_64: every command, argument and output](x86_64-commands-and-output.md) · [riscv64: every command, argument and output](riscv64-commands-and-output.md). These documents contain all executed entries for that architecture on one page; expand a named entry in place.
 
 Successful commands and upstream skips are itemized below; full captured output is retained in the optional appendix.
 

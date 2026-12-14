@@ -2,7 +2,7 @@
 
 Add `%bcond tests 0` to make upstream test installation optional for mesa 26.3.1, disabled by default. The macro controls `-Dinstall-intel-gpu-tests`, the required `-Dbuild-tests=true` setting when enabled, and the test files and conditional license in the existing Vulkan drivers subpackage.
 
-The conclusions, environments, commands, file names and failure reasons are on this page. Long lists expand **in place**; no archive download is needed.
+This page shows conclusions, environments, file names and every command/result. The individual-command documents retain the original detailed output excerpts, one document per architecture. Long lists expand in place; no archive download is needed.
 
 [Results](#results) · [Findings](#findings) · [Environment](#environment) · [Installed files](#installed-files) · [Commands and results](#test-results)
 
@@ -317,6 +317,10 @@ Installation / payload / smoke: **NOT RUN — build failed**.
 <a id="test-results"></a>
 
 ## Installed-test commands and results
+
+No installed-test process ran in the ON profiles; all candidate commands and missing prerequisites are listed below.
+
+[riscv64 ON: build commands and failing check output](riscv64-build-output.md).
 
 <details>
 <summary>riscv64 ON — failing build-time arithmetic cases</summary>

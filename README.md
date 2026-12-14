@@ -1,6 +1,6 @@
 # Installed-test validation reports
 
-Each package has **one self-contained reviewer page**: final four-profile results, environments, exact commands/parameters, file names and failure/skip reasons. Long lists expand on the same page. Saved scripts and full raw output are optional appendices.
+Each package has a main reviewer page with final four-profile results, environments, named files and every command/result. One individual-command document per architecture retains the original detailed arguments, prerequisites and output excerpts. Saved scripts and full raw logs remain directly linked in a simple appendix.
 
 | Package | Version | Reviewer report |
 |---|---|---|
