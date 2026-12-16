@@ -15,13 +15,8 @@ Every one of the **810 installed entries** is included below. Recorded commands 
 | Skipped by upstream | 19 | 19 | 0 |
 | Passed with upstream skips | 19 | 19 | 0 |
 
-</details>
-
-This architecture log includes every installed entry: successful commands, upstream skips, failures, hardware-limited probes and commands not run because prerequisites were missing. Recorded output is retained when a process ran; entries not executed explicitly have no process output.
-
 ## Recorded environments
 
-Repeated overrides are defined once; each command names its environment below.
 
 ### E1
 
