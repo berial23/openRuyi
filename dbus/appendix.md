@@ -12,3 +12,8 @@
 `harness.py` runs installation/file/smoke/test checks; `config.json` records RPM identities and fixtures; `command.json` records the container invocation. Logs retain complete stdout/stderr and exits.
 
 [Archive filename guide and supporting command ledgers](https://github.com/berial23/openRuyi/blob/c5a2c6d66958e9de94feb408bdab8f83b4dd77eb/dbus/README.md) · [Original checksums](https://github.com/berial23/openRuyi/blob/9981ca465418b7e910e64939b695d5631baaed55/SHA256SUMS).
+
+## Tested source identity
+
+- Tested source commit(s): `15b70e2bde11d2b505b111a9f9139427e517990a`.
+- Recorded PR head: `773e40a2ce5cfe6d54b14248ad3289f1d224825e`. The package directory was verified against the tested input files.

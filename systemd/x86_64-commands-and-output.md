@@ -2,6 +2,34 @@
 
 [Return to the reviewer report](README.md#test-results).
 
+## Final result coverage
+
+Every one of the **810 installed entries** is included below. Recorded commands retain their arguments, exits and captured output. Entries not executed retain candidate commands and prerequisites, with an explicit absence of process output.
+
+| Final result | Entries | Recorded process runs / output | Not executed / no process output |
+|---|---:|---:|---:|
+| Environment prerequisites missing | 399 | 0 | 399 |
+| Manual interaction required | 16 | 0 | 16 |
+| Passed | 356 | 356 | 0 |
+| Hardware prerequisites missing | 1 | 0 | 1 |
+| Skipped by upstream | 19 | 19 | 0 |
+| Passed with upstream skips | 19 | 19 | 0 |
+
+<details>
+<summary>Recorded test environment</summary>
+
+| Environment | Recorded value |
+|---|---|
+| Architecture | x86_64 |
+| Test container | openRuyi Creek |
+| Host | Fedora Linux 44 (Workstation Edition) |
+| Platform | VMware20,1 |
+| Kernel | 7.3.6-200.fc44.x86_64 |
+| Podman | 5.8.9 |
+| Firmware | VMW201.00V.21805430.B64.2305221830 |
+
+</details>
+
 This architecture log includes every installed entry: successful commands, upstream skips, failures, hardware-limited probes and commands not run because prerequisites were missing. Recorded output is retained when a process ran; entries not executed explicitly have no process output. No result is hidden behind numbered pages.
 
 **810 installed entries:** 399 environment prerequisites missing; 16 manual interaction required; 356 passed; 1 hardware prerequisites missing; 19 skipped by upstream; 19 passed with upstream skips.

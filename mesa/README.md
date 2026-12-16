@@ -4,8 +4,6 @@ Add `%bcond tests 0` to make upstream test installation optional for mesa 26.3.1
 
 This page shows conclusions, environments, file names and every command/result. The individual-command documents retain the original detailed output excerpts, one document per architecture. Long lists expand in place; no archive download is needed.
 
-[Results](#results) · [Findings](#findings) · [Environment](#environment) · [Installed files](#installed-files) · [Commands and results](#test-results)
-
 <a id="results"></a>
 
 ## Final results
@@ -29,18 +27,13 @@ The x86_64 ON package installed nine Intel MI-builder tests. They were not execu
 
 ## Environment
 
-Fresh native openRuyi Creek containers were used for installation and runtime tests. Host package inventories were unchanged and the test containers were removed.
+Fresh native openRuyi Creek containers were used for installation and runtime tests.
 
 | Environment | x86_64 | riscv64 |
 |---|---|---|
 | Test container | openRuyi Creek | openRuyi Creek |
 | Host | Fedora Linux 44 (Workstation Edition) | openRuyi Creek |
 | Platform | VMware20,1 | SpacemiT K3 Pico-ITX |
-| Kernel | 7.3.6-200.fc44.x86_64 | 7.3.4-2.0_561.1.or |
-| Podman | 5.8.9 | 5.8.2 |
-| Firmware | VMW201.00V.21805430.B64.2305221830 | 2022.10-g1f3cd97b |
-
-OBS was dependency-blocked in all four profiles: x86_64 had Meson's Python ABI 3.14 requirement against Python 3.15, while riscv64 had a Python ABI 3.15/packaging requirement from `python3-rpm-generators` against Python 3.14. Native openRuyi container builds used the unchanged SPEC, existing patches and checksum-verified source with matching build dependencies; the table records their actual outcomes.
 
 <a id="installed-files"></a>
 
@@ -52,8 +45,6 @@ OBS was dependency-blocked in all four profiles: x86_64 had Meson's Python ABI 3
 | Test program or descriptor | 9 | 0 | Independent test programs / installed test entries |
 
 The riscv64 ON build failed, so **no ON installation or path-presence check ran** for that profile.
-
-Helpers, data, descriptors and their executables are not counted as extra successful tests.
 
 <details>
 <summary>x86_64 tests ON — every installed file name</summary>
@@ -85,7 +76,7 @@ Helpers, data, descriptors and their executables are not counted as extra succes
 
 ## Build, installation and smoke commands
 
-The exact commands and exit codes are retained below. OFF profiles verify the optional test payload is absent; ON profiles verify its complete file list, ownership and permissions.
+The exact build and install commands are retained below.
 
 <a id="x86_64-off"></a>
 
@@ -318,90 +309,11 @@ Installation / payload / smoke: **NOT RUN — build failed**.
 
 ## Installed-test commands and results
 
-**Architecture logs, including unexecuted commands and build-time skips/failures:** [x86_64 log](x86_64-commands-and-output.md) · [riscv64 log](riscv64-commands-and-output.md).
+**Individual command records, with all original output excerpts:**
 
-[riscv64 ON: build commands and failing check output](riscv64-build-output.md).
+[x86_64: every command, argument and output](x86_64-commands-and-output.md)
 
-<details>
-<summary>riscv64 ON — failing build-time arithmetic cases</summary>
-
-
-
-```text
-command:      MESON_TEST_ITERATION=1 MSAN_OPTIONS=halt_on_error=1:abort_on_error=1:print_summary=1:print_stacktrace=1 ASAN_OPTIONS=halt_on_error=1:abort_on_error=1:print_summary=1 MALLOC_PERTURB_=90 UBSAN_OPTIONS=halt_on_error=1:abort_on_error=1:print_summary=1:print_stacktrace=1 /tmp/rpmbuild/BUILD/mesa-26.3.1-build/mesa-26.3.1/riscv64-openruyi-linux/src/gallium/drivers/llvmpipe/lp_test_arit
------------------------------------ stdout -----------------------------------
-round.v1(-0.5): ref = -0, out = -1, precision = -inf bits, FAIL
-round.v1(0.5): ref = 0, out = 1, precision = -inf bits, FAIL
-round.v4(-0.5): ref = -0, out = -1, precision = -inf bits, FAIL
-round.v4(0.5): ref = 0, out = 1, precision = -inf bits, FAIL
-==============================================================================
-
-=================================== 97/107 ===================================
-test:         zink - mesa:zink_format_test
-```
-
-</details>
-
-The columns below contain the **actual recorded commands and arguments**, including per-command environment overrides. Commands under **not executed** are candidates, not executed tests. Exit 0 means command completion; the separate upstream-skip labels are preserved.
-
-<details>
-<summary>NOT RUN: hardware — 9 named entries</summary>
-
-**1 entries — prerequisite:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx11_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/bin/intel_gfx11_mi_builder_test</code> | <code>/usr/bin/intel_gfx11_mi_builder_test</code> | NOT RUN: hardware | NOT RUN: build failed |
-
-**1 entries — prerequisite:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx125_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/bin/intel_gfx125_mi_builder_test</code> | <code>/usr/bin/intel_gfx125_mi_builder_test</code> | NOT RUN: hardware | NOT RUN: build failed |
-
-**1 entries — prerequisite:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx12_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/bin/intel_gfx12_mi_builder_test</code> | <code>/usr/bin/intel_gfx12_mi_builder_test</code> | NOT RUN: hardware | NOT RUN: build failed |
-
-**1 entries — prerequisite:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx20_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/bin/intel_gfx20_mi_builder_test</code> | <code>/usr/bin/intel_gfx20_mi_builder_test</code> | NOT RUN: hardware | NOT RUN: build failed |
-
-**1 entries — prerequisite:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx30_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/bin/intel_gfx30_mi_builder_test</code> | <code>/usr/bin/intel_gfx30_mi_builder_test</code> | NOT RUN: hardware | NOT RUN: build failed |
-
-**1 entries — prerequisite:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx7_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/bin/intel_gfx7_mi_builder_test</code> | <code>/usr/bin/intel_gfx7_mi_builder_test</code> | NOT RUN: hardware | NOT RUN: build failed |
-
-**1 entries — prerequisite:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx8_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/bin/intel_gfx8_mi_builder_test</code> | <code>/usr/bin/intel_gfx8_mi_builder_test</code> | NOT RUN: hardware | NOT RUN: build failed |
-
-**1 entries — prerequisite:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx9_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/bin/intel_gfx9_mi_builder_test</code> | <code>/usr/bin/intel_gfx9_mi_builder_test</code> | NOT RUN: hardware | NOT RUN: build failed |
-
-**1 entries — prerequisite:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_hsw_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/bin/intel_hsw_mi_builder_test</code> | <code>/usr/bin/intel_hsw_mi_builder_test</code> | NOT RUN: hardware | NOT RUN: build failed |
-
-</details>
+[riscv64: every command, argument and output](riscv64-commands-and-output.md).
 
 <a id="scripts-and-files"></a>
 
@@ -414,14 +326,10 @@ The columns below contain the **actual recorded commands and arguments**, includ
 | `command.json` | Container invocation, image, mounts and permissions. |
 | Installation / test logs | Command stdout/stderr and process exits. The archive guide maps numbered logs to named tests. |
 
-The [optional script and log appendix](appendix.md) provides the actual saved files, complete output, ownership details and checksums. It is not needed to read the validation conclusions above.
+The [optional script and log appendix](appendix.md) provides the actual saved files, complete output, ownership details and checksums. 
 
 <a id="source-and-artifacts"></a>
 
 ## Source binding
 
 - Existing PR: [2100](https://github.com/openRuyi-Project/openRuyi/pull/2100).
-- Checked PR head: `2545a548efc51ec89d49df9fd85a5f1f8bd09e67`. Its package directory matches the tested inputs.
-- Tested commit(s): `78a3c527b4561326d06fee310ec4cf1482487cec`.
-
-[All six package reports](../README.md).

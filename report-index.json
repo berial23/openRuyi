@@ -2,7 +2,7 @@
   "packages": [
     {
       "package": "systemd",
-      "main_report_bytes": 398469,
+      "main_report_bytes": 199494,
       "unique_test_entries": 810,
       "architecture_test_entries": 1620,
       "installed_paths_documented": 4878,
@@ -36,12 +36,17 @@
           "build": "PASS"
         }
       ],
-      "same_page_command_tables": true,
-      "same_page_full_file_names": true
+      "same_page_command_tables": false,
+      "same_page_full_file_names": true,
+      "main_readme_contains_test_entry_details": false,
+      "command_output_documents": [
+        "x86_64-commands-and-output.md",
+        "riscv64-commands-and-output.md"
+      ]
     },
     {
       "package": "dbus",
-      "main_report_bytes": 52205,
+      "main_report_bytes": 25849,
       "unique_test_entries": 65,
       "architecture_test_entries": 130,
       "installed_paths_documented": 476,
@@ -75,12 +80,17 @@
           "build": "PASS"
         }
       ],
-      "same_page_command_tables": true,
-      "same_page_full_file_names": true
+      "same_page_command_tables": false,
+      "same_page_full_file_names": true,
+      "main_readme_contains_test_entry_details": false,
+      "command_output_documents": [
+        "x86_64-commands-and-output.md",
+        "riscv64-commands-and-output.md"
+      ]
     },
     {
       "package": "libdrm",
-      "main_report_bytes": 14576,
+      "main_report_bytes": 7201,
       "unique_test_entries": 19,
       "architecture_test_entries": 38,
       "installed_paths_documented": 38,
@@ -114,12 +124,17 @@
           "build": "PASS"
         }
       ],
-      "same_page_command_tables": true,
-      "same_page_full_file_names": true
+      "same_page_command_tables": false,
+      "same_page_full_file_names": true,
+      "main_readme_contains_test_entry_details": false,
+      "command_output_documents": [
+        "x86_64-commands-and-output.md",
+        "riscv64-commands-and-output.md"
+      ]
     },
     {
       "package": "mesa",
-      "main_report_bytes": 17497,
+      "main_report_bytes": 10050,
       "unique_test_entries": 9,
       "architecture_test_entries": 9,
       "installed_paths_documented": 10,
@@ -153,12 +168,17 @@
           "build": "FAIL"
         }
       ],
-      "same_page_command_tables": true,
-      "same_page_full_file_names": true
+      "same_page_command_tables": false,
+      "same_page_full_file_names": true,
+      "main_readme_contains_test_entry_details": false,
+      "command_output_documents": [
+        "x86_64-commands-and-output.md",
+        "riscv64-commands-and-output.md"
+      ]
     },
     {
       "package": "rtkit",
-      "main_report_bytes": 9475,
+      "main_report_bytes": 6243,
       "unique_test_entries": 1,
       "architecture_test_entries": 2,
       "installed_paths_documented": 2,
@@ -192,12 +212,17 @@
           "build": "PASS"
         }
       ],
-      "same_page_command_tables": true,
-      "same_page_full_file_names": true
+      "same_page_command_tables": false,
+      "same_page_full_file_names": true,
+      "main_readme_contains_test_entry_details": false,
+      "command_output_documents": [
+        "x86_64-commands-and-output.md",
+        "riscv64-commands-and-output.md"
+      ]
     },
     {
       "package": "pipewire",
-      "main_report_bytes": 43966,
+      "main_report_bytes": 13280,
       "unique_test_entries": 59,
       "architecture_test_entries": 118,
       "installed_paths_documented": 170,
@@ -231,8 +256,13 @@
           "build": "PASS"
         }
       ],
-      "same_page_command_tables": true,
-      "same_page_full_file_names": true
+      "same_page_command_tables": false,
+      "same_page_full_file_names": true,
+      "main_readme_contains_test_entry_details": false,
+      "command_output_documents": [
+        "x86_64-commands-and-output.md",
+        "riscv64-commands-and-output.md"
+      ]
     }
   ],
   "package_files_changed": false,
@@ -242,61 +272,85 @@
     {
       "package": "systemd",
       "architecture": "x86_64",
-      "entries_with_complete_original_output_excerpt": 394,
+      "entries_with_recorded_process_output": 394,
+      "not_executed_with_explicit_no_output": 416,
       "file": "systemd/x86_64-commands-and-output.md"
     },
     {
       "package": "systemd",
       "architecture": "riscv64",
-      "entries_with_complete_original_output_excerpt": 394,
+      "entries_with_recorded_process_output": 394,
+      "not_executed_with_explicit_no_output": 416,
       "file": "systemd/riscv64-commands-and-output.md"
     },
     {
       "package": "dbus",
       "architecture": "x86_64",
-      "entries_with_complete_original_output_excerpt": 64,
+      "entries_with_recorded_process_output": 64,
+      "not_executed_with_explicit_no_output": 1,
       "file": "dbus/x86_64-commands-and-output.md"
     },
     {
       "package": "dbus",
       "architecture": "riscv64",
-      "entries_with_complete_original_output_excerpt": 64,
+      "entries_with_recorded_process_output": 64,
+      "not_executed_with_explicit_no_output": 1,
       "file": "dbus/riscv64-commands-and-output.md"
     },
     {
       "package": "libdrm",
       "architecture": "x86_64",
-      "entries_with_complete_original_output_excerpt": 3,
+      "entries_with_recorded_process_output": 4,
+      "not_executed_with_explicit_no_output": 15,
       "file": "libdrm/x86_64-commands-and-output.md"
     },
     {
       "package": "libdrm",
       "architecture": "riscv64",
-      "entries_with_complete_original_output_excerpt": 3,
+      "entries_with_recorded_process_output": 4,
+      "not_executed_with_explicit_no_output": 15,
       "file": "libdrm/riscv64-commands-and-output.md"
+    },
+    {
+      "package": "mesa",
+      "architecture": "x86_64",
+      "entries_with_recorded_process_output": 0,
+      "not_executed_with_explicit_no_output": 9,
+      "file": "mesa/x86_64-commands-and-output.md"
+    },
+    {
+      "package": "mesa",
+      "architecture": "riscv64",
+      "entries_with_recorded_process_output": 0,
+      "not_executed_with_explicit_no_output": 0,
+      "file": "mesa/riscv64-commands-and-output.md"
     },
     {
       "package": "rtkit",
       "architecture": "x86_64",
-      "entries_with_complete_original_output_excerpt": 1,
+      "entries_with_recorded_process_output": 1,
+      "not_executed_with_explicit_no_output": 0,
       "file": "rtkit/x86_64-commands-and-output.md"
     },
     {
       "package": "rtkit",
       "architecture": "riscv64",
-      "entries_with_complete_original_output_excerpt": 1,
+      "entries_with_recorded_process_output": 1,
+      "not_executed_with_explicit_no_output": 0,
       "file": "rtkit/riscv64-commands-and-output.md"
     },
     {
       "package": "pipewire",
       "architecture": "x86_64",
-      "entries_with_complete_original_output_excerpt": 23,
+      "entries_with_recorded_process_output": 23,
+      "not_executed_with_explicit_no_output": 36,
       "file": "pipewire/x86_64-commands-and-output.md"
     },
     {
       "package": "pipewire",
       "architecture": "riscv64",
-      "entries_with_complete_original_output_excerpt": 23,
+      "entries_with_recorded_process_output": 23,
+      "not_executed_with_explicit_no_output": 36,
       "file": "pipewire/riscv64-commands-and-output.md"
     }
   ],
@@ -317,7 +371,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "systemd/x86_64-commands-and-output.md",
-      "bytes": 395797
+      "bytes": 396792
     },
     {
       "package": "systemd",
@@ -335,7 +389,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "systemd/riscv64-commands-and-output.md",
-      "bytes": 397973
+      "bytes": 398936
     },
     {
       "package": "dbus",
@@ -351,7 +405,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "dbus/x86_64-commands-and-output.md",
-      "bytes": 93907
+      "bytes": 94794
     },
     {
       "package": "dbus",
@@ -368,7 +422,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "dbus/riscv64-commands-and-output.md",
-      "bytes": 94703
+      "bytes": 95581
     },
     {
       "package": "libdrm",
@@ -383,7 +437,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "libdrm/x86_64-commands-and-output.md",
-      "bytes": 8271
+      "bytes": 9270
     },
     {
       "package": "libdrm",
@@ -398,7 +452,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "libdrm/riscv64-commands-and-output.md",
-      "bytes": 8014
+      "bytes": 8981
     },
     {
       "package": "mesa",
@@ -412,7 +466,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "mesa/x86_64-commands-and-output.md",
-      "bytes": 5044
+      "bytes": 5827
     },
     {
       "package": "mesa",
@@ -424,7 +478,7 @@
       "exception_counts": {},
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "mesa/riscv64-commands-and-output.md",
-      "bytes": 7246
+      "bytes": 7813
     },
     {
       "package": "rtkit",
@@ -436,7 +490,7 @@
       "exception_counts": {},
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "rtkit/x86_64-commands-and-output.md",
-      "bytes": 1439
+      "bytes": 2198
     },
     {
       "package": "rtkit",
@@ -448,7 +502,7 @@
       "exception_counts": {},
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "rtkit/riscv64-commands-and-output.md",
-      "bytes": 1440
+      "bytes": 2167
     },
     {
       "package": "pipewire",
@@ -463,7 +517,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "pipewire/x86_64-commands-and-output.md",
-      "bytes": 46651
+      "bytes": 47488
     },
     {
       "package": "pipewire",
@@ -478,7 +532,165 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "pipewire/riscv64-commands-and-output.md",
-      "bytes": 46199
+      "bytes": 47004
+    }
+  ],
+  "readme_style": "User-edited systemd README; per-entry tests reside in the architecture command/output documents.",
+  "final_state_coverage": [
+    {
+      "package": "systemd",
+      "architecture": "x86_64",
+      "entries": 810,
+      "counts": {
+        "BLOCKED_ENVIRONMENT": 399,
+        "BLOCKED_MANUAL": 16,
+        "PASS": 356,
+        "BLOCKED_HARDWARE": 1,
+        "SKIP_UPSTREAM": 19,
+        "PASS_WITH_UPSTREAM_SKIPS": 19
+      },
+      "recorded_process_outputs": 394,
+      "not_executed": 416,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "systemd",
+      "architecture": "riscv64",
+      "entries": 810,
+      "counts": {
+        "BLOCKED_ENVIRONMENT": 399,
+        "BLOCKED_MANUAL": 16,
+        "PASS": 356,
+        "BLOCKED_HARDWARE": 1,
+        "SKIP_UPSTREAM": 19,
+        "PASS_WITH_UPSTREAM_SKIPS": 19
+      },
+      "recorded_process_outputs": 394,
+      "not_executed": 416,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "dbus",
+      "architecture": "x86_64",
+      "entries": 65,
+      "counts": {
+        "PASS_WITH_UPSTREAM_SKIPS": 14,
+        "SKIP_UPSTREAM": 6,
+        "PASS": 44,
+        "BLOCKED_MANUAL": 1
+      },
+      "recorded_process_outputs": 64,
+      "not_executed": 1,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "dbus",
+      "architecture": "riscv64",
+      "entries": 65,
+      "counts": {
+        "PASS_WITH_UPSTREAM_SKIPS": 14,
+        "SKIP_UPSTREAM": 6,
+        "PASS": 43,
+        "BLOCKED_MANUAL": 1,
+        "FAIL": 1
+      },
+      "recorded_process_outputs": 64,
+      "not_executed": 1,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "libdrm",
+      "architecture": "x86_64",
+      "entries": 19,
+      "counts": {
+        "BLOCKED_HARDWARE": 15,
+        "PASS": 3,
+        "BLOCKED_MANUAL": 1
+      },
+      "recorded_process_outputs": 4,
+      "not_executed": 15,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "libdrm",
+      "architecture": "riscv64",
+      "entries": 19,
+      "counts": {
+        "BLOCKED_HARDWARE": 15,
+        "PASS": 3,
+        "BLOCKED_MANUAL": 1
+      },
+      "recorded_process_outputs": 4,
+      "not_executed": 15,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "mesa",
+      "architecture": "x86_64",
+      "entries": 9,
+      "counts": {
+        "BLOCKED_HARDWARE": 9
+      },
+      "recorded_process_outputs": 0,
+      "not_executed": 9,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "mesa",
+      "architecture": "riscv64",
+      "entries": 0,
+      "counts": {},
+      "recorded_process_outputs": 0,
+      "not_executed": 0,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "rtkit",
+      "architecture": "x86_64",
+      "entries": 1,
+      "counts": {
+        "PASS": 1
+      },
+      "recorded_process_outputs": 1,
+      "not_executed": 0,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "rtkit",
+      "architecture": "riscv64",
+      "entries": 1,
+      "counts": {
+        "PASS": 1
+      },
+      "recorded_process_outputs": 1,
+      "not_executed": 0,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "pipewire",
+      "architecture": "x86_64",
+      "entries": 59,
+      "counts": {
+        "PASS": 22,
+        "BLOCKED_ENVIRONMENT": 36,
+        "FAIL": 1
+      },
+      "recorded_process_outputs": 23,
+      "not_executed": 36,
+      "original_complete_log_preserved": true
+    },
+    {
+      "package": "pipewire",
+      "architecture": "riscv64",
+      "entries": 59,
+      "counts": {
+        "PASS": 22,
+        "BLOCKED_ENVIRONMENT": 36,
+        "FAIL": 1
+      },
+      "recorded_process_outputs": 23,
+      "not_executed": 36,
+      "original_complete_log_preserved": true
     }
   ]
 }

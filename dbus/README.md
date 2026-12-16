@@ -4,8 +4,6 @@ Add `%bcond tests 0` to make upstream test installation optional for dbus 1.16.6
 
 This page shows conclusions, environments, file names and every command/result. The individual-command documents retain the original detailed output excerpts, one document per architecture. Long lists expand in place; no archive download is needed.
 
-[Results](#results) · [Findings](#findings) · [Environment](#environment) · [Installed files](#installed-files) · [Commands and results](#test-results)
-
 <a id="results"></a>
 
 ## Final results
@@ -29,20 +27,13 @@ Each ON profile also has six upstream-skipped entries and one manual entry requi
 
 ## Environment
 
-Fresh native openRuyi Creek containers were used for installation and runtime tests. Host package inventories were unchanged and the test containers were removed.
+Fresh native openRuyi Creek containers were used for installation and runtime tests.
 
 | Environment | x86_64 | riscv64 |
 |---|---|---|
 | Test container | openRuyi Creek | openRuyi Creek |
 | Host | Fedora Linux 44 (Workstation Edition) | openRuyi Creek |
 | Platform | VMware20,1 | SpacemiT K3 Pico-ITX |
-| Kernel | 7.3.6-200.fc44.x86_64 | 7.3.4-2.0_561.1.or |
-| Podman | 5.8.9 | 5.8.2 |
-| Firmware | VMW201.00V.21805430.B64.2305221830 | 2022.10-g1f3cd97b |
-
-RISC-V RPMs were built by OBS from the submitted source revision. The x86_64 RPMs were built from the identical committed SPEC and source archives in native openRuyi containers: OBS could not resolve Meson's Python ABI 3.14 dependency because its x86_64 repository offered Python 3.15. The native build containers supplied the matching Python 3.14 build environment. No package-recipe or source changes were applied for the fallback.
-
-D-Bus testing used private session buses and UID 2000 for ordinary cases, with isolated UID 0 and file-descriptor-limit scenarios for tests requiring those privileges.
 
 <a id="installed-files"></a>
 
@@ -56,8 +47,6 @@ D-Bus testing used private session buses and UID 2000 for ordinary cases, with i
 | Helper program | 5 | 5 | Supporting executable rather than an independent test |
 | Symbolic link | 2 | 2 | References to other installed test payload |
 | Test program or descriptor | 5 | 5 | Independent test programs / installed test entries |
-
-Helpers, data, descriptors and their executables are not counted as extra successful tests.
 
 <details>
 <summary>Both architectures: identical installed path lists — every installed file name</summary>
@@ -337,7 +326,7 @@ Helpers, data, descriptors and their executables are not counted as extra succes
 
 ## Build, installation and smoke commands
 
-The exact commands and exit codes are retained below. OFF profiles verify the optional test payload is absent; ON profiles verify its complete file list, ownership and permissions.
+The exact build and install commands are retained below.
 
 <a id="x86_64-off"></a>
 
@@ -527,150 +516,11 @@ Exit: **0**.
 
 ## Installed-test commands and results
 
-The complete command/result comparison remains below. **Individual command records, with all original output excerpts:** [x86_64: every command, argument and output](x86_64-commands-and-output.md) · [riscv64: every command, argument and output](riscv64-commands-and-output.md). These architecture logs include skipped and failed command/output records, attempted prerequisite-limited probes, and every unexecuted candidate command with its reason and explicit output status.
+**Individual command records, with all original output excerpts:**
 
-<details>
-<summary>riscv64 — failure output and explicit output checks</summary>
+[x86_64: every command, argument and output](x86_64-commands-and-output.md)
 
-### manual-test-thread-blocking
-
-```sh
-/usr/libexec/installed-tests/dbus/manual-test-thread-blocking
-```
-
-Environment: <code>{&quot;DBUS_TEST_DATA&quot;: &quot;/usr/libexec/installed-tests/dbus/data&quot;, &quot;DBUS_TEST_EXEC&quot;: &quot;/usr/libexec/installed-tests/dbus&quot;, &quot;DBUS_TEST_TIMEOUT_MULTIPLIER&quot;: &quot;4&quot;}</code>.
-
-FAIL (exit -6). SIGABRT: threaded reply latency 13,527,365 µs exceeded the fixed 10,000,000 µs assertion.
-
-```text
-TAP version 14
-# random seed: R02S849aa4945174c1811adaffe2f7cbf31f
-1..1
-# Bug Reference: https://bugs.freedesktop.org/show_bug.cgi?id=102839
-# Resetting test timeout (reference: 0x2b1474a220; factor: 1)
-# thread 0x2b1474c570: 0/1000
-# thread 0x2b1474c710: 0/1000
-# thread 0x2b1474c8b0: 0/1000
-ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527365 <= 10000000)
-ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527345 <= 10000000)
-not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527365 <= 10000000)
-Bail out!
-ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527453 <= 10000000)
-not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527345 <= 10000000)
-ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527784 <= 10000000)
-not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527453 <= 10000000)
-not ok /thread-blocking - ERROR:../test/thread-blocking.c:158:client_caller_thread_cb: assertion failed (time_after - time_before <= 10 * G_USEC_PER_SEC): (13527784 <= 10000000)
-**
-```
-
-</details>
-
-The columns below contain the **actual recorded commands and arguments**, including per-command environment overrides. Commands under **not executed** are candidates, not executed tests. Exit 0 means command completion; the separate upstream-skip labels are preserved.
-
-Repeated environment overrides are defined once here and referenced by name in the command table.
-
-| Environment | Exact recorded overrides |
-|---|---|
-| E1 | <code>{&quot;DBUS_SESSION_BUS_ADDRESS&quot;: &quot;unix:path=/tmp/tester/run/bus&quot;}</code> |
-| E2 | <code>{&quot;DBUS_TEST_DATA&quot;: &quot;/usr/libexec/installed-tests/dbus/data&quot;, &quot;DBUS_TEST_EXEC&quot;: &quot;/usr/libexec/installed-tests/dbus&quot;, &quot;DBUS_TEST_TIMEOUT_MULTIPLIER&quot;: &quot;4&quot;}</code> |
-
-### Different architecture results — 1 named entries
-
-| Installed test file / descriptor | Recorded command and parameters | x86_64 | riscv64 | Result explanation / key output |
-|---|---|---|---|---|
-| <code>/usr/libexec/installed-tests/dbus/manual-test-thread-blocking</code> | <code>/usr/libexec/installed-tests/dbus/manual-test-thread-blocking</code><br>Environment: E2 | PASS (exit 0) | FAIL (exit -6) | riscv64: SIGABRT: threaded reply latency 13,527,365 µs exceeded the fixed 10,000,000 µs assertion. |
-
-### UPSTREAM SKIP — 6 named entries
-
-| Installed test file / descriptor | Recorded command and parameters | x86_64 | riscv64 | Result explanation / key output |
-|---|---|---|---|---|
-| <code>/usr/share/installed-tests/dbus/test-apparmor-activation.sh.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-apparmor-activation.sh --tap</code> | UPSTREAM SKIP (exit 0) | UPSTREAM SKIP (exit 0) | 1 × - this test can only be run as root |
-| <code>/usr/share/installed-tests/dbus/test-apparmor-activation.sh_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-apparmor-activation.sh --tap</code> | UPSTREAM SKIP (exit 0) | UPSTREAM SKIP (exit 0) | 1 × - this test can only be run as root |
-| <code>/usr/share/installed-tests/dbus/test-assertions.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-assertions --tap</code> | UPSTREAM SKIP (exit 0) | UPSTREAM SKIP (exit 0) | 1 × Assertions disabled<br>4 × Assertions or checks disabled |
-| <code>/usr/share/installed-tests/dbus/test-assertions_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-assertions --tap</code> | UPSTREAM SKIP (exit 0) | UPSTREAM SKIP (exit 0) | 1 × Assertions disabled<br>4 × Assertions or checks disabled |
-| <code>/usr/share/installed-tests/dbus/test-sd-activation.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-sd-activation --tap</code> | UPSTREAM SKIP (exit 0) | UPSTREAM SKIP (exit 0) | 8 × DBUS_TEST_DATA not set |
-| <code>/usr/share/installed-tests/dbus/test-uid-permissions.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-uid-permissions --tap</code> | UPSTREAM SKIP (exit 0) | UPSTREAM SKIP (exit 0) | 4 × DBUS_TEST_DATA not set |
-
-<details>
-<summary>PASS + upstream skips — 14 named entries</summary>
-
-| Installed test file / descriptor | Recorded command and parameters | x86_64 | riscv64 | Result explanation / key output |
-|---|---|---|---|---|
-| <code>/usr/share/installed-tests/dbus/integration/transient-services.sh.test</code> | <code>env /usr/libexec/installed-tests/dbus/integration/transient-services.sh --tap</code><br>Environment: E1 | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × session bus does not appear to be managed by systemd |
-| <code>/usr/share/installed-tests/dbus/integration/transient-services.sh_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/integration/transient-services.sh --tap</code><br>Environment: E1 | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × session bus does not appear to be managed by systemd |
-| <code>/usr/share/installed-tests/dbus/test-atomic.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-atomic --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation) |
-| <code>/usr/share/installed-tests/dbus/test-atomic_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-atomic --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation) |
-| <code>/usr/share/installed-tests/dbus/test-dbus-daemon.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 15 × DBUS_TEST_DATA not set<br>1 × Cannot test, only uid 0 is expected to raise fd limit |
-| <code>/usr/share/installed-tests/dbus/test-dbus-daemon_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × Cannot test, uid 0 is immune to this limit |
-| <code>/usr/share/installed-tests/dbus/test-hash.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-hash --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation) |
-| <code>/usr/share/installed-tests/dbus/test-hash_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-hash --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether hash leaked memory (not compiled with memory instrumentation) |
-| <code>/usr/share/installed-tests/dbus/test-misc-internals.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-misc-internals --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation) |
-| <code>/usr/share/installed-tests/dbus/test-misc-internals_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-misc-internals --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether misc leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether address leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether server leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether signature leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether mem-pool leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether list leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether userdb leaked memory (not compiled with memory instrumentation) |
-| <code>/usr/share/installed-tests/dbus/test-monitor.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-monitor --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 6 × DBUS_TEST_DATA not set |
-| <code>/usr/share/installed-tests/dbus/test-strings.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-strings --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation) |
-| <code>/usr/share/installed-tests/dbus/test-strings_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-strings --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × unable to determine whether initial nss query leaked memory (not compiled with memory instrumentation)<br>1 × unable to determine whether skip_blank leaked memory (not compiled with memory instrumentation) |
-| <code>/usr/share/installed-tests/dbus/test-sysdeps.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-sysdeps --tap</code> | PASS + upstream skips (exit 0) | PASS + upstream skips (exit 0) | 1 × DBUS_TEST_EXEC not set |
-
-</details>
-
-<details>
-<summary>PASS — 43 named entries</summary>
-
-| Installed test file / descriptor | Recorded command and parameters | x86_64 | riscv64 | Result explanation / key output |
-|---|---|---|---|---|
-| <code>/usr/libexec/installed-tests/dbus/manual-backtrace</code> | <code>/usr/libexec/installed-tests/dbus/manual-backtrace</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/libexec/installed-tests/dbus/manual-dir-iter</code> | <code>/usr/libexec/installed-tests/dbus/manual-dir-iter /usr/libexec/installed-tests/dbus/data</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/libexec/installed-tests/dbus/manual-tcp</code> | <code>python3 -c &#x27;import subprocess,sys;rc=0<br>for f in [&quot;ipv4&quot;,&quot;ipv6&quot;]:<br> print(&quot;ADDRESS FAMILY&quot;,f,flush=True);r=subprocess.run([sys.argv[1],f]);rc=rc or r.returncode<br>sys.exit(rc)&#x27; /usr/libexec/installed-tests/dbus/manual-tcp</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-corrupt.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-corrupt --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-corrupt_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-corrupt --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-dbus-daemon-eavesdrop_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-dbus-daemon-fork.sh_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-desktop-file.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-desktop-file --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-desktop-file_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-desktop-file --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-fdpass.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-fdpass --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-fdpass_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-fdpass --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-header-fields.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-header-fields --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-header-fields_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-header-fields --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-loopback.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-loopback --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-loopback_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-loopback --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-marshal.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-marshal --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-marshal_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-marshal --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-message.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-message --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-message_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-message --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-monitor_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-monitor --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-printf.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-printf --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-printf_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-printf --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-refs.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-refs --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-refs_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-refs --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-relay.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-relay --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-relay_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-relay --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-sd-activation_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-sd-activation --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-server-oom.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-server-oom --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-server-oom_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-server-oom --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-shell.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-shell --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-shell_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-shell --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-syntax.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-syntax --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-syntax_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-syntax --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-sysdeps_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-sysdeps --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-syslog.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-syslog --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-syslog_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-syslog --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-uid-permissions_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-uid-permissions --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-userdb.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-userdb --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-userdb_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-userdb --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-variant.test</code> | <code>env /usr/libexec/installed-tests/dbus/test-variant --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-| <code>/usr/share/installed-tests/dbus/test-variant_with_config.test</code> | <code>env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-variant --tap</code> | PASS (exit 0) | PASS (exit 0) | Completed successfully. |
-
-</details>
-
-### NOT RUN: manual — 1 named entries
-
-**1 entries — prerequisite:** Upstream manual D-Bus integration diagnostic requires the upstream infinite authorization server has no finite self-check; clients with selected distinct UIDs, an authorization-policy scenario and an external allow/deny oracle are required. Required setup: the ordinary session regression descriptors run separately with their own fixtures
-
-| Installed test file / suite | Candidate command (not executed) | x86_64 | riscv64 |
-|---|---|---|---|
-| <code>/usr/libexec/installed-tests/dbus/manual-authz</code> | <code>/usr/libexec/installed-tests/dbus/manual-authz</code> | NOT RUN: manual | NOT RUN: manual |
+[riscv64: every command, argument and output](riscv64-commands-and-output.md).
 
 <a id="scripts-and-files"></a>
 
@@ -683,14 +533,10 @@ Repeated environment overrides are defined once here and referenced by name in t
 | `command.json` | Container invocation, image, mounts and permissions. |
 | Installation / test logs | Command stdout/stderr and process exits. The archive guide maps numbered logs to named tests. |
 
-The [optional script and log appendix](appendix.md) provides the actual saved files, complete output, ownership details and checksums. It is not needed to read the validation conclusions above.
+The [optional script and log appendix](appendix.md) provides the actual saved files, complete output, ownership details and checksums. 
 
 <a id="source-and-artifacts"></a>
 
 ## Source binding
 
 - Existing PR: [2002](https://github.com/openRuyi-Project/openRuyi/pull/2002).
-- Checked PR head: `773e40a2ce5cfe6d54b14248ad3289f1d224825e`. Its package directory matches the tested inputs.
-- Tested commit(s): `15b70e2bde11d2b505b111a9f9139427e517990a`.
-
-[All six package reports](../README.md).

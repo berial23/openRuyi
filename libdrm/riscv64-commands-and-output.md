@@ -2,6 +2,33 @@
 
 [Return to the reviewer report](README.md#test-results).
 
+## Final result coverage
+
+Every one of the **19 installed entries** is included below. Recorded commands retain their arguments, exits and captured output. Entries not executed retain candidate commands and prerequisites, with an explicit absence of process output.
+
+| Final result | Entries | Recorded process runs / output | Not executed / no process output |
+|---|---:|---:|---:|
+| Manual interaction required | 1 | 0 | 1 |
+| Passed | 3 | 3 | 0 |
+| Hardware prerequisites missing | 15 | 1 | 14 |
+
+Prerequisite-limited entries with a recorded probe retain that probe’s actual exit and output; the final prerequisite assessment is preserved.
+
+<details>
+<summary>Recorded test environment</summary>
+
+| Environment | Recorded value |
+|---|---|
+| Architecture | riscv64 |
+| Test container | openRuyi Creek |
+| Host | openRuyi Creek |
+| Platform | SpacemiT K3 Pico-ITX |
+| Kernel | 7.3.4-2.0_561.1.or |
+| Podman | 5.8.2 |
+| Firmware | 2022.10-g1f3cd97b |
+
+</details>
+
 This architecture log includes every installed entry: successful commands, upstream skips, failures, hardware-limited probes and commands not run because prerequisites were missing. Recorded output is retained when a process ran; entries not executed explicitly have no process output. No result is hidden behind numbered pages.
 
 **19 installed entries:** 15 hardware prerequisites missing; 3 passed; 1 manual interaction required.
