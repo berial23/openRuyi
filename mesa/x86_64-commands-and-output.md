@@ -10,23 +10,6 @@ Every one of the **9 installed entries** is included below. Recorded commands re
 |---|---:|---:|---:|
 | Hardware prerequisites missing | 9 | 0 | 9 |
 
-<details>
-<summary>Recorded test environment</summary>
-
-| Environment | Recorded value |
-|---|---|
-| Architecture | x86_64 |
-| Test container | openRuyi Creek |
-| Host | Fedora Linux 44 (Workstation Edition) |
-| Platform | VMware20,1 |
-| Kernel | 7.3.6-200.fc44.x86_64 |
-| Podman | 5.8.9 |
-| Firmware | VMW201.00V.21805430.B64.2305221830 |
-
-</details>
-
-The optional installed test payload was checked. Entries whose prerequisites were unavailable are retained below with candidate commands and an explicit absence of process output.
-
 ## Skipped, prerequisite-limited and failed entries
 
 9 hardware prerequisites missing.

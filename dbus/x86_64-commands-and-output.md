@@ -13,32 +13,8 @@ Every one of the **65 installed entries** is included below. Recorded commands r
 | Skipped by upstream | 6 | 6 | 0 |
 | Passed with upstream skips | 14 | 14 | 0 |
 
-<details>
-<summary>Recorded test environment</summary>
-
-| Environment | Recorded value |
-|---|---|
-| Architecture | x86_64 |
-| Test container | openRuyi Creek |
-| Host | Fedora Linux 44 (Workstation Edition) |
-| Platform | VMware20,1 |
-| Kernel | 7.3.6-200.fc44.x86_64 |
-| Podman | 5.8.9 |
-| Firmware | VMW201.00V.21805430.B64.2305221830 |
-
-</details>
-
-This architecture log includes every installed entry: successful commands, upstream skips, failures, hardware-limited probes and commands not run because prerequisites were missing. Recorded output is retained when a process ran; entries not executed explicitly have no process output. No result is hidden behind numbered pages.
-
-**65 installed entries:** 14 passed with upstream skips; 6 skipped by upstream; 44 passed; 1 manual interaction required.
-
-Recorded process runs: **64** (including **0** prerequisite-limited probes); not executed: **1**.
-
-Execution UID: **2000** unless an entry explicitly records another UID.
-
 ## Recorded environments
 
-Repeated overrides are defined once; each command names its environment below.
 
 ### E1
 

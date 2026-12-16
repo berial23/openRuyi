@@ -6,23 +6,6 @@
 
 The tests ON build failed before RPM generation. Installed-test entries: **0**; ON installation and runtime execution: **not run**. The recorded build-time skip and failure commands and their output are retained below.
 
-<details>
-<summary>Recorded test environment</summary>
-
-| Environment | Recorded value |
-|---|---|
-| Architecture | riscv64 |
-| Test container | openRuyi Creek |
-| Host | openRuyi Creek |
-| Platform | SpacemiT K3 Pico-ITX |
-| Kernel | 7.3.4-2.0_561.1.or |
-| Podman | 5.8.2 |
-| Firmware | 2022.10-g1f3cd97b |
-
-</details>
-
-**tests ON build failed. No ON installation or installed-test process ran.**
-
 ## Skipped, prerequisite-limited and failed entries
 
 ## Build-time skipped and failed checks

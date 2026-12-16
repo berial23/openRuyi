@@ -19,7 +19,7 @@ This page shows conclusions, environments, file names and every command/result. 
 
 ## Findings and limits
 
-All four builds and installations passed. Each ON profile completed three CPU-only entries; 15 entries require compatible DRM/GPU devices and drivers, and the DRI3/X11 entry requires its manual display scenario. These prerequisites were unavailable in the isolated containers.
+All four builds and installations passed. Each ON profile completed drmdevice, modeprint and modetest; 15 entries require compatible DRM/GPU devices and drivers, and the manual proptest entry requires an operator-selected DRM object, property and value. These prerequisites were unavailable in the isolated containers.
 
 <a id="environment"></a>
 

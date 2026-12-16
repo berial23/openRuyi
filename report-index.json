@@ -90,7 +90,7 @@
     },
     {
       "package": "libdrm",
-      "main_report_bytes": 7201,
+      "main_report_bytes": 7243,
       "unique_test_entries": 19,
       "architecture_test_entries": 38,
       "installed_paths_documented": 38,
@@ -371,7 +371,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "systemd/x86_64-commands-and-output.md",
-      "bytes": 396792
+      "bytes": 395658
     },
     {
       "package": "systemd",
@@ -389,7 +389,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "systemd/riscv64-commands-and-output.md",
-      "bytes": 398936
+      "bytes": 397834
     },
     {
       "package": "dbus",
@@ -405,7 +405,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "dbus/x86_64-commands-and-output.md",
-      "bytes": 94794
+      "bytes": 93737
     },
     {
       "package": "dbus",
@@ -422,7 +422,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "dbus/riscv64-commands-and-output.md",
-      "bytes": 95581
+      "bytes": 94546
     },
     {
       "package": "libdrm",
@@ -437,7 +437,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "libdrm/x86_64-commands-and-output.md",
-      "bytes": 9270
+      "bytes": 8315
     },
     {
       "package": "libdrm",
@@ -452,7 +452,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "libdrm/riscv64-commands-and-output.md",
-      "bytes": 8981
+      "bytes": 8058
     },
     {
       "package": "mesa",
@@ -466,7 +466,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "mesa/x86_64-commands-and-output.md",
-      "bytes": 5827
+      "bytes": 5293
     },
     {
       "package": "mesa",
@@ -478,7 +478,7 @@
       "exception_counts": {},
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "mesa/riscv64-commands-and-output.md",
-      "bytes": 7813
+      "bytes": 7414
     },
     {
       "package": "rtkit",
@@ -490,7 +490,7 @@
       "exception_counts": {},
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "rtkit/x86_64-commands-and-output.md",
-      "bytes": 2198
+      "bytes": 1381
     },
     {
       "package": "rtkit",
@@ -502,7 +502,7 @@
       "exception_counts": {},
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "rtkit/riscv64-commands-and-output.md",
-      "bytes": 2167
+      "bytes": 1382
     },
     {
       "package": "pipewire",
@@ -517,7 +517,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "pipewire/x86_64-commands-and-output.md",
-      "bytes": 47488
+      "bytes": 46546
     },
     {
       "package": "pipewire",
@@ -532,7 +532,7 @@
       },
       "all_exception_commands_and_available_output_in_architecture_log": true,
       "document": "pipewire/riscv64-commands-and-output.md",
-      "bytes": 47004
+      "bytes": 46094
     }
   ],
   "readme_style": "User-edited systemd README; per-entry tests reside in the architecture command/output documents.",
@@ -692,5 +692,196 @@
       "not_executed": 36,
       "original_complete_log_preserved": true
     }
-  ]
+  ],
+  "architecture_document_context": [
+    {
+      "package": "systemd",
+      "architecture": "x86_64",
+      "recorded_test_machine": {
+        "Architecture": "x86_64",
+        "Test container": "openRuyi Creek",
+        "Host": "Fedora Linux 44 (Workstation Edition)",
+        "Platform": "VMware20,1",
+        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
+        "Podman": "5.8.9",
+        "Firmware": "VMW201.00V.21805430.B64.2305221830"
+      },
+      "execution_UID_counts": {
+        "0": 393,
+        "2000": 1
+      }
+    },
+    {
+      "package": "systemd",
+      "architecture": "riscv64",
+      "recorded_test_machine": {
+        "Architecture": "riscv64",
+        "Test container": "openRuyi Creek",
+        "Host": "openRuyi Creek",
+        "Platform": "SpacemiT K3 Pico-ITX",
+        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
+        "Podman": "5.8.2",
+        "Firmware": "2022.10-g1f3cd97b"
+      },
+      "execution_UID_counts": {
+        "0": 393,
+        "2000": 1
+      }
+    },
+    {
+      "package": "dbus",
+      "architecture": "x86_64",
+      "recorded_test_machine": {
+        "Architecture": "x86_64",
+        "Test container": "openRuyi Creek",
+        "Host": "Fedora Linux 44 (Workstation Edition)",
+        "Platform": "VMware20,1",
+        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
+        "Podman": "5.8.9",
+        "Firmware": "VMW201.00V.21805430.B64.2305221830"
+      },
+      "execution_UID_counts": {
+        "2000": 62,
+        "0": 2
+      }
+    },
+    {
+      "package": "dbus",
+      "architecture": "riscv64",
+      "recorded_test_machine": {
+        "Architecture": "riscv64",
+        "Test container": "openRuyi Creek",
+        "Host": "openRuyi Creek",
+        "Platform": "SpacemiT K3 Pico-ITX",
+        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
+        "Podman": "5.8.2",
+        "Firmware": "2022.10-g1f3cd97b"
+      },
+      "execution_UID_counts": {
+        "2000": 62,
+        "0": 2
+      }
+    },
+    {
+      "package": "libdrm",
+      "architecture": "x86_64",
+      "recorded_test_machine": {
+        "Architecture": "x86_64",
+        "Test container": "openRuyi Creek",
+        "Host": "Fedora Linux 44 (Workstation Edition)",
+        "Platform": "VMware20,1",
+        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
+        "Podman": "5.8.9",
+        "Firmware": "VMW201.00V.21805430.B64.2305221830"
+      },
+      "execution_UID_counts": {
+        "0": 4
+      }
+    },
+    {
+      "package": "libdrm",
+      "architecture": "riscv64",
+      "recorded_test_machine": {
+        "Architecture": "riscv64",
+        "Test container": "openRuyi Creek",
+        "Host": "openRuyi Creek",
+        "Platform": "SpacemiT K3 Pico-ITX",
+        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
+        "Podman": "5.8.2",
+        "Firmware": "2022.10-g1f3cd97b"
+      },
+      "execution_UID_counts": {
+        "0": 4
+      }
+    },
+    {
+      "package": "mesa",
+      "architecture": "x86_64",
+      "recorded_test_machine": {
+        "Architecture": "x86_64",
+        "Test container": "openRuyi Creek",
+        "Host": "Fedora Linux 44 (Workstation Edition)",
+        "Platform": "VMware20,1",
+        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
+        "Podman": "5.8.9",
+        "Firmware": "VMW201.00V.21805430.B64.2305221830"
+      },
+      "execution_UID_counts": {}
+    },
+    {
+      "package": "mesa",
+      "architecture": "riscv64",
+      "recorded_test_machine": {
+        "Architecture": "riscv64",
+        "Test container": "openRuyi Creek",
+        "Host": "openRuyi Creek",
+        "Platform": "SpacemiT K3 Pico-ITX",
+        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
+        "Podman": "5.8.2",
+        "Firmware": "2022.10-g1f3cd97b"
+      },
+      "execution_UID_counts": {}
+    },
+    {
+      "package": "rtkit",
+      "architecture": "x86_64",
+      "recorded_test_machine": {
+        "Architecture": "x86_64",
+        "Test container": "openRuyi Creek",
+        "Host": "Fedora Linux 44 (Workstation Edition)",
+        "Platform": "VMware20,1",
+        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
+        "Podman": "5.8.9",
+        "Firmware": "VMW201.00V.21805430.B64.2305221830"
+      },
+      "execution_UID_counts": {}
+    },
+    {
+      "package": "rtkit",
+      "architecture": "riscv64",
+      "recorded_test_machine": {
+        "Architecture": "riscv64",
+        "Test container": "openRuyi Creek",
+        "Host": "openRuyi Creek",
+        "Platform": "SpacemiT K3 Pico-ITX",
+        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
+        "Podman": "5.8.2",
+        "Firmware": "2022.10-g1f3cd97b"
+      },
+      "execution_UID_counts": {}
+    },
+    {
+      "package": "pipewire",
+      "architecture": "x86_64",
+      "recorded_test_machine": {
+        "Architecture": "x86_64",
+        "Test container": "openRuyi Creek",
+        "Host": "Fedora Linux 44 (Workstation Edition)",
+        "Platform": "VMware20,1",
+        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
+        "Podman": "5.8.9",
+        "Firmware": "VMW201.00V.21805430.B64.2305221830"
+      },
+      "execution_UID_counts": {
+        "2000": 23
+      }
+    },
+    {
+      "package": "pipewire",
+      "architecture": "riscv64",
+      "recorded_test_machine": {
+        "Architecture": "riscv64",
+        "Test container": "openRuyi Creek",
+        "Host": "openRuyi Creek",
+        "Platform": "SpacemiT K3 Pico-ITX",
+        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
+        "Podman": "5.8.2",
+        "Firmware": "2022.10-g1f3cd97b"
+      },
+      "execution_UID_counts": {
+        "2000": 23
+      }
+    }
+  ],
+  "command_document_style": "The user-edited systemd RISC-V command/output document; complete result coverage and command/output records retained."
 }
