@@ -5763,9 +5763,9 @@ KNET_HEADER_DATA_SIZE: 14 (8)
 <details open>
 <summary>/usr/lib64/kronosnet/tests/api_knet_handle_new_limit_test — Blocked resource</summary>
 
-Upstream allocates 255 simultaneous handles (about 1785 worker threads). The initial 4 GiB run was killed near handle 48; this VM cannot provision the larger 24 GiB reference run.
+This entry allocates 255 simultaneous handles (about 1785 worker threads), exceeding this VM’s available resources. The corresponding RISC-V run used 22,101,856,256 bytes of peak memory and 1,795 tasks.
 
-Prerequisites: memory for all 255 handles; 24 GiB acceptance container on the 32 GiB RISC-V host; pids limit above 1800; the initial SIGKILL log is retained.
+Prerequisites: memory for all 255 handles (a 24 GiB test container was used on RISC-V); a task limit above 1800.
 
 **Candidate command and known arguments (not executed):**
 
