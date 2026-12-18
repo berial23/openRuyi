@@ -1,0 +1,5092 @@
+{
+  "package": "ibus",
+  "base_package": "ibus",
+  "repository": "riscv64-tests-on",
+  "arch": "riscv64",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "code": "succeeded",
+  "details": null,
+  "observed_at_utc": "2026-12-16T16:06:00.477639+00:00",
+  "extra_flavor": false,
+  "files": [
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/buildinfo.xml",
+      "bytes": 54258,
+      "sha256": "ab86490818795394e63042a0295d3e99adc5c007ee3f15afc478b58259a3b1da",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/_buildinfo"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/buildenv.txt",
+      "bytes": 49203,
+      "sha256": "831788bda208a82ebcc376dbd34d0389dab554a46ed1a0e6cfbf929dc7a36ce7",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/_buildenv"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/history.xml",
+      "bytes": 153,
+      "sha256": "3685eddfb76bf45d18cd12069bd1b175610c130a619f802dfc0e53e3c179c41b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/_history?limit=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/statistics.xml",
+      "bytes": 818,
+      "sha256": "dde60b27ea9f1f2d20328ec5a9d631bdca6db580a8372b9623133183a4ece138",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/_statistics"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/build.log",
+      "bytes": 569666,
+      "sha256": "a40a1dd9ac2ffb5c6b5a1740a84fac1eb6a8fd6707d2418153d20a26a66e2ccb",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/_log?nostream=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "bytes": 1090069,
+      "sha256": "acee082bd0e54810a70d6a9dfe68e835b21d4bb346ed849a62c84e4505933385",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-1.5.35-1.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-devel-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "bytes": 373288,
+      "sha256": "a6b5b41f53cd7809319a3fd4d612cea31de58223923acb06f46e34812abb8400",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-devel-1.5.35-1.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-doc-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "bytes": 327062,
+      "sha256": "3ff56cee92e5803c4a2da57a0890dd3a6e08ab34e313a7c370bbb3b83db75b86",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-doc-1.5.35-1.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ar-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9237,
+      "sha256": "6164ce15343f2eadf92513f53047f1de5d92ac4fe8059faff8d03d9868584e40",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ar-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-as-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 14439,
+      "sha256": "7f4f487bdf5ec5c40635f9fbf4f69e85167b259adf35583fe385e9d3512c0d21",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-as-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-bg-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11817,
+      "sha256": "a30235ec69b374252f2c613981d122d04b9b1851d73635446cb0391e3a730cb0",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-bg-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-bn-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 17072,
+      "sha256": "a2bb9ad1b87d86eeaaf2363982cf99467c57d35d71c472d7bd7ae80f4c7babc2",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-bn-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ca-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 28462,
+      "sha256": "972f9a90afd7d5f13e5ba1aae8c763c06db588fe8aafcbce4fc2dc96451c7c18",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ca-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-cs-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 24438,
+      "sha256": "36102053fb529283ba69b9abd78600599ae2ce8983954ad087662b039180aa2b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-cs-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-da-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 27934,
+      "sha256": "ac6e76875388accc5c72e7b20d19b1d38674bb04a6fc477e999275e952540c65",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-da-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-de-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 28629,
+      "sha256": "ad8b93ef9dff8baef61ec03d6fde4c2be7cd6fdec7647502093c8f651b6dcf65",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-de-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-el-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 13571,
+      "sha256": "2b42ecc0a16eff50103466d8ed87a9ee576991aac203e8325181f8d1cada9169",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-el-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-es-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 28532,
+      "sha256": "174abdafb3fa1a06516471f0ad25b48e02dd321354c7564dfc27f502c22880d8",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-es-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-et-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10801,
+      "sha256": "6b38bb27855c279a0493d4d17df39a0d5fb95df59bf01504c3df46197fd9b4e9",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-et-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-eu-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8606,
+      "sha256": "b56e5f16c42132156d71ab42bc5998be024b9d84c81dc6617095596193c5e115",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-eu-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-fa-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8485,
+      "sha256": "81b65d35630391f73bb05f068ab0da22af349056a8aaad569f7d90f7a40f962e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-fa-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-fi-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11050,
+      "sha256": "6105b10d9db07a0a7d4bd86326bd4e6268a78e80fe127b0f33e7b11cb319124d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-fi-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-fr-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 28890,
+      "sha256": "4f5632c77002769da7787605a7cf47350de45e7f1c0bfa4f59fe801bd55f8263",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-fr-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-gu-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 14426,
+      "sha256": "e84aa90081f3f0feed4978508d531d0d0e058abbd4332bbd8ecfc5bd238a940d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-gu-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-he-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 14567,
+      "sha256": "53bbef64217ee0a4e792543883670ec29245c0717d46eada46d51c9979212106",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-he-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-hi-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 12006,
+      "sha256": "1a3ed3f0e118ddae8fabb1a179a43fa45479be96610b67ef3e7b5208d1ddc969",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-hi-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-hu-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 24710,
+      "sha256": "dd22dfc1e6edc6cbacf72a07e84de3c7d28c79002d0ed3304fdfb1b0a5471b59",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-hu-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ia-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11262,
+      "sha256": "ab4f448a0ff979c83e74993c3e6898fa5256932176f74c5f5ea20a8b5afb4ef4",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ia-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-id-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 27249,
+      "sha256": "c18a69bdab7a2f11938873ed62e1bee1e6437d6bbcdc71292b4b8b453a8bcdbb",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-id-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-it-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 28031,
+      "sha256": "f80810222439d0d127118de7e04bfcf25145135af6b0466f198d45b4d2ee472a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-it-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ja-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 30323,
+      "sha256": "100ea7bf2da5b4d459581ffa4c661902b9aee587f112523e25a59e4bf7406390",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ja-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ka-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 17084,
+      "sha256": "4e3c023ee03f7f9767cc700d4c4b93108f2ab7719cc95523aff78ae70ecc6d69",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ka-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-kab-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9760,
+      "sha256": "361d5923aa4f68f05d9704998b154972fe654286128ccdfd4d11330f2be21929",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-kab-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-kk-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 31312,
+      "sha256": "b98f38e9c8bce6f53323878dc7ae0544f1516a2b9f199e57c4efb9c892dd6f90",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-kk-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-kn-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 14892,
+      "sha256": "7fba1608ecedd97e3ae3c021dcba2c62aec9f3280fdecf4b5ab7e5eae1e4e079",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-kn-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ko-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 30275,
+      "sha256": "82ee2aa87a8c447614b66e90ef05ae63d5399536f7485866f7d6eee8f7cdebee",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ko-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-lo-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 31417,
+      "sha256": "5d19f5b1ad91dc2244d96cd80cb1f13e98cbac92b99f30dd8ab3958e3895237c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-lo-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-lv-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10683,
+      "sha256": "8593cde54cb09ffdcbb500f41ff1bb769d7a02eb3c034c84645f8c00c6cf1eee",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-lv-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ml-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 13587,
+      "sha256": "ac5fae8460c6a493ae4c9fdb107a72724fe6d0b4df27ae411be6a872b6abafab",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ml-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-mn-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8734,
+      "sha256": "9cc15613fbe9ca6e7a336618a33d38d6e8900b3f4ff68b2ee81f5723bb06c62d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-mn-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-mr-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 14511,
+      "sha256": "1d9e1f3855608f6ebe8d1fd49b3f4863150e8ac7683e59ace80927163c1ead1e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-mr-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-nb-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11288,
+      "sha256": "e0ff57b04416a8908211473f38d9a3d2d16b7c7b15884835c589336094a8ee3f",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-nb-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-nl-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 23449,
+      "sha256": "cd9f1f8e4564c7e70f828da782ceb2036cf48ad898fea3f97b76e4b7950a5d83",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-nl-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-oc-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 14809,
+      "sha256": "b806f01c60bfca565517dd176fa57a209f89ae33bd9b0cb6a90d8bd2e64fb26c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-oc-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-or-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 13390,
+      "sha256": "91d4fda4929216bba509dff8cccf0dce34e32d6af83df3ae2b9c480b49619b33",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-or-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-pa-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 17269,
+      "sha256": "7ff5e56898888fee6b2e425dbc3441509174aca0ec5a8a5c661da6889e245795",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-pa-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-pl-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 28701,
+      "sha256": "b090195c46e6c59739f455a5b7092a551fcd1efe40fa73a2a7b3af3b4c8b9203",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-pl-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-pt-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 35719,
+      "sha256": "36a99249d799ae46d5f1c61dbad9da6a2d34a4533da54812516553f027544898",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-pt-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ro-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 28687,
+      "sha256": "fc9a1e5fcb137b6856949e774dd8094f2bb9384bebca49f0a8732726f1f06ee8",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ro-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ru-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 32008,
+      "sha256": "73a3b0be28ff70b2392feb70800532a83ea086a81e37d9c9a72756a1da13d219",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ru-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-sq-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 7733,
+      "sha256": "5c006d8f382838f40d31f42a27adf1ab0a3293a8036842a10f619a1443e81c51",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-sq-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-sr-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 14644,
+      "sha256": "03be394553cbcadbd5e7850f438d41e95b1ad8e05ee0544d648f8cb92eed154a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-sr-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-sv-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 28000,
+      "sha256": "0607d3ac4aae0bc634cae58659d5edd5c2c7153666de3bd5f2f57c32147afc2c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-sv-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ta-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 14847,
+      "sha256": "dacffb11480b2207b8552c21b98cef23b9a4551f03c82d2cec073a400e07985b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ta-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-te-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 14877,
+      "sha256": "f427724bf395be334d9b31cbd229957bb128ca23f9c211fa83f93ee33f5b4250",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-te-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-tg-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8283,
+      "sha256": "8a200d8005edf45d2168152829f82bc83b8418da3fdac3c124d1a09f0074ab4d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-tg-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-tr-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 28286,
+      "sha256": "72f4736afea210c148db9981fc39515abd5f8df28904161b7a741a31e963c1e2",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-tr-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-uk-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 32379,
+      "sha256": "b23e45a00a8742720abc68629b2a684f64ffecce05289b9c0bf6d29a87e341f2",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-uk-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ur-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 7517,
+      "sha256": "cf599c76c7e2aa1e9abc6bc9d3ff87b34c2d66becc735300b4cafe207afd3a41",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-ur-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-vi-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11142,
+      "sha256": "65c1cecaf2cafaffe506f98b92d98cf203222202f45eba643e826564446ca077",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-vi-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-zh-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "bytes": 45143,
+      "sha256": "9d64621f5b1cd3e9148ced2881429f155080293d5852f2139908e17a2314991d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-langpack-zh-1.5.35-1.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-setup-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "bytes": 89062,
+      "sha256": "53394c32360b58af6594da80ad990ad649409feb7459eeb650f1fb19f8252ce0",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/ibus-setup-1.5.35-1.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "submission": {
+    "package": "ibus",
+    "branch": "installed-tests/ibus",
+    "old_base": "b030eec1836d4133a5231b66971cfc898f38ce17",
+    "old_fork_head": "c133d75d3056458c332a6776222f07d93455d7c2",
+    "previous_head": "c133d75d3056458c332a6776222f07d93455d7c2",
+    "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "head": "ac9a442e9e168d400eac299e397997a1acec9fb9",
+    "commit": "ac9a442e9e168d400eac299e397997a1acec9fb9",
+    "single_commit": true,
+    "commits_ahead": 1,
+    "status": "ready-for-publication",
+    "clone_path": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/gnome_packages/repo",
+    "package_tree": "9526a8484e15a42f7ddf767c6cfb94e26dece942",
+    "old_package_tree": "2b82d2c7e101b6ca50cb3005b6f109428c06c30b",
+    "spec_sha256": "7d77209948daef0d78b0f594bac4b2c2cbbfc7b440f378bf0fb0b95e19d586f5",
+    "recipe_bytes_unchanged_by_rebase": false,
+    "patch_unchanged_by_rebase": false,
+    "upstream_package_changed": true,
+    "author_and_message_preserved": true,
+    "human_DCO_present": false,
+    "real_git_rebase_completed": true,
+    "live_refs_verified": true,
+    "changed_files": [
+      "SPECS/ibus/ibus.spec"
+    ],
+    "format_review_passed": true,
+    "format_changes_made": false,
+    "precommit_command": [
+      "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/check-env/bin/python",
+      "-m",
+      "pre_commit",
+      "run",
+      "--show-diff-on-failure",
+      "--files",
+      "SPECS/ibus/ibus.spec"
+    ],
+    "precommit_passed": true,
+    "precommit_exit_code": 0,
+    "precommit_log": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/gnome_packages/ibus/precommit.log",
+    "human_DCO_required_before_PR": true,
+    "published": true,
+    "push_verified": true,
+    "publication": {
+      "package": "ibus",
+      "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+      "native_rebase_head": "ac9a442e9e168d400eac299e397997a1acec9fb9",
+      "head": "ac9a442e9e168d400eac299e397997a1acec9fb9",
+      "expected_old": "c133d75d3056458c332a6776222f07d93455d7c2",
+      "published": true,
+      "method": "Git Data objects + atomic GraphQL beforeOid lease",
+      "entire_tree_identical_to_native_rebase": true,
+      "author_and_message_preserved": true
+    },
+    "validation_only": false,
+    "version": "1.5.35",
+    "files": [
+      {
+        "name": "ibus.spec",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/ibus/inputs/ibus.spec",
+        "sha256": "7d77209948daef0d78b0f594bac4b2c2cbbfc7b440f378bf0fb0b95e19d586f5",
+        "md5": "3edee99dfa612a3b6ccc781ca5bcc472",
+        "origin": "Git"
+      },
+      {
+        "name": "_service",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/ibus/inputs/_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5",
+        "md5": "2ec171a0c02fb8d86db7d66650a05c97",
+        "origin": "established OBS RemoteAsset service"
+      }
+    ],
+    "matrix": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on"
+      }
+    ],
+    "multibuild_flavors": [],
+    "source_declarations": [
+      "#!RemoteAsset:  sha256:a4fe45deae5d751a3587a81deebe59e17962286f71af41675894fa2ab96f59f4",
+      "Source:         https://github.com/ibus/ibus/releases/download/%{version}/ibus-%{version}.tar.gz"
+    ],
+    "project": "home:berial:installed-tests-20261126",
+    "build_results_checked": false,
+    "auto_polling_enabled": false,
+    "continue_only_after_user_wakeup": true,
+    "source_revision": "6",
+    "source_srcmd5": "66bb89cece6744929d8bdc64b65b8032",
+    "action": "new-source-commit",
+    "verified_files": [
+      {
+        "name": "ibus.spec",
+        "sha256": "7d77209948daef0d78b0f594bac4b2c2cbbfc7b440f378bf0fb0b95e19d586f5"
+      },
+      {
+        "name": "_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5"
+      }
+    ],
+    "complete_raw_source_readback_verified": true,
+    "OBS_auxiliary_input_decisions": [
+      {
+        "name": "0001-fix-only-building-gtk3.patch",
+        "action": "remove-obsolete-source-file",
+        "sha256": "703cda2fbabf9ef33e3d66c8b3dec6bae6c23277e21f2e5a2161d7a81ef2b013",
+        "reason": "Exact prior Git patch removed from current upstream recipe and Git package tree; preserve old OBS revision as history.",
+        "prior_git_head": "c133d75d3056458c332a6776222f07d93455d7c2"
+      }
+    ],
+    "project_config_sha256": "1ba3fe290aa8992ee5cebc7bac19556fee37adaee5c77393c387e4d50b80242c",
+    "explicit_rebuild_requests": [],
+    "package_url": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/ibus",
+    "profiles": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64",
+        "source_revision": "6",
+        "source_srcmd5": "66bb89cece6744929d8bdc64b65b8032",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64/x86_64/ibus/_log"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on",
+        "source_revision": "6",
+        "source_srcmd5": "66bb89cece6744929d8bdc64b65b8032",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/ibus/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64",
+        "source_revision": "6",
+        "source_srcmd5": "66bb89cece6744929d8bdc64b65b8032",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64/riscv64/ibus/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on",
+        "source_revision": "6",
+        "source_srcmd5": "66bb89cece6744929d8bdc64b65b8032",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/ibus/_log"
+      }
+    ],
+    "expanded_srcmd5": "e03d2fc7426217c9cbaf176c87ffdd0a",
+    "source_service": {
+      "code": "succeeded",
+      "lsrcmd5": "66bb89cece6744929d8bdc64b65b8032"
+    },
+    "expanded_identity_verified": true
+  },
+  "source_mapping": {
+    "package": "ibus",
+    "source_revision": "6",
+    "raw_srcmd5": "66bb89cece6744929d8bdc64b65b8032",
+    "expanded_srcmd5": "e03d2fc7426217c9cbaf176c87ffdd0a",
+    "spec_sha256": "7d77209948daef0d78b0f594bac4b2c2cbbfc7b440f378bf0fb0b95e19d586f5",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "66bb89cece6744929d8bdc64b65b8032"
+    }
+  },
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "e03d2fc7426217c9cbaf176c87ffdd0a",
+        "rev": "6",
+        "bcnt": "1",
+        "versrel": "1.5.35-1",
+        "time": "1797422501"
+      },
+      "buildenv": {
+        "srcmd5": "e03d2fc7426217c9cbaf176c87ffdd0a",
+        "verifymd5": "88b3852c1782563d7c2e2ae72b8e1c7d",
+        "bcnt": "1",
+        "arch": "riscv64",
+        "versrel": "1.5.35-1"
+      },
+      "statistics": {
+        "srcmd5": "e03d2fc7426217c9cbaf176c87ffdd0a",
+        "verifymd5": "88b3852c1782563d7c2e2ae72b8e1c7d",
+        "rev": "6",
+        "jobid": "3d0cdd51ac465f408491bf1ef0325aa1",
+        "hostarch": "riscv64"
+      }
+    },
+    "mapping": {
+      "package": "ibus",
+      "source_revision": "6",
+      "raw_srcmd5": "66bb89cece6744929d8bdc64b65b8032",
+      "expanded_srcmd5": "e03d2fc7426217c9cbaf176c87ffdd0a",
+      "spec_sha256": "7d77209948daef0d78b0f594bac4b2c2cbbfc7b440f378bf0fb0b95e19d586f5",
+      "expanded_identity_verified": true,
+      "serviceinfo": {
+        "code": "succeeded",
+        "lsrcmd5": "66bb89cece6744929d8bdc64b65b8032"
+      }
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "name": "ibus",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "/bin/bash",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "/bin/sh",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "config(ibus)",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 268435464
+        },
+        {
+          "name": "dbus-tools",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "ibus-devel(riscv-64)",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "iso-codes",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libX11.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libXfixes.so.3()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libXi.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libatk-1.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libcairo-gobject.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libcairo.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdbus-1.so.3()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdbus-1.so.3(LIBDBUS_1_3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdconf.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgdk-3.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgdk_pixbuf-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgio-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libglib-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgobject-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgtk-3.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libharfbuzz.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libibus-1.0.so.5()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libnotify.so.4()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libpango-1.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libpangocairo-1.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libwayland-client.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxkbcommon.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxkbcommon.so.0(V_0.5.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "python3dist(pygobject)",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/etc/dconf/db/ibus.d",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/etc/dconf/db/ibus.d/00-upstream-settings",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/etc/dconf/profile/ibus",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/etc/xdg/Xwayland-session.d",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/etc/xdg/Xwayland-session.d/10-ibus-x11",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/ibus",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/ibus-daemon",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/ibus-desktop-testing-runner",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/04",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/04/0f91a08e3d2a370590dde423f67b1063383605",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/0a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/0a/2f6e5f8a7b3f80c9cf97ea4cc61ea288728aad",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/10",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/10/639946333d6706412b23213b92dd94c6fea9d2",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/1f",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/1f/7eb4b7c4e3d172247a6e8c196f5bb4abf1a232",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/29",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/29/3eea6d313ed1550010e6ee38dfc168b04c891b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/31",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/31/3a1247b113135932665509d76cbdeec8c7a1c7",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/56",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/56/5406345d83a0c9c16b59f1fe77175f96979f7e",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/59",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/59/16a1de7d252389cb6a10d550a051be478b9beb",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/59/d355d63327a310a2cd98607a9e72478be49376",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/5b",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/5b/e8b29d9fc400da9052486675d99dc5ca2ddce9",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/61",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/61/e17919c82f840d54686e13ca46f06af6b9f2a2",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/62",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/62/5d609005553f8644e5a1ac9be68296e222318c",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/68",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/68/608123804ca55019335e3154d430b6484f17b0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/77",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/77/3d452f5148ec30225b3ecf7e8feca90328dbeb",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/78",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/78/cb0a662f6f635b99f09d56daa1f969e8cefa42",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/7c",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/7c/663a91ba0664979be593ef9f1842d3be0d7222",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/87",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/87/7980aa6011a8f5895120804db32b7c724d2c0e",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/8b",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/8b/6569a14132d33527d511c04792fa08e23fd1ff",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/9d",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/9d/febf93c8f9b90e653e2522282788581f298975",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b8",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b8/83306bde305220967894b3bccba69385cdf492",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/bd",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/bd/d418c1a86f18993aa995f8c58609987e923066",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/e5/6d5ce66a0520b41369f1797a141f996301f50d",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/f4",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/f4/a65fb4e9e6f68e78cc0c999f755d2a2d5ee607",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/systemd/user/gnome-session.target.wants/org.freedesktop.IBus.session.GNOME.service",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/systemd/user/org.freedesktop.IBus.session.GNOME.service",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/systemd/user/org.freedesktop.IBus.session.generic.service",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/gtk-3.0/3.0.0/immodules/im-ibus.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libibus-1.0.so.5",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libibus-1.0.so.5.0.535",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/ibus-dconf",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/ibus-desktop-testing-autostart",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/ibus-desktop-testing-module",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/ibus-engine-simple",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/ibus-portal",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/ibus-ui-gtk3",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/ibus-wayland",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/ibus-x11",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-bus",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-compose",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-compose-locales",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-config",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-configservice",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-engine-switch",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-factory",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-inputcontext",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-inputcontext-create",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-keynames",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-registry",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-serializable",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-share",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/ibus-util",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/ibus/xkb-latin-layouts",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/GConf/gsettings/ibus.convert",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/applications/org.freedesktop.IBus.Panel.Wayland.Gtk3.desktop",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/bash-completion/completions/ibus.bash",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/dbus-1/services/org.freedesktop.IBus.service",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/dbus-1/services/org.freedesktop.portal.IBus.service",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/glib-2.0/schemas/org.freedesktop.ibus.gschema.xml",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/ibus/component",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/ibus/component/dconf.xml",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/component/gtkpanel.xml",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/component/simple.xml",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/dicts",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/ibus/dicts/unicode-blocks.dict",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/dicts/unicode-names.dict",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/keymaps",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/ibus/keymaps/common",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/keymaps/in",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/keymaps/jp",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/keymaps/kr",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/keymaps/modifiers",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/keymaps/us",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/tests",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/ibus/tests/100-ibus-ci.rules",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/tests/org.freedesktop.IBus.Desktop.Testing.desktop",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/icons/hicolor/16x16/apps/ibus-keyboard.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/icons/hicolor/22x22/apps/ibus-keyboard.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/icons/hicolor/24x24/apps/ibus-keyboard.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/icons/hicolor/32x32/apps/ibus-keyboard.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/icons/hicolor/48x48/apps/ibus-keyboard.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/icons/hicolor/scalable/apps/ibus-engine.svg",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/icons/hicolor/scalable/apps/ibus-keyboard.svg",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/icons/hicolor/scalable/apps/ibus-setup.svg",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/icons/hicolor/scalable/apps/ibus.svg",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-bus.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-compose-locales.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-compose.basic",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-compose.basic2",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-compose.emoji",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-compose.env",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-compose.usmin",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-compose.usmin2",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-config.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-configservice.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-engine-switch.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-factory.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-inputcontext-create.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-inputcontext.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-keynames.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-registry.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-serializable.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-share.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/ibus-util.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/libinput-test.yml",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/ibus/xkb-latin-layouts.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/ibus",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/ibus/COPYING",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/en_GB/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/ibus-daemon.1.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/ibus.1.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man5/00-upstream-settings.5.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man5/ibus.5.gz",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "acee082bd0e54810a70d6a9dfe68e835b21d4bb346ed849a62c84e4505933385"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-devel-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "name": "ibus-devel",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "/usr/bin/pkg-config",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ibus(riscv-64)",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "pkgconfig(gio-2.0)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "pkgconfig(gobject-2.0)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/include/ibus-1.0/ibus-visibility.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibus.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusaccelgroup.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusattribute.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusattrlist.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusbus.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibuscomponent.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusconfig.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusconfigservice.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusdebug.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusemoji.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusengine.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusenginedesc.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusenginesimple.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusenumtypes.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibuserror.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusfactory.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibushotkey.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusinputcontext.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibuskeymap.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibuskeys.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibuskeysyms-compat.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibuskeysyms.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibuslookuptable.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusmessage.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusobject.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusobservedpath.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibuspanelservice.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusproperty.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusproplist.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusproxy.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusregistry.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusserializable.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusservice.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusshare.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibustext.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibustypes.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusunicode.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusutil.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusversion.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusxevent.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ibus-1.0/ibusxml.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/girepository-1.0",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/girepository-1.0/IBus-1.0.typelib",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libibus-1.0.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/ibus-1.0.pc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gettext/its/ibus.its",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gettext/its/ibus.loc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gir-1.0",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/gir-1.0/IBus-1.0.gir",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vala",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/vala/vapi",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/vala/vapi/ibus-1.0.deps",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vala/vapi/ibus-1.0.vapi",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "a6b5b41f53cd7809319a3fd4d612cea31de58223923acb06f46e34812abb8400"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-doc-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "name": "ibus-doc",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus(riscv-64)",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/gtk-doc",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/gtk-doc/html",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusAttrList.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusAttribute.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusBus.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusComponent.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusConfig.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusConfigService.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusEngine.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusEngineDesc.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusEngineSimple.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusFactory.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusHotkeyProfile.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusInputContext.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusKeymap.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusLookupTable.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusObject.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusObservedPath.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusPanelService.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusPropList.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusProperty.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusProxy.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusRegistry.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusSerializable.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusService.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/IBusText.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/annotation-glossary.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/api-index-full.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ch01.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ch02.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ch03.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ch04.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ch05.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ch06.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/home.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-IBusKeysyms.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-ibusdebug.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-ibuserror.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-ibuskeys.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-ibuskeysyms-compat.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-ibusshare.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-ibustypes.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-ibusutil.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-ibusversion.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus-ibusxml.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/ibus.devhelp2",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/index.html",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/left-insensitive.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/left.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/right-insensitive.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/right.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/style.css",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/up-insensitive.png",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gtk-doc/html/ibus/up.png",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "3ff56cee92e5803c4a2da57a0890dd3a6e08ab34e313a7c370bbb3b83db75b86"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ar-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ar",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ar/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "6164ce15343f2eadf92513f53047f1de5d92ac4fe8059faff8d03d9868584e40"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-as-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-as",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/as/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "7f4f487bdf5ec5c40635f9fbf4f69e85167b259adf35583fe385e9d3512c0d21"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-bg-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-bg",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/bg/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "a30235ec69b374252f2c613981d122d04b9b1851d73635446cb0391e3a730cb0"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-bn-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-bn",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/bn/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/bn_IN/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "a2bb9ad1b87d86eeaaf2363982cf99467c57d35d71c472d7bd7ae80f4c7babc2"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ca-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ca",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ca/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "972f9a90afd7d5f13e5ba1aae8c763c06db588fe8aafcbce4fc2dc96451c7c18"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-cs-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-cs",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/cs/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "36102053fb529283ba69b9abd78600599ae2ce8983954ad087662b039180aa2b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-da-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-da",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/da/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "ac6e76875388accc5c72e7b20d19b1d38674bb04a6fc477e999275e952540c65"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-de-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-de",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/de/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "ad8b93ef9dff8baef61ec03d6fde4c2be7cd6fdec7647502093c8f651b6dcf65"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-el-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-el",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/el/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "2b42ecc0a16eff50103466d8ed87a9ee576991aac203e8325181f8d1cada9169"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-es-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-es",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/es/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "174abdafb3fa1a06516471f0ad25b48e02dd321354c7564dfc27f502c22880d8"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-et-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-et",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/et/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "6b38bb27855c279a0493d4d17df39a0d5fb95df59bf01504c3df46197fd9b4e9"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-eu-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-eu",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/eu/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b56e5f16c42132156d71ab42bc5998be024b9d84c81dc6617095596193c5e115"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-fa-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-fa",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fa/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "81b65d35630391f73bb05f068ab0da22af349056a8aaad569f7d90f7a40f962e"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-fi-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-fi",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fi/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "6105b10d9db07a0a7d4bd86326bd4e6268a78e80fe127b0f33e7b11cb319124d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-fr-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-fr",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fr/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "4f5632c77002769da7787605a7cf47350de45e7f1c0bfa4f59fe801bd55f8263"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-gu-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-gu",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/gu/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "e84aa90081f3f0feed4978508d531d0d0e058abbd4332bbd8ecfc5bd238a940d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-he-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-he",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/he/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "53bbef64217ee0a4e792543883670ec29245c0717d46eada46d51c9979212106"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-hi-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-hi",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/hi/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "1a3ed3f0e118ddae8fabb1a179a43fa45479be96610b67ef3e7b5208d1ddc969"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-hu-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-hu",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/hu/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "dd22dfc1e6edc6cbacf72a07e84de3c7d28c79002d0ed3304fdfb1b0a5471b59"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ia-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ia",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ia/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "ab4f448a0ff979c83e74993c3e6898fa5256932176f74c5f5ea20a8b5afb4ef4"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-id-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-id",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/id/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "c18a69bdab7a2f11938873ed62e1bee1e6437d6bbcdc71292b4b8b453a8bcdbb"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-it-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-it",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/it/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "f80810222439d0d127118de7e04bfcf25145135af6b0466f198d45b4d2ee472a"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ja-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ja",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ja/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "100ea7bf2da5b4d459581ffa4c661902b9aee587f112523e25a59e4bf7406390"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ka-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ka",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ka/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "4e3c023ee03f7f9767cc700d4c4b93108f2ab7719cc95523aff78ae70ecc6d69"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-kab-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-kab",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/kab/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "361d5923aa4f68f05d9704998b154972fe654286128ccdfd4d11330f2be21929"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-kk-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-kk",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/kk/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b98f38e9c8bce6f53323878dc7ae0544f1516a2b9f199e57c4efb9c892dd6f90"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-kn-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-kn",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/kn/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "7fba1608ecedd97e3ae3c021dcba2c62aec9f3280fdecf4b5ab7e5eae1e4e079"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ko-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ko",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ko/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "82ee2aa87a8c447614b66e90ef05ae63d5399536f7485866f7d6eee8f7cdebee"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-lo-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-lo",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/lo/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "5d19f5b1ad91dc2244d96cd80cb1f13e98cbac92b99f30dd8ab3958e3895237c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-lv-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-lv",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/lv/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "8593cde54cb09ffdcbb500f41ff1bb769d7a02eb3c034c84645f8c00c6cf1eee"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ml-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ml",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ml/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "ac5fae8460c6a493ae4c9fdb107a72724fe6d0b4df27ae411be6a872b6abafab"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-mn-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-mn",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/mn/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9cc15613fbe9ca6e7a336618a33d38d6e8900b3f4ff68b2ee81f5723bb06c62d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-mr-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-mr",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/mr/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "1d9e1f3855608f6ebe8d1fd49b3f4863150e8ac7683e59ace80927163c1ead1e"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-nb-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-nb",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/nb/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "e0ff57b04416a8908211473f38d9a3d2d16b7c7b15884835c589336094a8ee3f"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-nl-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-nl",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/nl/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "cd9f1f8e4564c7e70f828da782ceb2036cf48ad898fea3f97b76e4b7950a5d83"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-oc-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-oc",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/oc/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b806f01c60bfca565517dd176fa57a209f89ae33bd9b0cb6a90d8bd2e64fb26c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-or-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-or",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/or/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "91d4fda4929216bba509dff8cccf0dce34e32d6af83df3ae2b9c480b49619b33"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-pa-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-pa",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/pa/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "7ff5e56898888fee6b2e425dbc3441509174aca0ec5a8a5c661da6889e245795"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-pl-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-pl",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/pl/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b090195c46e6c59739f455a5b7092a551fcd1efe40fa73a2a7b3af3b4c8b9203"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-pt-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-pt",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/pt/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/pt_BR/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "36a99249d799ae46d5f1c61dbad9da6a2d34a4533da54812516553f027544898"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ro-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ro",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ro/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "fc9a1e5fcb137b6856949e774dd8094f2bb9384bebca49f0a8732726f1f06ee8"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ru-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ru",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ru/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "73a3b0be28ff70b2392feb70800532a83ea086a81e37d9c9a72756a1da13d219"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-sq-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-sq",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sq/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "5c006d8f382838f40d31f42a27adf1ab0a3293a8036842a10f619a1443e81c51"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-sr-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-sr",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sr/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/sr@latin/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "03be394553cbcadbd5e7850f438d41e95b1ad8e05ee0544d648f8cb92eed154a"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-sv-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-sv",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sv/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "0607d3ac4aae0bc634cae58659d5edd5c2c7153666de3bd5f2f57c32147afc2c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ta-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ta",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ta/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "dacffb11480b2207b8552c21b98cef23b9a4551f03c82d2cec073a400e07985b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-te-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-te",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/te/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "f427724bf395be334d9b31cbd229957bb128ca23f9c211fa83f93ee33f5b4250"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-tg-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-tg",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/tg/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "8a200d8005edf45d2168152829f82bc83b8418da3fdac3c124d1a09f0074ab4d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-tr-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-tr",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/tr/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "72f4736afea210c148db9981fc39515abd5f8df28904161b7a741a31e963c1e2"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-uk-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-uk",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/uk/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b23e45a00a8742720abc68629b2a684f64ffecce05289b9c0bf6d29a87e341f2"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-ur-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-ur",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ur/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "cf599c76c7e2aa1e9abc6bc9d3ff87b34c2d66becc735300b4cafe207afd3a41"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-vi-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-vi",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/vi/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "65c1cecaf2cafaffe506f98b92d98cf203222202f45eba643e826564446ca077"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-langpack-zh-1.5.35-1.1.nor.it20261201on.noarch.rpm",
+      "name": "ibus-langpack-zh",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ibus",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/zh_CN/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/zh_HK/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/zh_TW/LC_MESSAGES/ibus10.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9d64621f5b1cd3e9148ced2881429f155080293d5852f2139908e17a2314991d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-setup-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "name": "ibus-setup",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sourcerpm": "ibus-1.5.35-1.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "/bin/sh",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ibus(riscv-64)",
+          "version": "1.5.35-1.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/ibus-setup",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/applications/org.freedesktop.IBus.Setup.desktop",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/emojilang.cpython-315.opt-1.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/emojilang.cpython-315.opt-2.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/emojilang.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/engineabout.cpython-315.opt-1.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/engineabout.cpython-315.opt-2.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/engineabout.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/enginecombobox.cpython-315.opt-1.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/enginecombobox.cpython-315.opt-2.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/enginecombobox.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/enginedialog.cpython-315.opt-1.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/enginedialog.cpython-315.opt-2.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/enginedialog.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/enginetreeview.cpython-315.opt-1.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/enginetreeview.cpython-315.opt-2.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/enginetreeview.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/i18n.cpython-315.opt-1.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/i18n.cpython-315.opt-2.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/i18n.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/icon.cpython-315.opt-1.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/icon.cpython-315.opt-2.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/icon.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/keyboardshortcut.cpython-315.opt-1.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/keyboardshortcut.cpython-315.opt-2.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/keyboardshortcut.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/main.cpython-315.opt-1.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/main.cpython-315.opt-2.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/__pycache__/main.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/emojilang.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/engineabout.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/enginecombobox.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/enginedialog.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/enginetreeview.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/i18n.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/icon.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/keyboardshortcut.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/main.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/ibus/setup/setup.ui",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/ibus-setup.1.gz",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "53394c32360b58af6594da80ad990ad649409feb7459eeb650f1fb19f8252ce0"
+    }
+  ],
+  "artifact_scope": "All non-source/non-debug binary RPMs. Original build and complete binary listing preserved."
+}

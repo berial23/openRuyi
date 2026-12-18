@@ -1,0 +1,255 @@
+{
+  "package": "python-torch-ruyiai",
+  "mode": "PREP",
+  "method": "native openRuyi container rpmbuild",
+  "phases": [
+    {
+      "label": "environment-python",
+      "command": [
+        "python3",
+        "--version"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "environment-rpm",
+      "command": [
+        "rpm",
+        "--version"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "install-base-tools",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "install",
+        "rpm-build",
+        "python-rpm-macros",
+        "pyproject-rpm-macros",
+        "gcc",
+        "gcc-c++",
+        "make",
+        "ninja-build",
+        "patch",
+        "git",
+        "tar",
+        "xz",
+        "gzip",
+        "unzip",
+        "findutils",
+        "diffutils",
+        "which",
+        "file"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "buildrequires",
+      "command": [
+        "rpmspec",
+        "-q",
+        "--buildrequires",
+        "--define",
+        "autorelease 1%{?dist}",
+        "--define",
+        "autochangelog %{nil}",
+        "--define",
+        "dist .nor.it20261217nativeon",
+        "--define",
+        "bcond_override_default_tests 1",
+        "--define",
+        "_topdir /tmp/rpmbuild",
+        "--define",
+        "_sourcedir /bundle/python-torch-ruyiai",
+        "--define",
+        "_smp_build_ncpus 2",
+        "--define",
+        "_smp_build_ncpus_max 2",
+        "--define",
+        "_smp_mflags -j2",
+        "/bundle/python-torch-ruyiai/python-torch-ruyiai.spec"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "install-buildrequires",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "install",
+        "clang",
+        "clang-tools-extra",
+        "cmake",
+        "cmake(LLVM)",
+        "cmake(ONNX)",
+        "cmake(concurrentqueue)",
+        "cmake(fmt)",
+        "cmake(onnxruntime)",
+        "cmake(sleef)",
+        "cmake(zlib)",
+        "compiler-rt",
+        "cpuinfo",
+        "eigen3",
+        "foxi-devel",
+        "fp16-devel",
+        "fxdiv-devel",
+        "libomp-devel",
+        "libstdc++-devel",
+        "lld",
+        "ninja",
+        "pkgconfig(benchmark)",
+        "pkgconfig(nlohmann_json)",
+        "pkgconfig(numa)",
+        "pkgconfig(openblas64)",
+        "pkgconfig(protobuf)",
+        "pkgconfig(python3)",
+        "pkgconfig(valgrind)",
+        "pocketfft-devel",
+        "psimd-devel",
+        "pthreadpool-devel",
+        "pyproject-rpm-macros",
+        "python3dist(filelock)",
+        "python3dist(fsspec)",
+        "python3dist(jinja2)",
+        "python3dist(networkx)",
+        "python3dist(numpy)",
+        "python3dist(packaging)",
+        "python3dist(pathspec)",
+        "python3dist(pip)",
+        "python3dist(pybind11)",
+        "python3dist(pyyaml)",
+        "python3dist(setuptools)",
+        "python3dist(sympy)",
+        "python3dist(typing-extensions)",
+        "python3dist(urllib3)"
+      ],
+      "exit_code": 1
+    }
+  ],
+  "commit": "6c1d91269b5c2f3ac06d6a9a521f06394896c04d",
+  "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+  "spec_sha256": "7d782caee6511c4d23ee5586bcd592b844a394e338a94dbdef539aeef67b478b",
+  "package_tree": "a478af8847ffd7a8a5f81ac602660a2a7357bc61",
+  "source_mapping": {
+    "package": "python-torch-ruyiai",
+    "source_revision": "4",
+    "raw_srcmd5": "86d2aa0df3ad8d497ef234bbcfc3511e",
+    "expanded_srcmd5": "1d15540c97d8d0d82d66c4ad02e831c7",
+    "spec_sha256": "7d782caee6511c4d23ee5586bcd592b844a394e338a94dbdef539aeef67b478b",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "86d2aa0df3ad8d497ef234bbcfc3511e"
+    }
+  },
+  "inputs": {
+    "python-torch-ruyiai.spec": "7d782caee6511c4d23ee5586bcd592b844a394e338a94dbdef539aeef67b478b",
+    "kineto-84e5ca9e8dc1a27abd174f1305bd8e0e400239ea.tar.gz": "77e2b6b7cbef6190b192aa71694f0833ed360824d2e5a6701fbd7d83eed9769f",
+    "cpp-httplib-62d899feac3cf9215a55f2b43da250fdd98d2156.tar.gz": "ee6cc9382bcee9392cc8f0e3b7ae79636b677264c2fd7ad9e5f8657302630073",
+    "libnop-910b55815be16109f04f4180e9adee14fb4ce281.tar.gz": "ec3604671f8ea11aed9588825f9098057ebfef7a8908e97459835150eea9f63a",
+    "pytorch-6d667e1e03a30da647baea22b06ad3564019d002.tar.gz": "d3800727e04c47ab43df1cdc48abaf499ad1930acc47221fd7d8e78792e6f05a",
+    "flatbuffers-a2cd1ea3b6d3fee220106b5fed3f7ce8da9eb757.tar.gz": "02db3e64fc74127f119ad2770068534e5b7b4731f6f79a5e8a30b2221ca4d744",
+    "2011-gate-rvv-kernel-on-vector-target.patch": "9f255ff07af6aeb66bcb02b8d2ab2230c374eeff2c7acac4a15c4ee9eb4bb950",
+    "googletest-52eb8108c5bdec04579160ae17225d66034bd723.tar.gz": "745c55415660044610f7fcd3af7a6420d5de16a7dbb9ebfe2e131275676232be",
+    "tensorpipe-2b4cd91092d335a697416b2a3cb398283246849d.tar.gz": "0e85ca56bfe25ed7b3026d2784f716eb10ed1328ade346e3a252814752c57eeb",
+    "2001-force-cblas-complex-dot-for-openblas.patch": "1f0584e9ecb19d1d979a6e280c68f8760ab6431dfeeb3283df0372e8d86a0039",
+    "scikit_build_core-1.0.3.tar.gz": "a4d7a05978ee37975c37743510c8991e2debce7ef83afb0a07c0c576fd4f16e8",
+    "2006-skip-unused-submodule-prebuild-checks.patch": "c2ba8549a3833e6f0f849e347ea58cbbb6fbf63c1a037e4751e24b325a780127",
+    "pytorch-smoke-test.py": "d2884cf9e5a993b2e0d5a4a38243cc648009d240bc08c26d5808f572eb96ef47",
+    "2003-use-system-fmt.patch": "fdf81bf7100b04e43415b181444a806ea9b819b50336a80276208303b387005f",
+    "2012-vendor-scikit-build-core.patch": "974c05cb1c74e8edabac22495d9544a6d152618a71b91a4c4ca1b9432e0d1da1",
+    "2005-use-system-cmake-dependencies.patch": "fabbf6b55d42640e205e03214ba229aaa8e461c240765b6a3776248e939ebcfd",
+    "libuv-5152db2cbfeb5582e9c27c5ea1dba2cd9e10759b.tar.gz": "eeb2cdd529d0de964dccb479afb37427cdf001288786c51babe12c79c9cc8eac",
+    "gloo-74cc005ae13f69c11d8a41e50b42025b6730e796.tar.gz": "1d7260c64008e5ad430a01f63dfd94a3e04ea663f2694a3834f3877b4da66833"
+  },
+  "sources": [
+    {
+      "filename": "cpp-httplib-62d899feac3cf9215a55f2b43da250fdd98d2156.tar.gz",
+      "sha256": "ee6cc9382bcee9392cc8f0e3b7ae79636b677264c2fd7ad9e5f8657302630073",
+      "bytes": 1897247,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Acpp-httplib-62d899feac3cf9215a55f2b43da250fdd98d2156.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    },
+    {
+      "filename": "flatbuffers-a2cd1ea3b6d3fee220106b5fed3f7ce8da9eb757.tar.gz",
+      "sha256": "02db3e64fc74127f119ad2770068534e5b7b4731f6f79a5e8a30b2221ca4d744",
+      "bytes": 2330610,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Aflatbuffers-a2cd1ea3b6d3fee220106b5fed3f7ce8da9eb757.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    },
+    {
+      "filename": "gloo-74cc005ae13f69c11d8a41e50b42025b6730e796.tar.gz",
+      "sha256": "1d7260c64008e5ad430a01f63dfd94a3e04ea663f2694a3834f3877b4da66833",
+      "bytes": 279775,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Agloo-74cc005ae13f69c11d8a41e50b42025b6730e796.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    },
+    {
+      "filename": "googletest-52eb8108c5bdec04579160ae17225d66034bd723.tar.gz",
+      "sha256": "745c55415660044610f7fcd3af7a6420d5de16a7dbb9ebfe2e131275676232be",
+      "bytes": 886690,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Agoogletest-52eb8108c5bdec04579160ae17225d66034bd723.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    },
+    {
+      "filename": "kineto-84e5ca9e8dc1a27abd174f1305bd8e0e400239ea.tar.gz",
+      "sha256": "77e2b6b7cbef6190b192aa71694f0833ed360824d2e5a6701fbd7d83eed9769f",
+      "bytes": 286372,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Akineto-84e5ca9e8dc1a27abd174f1305bd8e0e400239ea.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    },
+    {
+      "filename": "libnop-910b55815be16109f04f4180e9adee14fb4ce281.tar.gz",
+      "sha256": "ec3604671f8ea11aed9588825f9098057ebfef7a8908e97459835150eea9f63a",
+      "bytes": 124143,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Alibnop-910b55815be16109f04f4180e9adee14fb4ce281.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    },
+    {
+      "filename": "libuv-5152db2cbfeb5582e9c27c5ea1dba2cd9e10759b.tar.gz",
+      "sha256": "eeb2cdd529d0de964dccb479afb37427cdf001288786c51babe12c79c9cc8eac",
+      "bytes": 1353019,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Alibuv-5152db2cbfeb5582e9c27c5ea1dba2cd9e10759b.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    },
+    {
+      "filename": "pytorch-6d667e1e03a30da647baea22b06ad3564019d002.tar.gz",
+      "sha256": "d3800727e04c47ab43df1cdc48abaf499ad1930acc47221fd7d8e78792e6f05a",
+      "bytes": 79199194,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Apytorch-6d667e1e03a30da647baea22b06ad3564019d002.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    },
+    {
+      "filename": "scikit_build_core-1.0.3.tar.gz",
+      "sha256": "a4d7a05978ee37975c37743510c8991e2debce7ef83afb0a07c0c576fd4f16e8",
+      "bytes": 477539,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Ascikit_build_core-1.0.3.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    },
+    {
+      "filename": "tensorpipe-2b4cd91092d335a697416b2a3cb398283246849d.tar.gz",
+      "sha256": "0e85ca56bfe25ed7b3026d2784f716eb10ed1328ade346e3a252814752c57eeb",
+      "bytes": 255194,
+      "url": "https://build.openruyi.cn/public/source/home:berial:installed-tests-20261126/python-torch-ruyiai/_service%3Adownload_assets%3Atensorpipe-2b4cd91092d335a697416b2a3cb398283246849d.tar.gz?rev=1d15540c97d8d0d82d66c4ad02e831c7"
+    }
+  ],
+  "SPEC_modified": false,
+  "native_reason": "OBS RISC-V Python 3.14 dependency unavailable; attempt normal dependency resolution in a coherent native openRuyi environment. Actual Python ABI is recorded in the build environment logs.",
+  "build_environment_defines": [
+    "--define",
+    "autorelease 1%{?dist}",
+    "--define",
+    "autochangelog %{nil}",
+    "--define",
+    "dist .nor.it20261217nativeon",
+    "--define",
+    "bcond_override_default_tests 1",
+    "--define",
+    "_topdir /tmp/rpmbuild",
+    "--define",
+    "_sourcedir /bundle/python-torch-ruyiai",
+    "--define",
+    "_smp_build_ncpus 2",
+    "--define",
+    "_smp_build_ncpus_max 2",
+    "--define",
+    "_smp_mflags -j2"
+  ],
+  "status": "FAIL",
+  "error": "install-buildrequires failed"
+}

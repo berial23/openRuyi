@@ -1,0 +1,607 @@
+{
+  "role": "Exact official RISC-V OpenCV TIFF runtime provider; normal DNF installation only",
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-libtiff/libtiff/libtiff-4.7.2-8.2.or.riscv64.rpm",
+      "name": "libtiff",
+      "version": "4.7.2",
+      "release": "8.2.or",
+      "arch": "riscv64",
+      "sourcerpm": "libtiff-4.7.2-8.2.or.src.rpm",
+      "license": "HPND",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libjpeg.so.62()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libjpeg.so.62(LIBJPEG_6.2)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "liblzma.so.5()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "liblzma.so.5(XZ_5.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.9)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.32)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.9)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libtiff.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.1)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.2)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.7.1)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.7.2)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libz.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libzstd.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/fax2ps",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/fax2tiff",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/pal2rgb",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/ppm2tiff",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/raw2tiff",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiff2bw",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiff2pdf",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiff2ps",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiff2rgba",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiffcmp",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiffcp",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiffcrop",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiffdither",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiffdump",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiffinfo",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiffmedian",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiffset",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/tiffsplit",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/19",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/19/35cb3224b31374e4a6d6350dbfcbbde6de1c2d",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/1b",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/1b/0dc32644e2645af8bf76dfca93d5ef120a727a",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/26",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/26/a736b72c7cc80eb5487842d9bafcd5f059185a",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/2b",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/2b/4e6f244aff8e4a0d5a4cf1d5fe62a1e1c6b4bd",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/31",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/31/0619df7047a5185ee9de05595b74616c861f6f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/34",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/34/c2cbebbe27f20055aa225f8c65864727e6bcfd",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/6d",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/6d/d57ecef249a0149f9896b2e774510c582b6d17",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/6e",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/6e/bedeb4f3d69ae3c7952f31443a5cc59eee6e3a",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/6f",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/6f/c9910edc3664143ef784aa7d2858fdd3e5e364",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/79",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/79/a23928938a78807540c727b9a5c598038bf9ef",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/8f",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/8f/2037211085c1b0d90ad31f05fc24bd202661cd",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/99",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/99/b4ad1bffd5bddd85eaf89da0a12a597e9f9358",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/9c",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/9c/8540872dde6a026f446ba549c9ace20aa7df44",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/a1",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/a1/631afddbb1df80bc2589055b579248a7e6aef0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/a2",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/a2/da7bd2f9c00581215610ea9ddcdea9df714ea0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ab",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ab/fe2716c69078af4c52e5bd605f5390de8f4b32",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b5/d96f314620740d5b51707ec7600f0133cf36fc",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/dc",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/dc/b95f0625733b0032c6709a27f70c6b66c997ae",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/f1",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/f1/7a0ae8d7548e693e782e31e8107b0060bf9add",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/f2",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/f2/627edb73f573aeaa1564baf021356ff600cc07",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libtiff.so.6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libtiff.so.6.3.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libtiffxx.so.6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libtiffxx.so.6.3.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/libtiff",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/libtiff/ChangeLog",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/libtiff/README.md",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/libtiff/RELEASE-DATE",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/libtiff/TODO",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/libtiff/VERSION",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/libtiff",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/libtiff/LICENSE.md",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "provides": [
+        {
+          "name": "libtiff",
+          "version": "4.7.2-8.2.or",
+          "flags": 8
+        },
+        {
+          "name": "libtiff(riscv-64)",
+          "version": "4.7.2-8.2.or",
+          "flags": 8
+        },
+        {
+          "name": "libtiff.so.6()(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.0)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.1)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.2)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.3)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.4)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.5)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.6.1)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.7.1)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiff.so.6(LIBTIFF_4.7.2)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiffxx.so.6()(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libtiffxx.so.6(LIBTIFFXX_4.0)(64bit)",
+          "version": "",
+          "flags": 32768
+        }
+      ],
+      "sha256": "710bad3c793f28fe7d1b39a25f514d9587a8e70c164d430bb582a51740b9ce7e",
+      "signature_md5": "07cd29094054fc0b301637cdfa952488",
+      "planned_bdep_digest_matches": true
+    }
+  ],
+  "manifests": [
+    "build/installed-tests-24-validation-20261217/runtime-support/official-libtiff/libtiff/manifest.json"
+  ],
+  "source_build_digest_proofs_verified": true
+}

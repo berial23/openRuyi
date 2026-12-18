@@ -1,0 +1,1172 @@
+{
+  "package": "ibus",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "ibus",
+    "source_revision": "6",
+    "raw_srcmd5": "66bb89cece6744929d8bdc64b65b8032",
+    "expanded_srcmd5": "e03d2fc7426217c9cbaf176c87ffdd0a",
+    "spec_sha256": "7d77209948daef0d78b0f594bac4b2c2cbbfc7b440f378bf0fb0b95e19d586f5",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "66bb89cece6744929d8bdc64b65b8032"
+    }
+  },
+  "source_gate": {
+    "package": "ibus",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "ac9a442e9e168d400eac299e397997a1acec9fb9",
+    "testedhead": "ac9a442e9e168d400eac299e397997a1acec9fb9",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "9526a8484e15a42f7ddf767c6cfb94e26dece942",
+    "spec_sha256": "7d77209948daef0d78b0f594bac4b2c2cbbfc7b440f378bf0fb0b95e19d586f5",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/ibus/submission.json",
+    "currenttree": "9526a8484e15a42f7ddf767c6cfb94e26dece942",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "ibus",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "acee082bd0e54810a70d6a9dfe68e835b21d4bb346ed849a62c84e4505933385",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "file": "ibus-1.5.35-1.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "name": "ibus-devel",
+      "version": "1.5.35",
+      "release": "1.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "a6b5b41f53cd7809319a3fd4d612cea31de58223923acb06f46e34812abb8400",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/ibus/riscv64-tests-on/rpms/ibus-devel-1.5.35-1.1.nor.it20261201on.riscv64.rpm",
+      "file": "ibus-devel-1.5.35-1.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "baseline_sha256": "54f435f1d0f7a84d4937ab15dcc251c984e6543ac38dcf42a6946a4fab065d97",
+  "test_payload": [
+    "/etc/dconf/db/ibus.d/00-upstream-settings",
+    "/etc/dconf/profile/ibus",
+    "/usr/bin/ibus-desktop-testing-runner",
+    "/usr/libexec/ibus-dconf",
+    "/usr/libexec/ibus-desktop-testing-autostart",
+    "/usr/libexec/ibus-desktop-testing-module",
+    "/usr/libexec/installed-tests/ibus/ibus-bus",
+    "/usr/libexec/installed-tests/ibus/ibus-compose",
+    "/usr/libexec/installed-tests/ibus/ibus-compose-locales",
+    "/usr/libexec/installed-tests/ibus/ibus-config",
+    "/usr/libexec/installed-tests/ibus/ibus-configservice",
+    "/usr/libexec/installed-tests/ibus/ibus-engine-switch",
+    "/usr/libexec/installed-tests/ibus/ibus-factory",
+    "/usr/libexec/installed-tests/ibus/ibus-inputcontext",
+    "/usr/libexec/installed-tests/ibus/ibus-inputcontext-create",
+    "/usr/libexec/installed-tests/ibus/ibus-keynames",
+    "/usr/libexec/installed-tests/ibus/ibus-registry",
+    "/usr/libexec/installed-tests/ibus/ibus-serializable",
+    "/usr/libexec/installed-tests/ibus/ibus-share",
+    "/usr/libexec/installed-tests/ibus/ibus-util",
+    "/usr/libexec/installed-tests/ibus/xkb-latin-layouts",
+    "/usr/share/GConf/gsettings/ibus.convert",
+    "/usr/share/glib-2.0/schemas/org.freedesktop.ibus.gschema.xml",
+    "/usr/share/ibus/component/dconf.xml",
+    "/usr/share/ibus/tests/100-ibus-ci.rules",
+    "/usr/share/ibus/tests/org.freedesktop.IBus.Desktop.Testing.desktop",
+    "/usr/share/installed-tests/ibus/ibus-bus.test",
+    "/usr/share/installed-tests/ibus/ibus-compose-locales.test",
+    "/usr/share/installed-tests/ibus/ibus-compose.basic",
+    "/usr/share/installed-tests/ibus/ibus-compose.basic2",
+    "/usr/share/installed-tests/ibus/ibus-compose.emoji",
+    "/usr/share/installed-tests/ibus/ibus-compose.env",
+    "/usr/share/installed-tests/ibus/ibus-compose.usmin",
+    "/usr/share/installed-tests/ibus/ibus-compose.usmin2",
+    "/usr/share/installed-tests/ibus/ibus-config.test",
+    "/usr/share/installed-tests/ibus/ibus-configservice.test",
+    "/usr/share/installed-tests/ibus/ibus-engine-switch.test",
+    "/usr/share/installed-tests/ibus/ibus-factory.test",
+    "/usr/share/installed-tests/ibus/ibus-inputcontext-create.test",
+    "/usr/share/installed-tests/ibus/ibus-inputcontext.test",
+    "/usr/share/installed-tests/ibus/ibus-keynames.test",
+    "/usr/share/installed-tests/ibus/ibus-registry.test",
+    "/usr/share/installed-tests/ibus/ibus-serializable.test",
+    "/usr/share/installed-tests/ibus/ibus-share.test",
+    "/usr/share/installed-tests/ibus/ibus-util.test",
+    "/usr/share/installed-tests/ibus/libinput-test.yml",
+    "/usr/share/installed-tests/ibus/xkb-latin-layouts.test",
+    "/usr/share/man/man5/00-upstream-settings.5.gz",
+    "/usr/share/man/man5/ibus.5.gz"
+  ],
+  "test_owners": {
+    "/etc/dconf/db/ibus.d/00-upstream-settings": "ibus",
+    "/etc/dconf/profile/ibus": "ibus",
+    "/usr/bin/ibus-desktop-testing-runner": "ibus",
+    "/usr/libexec/ibus-dconf": "ibus",
+    "/usr/libexec/ibus-desktop-testing-autostart": "ibus",
+    "/usr/libexec/ibus-desktop-testing-module": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-bus": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-compose": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-compose-locales": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-config": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-configservice": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-engine-switch": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-factory": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-inputcontext": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-inputcontext-create": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-keynames": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-registry": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-serializable": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-share": "ibus",
+    "/usr/libexec/installed-tests/ibus/ibus-util": "ibus",
+    "/usr/libexec/installed-tests/ibus/xkb-latin-layouts": "ibus",
+    "/usr/share/GConf/gsettings/ibus.convert": "ibus",
+    "/usr/share/glib-2.0/schemas/org.freedesktop.ibus.gschema.xml": "ibus",
+    "/usr/share/ibus/component/dconf.xml": "ibus",
+    "/usr/share/ibus/tests/100-ibus-ci.rules": "ibus",
+    "/usr/share/ibus/tests/org.freedesktop.IBus.Desktop.Testing.desktop": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-bus.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-compose-locales.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-compose.basic": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-compose.basic2": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-compose.emoji": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-compose.env": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-compose.usmin": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-compose.usmin2": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-config.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-configservice.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-engine-switch.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-factory.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-inputcontext-create.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-inputcontext.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-keynames.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-registry.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-serializable.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-share.test": "ibus",
+    "/usr/share/installed-tests/ibus/ibus-util.test": "ibus",
+    "/usr/share/installed-tests/ibus/libinput-test.yml": "ibus",
+    "/usr/share/installed-tests/ibus/xkb-latin-layouts.test": "ibus",
+    "/usr/share/man/man5/00-upstream-settings.5.gz": "ibus",
+    "/usr/share/man/man5/ibus.5.gz": "ibus"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/etc/dconf/db/ibus.d/00-upstream-settings",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/etc/dconf/profile/ibus",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/etc/xdg/Xwayland-session.d/10-ibus-x11",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/bin/ibus",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/bin/ibus-daemon",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/bin/ibus-desktop-testing-runner",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/04/0f91a08e3d2a370590dde423f67b1063383605",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/0a/2f6e5f8a7b3f80c9cf97ea4cc61ea288728aad",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/10/639946333d6706412b23213b92dd94c6fea9d2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/1f/7eb4b7c4e3d172247a6e8c196f5bb4abf1a232",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/29/3eea6d313ed1550010e6ee38dfc168b04c891b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/31/3a1247b113135932665509d76cbdeec8c7a1c7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/56/5406345d83a0c9c16b59f1fe77175f96979f7e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/59/16a1de7d252389cb6a10d550a051be478b9beb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/59/d355d63327a310a2cd98607a9e72478be49376",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/5b/e8b29d9fc400da9052486675d99dc5ca2ddce9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/61/e17919c82f840d54686e13ca46f06af6b9f2a2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/62/5d609005553f8644e5a1ac9be68296e222318c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/68/608123804ca55019335e3154d430b6484f17b0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/77/3d452f5148ec30225b3ecf7e8feca90328dbeb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/78/cb0a662f6f635b99f09d56daa1f969e8cefa42",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/7c/663a91ba0664979be593ef9f1842d3be0d7222",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/87/7980aa6011a8f5895120804db32b7c724d2c0e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/8b/6569a14132d33527d511c04792fa08e23fd1ff",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/9d/febf93c8f9b90e653e2522282788581f298975",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/b8/83306bde305220967894b3bccba69385cdf492",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/bd/d418c1a86f18993aa995f8c58609987e923066",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/e5/6d5ce66a0520b41369f1797a141f996301f50d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/.build-id/f4/a65fb4e9e6f68e78cc0c999f755d2a2d5ee607",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/systemd/user/gnome-session.target.wants/org.freedesktop.IBus.session.GNOME.service",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/systemd/user/org.freedesktop.IBus.session.GNOME.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib/systemd/user/org.freedesktop.IBus.session.generic.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib64/gtk-3.0/3.0.0/immodules/im-ibus.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib64/libibus-1.0.so.5",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/lib64/libibus-1.0.so.5.0.535",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/ibus-dconf",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/ibus-desktop-testing-autostart",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/ibus-desktop-testing-module",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/ibus-engine-simple",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/ibus-portal",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/ibus-ui-gtk3",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/ibus-wayland",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/ibus-x11",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-bus",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-compose",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-compose-locales",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-config",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-configservice",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-engine-switch",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-factory",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-inputcontext",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-inputcontext-create",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-keynames",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-registry",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-serializable",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-share",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-util",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/xkb-latin-layouts",
+      "mode": 33261,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/GConf/gsettings/ibus.convert",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/applications/org.freedesktop.IBus.Panel.Wayland.Gtk3.desktop",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/bash-completion/completions/ibus.bash",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/dbus-1/services/org.freedesktop.IBus.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/dbus-1/services/org.freedesktop.portal.IBus.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/glib-2.0/schemas/org.freedesktop.ibus.gschema.xml",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/component/dconf.xml",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/component/gtkpanel.xml",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/component/simple.xml",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/dicts/unicode-blocks.dict",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/dicts/unicode-names.dict",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/keymaps/common",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/keymaps/in",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/keymaps/jp",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/keymaps/kr",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/keymaps/modifiers",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/keymaps/us",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/tests/100-ibus-ci.rules",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/ibus/tests/org.freedesktop.IBus.Desktop.Testing.desktop",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/icons/hicolor/16x16/apps/ibus-keyboard.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/icons/hicolor/22x22/apps/ibus-keyboard.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/icons/hicolor/24x24/apps/ibus-keyboard.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/icons/hicolor/32x32/apps/ibus-keyboard.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/icons/hicolor/48x48/apps/ibus-keyboard.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/icons/hicolor/scalable/apps/ibus-engine.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/icons/hicolor/scalable/apps/ibus-keyboard.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/icons/hicolor/scalable/apps/ibus-setup.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/icons/hicolor/scalable/apps/ibus.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-bus.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose-locales.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.basic",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.basic2",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.emoji",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.env",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.usmin",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.usmin2",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-config.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-configservice.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-engine-switch.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-factory.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-inputcontext-create.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-inputcontext.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-keynames.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-registry.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-serializable.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-share.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-util.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/libinput-test.yml",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/xkb-latin-layouts.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/licenses/ibus/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/locale/en_GB/LC_MESSAGES/ibus10.mo",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/man/man1/ibus-daemon.1.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/man/man1/ibus.1.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/man/man5/00-upstream-settings.5.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/share/man/man5/ibus.5.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibus-visibility.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibus.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusaccelgroup.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusattribute.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusattrlist.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusbus.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibuscomponent.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusconfig.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusconfigservice.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusdebug.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusemoji.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusengine.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusenginedesc.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusenginesimple.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusenumtypes.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibuserror.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusfactory.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibushotkey.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusinputcontext.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibuskeymap.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibuskeys.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibuskeysyms-compat.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibuskeysyms.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibuslookuptable.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusmessage.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusobject.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusobservedpath.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibuspanelservice.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusproperty.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusproplist.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusproxy.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusregistry.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusserializable.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusservice.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusshare.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibustext.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibustypes.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusunicode.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusutil.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusversion.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusxevent.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/include/ibus-1.0/ibusxml.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/lib64/girepository-1.0/IBus-1.0.typelib",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/lib64/libibus-1.0.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/ibus-1.0.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/share/gettext/its/ibus.its",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/share/gettext/its/ibus.loc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/share/gir-1.0/IBus-1.0.gir",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/share/vala/vapi/ibus-1.0.deps",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    },
+    {
+      "path": "/usr/share/vala/vapi/ibus-1.0.vapi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "ibus-devel"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [
+    "xorg-server-xvfb",
+    "which",
+    "dbus-tools",
+    "glibc-locale",
+    "glibc-locale-base"
+  ],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "private_xvfb": true,
+  "test_environment": {
+    "GTK_IM_MODULE": "ibus",
+    "XMODIFIERS": "@im=ibus",
+    "GDK_BACKEND": "x11"
+  },
+  "focus_x11_test_windows": true,
+  "focus_fixture_sha256": "771ab6a0fa0956ba7209dc28bc3dba3dbd6a5dbf283aa93364c9ee1a32a2eebc",
+  "bundle_file_manifest": [
+    {
+      "name": "x11-focus-fixture.py",
+      "local_path": "ops/x11_ibus_focus_fixture.py",
+      "sha256": "771ab6a0fa0956ba7209dc28bc3dba3dbd6a5dbf283aa93364c9ee1a32a2eebc",
+      "bytes": 1759
+    }
+  ]
+}

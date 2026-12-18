@@ -1,0 +1,85 @@
+{
+  "package": "llama-cpp",
+  "base_package": "llama-cpp",
+  "repository": "riscv64",
+  "arch": "riscv64",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "code": "unresolvable",
+  "details": "nothing provides libpython3.14.so.1.0()(64bit) needed by libomp23-devel",
+  "observed_at_utc": "2026-12-16T16:06:00.477639+00:00",
+  "extra_flavor": false,
+  "prefix": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/llama-cpp",
+  "artifacts": {
+    "_buildinfo": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/llama-cpp/riscv64/OFF/_buildinfo.xml",
+      "bytes": 710,
+      "sha256": "68b9e73d00cca713b38ba8710d840c7578cfbb9912436e460b73c32594d5bd51",
+      "HTTP": 200
+    },
+    "_buildenv": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/llama-cpp/riscv64/OFF/_buildenv.log",
+      "bytes": 27250,
+      "sha256": "7c64f9dcfea31209d5e2a4d1db0c3e85ed9ca1cf720bc321d0969ab1e5b49701",
+      "HTTP": 200
+    },
+    "_history": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/llama-cpp/riscv64/OFF/_history.xml",
+      "bytes": 275,
+      "sha256": "9a62b7609f3e6535a61a7229e8011fb9e24dc7d643a09879fa26bb1cc2ce4f71",
+      "HTTP": 200
+    },
+    "_statistics": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/llama-cpp/riscv64/OFF/_statistics.xml",
+      "bytes": 745,
+      "sha256": "c78ae1056c5398a531885b48f8a09b3cb6980c69b3e85a06045e00af5808faa2",
+      "HTTP": 200
+    },
+    "_log": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/llama-cpp/riscv64/OFF/_log.log",
+      "bytes": 565222,
+      "sha256": "3c48f8a2aea385b8aad7edb64000bfa64d161611baf9daea71e3507998545b80",
+      "HTTP": 200
+    }
+  },
+  "source_mapping": {
+    "package": "llama-cpp",
+    "source_revision": "3",
+    "raw_srcmd5": "cada77c031e3a1c4e85b0c06264d194c",
+    "expanded_srcmd5": "583ded058757c01187b0f96a3144f2c5",
+    "spec_sha256": "b28c581e852ae69186c7f8102677ed4a1aec825d547311d3f32f3efb016ef073",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "cada77c031e3a1c4e85b0c06264d194c"
+    }
+  },
+  "build_source_bindings": [
+    {
+      "artifact": "_buildinfo",
+      "attrs": {
+        "project": "home:berial:installed-tests-20261126",
+        "repository": "riscv64",
+        "package": "llama-cpp",
+        "downloadurl": "https://repo.build.openruyi.cn",
+        "srcmd5": "583ded058757c01187b0f96a3144f2c5",
+        "rev": "3",
+        "verifymd5": "c7043f99ca314e4cbd065cc6314935e9",
+        "error": "unresolvable: nothing provides libpython3.14.so.1.0()(64bit) needed by libomp23-devel",
+        "versrel": "0.4.1-3"
+      },
+      "srcmd5_matches": true,
+      "revision_matches": true
+    }
+  ],
+  "build_input_mapping_verified": true,
+  "log_is_current_build_evidence": false,
+  "log_provenance_note": "OBS returned a historical build log although current job is unresolvable; exclude it from current results and use current buildinfo/error and snapshot details.",
+  "classification": "repository-dependency-ABI-transition",
+  "reason": "Current RISC-V CPU and ROCm flavor jobs are unresolvable: libomp23-devel or libomp22-devel needs libpython3.14.so.1.0()(64bit), which the configured repository does not provide.",
+  "proposed_resolution": "A native fallback is valid only if a coherent normal dependency closure can be supplied and verified for the unchanged SPEC/toolchain. Do not use --nodeps or relabel the old successful OBS log.",
+  "installation_from_this_job": "NOT RUN - no successful current RPM build",
+  "concise_output_excerpt": "nothing provides libpython3.14.so.1.0()(64bit) needed by libomp23-devel",
+  "recorded_build_or_test_commands": [],
+  "no_current_build_log_reason": "Dependency solving failed before a new worker run; /_log returns an older historical job, retained only as historical evidence."
+}

@@ -1,0 +1,1050 @@
+{
+  "package": "gimp",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/gimp/x86_64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "gimp",
+      "version": "3.2.0",
+      "release": "2.2.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "e300aa455b286424556ee4513cbbe2fdc91389305b9f44fc0892fabd9f65095c",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/gimp/x86_64-tests-on/rpms/gimp-3.2.0-2.2.nor.it20261201on.x86_64.rpm",
+      "file": "gimp-3.2.0-2.2.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.026,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.091,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/gimp-3.2.0-2.2.nor.it20261201on.x86_64.rpm",
+        "xorg-server-xvfb"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 99.184,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "test-prerequisites-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "xorg-server-xvfb"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.193,
+      "log": "test-prerequisites-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "gimp"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.06,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.769,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.198,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/gimp-test-clipboard",
+        "/usr/bin/gimp-test-clipboard-3",
+        "/usr/bin/gimp-test-clipboard-3.2",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpconfig.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimplogger.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/avif-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/batch-config.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/bmp-export-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/bmp-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/config.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/dcx-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/dds-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/eps-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/fits-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/fli-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/gif-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/heic-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/hej2-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/icns-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/ico-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/j2k-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/jp2-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/jpeg-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/jxl-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/pcx-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/png-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/pnm-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/psb-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/psd-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/psp-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/qoi-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/sgi-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/tga-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/tif-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/wbmp-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/webp-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/wmf-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/xcf-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.199,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "gimp"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.598,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "gimp",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.122,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/gimp-test-clipboard",
+        "/usr/bin/gimp-test-clipboard-3",
+        "/usr/bin/gimp-test-clipboard-3.2",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpconfig.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimplogger.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/avif-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/batch-config.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/bmp-export-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/bmp-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/config.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/dcx-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/dds-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/eps-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/fits-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/fli-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/gif-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/heic-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/hej2-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/icns-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/ico-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/j2k-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/jp2-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/jpeg-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/jxl-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/pcx-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/png-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/pnm-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/psb-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/psd-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/psp-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/qoi-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/sgi-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/tga-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/tif-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/wbmp-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/webp-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/wmf-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/xcf-tests.ini",
+        "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.146,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "gimp"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.364,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "python3",
+        "-c",
+        "import subprocess,sys,pathlib,time\np=sys.argv[1];root=pathlib.Path('/tmp/tester/clipboard-check');root.mkdir(exist_ok=True)\nfor selection in ['primary','secondary','clipboard']:\n for target,data in [('UTF8_STRING','clipboard UTF-8 验收\\n'.encode()),('application/octet-stream',bytes(range(256)))]:\n  src=root/'input';dst=root/'output';src.write_bytes(data)\n  if dst.exists():dst.unlink()\n  owner=subprocess.Popen([p,'-s',selection,'-t',target,'-c',str(src)],stdout=subprocess.PIPE,stderr=subprocess.STDOUT)\n  try:\n   ready=False\n   for attempt in range(50):\n    listing=subprocess.run([p,'-s',selection,'-l'],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)\n    if target in listing.stdout:ready=True;break\n    time.sleep(.1)\n   assert ready,listing.stdout\n   r=subprocess.run([p,'-s',selection,'-t',target,'-p',str(dst)]);assert r.returncode==0 and dst.exists() and dst.read_bytes()==data\n   print('PASS',selection,target,len(data),'bytes matched',flush=True)\n  finally:\n   owner.terminate();out=owner.communicate(timeout=5)[0];sys.stdout.buffer.write(out);sys.stdout.flush()\n",
+        "/usr/bin/gimp-test-clipboard-3.2"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 2.444,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "/usr/sbin/gimp-console-3.2",
+        "--no-interface",
+        "--no-data",
+        "--no-splash",
+        "--new-instance",
+        "--batch-interpreter=python-fu-eval",
+        "--batch",
+        "import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py',\"exec\"))",
+        "--quit"
+      ],
+      "exit_code": 64,
+      "timeout": false,
+      "seconds": 35.507,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "/usr/sbin/gimp-console-3.2",
+        "--no-interface",
+        "--no-data",
+        "--no-splash",
+        "--new-instance",
+        "--batch-interpreter=python-fu-eval",
+        "--batch",
+        "import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py',\"exec\"))",
+        "--quit"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 612.659,
+      "log": "entry-00002.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/bin/gimp-test-clipboard-3.2",
+      "path": "/usr/bin/gimp-test-clipboard-3.2",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-c",
+        "import subprocess,sys,pathlib,time\np=sys.argv[1];root=pathlib.Path('/tmp/tester/clipboard-check');root.mkdir(exist_ok=True)\nfor selection in ['primary','secondary','clipboard']:\n for target,data in [('UTF8_STRING','clipboard UTF-8 验收\\n'.encode()),('application/octet-stream',bytes(range(256)))]:\n  src=root/'input';dst=root/'output';src.write_bytes(data)\n  if dst.exists():dst.unlink()\n  owner=subprocess.Popen([p,'-s',selection,'-t',target,'-c',str(src)],stdout=subprocess.PIPE,stderr=subprocess.STDOUT)\n  try:\n   ready=False\n   for attempt in range(50):\n    listing=subprocess.run([p,'-s',selection,'-l'],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)\n    if target in listing.stdout:ready=True;break\n    time.sleep(.1)\n   assert ready,listing.stdout\n   r=subprocess.run([p,'-s',selection,'-t',target,'-p',str(dst)]);assert r.returncode==0 and dst.exists() and dst.read_bytes()==data\n   print('PASS',selection,target,len(data),'bytes matched',flush=True)\n  finally:\n   owner.terminate();out=owner.communicate(timeout=5)[0];sys.stdout.buffer.write(out);sys.stdout.flush()\n",
+        "/usr/bin/gimp-test-clipboard-3.2"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private Xvfb and two independent installed clipboard processes",
+        "byte-for-byte transfer oracle for primary, secondary and clipboard selections"
+      ],
+      "blocked_subscenarios": [
+        {
+          "mode": "--store",
+          "reason": "Private Xvfb has no clipboard manager implementing CLIPBOARD_MANAGER/SAVE_TARGETS; copy/paste selections are exercised separately.",
+          "prerequisites": [
+            "clipboard manager implementing CLIPBOARD_MANAGER/SAVE_TARGETS on the same private X server"
+          ]
+        }
+      ],
+      "exit_code": 0,
+      "seconds": 2.444,
+      "log": "entry-00000.log",
+      "environment": {
+        "DISPLAY": ":99"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1004339200",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py",
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py",
+      "kind": "native",
+      "command": [
+        "/usr/sbin/gimp-console-3.2",
+        "--no-interface",
+        "--no-data",
+        "--no-splash",
+        "--new-instance",
+        "--batch-interpreter=python-fu-eval",
+        "--batch",
+        "import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py',\"exec\"))",
+        "--quit"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "environment": {
+        "DISPLAY": ":99",
+        "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins",
+        "GIMP_TESTS_CONFIG_FILE": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
+        "GIMP_TESTS_DATA_FOLDER": "/tmp/tester/gimp-full-data/",
+        "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-full-tests.log"
+      },
+      "export_checks": {
+        "success_messages": 0,
+        "failure_messages": 0,
+        "upstream_summary_not_implemented": true
+      },
+      "exit_code": 64,
+      "seconds": 35.507,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1341296640",
+        "pids_peak": "147"
+      },
+      "diagnostic_tail": "  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py\", line 622, in run_tests\n    test.execute(test_config, self.test_cfg.data_folder)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py\", line 578, in execute\n    self.run_test(group_config)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py\", line 137, in run_test\n    self.bmp_1bpp_indexed('test1-exp1.bmp',   \"    1. Using 1bpp indexed BMP...\")\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py\", line 89, in bmp_1bpp_indexed\n    self.export_bmp(img, \"1bpp-norle-nospace.bmp\", 0, 0, 0)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py\", line 62, in export_bmp\n    pdb_config.set_property('num-drawables', 1)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\nTypeError: object of type `GimpProcedureConfig-file-bmp-export' does not have property `num-drawables'\n\n\nGIMP file plug-in tests version 0.5\n\n--- Starting export test run ---\n--------------------------------\nRunning tests for bmp\n    1. Using 1bpp indexed BMP...\nStopping at failing batch command [0]: import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py',\"exec\"))\nINFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"\n(gimp:167): Gimp-Core-WARNING **: 17:09:16.367: gimp_finalize: list of contexts not empty upon exit (2 contexts left)\n\nstale context: (null) (of type GimpStrokeOptions)\nstale context: PDB Context (of type GimpPDBContext)"
+    },
+    {
+      "name": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py",
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py",
+      "kind": "native",
+      "command": [
+        "/usr/sbin/gimp-console-3.2",
+        "--no-interface",
+        "--no-data",
+        "--no-splash",
+        "--new-instance",
+        "--batch-interpreter=python-fu-eval",
+        "--batch",
+        "import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py',\"exec\"))",
+        "--quit"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "environment": {
+        "DISPLAY": ":99",
+        "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins",
+        "GIMP_TESTS_CONFIG_FILE": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
+        "GIMP_TESTS_DATA_FOLDER": "/tmp/tester/gimp-full-data/",
+        "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-full-tests.log"
+      },
+      "exit_code": 0,
+      "seconds": 612.659,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "4917125120",
+        "pids_peak": "147"
+      },
+      "diagnostic_tail": "/tmp/tester/gimp-full-data/png/imagetestsuite/m2-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/m2-b977e74d9de1f6689fdd84c4e38830f5.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-0699098e769a2d80e60f33dbb3332b61.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-272ae9468b7883e5cf61873a17271fb4.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-559dcf17d281e285b7f09f943b9706de.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-593d4b1a0b5d13b539c6c098dc5797ca.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-66ac49ef3f48ac9482049e1ab57a53e9.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-71915ab0b1cc7350091ef7073a312d16.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-80e163ebface8b0d2fbf9823bca02936.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-8f2b481b7fd9bd745e620b7c01a18df2.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-9a3e0c7b687b526987e2270541002d47.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a1f9d85a8243b884d40e74f656c55e75.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-b977e74d9de1f6689fdd84c4e38830f5.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-fcac2d6a6a739e8ceb946ac99200d9f1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/m3-593d4b1a0b5d13b539c6c098dc5797ca.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/m3-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-593d4b1a0b5d13b539c6c098dc5797ca.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/m4-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/psp/gimp-issues/issue-10072-ZDI-CAN-22096.psp\n/tmp/tester/gimp-full-data/psp/gimp-issues/issue-16205-poc.psp\n\n--------------------------------\nINFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\""
+    },
+    {
+      "name": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py",
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py",
+      "kind": "native",
+      "command": [
+        "python3",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py"
+      ],
+      "status": "BLOCKED_MANUAL",
+      "prerequisites": [
+        "interactive GIMP display/session",
+        "operator development-menu selection and UI observation"
+      ],
+      "reason": "GUI plug-in entry requires selecting import/export actions from the GIMP development menu. The two batch entry points are accounted separately."
+    },
+    {
+      "name": "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm",
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm"
+      ],
+      "status": "BLOCKED_MANUAL",
+      "prerequisites": [
+        "GIMP graphical display and Script-Fu menu invocation",
+        "operator visual oracle for sphere shading, background and lighting"
+      ],
+      "reason": "Script-Fu visual sphere demonstration requires choosing the sphere radius, light and background parameters and inspecting the rendered image."
+    }
+  ],
+  "started_at": "2026-12-16T17:06:44+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "44b5f1fd92b192d1340f0a6f1f3f06e66e883c0b6e7bfb0c3896458c7d33b286",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": "0x15ad",
+      "driver": "vmwgfx",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/bin/gimp-test-clipboard",
+      "owner": "gimp",
+      "rpm_mode": 41471,
+      "role": "symlink",
+      "bytes": 18608,
+      "sha256": "3d7ce022432595ea74a3fc5039f0900eba02ea9582abacd5e2115c28ae1b85b3",
+      "target": "gimp-test-clipboard-3.2"
+    },
+    {
+      "path": "/usr/bin/gimp-test-clipboard-3",
+      "owner": "gimp",
+      "rpm_mode": 41471,
+      "role": "symlink",
+      "bytes": 18608,
+      "sha256": "3d7ce022432595ea74a3fc5039f0900eba02ea9582abacd5e2115c28ae1b85b3",
+      "target": "gimp-test-clipboard-3.2"
+    },
+    {
+      "path": "/usr/bin/gimp-test-clipboard-3.2",
+      "owner": "gimp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 18608,
+      "sha256": "3d7ce022432595ea74a3fc5039f0900eba02ea9582abacd5e2115c28ae1b85b3",
+      "entries": [
+        "/usr/bin/gimp-test-clipboard-3.2"
+      ]
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py",
+      "owner": "gimp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1605,
+      "sha256": "5311299a50f1a689cbc48bd7b0955e7ace6526b4f039b73889a25487299a3ee9",
+      "entries": [
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py"
+      ]
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py",
+      "owner": "gimp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1331,
+      "sha256": "e86a2b545d599a62056a360f46faf15ae672762807054dc4fe72188cc7b5fe5c",
+      "entries": [
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py"
+      ]
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpconfig.py",
+      "owner": "gimp",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 3334,
+      "sha256": "ca842432f72a3c2e6f074b5cf7060366354276aa5132a74e5684eead72be5701",
+      "reason": "Fixture/service/helper consumed by the installed gimp test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py",
+      "owner": "gimp",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 6305,
+      "sha256": "8672c2a00829016ebdf3eb18584d7eeb9e06b814db6f97e7c4029d1edcc16677",
+      "reason": "Fixture/service/helper consumed by the installed gimp test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimplogger.py",
+      "owner": "gimp",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 3354,
+      "sha256": "607b0667f3ee6e574c8ee65fcae0eed0b77e45da99e02cff3f18569fb152e5d8",
+      "reason": "Fixture/service/helper consumed by the installed gimp test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py",
+      "owner": "gimp",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 24117,
+      "sha256": "8a397e02b0e259959425f8c3c4bd89bf5e1ef4c467badeb1f6c4031a6759829b",
+      "reason": "Fixture/service/helper consumed by the installed gimp test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py",
+      "owner": "gimp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 4723,
+      "sha256": "c3d230809459630740b87c6ca04b76133b5a37705611e85c2b9d34e9786d6fa1",
+      "entries": [
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py"
+      ]
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/avif-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 193,
+      "sha256": "0e3e330d657e8fe31eef5d11614d01c175ba40dcdf391e6ed62b5a7398d21305"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/batch-config.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 2980,
+      "sha256": "f5bd5b32429711c3e756dbc74415c4dd94051bcdd477cf43954c2409faa3db7e"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/bmp-export-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 117,
+      "sha256": "844e22aa5bd2b512a42fd45143de3f7ed2a8d6ed0d6769a529912c50a01780ea"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/bmp-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 677,
+      "sha256": "533f00babcf97482f800aae32487fca86f425a725581e04ad01ad3a071ad15ab"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/config.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 264,
+      "sha256": "d7e6412f1825034f9c5c126527a747984d70838972a55dc2f1f0c5f64e4ba1a0"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/dcx-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 188,
+      "sha256": "3eb6fe348909df83e6c99439acd3caf41280bdc864f3c2917d64f50a6b2b2635"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/dds-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 324,
+      "sha256": "3c2121aae4d37f88fa27e574c05da47346fb8469ec8d5b2fc6aa4f56b33e70dd"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/eps-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 411,
+      "sha256": "cb6b02208d9ad442491607315502873b30e940b19eed3699ae32ebffc8024784"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/fits-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 359,
+      "sha256": "acc0a258336a76a9225517271187bd0fd0760ae49904cb1a226f2d8d5ee3c4d3"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/fli-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 351,
+      "sha256": "e383484841981b99d4adce834a0a27f423db606f2b7e44a3dcb2f0d48e8f39f2"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/gif-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 507,
+      "sha256": "eaaca7a3f269761968f39276881991e99d80016bf217dea8e65496779e3a931c"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/heic-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 193,
+      "sha256": "0b373e4100fe426b8c32abe44d18a77dc13e0e3e0c88931986ba45ada9163262"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/hej2-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 193,
+      "sha256": "123d7747b84a1507f7ef16603345e177d5103ad2db78eaf242dd1167a60ba260"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/icns-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 198,
+      "sha256": "b824f186b210fe7f1c35cc0778856dd314e0440a10c1c4467683749d802e8c2d"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/ico-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 351,
+      "sha256": "8fdb33eb4013af551c1d02337ab8df41c5b1ceee8f52519daa50aa897fed490b"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/j2k-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 377,
+      "sha256": "340390cb0c5ac1aafde931d27a80b48c054baace84563aa9a415f122a2ecc6a0"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/jp2-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 393,
+      "sha256": "d7ec8cfe00e8a47732b4298249f8199f3d20e8328c4131a0bde3fba650eee9ab"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/jpeg-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 317,
+      "sha256": "dc5bac5092b49ce7f070b51ee84252bf3c84c6dda7db4827cc1d741acb2ee5fa"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/jxl-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 190,
+      "sha256": "ad08345355fa9096a00ea37cfa3c8c4c0ecff9d1a2eafe7726229bb2ad4b0779"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/pcx-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 379,
+      "sha256": "51ac167169bf00db93840b17aa1f3577b6a65a88e8a3fc87516110c4e19dcbcd"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/png-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 973,
+      "sha256": "bddd2508941b6781f9dceec9a22711e9a7e9600e5b8e326f13155ec4edde4ef0"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/pnm-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 763,
+      "sha256": "69249efeb00ab69e80743d8914a2b32f4f443126c355dfcbdf02ea22b39625d5"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/psb-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 149,
+      "sha256": "7d74234a67bb06ed94f93104443b2835db8de8bce94ba3085e3f0deaed36abd1"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/psd-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 549,
+      "sha256": "1eba178f262a3f101c4aae0bfe4f3de60adb4960597a9b838ae34417d4d2a668"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/psp-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 377,
+      "sha256": "284525a4558682e402e8a683f77491e102d14797941dfc39f381e0198e69dcf5"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/qoi-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 190,
+      "sha256": "5cc0db5df44041ffc29cfd88b70c1903ae781cb760b274ea71da7163ce1233e8"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/sgi-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 599,
+      "sha256": "82007c5d047070f9b8e6ce5f6309eec7c6623b2e469c05651863223ce3630c25"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/tga-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 539,
+      "sha256": "6a6738243d17016f3ba7a09681ac648f9d6383757a8158ccf3b0ce7e3901603b"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/tif-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1018,
+      "sha256": "707424b5afeac36a6476570895856fb028a2df2215ca4bb262972ef751f53fc8"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/wbmp-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 197,
+      "sha256": "f1bb2f438412e2f7a3da4ed78bfc1aff226574a5ea4fe5c94ddeae003128eb27"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/webp-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 199,
+      "sha256": "a427db4389f79d123bb85bb9bad84984c3b03acb7a609c51c3457824d7ecfc5e"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/wmf-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 196,
+      "sha256": "9d31d920acdcaf24a0647d8d76282709cc11d6ec842725cc45324c1e5202df1c"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/xcf-tests.ini",
+      "owner": "gimp",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 181,
+      "sha256": "6bb52ad38cdb0a8f0fb01ead82a91334104722c5dce062be2d17e851fa0265a9"
+    },
+    {
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm",
+      "owner": "gimp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 7361,
+      "sha256": "52450c26ecacf3fa07bce4a4b19fc669f92c30b0daf069ab3e0bc2f7ba0fe551",
+      "entries": [
+        "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/bin/gimp-test-clipboard-3.2",
+      "path": "/usr/bin/gimp-test-clipboard-3.2",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-c",
+        "import subprocess,sys,pathlib,time\np=sys.argv[1];root=pathlib.Path('/tmp/tester/clipboard-check');root.mkdir(exist_ok=True)\nfor selection in ['primary','secondary','clipboard']:\n for target,data in [('UTF8_STRING','clipboard UTF-8 验收\\n'.encode()),('application/octet-stream',bytes(range(256)))]:\n  src=root/'input';dst=root/'output';src.write_bytes(data)\n  if dst.exists():dst.unlink()\n  owner=subprocess.Popen([p,'-s',selection,'-t',target,'-c',str(src)],stdout=subprocess.PIPE,stderr=subprocess.STDOUT)\n  try:\n   ready=False\n   for attempt in range(50):\n    listing=subprocess.run([p,'-s',selection,'-l'],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)\n    if target in listing.stdout:ready=True;break\n    time.sleep(.1)\n   assert ready,listing.stdout\n   r=subprocess.run([p,'-s',selection,'-t',target,'-p',str(dst)]);assert r.returncode==0 and dst.exists() and dst.read_bytes()==data\n   print('PASS',selection,target,len(data),'bytes matched',flush=True)\n  finally:\n   owner.terminate();out=owner.communicate(timeout=5)[0];sys.stdout.buffer.write(out);sys.stdout.flush()\n",
+        "/usr/bin/gimp-test-clipboard-3.2"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private Xvfb and two independent installed clipboard processes",
+        "byte-for-byte transfer oracle for primary, secondary and clipboard selections"
+      ],
+      "blocked_subscenarios": [
+        {
+          "mode": "--store",
+          "reason": "Private Xvfb has no clipboard manager implementing CLIPBOARD_MANAGER/SAVE_TARGETS; copy/paste selections are exercised separately.",
+          "prerequisites": [
+            "clipboard manager implementing CLIPBOARD_MANAGER/SAVE_TARGETS on the same private X server"
+          ]
+        }
+      ],
+      "exit_code": 0,
+      "seconds": 2.444,
+      "log": "entry-00000.log",
+      "environment": {
+        "DISPLAY": ":99"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1004339200",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py",
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py",
+      "kind": "native",
+      "command": [
+        "/usr/sbin/gimp-console-3.2",
+        "--no-interface",
+        "--no-data",
+        "--no-splash",
+        "--new-instance",
+        "--batch-interpreter=python-fu-eval",
+        "--batch",
+        "import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py',\"exec\"))",
+        "--quit"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "environment": {
+        "DISPLAY": ":99",
+        "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins",
+        "GIMP_TESTS_CONFIG_FILE": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
+        "GIMP_TESTS_DATA_FOLDER": "/tmp/tester/gimp-full-data/",
+        "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-full-tests.log"
+      },
+      "export_checks": {
+        "success_messages": 0,
+        "failure_messages": 0,
+        "upstream_summary_not_implemented": true
+      },
+      "exit_code": 64,
+      "seconds": 35.507,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1341296640",
+        "pids_peak": "147"
+      },
+      "diagnostic_tail": "  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py\", line 622, in run_tests\n    test.execute(test_config, self.test_cfg.data_folder)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py\", line 578, in execute\n    self.run_test(group_config)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py\", line 137, in run_test\n    self.bmp_1bpp_indexed('test1-exp1.bmp',   \"    1. Using 1bpp indexed BMP...\")\n    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py\", line 89, in bmp_1bpp_indexed\n    self.export_bmp(img, \"1bpp-norle-nospace.bmp\", 0, 0, 0)\n    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py\", line 62, in export_bmp\n    pdb_config.set_property('num-drawables', 1)\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\nTypeError: object of type `GimpProcedureConfig-file-bmp-export' does not have property `num-drawables'\n\n\nGIMP file plug-in tests version 0.5\n\n--- Starting export test run ---\n--------------------------------\nRunning tests for bmp\n    1. Using 1bpp indexed BMP...\nStopping at failing batch command [0]: import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py',\"exec\"))\nINFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"\n(gimp:167): Gimp-Core-WARNING **: 17:09:16.367: gimp_finalize: list of contexts not empty upon exit (2 contexts left)\n\nstale context: (null) (of type GimpStrokeOptions)\nstale context: PDB Context (of type GimpPDBContext)"
+    },
+    {
+      "name": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py",
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py",
+      "kind": "native",
+      "command": [
+        "/usr/sbin/gimp-console-3.2",
+        "--no-interface",
+        "--no-data",
+        "--no-splash",
+        "--new-instance",
+        "--batch-interpreter=python-fu-eval",
+        "--batch",
+        "import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-import-tests.py',\"exec\"))",
+        "--quit"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "environment": {
+        "DISPLAY": ":99",
+        "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins",
+        "GIMP_TESTS_CONFIG_FILE": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
+        "GIMP_TESTS_DATA_FOLDER": "/tmp/tester/gimp-full-data/",
+        "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-full-tests.log"
+      },
+      "exit_code": 0,
+      "seconds": 612.659,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "4917125120",
+        "pids_peak": "147"
+      },
+      "diagnostic_tail": "/tmp/tester/gimp-full-data/png/imagetestsuite/m2-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/m2-b977e74d9de1f6689fdd84c4e38830f5.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-0699098e769a2d80e60f33dbb3332b61.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-272ae9468b7883e5cf61873a17271fb4.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-559dcf17d281e285b7f09f943b9706de.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-593d4b1a0b5d13b539c6c098dc5797ca.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-66ac49ef3f48ac9482049e1ab57a53e9.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-71915ab0b1cc7350091ef7073a312d16.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-80e163ebface8b0d2fbf9823bca02936.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-8f2b481b7fd9bd745e620b7c01a18df2.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-9a3e0c7b687b526987e2270541002d47.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a1f9d85a8243b884d40e74f656c55e75.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-b977e74d9de1f6689fdd84c4e38830f5.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-fcac2d6a6a739e8ceb946ac99200d9f1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/m3-593d4b1a0b5d13b539c6c098dc5797ca.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/m3-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-593d4b1a0b5d13b539c6c098dc5797ca.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/m4-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-96b70653ba3f8a83b7cfd48749bed8b1.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-a46ce91d8975a017917156b8824f936e.png\n/tmp/tester/gimp-full-data/psp/gimp-issues/issue-10072-ZDI-CAN-22096.psp\n/tmp/tester/gimp-full-data/psp/gimp-issues/issue-16205-poc.psp\n\n--------------------------------\nINFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\"INFO: a stray image seems to have been left around by a plug-in: \"[Untitled]\""
+    },
+    {
+      "name": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py",
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py",
+      "kind": "native",
+      "command": [
+        "python3",
+        "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py"
+      ],
+      "status": "BLOCKED_MANUAL",
+      "prerequisites": [
+        "interactive GIMP display/session",
+        "operator development-menu selection and UI observation"
+      ],
+      "reason": "GUI plug-in entry requires selecting import/export actions from the GIMP development menu. The two batch entry points are accounted separately."
+    },
+    {
+      "name": "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm",
+      "path": "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm"
+      ],
+      "status": "BLOCKED_MANUAL",
+      "prerequisites": [
+        "GIMP graphical display and Script-Fu menu invocation",
+        "operator visual oracle for sphere shading, background and lighting"
+      ],
+      "reason": "Script-Fu visual sphere demonstration requires choosing the sphere radius, light and background parameters and inspecting the rendered image."
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "full_fixture_provenance": {
+    "url": "https://gitlab.gnome.org/Infrastructure/gimp-test-images.git",
+    "commit": "347a8ec6b73e195cf6a5d0a667b6d723cbfac9b2",
+    "files": 3640,
+    "uncompressed_bytes": 1110909712,
+    "sha256": "79557b3e59ddc6e45708d362c2ee746fe6767d8a4b449367a90e2fd4058fb0ad",
+    "archive_bytes": 1117460480,
+    "LFS_pointer_files": 0
+  },
+  "gimp_runtime_configuration": {
+    "installed_source": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/tests/batch-config.ini",
+    "source_unchanged": true,
+    "runtime_copy": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
+    "enabled_all_declared_format_and_export_groups": [
+      {
+        "section": "bmp",
+        "option": "enabled-export",
+        "original": "False",
+        "runtime_copy": "True"
+      },
+      {
+        "section": "hej2",
+        "option": "enabled",
+        "original": "False",
+        "runtime_copy": "True"
+      }
+    ]
+  },
+  "status": "FAIL",
+  "entry_counts": {
+    "PASS": 1,
+    "FAIL": 2,
+    "BLOCKED_MANUAL": 2
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": false,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-16T17:19:29+0000"
+}

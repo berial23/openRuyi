@@ -1,0 +1,396 @@
+{
+  "package": "python-dbusmock",
+  "source_version": "0.38.1",
+  "build_method": "single native x86_64 coherent Python3.15 build of unchanged source/SPEC",
+  "noarch_RPM": {
+    "rpm": "build/installed-tests-24-validation-20261217/runtime-support/native/capture/rpms/python-dbusmock-0.38.1-1.nor.runtimehelper315.noarch.rpm",
+    "name": "python-dbusmock",
+    "version": "0.38.1",
+    "release": "1.nor.runtimehelper315",
+    "arch": "noarch",
+    "sourcerpm": "python-dbusmock-0.38.1-1.nor.runtimehelper315.src.rpm",
+    "license": "LGPL-3.0-or-later",
+    "requires": [
+      {
+        "name": "dbus-tools",
+        "version": "",
+        "flags": 0
+      },
+      {
+        "name": "python(abi)",
+        "version": "3.15",
+        "flags": 16392
+      },
+      {
+        "name": "python3.15dist(dbus-python)",
+        "version": "",
+        "flags": 16384
+      },
+      {
+        "name": "python3dist(pygobject)",
+        "version": "",
+        "flags": 0
+      },
+      {
+        "name": "rpmlib(CompressedFileNames)",
+        "version": "3.0.4-1",
+        "flags": 16777226
+      },
+      {
+        "name": "rpmlib(FileDigests)",
+        "version": "4.6.0-1",
+        "flags": 16777226
+      },
+      {
+        "name": "rpmlib(PayloadFilesHavePrefix)",
+        "version": "4.0-1",
+        "flags": 16777226
+      },
+      {
+        "name": "rpmlib(PayloadIsZstd)",
+        "version": "5.4.18-1",
+        "flags": 16777226
+      }
+    ],
+    "files": [
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock",
+        "mode": 16877,
+        "directory": true
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/__init__.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/__main__.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/__pycache__",
+        "mode": 16877,
+        "directory": true
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/__pycache__/__init__.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/__pycache__/__main__.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/__pycache__/_version.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/__pycache__/mockobject.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/__pycache__/pytest_fixtures.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/__pycache__/testcase.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/_version.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/mockobject.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/pytest_fixtures.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates",
+        "mode": 16877,
+        "directory": true
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/SKELETON",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__init__.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__",
+        "mode": 16877,
+        "directory": true
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/__init__.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/bluez5-obex.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/bluez5.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/gnome_screensaver.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/gsd_rfkill.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/logind.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/low_memory_monitor.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/modemmanager.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/networkmanager.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/notification_daemon.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/ofono.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/polkitd.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/power_profiles_daemon.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/systemd.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/timedated.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/upower.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/upower_power_profiles_daemon.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/__pycache__/urfkill.cpython-315.pyc",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/bluez5-obex.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/bluez5.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/gnome_screensaver.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/gsd_rfkill.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/logind.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/low_memory_monitor.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/modemmanager.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/networkmanager.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/notification_daemon.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/ofono.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/polkitd.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/power_profiles_daemon.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/systemd.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/timedated.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/upower.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/upower_power_profiles_daemon.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/templates/urfkill.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/dbusmock/testcase.py",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/python_dbusmock-0.38.1.dist-info",
+        "mode": 16877,
+        "directory": true
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/python_dbusmock-0.38.1.dist-info/INSTALLER",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/python_dbusmock-0.38.1.dist-info/METADATA",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/python_dbusmock-0.38.1.dist-info/WHEEL",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/python_dbusmock-0.38.1.dist-info/licenses",
+        "mode": 16877,
+        "directory": true
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/python_dbusmock-0.38.1.dist-info/licenses/COPYING",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/lib/python3.15/site-packages/python_dbusmock-0.38.1.dist-info/top_level.txt",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/share/doc/python-dbusmock",
+        "mode": 16877,
+        "directory": true
+      },
+      {
+        "path": "/usr/share/doc/python-dbusmock/README.md",
+        "mode": 33188,
+        "directory": false
+      },
+      {
+        "path": "/usr/share/licenses/python-dbusmock",
+        "mode": 16877,
+        "directory": true
+      },
+      {
+        "path": "/usr/share/licenses/python-dbusmock/COPYING",
+        "mode": 33188,
+        "directory": false
+      }
+    ],
+    "sha256": "4c465d9d0bfa3ff2b187297351b81c0c3b652b47f9140ebd1a6ce10f287dc1ae"
+  },
+  "native_build_result": "build/installed-tests-24-validation-20261217/runtime-support/native/capture/result.json",
+  "full_rpmbuild_log": "build/installed-tests-24-validation-20261217/runtime-support/native/capture/rpmbuild.log",
+  "frozen_inputs": "build/installed-tests-24-validation-20261217/runtime-support/native/bundle/frozen.json",
+  "check_summary": [
+    "Ran 166 tests in 48.321s",
+    "OK (skipped=27)",
+    "=========== 143 passed, 27 skipped, 12 warnings in 62.08s (0:01:02) ============"
+  ],
+  "original_SPEC_modified": false,
+  "original_build_checks_retained": true,
+  "normal_dependency_closure_verified": true,
+  "target_architectures": [
+    "x86_64",
+    "riscv64"
+  ],
+  "host_package_writes": false,
+  "OBS_build_submissions": 0
+}

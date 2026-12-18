@@ -1,0 +1,700 @@
+{
+  "package": "llama-cpp",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64/manifest.json",
+  "source_mapping": {
+    "package": "llama-cpp",
+    "source_revision": "3",
+    "raw_srcmd5": "cada77c031e3a1c4e85b0c06264d194c",
+    "expanded_srcmd5": "583ded058757c01187b0f96a3144f2c5",
+    "spec_sha256": "b28c581e852ae69186c7f8102677ed4a1aec825d547311d3f32f3efb016ef073",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "cada77c031e3a1c4e85b0c06264d194c"
+    }
+  },
+  "source_gate": {
+    "package": "llama-cpp",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "1ae7e1d3d0dc3884f6ebd2681e1b120bf2466cb6",
+    "testedhead": "1ae7e1d3d0dc3884f6ebd2681e1b120bf2466cb6",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "064030c49c8ae0f3759d8129bdbeeadf9242ece8",
+    "spec_sha256": "b28c581e852ae69186c7f8102677ed4a1aec825d547311d3f32f3efb016ef073",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/llama-cpp/submission.json",
+    "currenttree": "064030c49c8ae0f3759d8129bdbeeadf9242ece8",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "llama-cpp",
+      "version": "0.4.1",
+      "release": "3.1.nor.it20261201off",
+      "arch": "x86_64",
+      "sha256": "047b39c5710b11e2d48d340a5d8fef0a1994a25e6f00fe1e99340d7561ede56d",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64/rpms/llama-cpp-0.4.1-3.1.nor.it20261201off.x86_64.rpm",
+      "file": "llama-cpp-0.4.1-3.1.nor.it20261201off.x86_64.rpm"
+    }
+  ],
+  "baseline_sha256": "65d5641147943367124fa157956aad244ea904eb215e95b1aa5e5829b2252893",
+  "test_payload": [
+    "/usr/bin/test-alloc",
+    "/usr/bin/test-arg-parser",
+    "/usr/bin/test-autorelease",
+    "/usr/bin/test-backend-ops",
+    "/usr/bin/test-backend-sampler",
+    "/usr/bin/test-batch-alloc",
+    "/usr/bin/test-chat",
+    "/usr/bin/test-chat-analysis",
+    "/usr/bin/test-chat-auto-parser",
+    "/usr/bin/test-chat-peg-parser",
+    "/usr/bin/test-chat-template",
+    "/usr/bin/test-export-graph-ops",
+    "/usr/bin/test-fusion",
+    "/usr/bin/test-gbnf-validator",
+    "/usr/bin/test-gguf",
+    "/usr/bin/test-grammar-integration",
+    "/usr/bin/test-grammar-parser",
+    "/usr/bin/test-jinja",
+    "/usr/bin/test-json-schema",
+    "/usr/bin/test-json-schema-to-grammar",
+    "/usr/bin/test-llama-archs",
+    "/usr/bin/test-llama-grammar",
+    "/usr/bin/test-log",
+    "/usr/bin/test-model-load-cancel",
+    "/usr/bin/test-model-resolution",
+    "/usr/bin/test-mtmd-c-api",
+    "/usr/bin/test-mtmd-impl",
+    "/usr/bin/test-opt",
+    "/usr/bin/test-peg-parser",
+    "/usr/bin/test-quant-type-selection",
+    "/usr/bin/test-reasoning-budget",
+    "/usr/bin/test-recurrent-state-rollback",
+    "/usr/bin/test-sampling",
+    "/usr/bin/test-save-load-state",
+    "/usr/bin/test-state-restore-fragmented",
+    "/usr/bin/test-thread-safety",
+    "/usr/bin/test-tokenizer-0",
+    "/usr/bin/test-tokenizer-1-bpe",
+    "/usr/bin/test-tokenizer-1-spm",
+    "/usr/bin/test-unicode"
+  ],
+  "test_owners": {
+    "/usr/bin/test-alloc": "llama-cpp",
+    "/usr/bin/test-arg-parser": "llama-cpp",
+    "/usr/bin/test-autorelease": "llama-cpp",
+    "/usr/bin/test-backend-ops": "llama-cpp",
+    "/usr/bin/test-backend-sampler": "llama-cpp",
+    "/usr/bin/test-batch-alloc": "llama-cpp",
+    "/usr/bin/test-chat": "llama-cpp",
+    "/usr/bin/test-chat-analysis": "llama-cpp",
+    "/usr/bin/test-chat-auto-parser": "llama-cpp",
+    "/usr/bin/test-chat-peg-parser": "llama-cpp",
+    "/usr/bin/test-chat-template": "llama-cpp",
+    "/usr/bin/test-export-graph-ops": "llama-cpp",
+    "/usr/bin/test-fusion": "llama-cpp",
+    "/usr/bin/test-gbnf-validator": "llama-cpp",
+    "/usr/bin/test-gguf": "llama-cpp",
+    "/usr/bin/test-grammar-integration": "llama-cpp",
+    "/usr/bin/test-grammar-parser": "llama-cpp",
+    "/usr/bin/test-jinja": "llama-cpp",
+    "/usr/bin/test-json-schema": "llama-cpp",
+    "/usr/bin/test-json-schema-to-grammar": "llama-cpp",
+    "/usr/bin/test-llama-archs": "llama-cpp",
+    "/usr/bin/test-llama-grammar": "llama-cpp",
+    "/usr/bin/test-log": "llama-cpp",
+    "/usr/bin/test-model-load-cancel": "llama-cpp",
+    "/usr/bin/test-model-resolution": "llama-cpp",
+    "/usr/bin/test-mtmd-c-api": "llama-cpp",
+    "/usr/bin/test-mtmd-impl": "llama-cpp",
+    "/usr/bin/test-opt": "llama-cpp",
+    "/usr/bin/test-peg-parser": "llama-cpp",
+    "/usr/bin/test-quant-type-selection": "llama-cpp",
+    "/usr/bin/test-reasoning-budget": "llama-cpp",
+    "/usr/bin/test-recurrent-state-rollback": "llama-cpp",
+    "/usr/bin/test-sampling": "llama-cpp",
+    "/usr/bin/test-save-load-state": "llama-cpp",
+    "/usr/bin/test-state-restore-fragmented": "llama-cpp",
+    "/usr/bin/test-thread-safety": "llama-cpp",
+    "/usr/bin/test-tokenizer-0": "llama-cpp",
+    "/usr/bin/test-tokenizer-1-bpe": "llama-cpp",
+    "/usr/bin/test-tokenizer-1-spm": "llama-cpp",
+    "/usr/bin/test-unicode": "llama-cpp"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/bin/llama",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-batched-bench",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-bench",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-cli",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-completion",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-fit-params",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-gguf-split",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-imatrix",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-mtmd-cli",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-perplexity",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-quantize",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-results",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-server",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-tokenize",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/bin/llama-tts",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/02/93059e6e1f48b99222f333c03f4f80e6763d8a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/0e/2bd115a230f905499588fb5a9324a477bb7423",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/11/a9683008407056dbf1d11e3f4f8700b10d880f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/15/ba42a0e47b6803e1eb56c42625c3a2c3392fc3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/16/08035a022f3f89a586605aeb419cdd6f57eea3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/1d/18079fd296d5875ec88256c7b014948fd17352",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/1e/0e1c0d2ebfcf58b326023c6c346f4184a243e2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/1e/c3bf19cfe00b1a920607894a8bcb68340e1826",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/22/bcf31d49d950c0ae9d7e98594389727b6e2c0b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/26/621da92470f909fe0cf1f03dbd3639c7274267",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/30/ceb809c491fc26225407305df021b9bff976f6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/31/4fe42a981a052a77940d69a3a4a015bd3cae33",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/34/35c3ee4f2ddda7df72e7dc9208d0d9ee5b58b6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/3b/a30ddf0a6a9a31228804f49eec42904414f66e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/40/767ba876ab97690d988fc93e6ad7974906c1e7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/65/cc14fbc914bfbb5da129d166c969b7291f3387",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/68/2919ef425e8f2d35b4403d1776c309978b457b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/72/b7beaf7edcf0eea561335c3b7fdf7b7926887a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/7a/8c8f4457a0d4647736c56c57e18e972ad8ad06",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/7c/d7d88a7e66a170da1665f6bbb89842ab28850f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/7d/f14c0cd1824010f02a670ea4fb0ab22b17aebb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/80/b66477bbea24f48a291a6b6ec1871aa10af3fd",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/86/e7bb54b007341d9097676fa77bae836ac39045",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/9b/37ff7fd32c4b3af14351d8ac57912e8fbee2f8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/9b/bd3bd11f518d0a1b6e6d97217f0e67d9f24c5b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/9d/83e19d154c3f6d8015eb1862fb589f81734ee4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/a2/bc5b9610d09917d5470f9dacf23e3c5a5a1248",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/aa/3db7564e1e21de9b2617019a5c51922927c181",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/b3/c35f44ab9591011206fd3727d62b72ff546aa8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/b4/b109ba4f8e4525bc6163c3fe97a84f4678517b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/b4/f17f5f55745a9b1abb43e20a93eee24eef4a9f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/c9/ee8b06ea64d4e7625542f17e6bb9c007ab73ec",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/c9/f42d3b378af1900b719e479f2e9ff78ce56aca",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/cb/2f2cc6c850c635a771795f19472f8fb8da66aa",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/d0/bce47cdc5157048e874032f55db4b5851348f8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/db/9aae3af556f913e4c109942962fac4f6293623",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/dc/918e8acf8f5fafed64f4a54ecc3a9475c01845",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/dd/b3e572f0373510cd826097c58acbedcd120e4d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/df/bd730bb046a4cbfce92693689e63c14b0a9d43",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/e1/510717f082e80d3e31ac57590cd39c4078f687",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/ef/ef087ad80618e6b53a001fb838e9ab7dcae137",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib/.build-id/ff/a3ec3b48aec10fced8eb509c87f5ec9750c507",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-alderlake.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-cannonlake.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-cascadelake.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-cooperlake.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-haswell.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-icelake.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-ivybridge.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-piledriver.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-sandybridge.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-sapphirerapids.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-skylakex.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-sse42.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-x64.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/ggml/libggml-cpu-zen4.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libggml-base.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libggml-base.so.0.24.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libggml.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libggml.so.0.24.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-batched-bench-impl.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-bench-impl.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-cli-impl.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-common.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-common.so.0.4.1",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-completion-impl.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-fit-params-impl.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-perplexity-impl.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-quantize-impl.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama-server-impl.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libllama.so.0.4.1",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libmtmd.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/lib64/libmtmd.so.0.4.1",
+      "mode": 33261,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/share/doc/llama-cpp/README.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/share/licenses/llama-cpp/LICENSE",
+      "mode": 33188,
+      "directory": false,
+      "owner": "llama-cpp"
+    },
+    {
+      "path": "/usr/share/licenses/llama-cpp/LICENSE-jsonhpp",
+      "mode": 33188,
+      "directory": false,
+      "owner": "llama-cpp"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "bundle_file_manifest": [],
+  "container_base_image": "5266f6bd135447f69dca05bd5f375c3a50ef36122801456567ad64ba120e422a",
+  "baseline_transition_provenance": "coherent-base/image.json: fresh original baseline normal distribution upgrade; no personal OBS artifacts"
+}

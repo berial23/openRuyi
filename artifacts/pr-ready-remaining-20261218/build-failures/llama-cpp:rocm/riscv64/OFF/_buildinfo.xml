@@ -1,0 +1,13 @@
+<buildinfo project="home:berial:installed-tests-20261126" repository="riscv64" package="llama-cpp:rocm" downloadurl="https://repo.build.openruyi.cn">
+  <arch>riscv64</arch>
+  <error>unresolvable: nothing provides libpython3.14.so.1.0()(64bit) needed by libomp22-devel</error>
+  <srcmd5>583ded058757c01187b0f96a3144f2c5</srcmd5>
+  <verifymd5>c7043f99ca314e4cbd065cc6314935e9</verifymd5>
+  <rev>3</rev>
+  <specfile>llama-cpp.spec</specfile>
+  <file>llama-cpp.spec</file>
+  <versrel>0.4.1-3</versrel>
+  <bcnt>1</bcnt>
+  <release>%{lua:print(rpm.expand(string.gsub(&quot;&lt;SPEC_REL&gt;&quot;,&quot;%%{?autorelease}?&quot;,&quot;3.1%%{?dist}&quot;))..&quot;\n&quot;)}</release>
+  <debuginfo>0</debuginfo>
+</buildinfo>

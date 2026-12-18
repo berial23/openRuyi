@@ -1,0 +1,1424 @@
+{
+  "helpers": [
+    {
+      "package": "python-dbusmock",
+      "repository": "x86_64-tests-on",
+      "arch": "x86_64",
+      "code": "succeeded",
+      "observed_in": "status-once.xml",
+      "source_mapping": {
+        "source_revision": "2",
+        "raw_srcmd5": "dd8c5ad009f1b3c8aa18a57d71e5110c",
+        "expanded_srcmd5": "e20cc8e510c073c8f137bc75abe0a093"
+      },
+      "performed_build_identity": {
+        "facts": {
+          "history": {
+            "srcmd5": "e20cc8e510c073c8f137bc75abe0a093",
+            "rev": "2",
+            "bcnt": "1",
+            "versrel": "0.38.1-2",
+            "time": "1796231872"
+          },
+          "buildenv": {
+            "srcmd5": "e20cc8e510c073c8f137bc75abe0a093",
+            "verifymd5": "9c973f1f7eca2d26f90de417b2a6be79",
+            "bcnt": "1",
+            "arch": "x86_64",
+            "versrel": "0.38.1-2"
+          },
+          "statistics": {
+            "srcmd5": "e20cc8e510c073c8f137bc75abe0a093",
+            "verifymd5": "9c973f1f7eca2d26f90de417b2a6be79",
+            "rev": "2",
+            "jobid": "40d99918e9c929569c114f4f5636d223",
+            "hostarch": "x86_64"
+          }
+        },
+        "mapping": {
+          "source_revision": "2",
+          "raw_srcmd5": "dd8c5ad009f1b3c8aa18a57d71e5110c",
+          "expanded_srcmd5": "e20cc8e510c073c8f137bc75abe0a093"
+        },
+        "source_match": true,
+        "build_count_match": true,
+        "namespace_match": true,
+        "jobid_recorded": true,
+        "problems": [],
+        "verified": true
+      },
+      "rpms": [
+        {
+          "rpm": "build/installed-tests-24-validation-20261217/runtime-support/python-dbusmock/x86_64/rpms/python-dbusmock-0.38.1-2.1.nor.it20261201on.noarch.rpm",
+          "name": "python-dbusmock",
+          "version": "0.38.1",
+          "release": "2.1.nor.it20261201on",
+          "arch": "noarch",
+          "sourcerpm": "python-dbusmock-0.38.1-2.1.nor.it20261201on.src.rpm",
+          "license": "LGPL-3.0-or-later",
+          "requires": [
+            {
+              "name": "dbus-tools",
+              "version": "",
+              "flags": 0
+            },
+            {
+              "name": "python(abi)",
+              "version": "3.14",
+              "flags": 16392
+            },
+            {
+              "name": "python3.14dist(dbus-python)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "python3dist(pygobject)",
+              "version": "",
+              "flags": 0
+            },
+            {
+              "name": "rpmlib(CompressedFileNames)",
+              "version": "3.0.4-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(FileDigests)",
+              "version": "4.6.0-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(PayloadFilesHavePrefix)",
+              "version": "4.0-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(PayloadIsZstd)",
+              "version": "5.4.18-1",
+              "flags": 16777226
+            }
+          ],
+          "files": [
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__init__.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__main__.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/__init__.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/__main__.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/_version.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/mockobject.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/pytest_fixtures.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/testcase.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/_version.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/mockobject.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/pytest_fixtures.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/SKELETON",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__init__.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/__init__.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/bluez5-obex.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/bluez5.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/gnome_screensaver.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/gsd_rfkill.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/logind.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/low_memory_monitor.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/modemmanager.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/networkmanager.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/notification_daemon.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/ofono.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/polkitd.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/power_profiles_daemon.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/systemd.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/timedated.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/upower.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/upower_power_profiles_daemon.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/urfkill.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/bluez5-obex.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/bluez5.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/gnome_screensaver.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/gsd_rfkill.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/logind.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/low_memory_monitor.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/modemmanager.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/networkmanager.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/notification_daemon.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/ofono.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/polkitd.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/power_profiles_daemon.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/systemd.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/timedated.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/upower.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/upower_power_profiles_daemon.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/urfkill.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/testcase.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/INSTALLER",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/METADATA",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/WHEEL",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/licenses",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/licenses/COPYING",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/top_level.txt",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/doc/python-dbusmock",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/share/doc/python-dbusmock/README.md",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/licenses/python-dbusmock",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/share/licenses/python-dbusmock/COPYING",
+              "mode": 33188,
+              "directory": false
+            }
+          ],
+          "provides": [
+            "python-dbusmock",
+            "python3-dbusmock",
+            "python3.14-dbusmock",
+            "python3.14dist(python-dbusmock)",
+            "python3dist(python-dbusmock)"
+          ],
+          "sha256": "9cc6ab4633e1f541b4ca63cd0f934a1a0d0366f60272bb027e0e622afb6bfd58",
+          "bytes": 156146
+        }
+      ],
+      "normal_dependency_installation_required": true,
+      "changes_to_tested_package_inputs": false,
+      "source_spec_sha256": "d63b4fbdea0780dd5f453ddbefb51cf180bdc70d37273737faef2655b648def5"
+    },
+    {
+      "package": "umockdev",
+      "repository": "x86_64-tests-on",
+      "arch": "x86_64",
+      "code": "succeeded",
+      "observed_in": "status-once.xml",
+      "source_mapping": {
+        "source_revision": "1",
+        "raw_srcmd5": "81fc43d03b6e469080451680e212d5a1",
+        "expanded_srcmd5": "2dd7b61096a97b15a8a3066115cf3926"
+      },
+      "performed_build_identity": {
+        "facts": {
+          "history": {
+            "srcmd5": "2dd7b61096a97b15a8a3066115cf3926",
+            "rev": "1",
+            "bcnt": "1",
+            "versrel": "0.20.0-1",
+            "time": "1796229292"
+          },
+          "buildenv": {
+            "srcmd5": "2dd7b61096a97b15a8a3066115cf3926",
+            "verifymd5": "766a73edad21f2b032b64d637e6844fc",
+            "bcnt": "1",
+            "arch": "x86_64",
+            "versrel": "0.20.0-1"
+          },
+          "statistics": {
+            "srcmd5": "2dd7b61096a97b15a8a3066115cf3926",
+            "verifymd5": "766a73edad21f2b032b64d637e6844fc",
+            "rev": "1",
+            "jobid": "cc4086583528d31d67a3aac664e5ae99",
+            "hostarch": "x86_64"
+          }
+        },
+        "mapping": {
+          "source_revision": "1",
+          "raw_srcmd5": "81fc43d03b6e469080451680e212d5a1",
+          "expanded_srcmd5": "2dd7b61096a97b15a8a3066115cf3926"
+        },
+        "source_match": true,
+        "build_count_match": true,
+        "namespace_match": true,
+        "jobid_recorded": true,
+        "problems": [],
+        "verified": true
+      },
+      "rpms": [
+        {
+          "rpm": "build/installed-tests-24-validation-20261217/runtime-support/umockdev/x86_64/rpms/umockdev-0.20.0-1.1.nor.it20261201on.x86_64.rpm",
+          "name": "umockdev",
+          "version": "0.20.0",
+          "release": "1.1.nor.it20261201on",
+          "arch": "x86_64",
+          "sourcerpm": "umockdev-0.20.0-1.1.nor.it20261201on.src.rpm",
+          "license": "LGPL-2.1-or-later",
+          "requires": [
+            {
+              "name": "/bin/sh",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "ld-linux-x86-64.so.2()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "ld-linux-x86-64.so.2(GLIBC_2.3)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.14)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.15)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.17)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.2.5)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.26)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.27)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.3)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.3.2)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.3.4)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.32)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.33)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.34)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.4)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.7)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libgio-2.0.so.0()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libglib-2.0.so.0()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libgobject-2.0.so.0()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libpcap.so.1()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libselinux.so.1()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libselinux.so.1(LIBSELINUX_1.0)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libudev.so.1()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libudev.so.1(LIBUDEV_183)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libumockdev.so.0()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "rpmlib(CompressedFileNames)",
+              "version": "3.0.4-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(FileDigests)",
+              "version": "4.6.0-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(PayloadFilesHavePrefix)",
+              "version": "4.0-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(PayloadIsZstd)",
+              "version": "5.4.18-1",
+              "flags": 16777226
+            }
+          ],
+          "files": [
+            {
+              "path": "/usr/bin/umockdev-record",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/bin/umockdev-run",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/bin/umockdev-wrapper",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/girepository-1.0/UMockdev-1.0.typelib",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev-preload.so",
+              "mode": 41471,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev-preload.so.0",
+              "mode": 41471,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev-preload.so.0.0.0",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev.so.0",
+              "mode": 41471,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev.so.0.3.0",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/doc/umockdev",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/share/doc/umockdev/NEWS",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/doc/umockdev/README.md",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/licenses/umockdev",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/share/licenses/umockdev/COPYING",
+              "mode": 33188,
+              "directory": false
+            }
+          ],
+          "provides": [
+            "libumockdev-preload.so.0()(64bit)",
+            "libumockdev.so.0()(64bit)",
+            "umockdev",
+            "umockdev(x86-64)"
+          ],
+          "sha256": "505cfb282314314022b43cea7111f198bd0cf8c3605dcf1366f2a79c5fd6ea2b",
+          "bytes": 204217
+        }
+      ],
+      "normal_dependency_installation_required": true,
+      "changes_to_tested_package_inputs": false,
+      "source_spec_sha256": "11f994d0c4269b7ba546259a56bd58d324551202c8f376ecc22b25f5fdfb4169"
+    },
+    {
+      "package": "python-dbusmock",
+      "repository": "riscv64-tests-on",
+      "arch": "riscv64",
+      "code": "succeeded",
+      "observed_in": "status-once.xml",
+      "source_mapping": {
+        "source_revision": "2",
+        "raw_srcmd5": "dd8c5ad009f1b3c8aa18a57d71e5110c",
+        "expanded_srcmd5": "e20cc8e510c073c8f137bc75abe0a093"
+      },
+      "performed_build_identity": {
+        "facts": {
+          "history": {
+            "srcmd5": "e20cc8e510c073c8f137bc75abe0a093",
+            "rev": "2",
+            "bcnt": "1",
+            "versrel": "0.38.1-2",
+            "time": "1796232105"
+          },
+          "buildenv": {
+            "srcmd5": "e20cc8e510c073c8f137bc75abe0a093",
+            "verifymd5": "9c973f1f7eca2d26f90de417b2a6be79",
+            "bcnt": "1",
+            "arch": "riscv64",
+            "versrel": "0.38.1-2"
+          },
+          "statistics": {
+            "srcmd5": "e20cc8e510c073c8f137bc75abe0a093",
+            "verifymd5": "9c973f1f7eca2d26f90de417b2a6be79",
+            "rev": "2",
+            "jobid": "75c36b2c915b31302902232eb1d6d46f",
+            "hostarch": "riscv64"
+          }
+        },
+        "mapping": {
+          "source_revision": "2",
+          "raw_srcmd5": "dd8c5ad009f1b3c8aa18a57d71e5110c",
+          "expanded_srcmd5": "e20cc8e510c073c8f137bc75abe0a093"
+        },
+        "source_match": true,
+        "build_count_match": true,
+        "namespace_match": true,
+        "jobid_recorded": true,
+        "problems": [],
+        "verified": true
+      },
+      "rpms": [
+        {
+          "rpm": "build/installed-tests-24-validation-20261217/runtime-support/python-dbusmock/riscv64/rpms/python-dbusmock-0.38.1-2.1.nor.it20261201on.noarch.rpm",
+          "name": "python-dbusmock",
+          "version": "0.38.1",
+          "release": "2.1.nor.it20261201on",
+          "arch": "noarch",
+          "sourcerpm": "python-dbusmock-0.38.1-2.1.nor.it20261201on.src.rpm",
+          "license": "LGPL-3.0-or-later",
+          "requires": [
+            {
+              "name": "dbus-tools",
+              "version": "",
+              "flags": 0
+            },
+            {
+              "name": "python(abi)",
+              "version": "3.14",
+              "flags": 16392
+            },
+            {
+              "name": "python3.14dist(dbus-python)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "python3dist(pygobject)",
+              "version": "",
+              "flags": 0
+            },
+            {
+              "name": "rpmlib(CompressedFileNames)",
+              "version": "3.0.4-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(FileDigests)",
+              "version": "4.6.0-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(PayloadFilesHavePrefix)",
+              "version": "4.0-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(PayloadIsZstd)",
+              "version": "5.4.18-1",
+              "flags": 16777226
+            }
+          ],
+          "files": [
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__init__.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__main__.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/__init__.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/__main__.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/_version.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/mockobject.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/pytest_fixtures.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/__pycache__/testcase.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/_version.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/mockobject.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/pytest_fixtures.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/SKELETON",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__init__.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/__init__.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/bluez5-obex.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/bluez5.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/gnome_screensaver.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/gsd_rfkill.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/logind.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/low_memory_monitor.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/modemmanager.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/networkmanager.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/notification_daemon.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/ofono.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/polkitd.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/power_profiles_daemon.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/systemd.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/timedated.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/upower.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/upower_power_profiles_daemon.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/__pycache__/urfkill.cpython-314.pyc",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/bluez5-obex.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/bluez5.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/gnome_screensaver.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/gsd_rfkill.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/logind.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/low_memory_monitor.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/modemmanager.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/networkmanager.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/notification_daemon.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/ofono.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/polkitd.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/power_profiles_daemon.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/systemd.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/timedated.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/upower.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/upower_power_profiles_daemon.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/templates/urfkill.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/dbusmock/testcase.py",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/INSTALLER",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/METADATA",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/WHEEL",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/licenses",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/licenses/COPYING",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib/python3.14/site-packages/python_dbusmock-0.38.1.dist-info/top_level.txt",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/doc/python-dbusmock",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/share/doc/python-dbusmock/README.md",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/licenses/python-dbusmock",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/share/licenses/python-dbusmock/COPYING",
+              "mode": 33188,
+              "directory": false
+            }
+          ],
+          "provides": [
+            "python-dbusmock",
+            "python3-dbusmock",
+            "python3.14-dbusmock",
+            "python3.14dist(python-dbusmock)",
+            "python3dist(python-dbusmock)"
+          ],
+          "sha256": "d8cf3b7eb3af97f6231d75916d2843d63ae355d549c79b642e2db20194f1ef12",
+          "bytes": 156186
+        }
+      ],
+      "normal_dependency_installation_required": true,
+      "changes_to_tested_package_inputs": false,
+      "source_spec_sha256": "d63b4fbdea0780dd5f453ddbefb51cf180bdc70d37273737faef2655b648def5"
+    },
+    {
+      "package": "umockdev",
+      "repository": "riscv64-tests-on",
+      "arch": "riscv64",
+      "code": "succeeded",
+      "observed_in": "status-once.xml",
+      "source_mapping": {
+        "source_revision": "1",
+        "raw_srcmd5": "81fc43d03b6e469080451680e212d5a1",
+        "expanded_srcmd5": "2dd7b61096a97b15a8a3066115cf3926"
+      },
+      "performed_build_identity": {
+        "facts": {
+          "history": {
+            "srcmd5": "2dd7b61096a97b15a8a3066115cf3926",
+            "rev": "1",
+            "bcnt": "1",
+            "versrel": "0.20.0-1",
+            "time": "1796229360"
+          },
+          "buildenv": {
+            "srcmd5": "2dd7b61096a97b15a8a3066115cf3926",
+            "verifymd5": "766a73edad21f2b032b64d637e6844fc",
+            "bcnt": "1",
+            "arch": "riscv64",
+            "versrel": "0.20.0-1"
+          },
+          "statistics": {
+            "srcmd5": "2dd7b61096a97b15a8a3066115cf3926",
+            "verifymd5": "766a73edad21f2b032b64d637e6844fc",
+            "rev": "1",
+            "jobid": "23048bad8696bf01b1388016ac90fd0e",
+            "hostarch": "riscv64"
+          }
+        },
+        "mapping": {
+          "source_revision": "1",
+          "raw_srcmd5": "81fc43d03b6e469080451680e212d5a1",
+          "expanded_srcmd5": "2dd7b61096a97b15a8a3066115cf3926"
+        },
+        "source_match": true,
+        "build_count_match": true,
+        "namespace_match": true,
+        "jobid_recorded": true,
+        "problems": [],
+        "verified": true
+      },
+      "rpms": [
+        {
+          "rpm": "build/installed-tests-24-validation-20261217/runtime-support/umockdev/riscv64/rpms/umockdev-0.20.0-1.1.nor.it20261201on.riscv64.rpm",
+          "name": "umockdev",
+          "version": "0.20.0",
+          "release": "1.1.nor.it20261201on",
+          "arch": "riscv64",
+          "sourcerpm": "umockdev-0.20.0-1.1.nor.it20261201on.src.rpm",
+          "license": "LGPL-2.1-or-later",
+          "requires": [
+            {
+              "name": "/bin/sh",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.27)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.32)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.33)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libc.so.6(GLIBC_2.34)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libgio-2.0.so.0()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libglib-2.0.so.0()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libgobject-2.0.so.0()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libpcap.so.1()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libselinux.so.1()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libselinux.so.1(LIBSELINUX_1.0)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libudev.so.1()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libudev.so.1(LIBUDEV_183)(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "libumockdev.so.0()(64bit)",
+              "version": "",
+              "flags": 16384
+            },
+            {
+              "name": "rpmlib(CompressedFileNames)",
+              "version": "3.0.4-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(FileDigests)",
+              "version": "4.6.0-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(PayloadFilesHavePrefix)",
+              "version": "4.0-1",
+              "flags": 16777226
+            },
+            {
+              "name": "rpmlib(PayloadIsZstd)",
+              "version": "5.4.18-1",
+              "flags": 16777226
+            }
+          ],
+          "files": [
+            {
+              "path": "/usr/bin/umockdev-record",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/bin/umockdev-run",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/bin/umockdev-wrapper",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/girepository-1.0/UMockdev-1.0.typelib",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev-preload.so",
+              "mode": 41471,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev-preload.so.0",
+              "mode": 41471,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev-preload.so.0.0.0",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev.so.0",
+              "mode": 41471,
+              "directory": false
+            },
+            {
+              "path": "/usr/lib64/libumockdev.so.0.3.0",
+              "mode": 33261,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/doc/umockdev",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/share/doc/umockdev/NEWS",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/doc/umockdev/README.md",
+              "mode": 33188,
+              "directory": false
+            },
+            {
+              "path": "/usr/share/licenses/umockdev",
+              "mode": 16877,
+              "directory": true
+            },
+            {
+              "path": "/usr/share/licenses/umockdev/COPYING",
+              "mode": 33188,
+              "directory": false
+            }
+          ],
+          "provides": [
+            "libumockdev-preload.so.0()(64bit)",
+            "libumockdev.so.0()(64bit)",
+            "umockdev",
+            "umockdev(riscv-64)"
+          ],
+          "sha256": "d84f182fea1a6447b99fc3878d1788a9fa2f3bea183a711ee0e8a43c5941f398",
+          "bytes": 197384
+        }
+      ],
+      "normal_dependency_installation_required": true,
+      "changes_to_tested_package_inputs": false,
+      "source_spec_sha256": "11f994d0c4269b7ba546259a56bd58d324551202c8f376ecc22b25f5fdfb4169"
+    }
+  ],
+  "build_status_requests": 0,
+  "helper_builds_submitted": 0
+}

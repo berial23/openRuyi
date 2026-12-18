@@ -1,0 +1,857 @@
+{
+  "files": [
+    {
+      "path": "/etc/dconf/db/ibus.d/00-upstream-settings",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 4115,
+      "sha256": "e1eb36081dede98dbd9919b0c26375abb40fc17150fe45bd790772e0522f4bfd"
+    },
+    {
+      "path": "/etc/dconf/profile/ibus",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 28,
+      "sha256": "878076c001c36895c74001982cbc454e4557b469e660d1943f51ce132614a7f3"
+    },
+    {
+      "path": "/usr/bin/ibus-desktop-testing-runner",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 4245,
+      "sha256": "1be1f8131f063caee8850cee340784ceb2479f0b2398c740f82a4e44fd043dab",
+      "entries": [
+        "/usr/bin/ibus-desktop-testing-runner"
+      ]
+    },
+    {
+      "path": "/usr/libexec/ibus-dconf",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 18376,
+      "sha256": "aa19da8d89a3b1f18bc025d5cc5e079723803c6be8a6c94d4383c9684c976464",
+      "reason": "Fixture/service/helper consumed by the installed ibus test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/libexec/ibus-desktop-testing-autostart",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 3291,
+      "sha256": "c3005f2f3b21da788951e7bea9c260b0e06520acb96f4678cdc91fcb2d30fa65",
+      "reason": "Fixture/service/helper consumed by the installed ibus test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/libexec/ibus-desktop-testing-module",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 32718,
+      "sha256": "44f52351e423f4b4844bcd5d96a8cc651e646687ad94849af7c5453122fe2c2c",
+      "reason": "Fixture/service/helper consumed by the installed ibus test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-bus",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 34800,
+      "sha256": "1f67dab3c14d5fa83fa748b315beb0a1bcea526eb66f460afa588ce13e37e45e",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-bus.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-compose",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 22440,
+      "sha256": "35612e36c6f0ab81d853d80c539a3c55407b6d2790ac3fb83364eff056f0fc8b",
+      "entries": [
+        "/usr/libexec/installed-tests/ibus/ibus-compose"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-compose-locales",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 1154,
+      "sha256": "0d4c94e0510cc0cb29c66d3ec9cdeb413ee00fe391e525b10c5e5fe5bfb1390c",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-compose-locales.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-config",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 14200,
+      "sha256": "d4a694884d88a01b3c1179b3a09c3e6a1a5c66b4d9648d4c219bfe4f53ddb0d8",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-config.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-configservice",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 6016,
+      "sha256": "8c3ac467d6749fe80c9ac767bcc6b920c9abd81be34eeadb8a96533d8662a011",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-configservice.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-engine-switch",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 14288,
+      "sha256": "d364c93833b1ad83aa3797989173f547f6ffd1bcdc336121ffb02ac63bc62770",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-engine-switch.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-factory",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 6008,
+      "sha256": "9721b4abae7c5537e71e337e7ce3bc8437769f16452d5c901575bae0faf8dfee",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-factory.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-inputcontext",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 14280,
+      "sha256": "ed0e127b62074a2fbece91f1b9342d2f6c68328b2172769662f0976f31b4dd9e",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-inputcontext.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-inputcontext-create",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 10120,
+      "sha256": "da39a9f0f38855615fad0adf5f6574781bbc6970a20b7aed25a623ac2ad85458",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-inputcontext-create.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-keynames",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 6008,
+      "sha256": "c971601ca8ff544544263d27da518f8f9ae6ed1c60a031e37f4112a24586361e",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-keynames.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-registry",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 6008,
+      "sha256": "f70507b1906583fe876effecd990a4b71c506ffb696ba4983ec1339344140241",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-registry.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-serializable",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 14208,
+      "sha256": "91119d8f3bac5b051c507b84bf221f16229c748348b0cfdbf617d88f5ccc8468",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-serializable.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-share",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 10104,
+      "sha256": "4609c527d198a1a068addb69a041ff69c12e0e7cfcbee7de26c841978b98e1c1",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-share.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/ibus-util",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 6008,
+      "sha256": "eee19428919987c0332ab6be23b025987969732bc1bba8502ff3c417f3b88ab4",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-util.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/ibus/xkb-latin-layouts",
+      "owner": "ibus",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 4301,
+      "sha256": "22d419bdb6fe1da362f009a544dc024d9111b5f3b7cf638acc81808b6e43bce2",
+      "entries": [
+        "/usr/share/installed-tests/ibus/xkb-latin-layouts.test"
+      ]
+    },
+    {
+      "path": "/usr/share/GConf/gsettings/ibus.convert",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1190,
+      "sha256": "36fe50125da13bf00078374fdce156bfa5f5cf1ddc9400f7d773c65e716487c5"
+    },
+    {
+      "path": "/usr/share/glib-2.0/schemas/org.freedesktop.ibus.gschema.xml",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 16377,
+      "sha256": "d9ba6742625cd40dcf97556e4dd86aa41b963eae4c807f097d2cc738b12473c2"
+    },
+    {
+      "path": "/usr/share/ibus/component/dconf.xml",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 417,
+      "sha256": "044e42a1283a3d5ea353884a477b7e9254f95a05528126663982cb14fd6c5433"
+    },
+    {
+      "path": "/usr/share/ibus/tests/100-ibus-ci.rules",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 393,
+      "sha256": "4f04a27f79d617ebcf4cccf9971ce287bc3613f94604d310bcf78c4a1151b3a8"
+    },
+    {
+      "path": "/usr/share/ibus/tests/org.freedesktop.IBus.Desktop.Testing.desktop",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 389,
+      "sha256": "26f5e646d48ac6dd52d2955791bfd3a4be7867632697b741649aef0e3d397739"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-bus.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 117,
+      "sha256": "8943dff87322b44a4daefdc96548df27f183e2237f861c27bb69724b7df094c5",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-bus.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose-locales.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 129,
+      "sha256": "df87b4455725a2cddef3725a5ede6734b931b83d149cc3ea01ff338b73f690ec",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-compose-locales.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.basic",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1539,
+      "sha256": "481fab1c8c94a225f95b0e3dc9a0ea2c973d0041f365be57cb7ef88b89ed1090"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.basic2",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 217,
+      "sha256": "78a6c6cc140202cd45106143fb93cf9e0bd8e5a296ebfb713ae8e262ce899429"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.emoji",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 824,
+      "sha256": "fd699394a4db533f76a03a63d318e68c65002cc5aca347ed8060a736ff952892"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.env",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 360,
+      "sha256": "7fd1726558ae8d3ee29fb4966c4c5aea64e72c4f8ce144d011165f2fc82e50f0"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.usmin",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 674,
+      "sha256": "cdacc205424338cc765c6a2592ef2ae9eed0c0dc69d87acdc43c9459152afb65"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-compose.usmin2",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 540,
+      "sha256": "2373a2b0ada0b9b20379cb5af4871240adca83402cda66dfce8abb4a58f99d95"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-config.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 120,
+      "sha256": "1b07ede1b3ed9c3f3de6aa81afa5ed5062764aa809ef4ee07b8ac8a05a905155",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-config.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-configservice.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 127,
+      "sha256": "d077a72b41384819eedbff013118b7fe755ceba60f15f90d1e9078091de79df1",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-configservice.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-engine-switch.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 127,
+      "sha256": "0d412c568fe661ab9c7d4b74c5668fb25659b63ccd25f0d70aa920ad2b653489",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-engine-switch.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-factory.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 121,
+      "sha256": "13257082d082f7aa990a7eaaf0fc192960c2506140ab3b1d419178b7f97b6185",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-factory.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-inputcontext-create.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 133,
+      "sha256": "45c1c838071c41bd6f30c1631b85fcd464b51fedf280e523e330d5fd353f004f",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-inputcontext-create.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-inputcontext.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 126,
+      "sha256": "eaded39cc488f55390382cb432934307528ec8231c1b028eccf21c35b099ca5b",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-inputcontext.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-keynames.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 122,
+      "sha256": "8a4f12e0773526812408de22cb9b31745aa3b8a3bbcdd887a299bd90e43f5f45",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-keynames.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-registry.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 122,
+      "sha256": "781e37b745eae117d0f99a8cd4f570f073352ac4db9827c7ca554ad80f0574b3",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-registry.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-serializable.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 126,
+      "sha256": "be4bf8051f9998c0edce8ac5bc0b9b6cb65f8bf075085ce1afe52c32a3009bf6",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-serializable.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-share.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 119,
+      "sha256": "4e7a1c58fe9ac89b4f6d6658096ff53da2e646c74b2923358cec8d9892843cab",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-share.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/ibus-util.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 118,
+      "sha256": "5caeb9086b053266c9194ff667735f3496b5d4a78ba447af2b538fe7f705b920",
+      "entries": [
+        "/usr/share/installed-tests/ibus/ibus-util.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/libinput-test.yml",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 15999,
+      "sha256": "f763d5bc9d4296fda8c5de833d12f0ce74bc71760c1c44445cb0f7b22b72524d"
+    },
+    {
+      "path": "/usr/share/installed-tests/ibus/xkb-latin-layouts.test",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 126,
+      "sha256": "47712172a325c698ca3655e6f2a2a8d975e0457b26deb08b3e681bed2ea78e48",
+      "entries": [
+        "/usr/share/installed-tests/ibus/xkb-latin-layouts.test"
+      ]
+    },
+    {
+      "path": "/usr/share/man/man5/00-upstream-settings.5.gz",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 642,
+      "sha256": "e20ef6b5206c9ed3f1898e06eb60137f8148fed306756f10732fe102837bcb00"
+    },
+    {
+      "path": "/usr/share/man/man5/ibus.5.gz",
+      "owner": "ibus",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 610,
+      "sha256": "cc3f44a4cdf2499833058a9633e8819377a889f8c8da775ea8b9bb8222ec0e06"
+    }
+  ],
+  "entries": [
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-bus.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-bus.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-bus",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-bus /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-compose-locales.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-compose-locales.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-compose-locales",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-compose-locales /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-config.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-config.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-config",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-config /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-configservice.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-configservice.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-configservice",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-configservice /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-engine-switch.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-engine-switch.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-engine-switch",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-engine-switch /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-factory.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-factory.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-factory",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-factory /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-inputcontext-create.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-inputcontext-create.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-inputcontext-create",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-inputcontext-create /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-inputcontext.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-inputcontext.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-inputcontext",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-inputcontext /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-keynames.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-keynames.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-keynames",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-keynames /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-registry.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-registry.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-registry",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-registry /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-serializable.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-serializable.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-serializable",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-serializable /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-share.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-share.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-share",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-share /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/ibus-util.test",
+      "path": "/usr/share/installed-tests/ibus/ibus-util.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-util",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/ibus-util /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/ibus/xkb-latin-layouts.test",
+      "path": "/usr/share/installed-tests/ibus/xkb-latin-layouts.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/xkb-latin-layouts",
+        "/usr/share/installed-tests/ibus",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/ibus/xkb-latin-layouts /usr/share/installed-tests/ibus --tap",
+        "output": "TAP"
+      }
+    },
+    {
+      "name": "/usr/bin/ibus-desktop-testing-runner",
+      "path": "/usr/bin/ibus-desktop-testing-runner",
+      "kind": "native",
+      "command": [
+        "/usr/bin/ibus-desktop-testing-runner"
+      ],
+      "status": "BLOCKED_MANUAL",
+      "prerequisites": [
+        "running desktop session with IBus autostart and configured input engines",
+        "operator desktop/input-method interaction"
+      ],
+      "reason": "Desktop integration runner needs an actual desktop/autostart session; private Xvfb compose tests are accounted separately."
+    },
+    {
+      "name": "/usr/libexec/installed-tests/ibus/ibus-compose",
+      "path": "/usr/libexec/installed-tests/ibus/ibus-compose",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "ibus-daemon --replace --xim --panel=disable --config=default > \"$HOME/ibus-daemon.log\" 2>&1 & daemon=$!; trap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/ibus-daemon.log\"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test \"$ready\" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address \"$(ibus address)\" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test \"$backend\" = 1 || exit 126; \"$@\"",
+        "sh",
+        "/usr/libexec/installed-tests/ibus/ibus-compose"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    }
+  ]
+}

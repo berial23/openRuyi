@@ -1,0 +1,1718 @@
+{
+  "package": "opencv",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/opencv/riscv64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "opencv",
+      "version": "5.1.0",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "7520cfc4f646e26229824c4609a7f0c0088a2ae88db213535e37d35660ca80d4",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/opencv/riscv64-tests-on/rpms/opencv-5.1.0-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "opencv-5.1.0-3.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "name": "libtiff",
+      "version": "4.7.2",
+      "release": "8.2.or",
+      "arch": "riscv64",
+      "sha256": "710bad3c793f28fe7d1b39a25f514d9587a8e70c164d430bb582a51740b9ce7e",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-libtiff/libtiff/libtiff-4.7.2-8.2.or.riscv64.rpm",
+      "file": "libtiff-4.7.2-8.2.or.riscv64.rpm",
+      "stage_local_only": true,
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-libtiff/index.json",
+      "dependency_role": "Official LIBTIFF_4.7.1 build-generation provider"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/opencv-5.1.0-3.1.nor.it20261201on.riscv64.rpm",
+        "/bundle/rpms/libtiff-4.7.2-8.2.or.riscv64.rpm",
+        "xorg-server-xvfb"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 46.763,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "test-prerequisites-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--whatprovides",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "xorg-server-xvfb"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "test-prerequisites-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "opencv",
+        "libtiff"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.62,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/opencv_test_calib",
+        "/usr/bin/opencv_test_core",
+        "/usr/bin/opencv_test_dnn",
+        "/usr/bin/opencv_test_features",
+        "/usr/bin/opencv_test_flann",
+        "/usr/bin/opencv_test_geometry",
+        "/usr/bin/opencv_test_highgui",
+        "/usr/bin/opencv_test_imgcodecs",
+        "/usr/bin/opencv_test_imgproc",
+        "/usr/bin/opencv_test_objdetect",
+        "/usr/bin/opencv_test_photo",
+        "/usr/bin/opencv_test_ptcloud",
+        "/usr/bin/opencv_test_stereo",
+        "/usr/bin/opencv_test_stitching",
+        "/usr/bin/opencv_test_video",
+        "/usr/bin/opencv_test_videoio"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "opencv",
+        "libtiff"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL('/usr/lib64/libopencv_core.so.501'); print(\"OpenCV core load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/opencv_test_calib",
+        "/usr/bin/opencv_test_core",
+        "/usr/bin/opencv_test_dnn",
+        "/usr/bin/opencv_test_features",
+        "/usr/bin/opencv_test_flann",
+        "/usr/bin/opencv_test_geometry",
+        "/usr/bin/opencv_test_highgui",
+        "/usr/bin/opencv_test_imgcodecs",
+        "/usr/bin/opencv_test_imgproc",
+        "/usr/bin/opencv_test_objdetect",
+        "/usr/bin/opencv_test_photo",
+        "/usr/bin/opencv_test_ptcloud",
+        "/usr/bin/opencv_test_stereo",
+        "/usr/bin/opencv_test_stitching",
+        "/usr/bin/opencv_test_video",
+        "/usr/bin/opencv_test_videoio"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.036,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "opencv",
+        "libtiff"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "/usr/bin/opencv_test_calib"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 384.901,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "/usr/bin/opencv_test_core"
+      ],
+      "exit_code": -9,
+      "timeout": true,
+      "seconds": 600.046,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "/usr/bin/opencv_test_dnn"
+      ],
+      "exit_code": 1,
+      "timeout": false,
+      "seconds": 95.889,
+      "log": "entry-00002.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00003",
+      "command": [
+        "/usr/bin/opencv_test_features"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 82.189,
+      "log": "entry-00003.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00004",
+      "command": [
+        "/usr/bin/opencv_test_flann"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.622,
+      "log": "entry-00004.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00005",
+      "command": [
+        "/usr/bin/opencv_test_geometry"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 175.784,
+      "log": "entry-00005.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00006",
+      "command": [
+        "/usr/bin/opencv_test_highgui"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 7.636,
+      "log": "entry-00006.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00007",
+      "command": [
+        "/usr/bin/opencv_test_imgcodecs"
+      ],
+      "exit_code": 1,
+      "timeout": false,
+      "seconds": 101.388,
+      "log": "entry-00007.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00008",
+      "command": [
+        "/usr/bin/opencv_test_imgproc"
+      ],
+      "exit_code": -6,
+      "timeout": false,
+      "seconds": 42.923,
+      "log": "entry-00008.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00009",
+      "command": [
+        "/usr/bin/opencv_test_objdetect"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 156.841,
+      "log": "entry-00009.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00010",
+      "command": [
+        "/usr/bin/opencv_test_photo"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 103.667,
+      "log": "entry-00010.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00011",
+      "command": [
+        "/usr/bin/opencv_test_ptcloud"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 303.704,
+      "log": "entry-00011.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00012",
+      "command": [
+        "/usr/bin/opencv_test_stereo"
+      ],
+      "exit_code": -6,
+      "timeout": false,
+      "seconds": 5.987,
+      "log": "entry-00012.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00013",
+      "command": [
+        "/usr/bin/opencv_test_stitching"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 8.042,
+      "log": "entry-00013.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00014",
+      "command": [
+        "/usr/bin/opencv_test_video"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 182.488,
+      "log": "entry-00014.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00015",
+      "command": [
+        "/usr/bin/opencv_test_videoio"
+      ],
+      "exit_code": 1,
+      "timeout": false,
+      "seconds": 177.585,
+      "log": "entry-00015.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/bin/opencv_test_calib",
+      "path": "/usr/bin/opencv_test_calib",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_calib"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 384.901,
+      "log": "entry-00000.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1445924864",
+        "pids_peak": "10"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_core",
+      "path": "/usr/bin/opencv_test_core",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_core"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 928.809,
+      "log": "supplements/extended-core/entry-00000.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1550528512",
+        "pids_peak": "10"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_dnn",
+      "path": "/usr/bin/opencv_test_dnn",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_dnn"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 95.889,
+      "log": "entry-00002.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1595777024",
+        "pids_peak": "10"
+      },
+      "diagnostic_tail": "[       OK ] Layer_AttentionWorkspace.memoryPlan/5 (1 ms)\n[ RUN      ] Layer_AttentionWorkspace.memoryPlan/6, where GetParam() = (true, true, false)\n[       OK ] Layer_AttentionWorkspace.memoryPlan/6 (0 ms)\n[ RUN      ] Layer_AttentionWorkspace.memoryPlan/7, where GetParam() = (true, true, true)\n[       OK ] Layer_AttentionWorkspace.memoryPlan/7 (0 ms)\n[----------] 8 tests from Layer_AttentionWorkspace (1 ms total)\n\n[----------] 2 tests from Layer_AttentionWorkspaceShapes\n[ RUN      ] Layer_AttentionWorkspaceShapes.changingInputShape/0, where GetParam() = false\n[       OK ] Layer_AttentionWorkspaceShapes.changingInputShape/0 (7 ms)\n[ RUN      ] Layer_AttentionWorkspaceShapes.changingInputShape/1, where GetParam() = true\n[       OK ] Layer_AttentionWorkspaceShapes.changingInputShape/1 (7 ms)\n[----------] 2 tests from Layer_AttentionWorkspaceShapes (14 ms total)\n\n[----------] Global test environment tear-down\n[ SKIPSTAT ] 522 tests skipped\n[ SKIPSTAT ] TAG='verylong' skip 1 tests\n[ SKIPSTAT ] TAG='dnn_skip_onnx_conformance' skip 6 tests (163 times in extra skip list)\n[ SKIPSTAT ] TAG='dnn_skip_parser' skip 163 tests\n[ SKIPSTAT ] TAG='skip_other' skip 352 tests\n[==========] 5642 tests from 176 test cases ran. (95671 ms total)\n[  PASSED  ] 5639 tests.\n[  FAILED  ] 3 tests, listed below:\n[  FAILED  ] Test_ONNX_conformance.Layer_Test/test_cast_FLOAT8E5M2FNUZ_to_FLOAT_OCV_CPU, where GetParam() = (test_cast_FLOAT8E5M2FNUZ_to_FLOAT, OCV/CPU)\n[  FAILED  ] Test_ONNX_conformance.Layer_Test/test_castlike_FLOAT8E5M2FNUZ_to_FLOAT_OCV_CPU, where GetParam() = (test_castlike_FLOAT8E5M2FNUZ_to_FLOAT, OCV/CPU)\n[  FAILED  ] Test_ONNX_conformance.Layer_Test/test_castlike_FLOAT8E5M2FNUZ_to_FLOAT_expanded_OCV_CPU, where GetParam() = (test_castlike_FLOAT8E5M2FNUZ_to_FLOAT_expanded, OCV/CPU)\n\n 3 FAILED TESTS\n  YOU HAVE 1 DISABLED TEST\n",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_features",
+      "path": "/usr/bin/opencv_test_features",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_features"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 82.189,
+      "log": "entry-00003.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1669578752",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_flann",
+      "path": "/usr/bin/opencv_test_flann",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_flann"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.622,
+      "log": "entry-00004.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1669578752",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_geometry",
+      "path": "/usr/bin/opencv_test_geometry",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_geometry"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 175.784,
+      "log": "entry-00005.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1669578752",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_highgui",
+      "path": "/usr/bin/opencv_test_highgui",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_highgui"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 7.636,
+      "log": "entry-00006.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1669578752",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_imgcodecs",
+      "path": "/usr/bin/opencv_test_imgcodecs",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_imgcodecs"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 101.388,
+      "log": "entry-00007.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "diagnostic_tail": "[       OK ] Imgcodecs_ImageCollection.animations/3 (10 ms)\n[----------] 4 tests from Imgcodecs_ImageCollection (37 ms total)\n\n[----------] Global test environment tear-down\n[ SKIPSTAT ] 7 tests skipped\n[ SKIPSTAT ] TAG='mem_6gb' skip 3 tests\n[ SKIPSTAT ] TAG='verylong' skip 1 tests (2 times in extra skip list)\n[ SKIPSTAT ] TAG='skip_other' skip 3 tests\n[==========] 790 tests from 51 test cases ran. (101322 ms total)\n[  PASSED  ] 775 tests.\n[  FAILED  ] 15 tests, listed below:\n[  FAILED  ] Imgcodecs_Tiff/Imgcodecs_Tiff_compress_level.normal/0, where GetParam() = (32946, 1, 9)\n[  FAILED  ] Imgcodecs_Tiff/Imgcodecs_Tiff_compress_level.normal/1, where GetParam() = (8, 1, 9)\n[  FAILED  ] Imgcodecs_Png_Encode.params/0, where GetParam() = (\"f00n0g08.png\", IMWRITE_PNG_STRATEGY_DEFAULT, IMWRITE_PNG_FILTER_NONE, 6)\n[  FAILED  ] Imgcodecs_Png_Encode.params/1, where GetParam() = (\"f00n2c08.png\", IMWRITE_PNG_STRATEGY_DEFAULT, IMWRITE_PNG_FILTER_NONE, 6)\n[  FAILED  ] Imgcodecs_Png_Encode.params/6, where GetParam() = (\"f03n0g08.png\", IMWRITE_PNG_STRATEGY_FILTERED, IMWRITE_PNG_FILTER_AVG, 6)\n[  FAILED  ] Imgcodecs_Png_Encode.params/10, where GetParam() = (\"z03n2c08.png\", IMWRITE_PNG_STRATEGY_FILTERED, IMWRITE_PNG_ALL_FILTERS, 3)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/1, where GetParam() = (\"../perf/512x512.png\", 1, 179503)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/2, where GetParam() = (\"../perf/512x512.png\", 2, 176007)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/3, where GetParam() = (\"../perf/512x512.png\", 3, 170497)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/4, where GetParam() = (\"../perf/512x512.png\", 4, 163357)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/5, where GetParam() = (\"../perf/512x512.png\", 5, 159190)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/6, where GetParam() = (\"../perf/512x512.png\", 6, 156621)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/7, where GetParam() = (\"../perf/512x512.png\", 7, 155696)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/8, where GetParam() = (\"../perf/512x512.png\", 8, 153708)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/9, where GetParam() = (\"../perf/512x512.png\", 9, 152181)\n\n15 FAILED TESTS\n  YOU HAVE 216 DISABLED TESTS\n",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_imgproc",
+      "path": "/usr/bin/opencv_test_imgproc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_imgproc"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": -6,
+      "seconds": 42.923,
+      "log": "entry-00008.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "diagnostic_tail": "[ RUN      ] Imgproc_fitLine_Mat_2dC1.regression\n[       OK ] Imgproc_fitLine_Mat_2dC1.regression (0 ms)\n[----------] 1 test from Imgproc_fitLine_Mat_2dC1 (0 ms total)\n\n[----------] 1 test from Imgproc_fitLine_Mat_3dC3\n[ RUN      ] Imgproc_fitLine_Mat_3dC3.regression\n[       OK ] Imgproc_fitLine_Mat_3dC3.regression (0 ms)\n[----------] 1 test from Imgproc_fitLine_Mat_3dC3 (0 ms total)\n\n[----------] 1 test from Imgproc_fitLine_Mat_3dC1\n[ RUN      ] Imgproc_fitLine_Mat_3dC1.regression\n[       OK ] Imgproc_fitLine_Mat_3dC1.regression (0 ms)\n[----------] 1 test from Imgproc_fitLine_Mat_3dC1 (0 ms total)\n\n[----------] 7 tests from Imgproc_PhaseCorrelationIterative\n[ RUN      ] Imgproc_PhaseCorrelationIterative.256x128_accuracy\n[       OK ] Imgproc_PhaseCorrelationIterative.256x128_accuracy (798 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_1\n[       OK ] Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_1 (188 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_16\n[       OK ] Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_16 (190 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.64x64_float32_accuracy\n[       OK ] Imgproc_PhaseCorrelationIterative.64x64_float32_accuracy (1 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.0x0_image\n[       OK ] Imgproc_PhaseCorrelationIterative.0x0_image (0 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.1x1_image\nterminate called after throwing an instance of 'cv::Exception'\n  what():  OpenCV(5.1.0) /home/abuild/rpmbuild/BUILD/opencv-5.1.0-build/opencv-5.1.0/modules/imgproc/src/phasecorr.cpp:413: error: (-215:Assertion failed) winSize.width > 1 && winSize.height > 1 in function 'createHanningWindow'\n\n*** longjmp causes uninitialized stack frame ***: terminated",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_objdetect",
+      "path": "/usr/bin/opencv_test_objdetect",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_objdetect"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 156.841,
+      "log": "entry-00009.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_photo",
+      "path": "/usr/bin/opencv_test_photo",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_photo"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 103.667,
+      "log": "entry-00010.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_ptcloud",
+      "path": "/usr/bin/opencv_test_ptcloud",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_ptcloud"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 303.704,
+      "log": "entry-00011.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_stereo",
+      "path": "/usr/bin/opencv_test_stereo",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_stereo"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": -6,
+      "seconds": 5.987,
+      "log": "entry-00012.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "diagnostic_tail": "progress: 25%\nprogress: 27%\nprogress: 28%\nprogress: 30%\nprogress: 31%\nprogress: 33%\nprogress: 34%\nprogress: 36%\nprogress: 38%\n[ WARN:0@4.851] global loadsave.cpp:279 findDecoder imread_('/tmp/opencv-fixtures/opencv-extra/testdata/cv/stereomatching/datasets/tsukuba/disp6.png'): can't open/read file: check file path/integrity\nprogress: 39%\n[ WARN:0@4.951] global loadsave.cpp:279 findDecoder imread_('/tmp/opencv-fixtures/opencv-extra/testdata/cv/stereomatching/datasets/tsukuba/disp6.png'): can't open/read file: check file path/integrity\nprogress: 41%\n[ WARN:0@5.065] global loadsave.cpp:279 findDecoder imread_('/tmp/opencv-fixtures/opencv-extra/testdata/cv/stereomatching/datasets/tsukuba/disp6.png'): can't open/read file: check file path/integrity\nprogress: 42%\n[ WARN:0@5.136] global loadsave.cpp:279 findDecoder imread_('/tmp/opencv-fixtures/opencv-extra/testdata/cv/stereomatching/datasets/tsukuba/disp6.png'): can't open/read file: check file path/integrity\nprogress: 44%\nprogress: 45%\nprogress: 47%\nprogress: 48%\n[       OK ] Calib3d_StereoSGBM.regression (4158 ms)\n[ RUN      ] Calib3d_StereoSGBM.deterministic\nterminate called after throwing an instance of 'cv::Exception'\n  what():  OpenCV(5.1.0) /home/abuild/rpmbuild/BUILD/opencv-5.1.0-build/opencv-5.1.0/modules/stereo/src/stereosgbm.cpp:510: error: (-2:Unspecified error) in function 'void cv::computeDisparitySGBM(const Mat&, const Mat&, Mat&, const StereoSGBMParams&)'\n> Your input images are too small for your window size and max disparity, and will result in non-deterministic SGBM results (expected: 'width - (params.minDisparity + params.numDisparities) > params.calcSADWindowSize().width/2'), where\n>     'width - (params.minDisparity + params.numDisparities)' is 1\n> must be greater than\n>     'params.calcSADWindowSize().width/2' is 1\n\n*** longjmp causes uninitialized stack frame ***: terminated",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_stitching",
+      "path": "/usr/bin/opencv_test_stitching",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_stitching"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 8.042,
+      "log": "entry-00013.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_video",
+      "path": "/usr/bin/opencv_test_video",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_video"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 182.488,
+      "log": "entry-00014.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_videoio",
+      "path": "/usr/bin/opencv_test_videoio",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_videoio"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 177.585,
+      "log": "entry-00015.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "56"
+      },
+      "diagnostic_tail": "[  FAILED  ] videoio/Videoio_Writer.write_nothing/avi_MJPG_GSTREAMER, where GetParam() = (FOURCC(MJPG), \"avi\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/avi_H264_GSTREAMER, where GetParam() = (FOURCC(H264), \"avi\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/mkv_MPEG_GSTREAMER, where GetParam() = (FOURCC(MPEG), \"mkv\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/mkv_MJPG_GSTREAMER, where GetParam() = (FOURCC(MJPG), \"mkv\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/mkv_H264_GSTREAMER, where GetParam() = (FOURCC(H264), \"mkv\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/mkv_NONE_GSTREAMER, where GetParam() = (FOURCC(), \"appsrc ! videoconvert ! video/x-raw, format=(string)I420 ! matroskamux ! filesink location=test.mkv\", GSTREAMER)\n[  FAILED  ] videoio/stream_capture.read/h264_FFMPEG, where GetParam() = (\"h264\", FFMPEG)\n[  FAILED  ] videoio/stream_capture.read/h265_FFMPEG, where GetParam() = (\"h265\", FFMPEG)\n[  FAILED  ] videoio/stream_capture_ffmpeg.raw/h264, where GetParam() = \"h264\"\n[  FAILED  ] videoio/stream_capture_ffmpeg.raw/h265, where GetParam() = \"h265\"\n[  FAILED  ] videoio/PreciseSeekingTest.seek_nonInteger_fps_frame_accurate/FFMPEG, where GetParam() = FFMPEG\n[  FAILED  ] videoio/VideoCaptureAPITests.mp4_orientation_default_auto/FFMPEG, where GetParam() = FFMPEG\n[  FAILED  ] videoio/VideoCaptureAPITests.mp4_orientation_forced/FFMPEG, where GetParam() = FFMPEG\n[  FAILED  ] videoio/VideoCaptureAPITests.mp4_orientation_switch/FFMPEG, where GetParam() = FFMPEG\n[  FAILED  ] videoio/videoio_gstreamer.read_check/14, where GetParam() = (\"jpegenc ! image/jpeg\", 640x480, 640x480, 4)\n[  FAILED  ] videoio/gstreamer_bunny.manual_seek/mov, where GetParam() = \"mov\"\n[  FAILED  ] videoio/gstreamer_bunny.manual_seek/mp4, where GetParam() = \"mp4\"\n[  FAILED  ] videoio/gstreamer_bunny.manual_seek/avi, where GetParam() = \"avi\"\n[  FAILED  ] videoio/gstreamer_bunny.manual_seek/mjpg_avi, where GetParam() = \"mjpg.avi\"\n[  FAILED  ] videoio_encapsulate.write/0, where GetParam() = (\"video/big_buck_bunny.h264\", \"avi\", 125, 125, false, false)\n[  FAILED  ] videoio_encapsulate.write/1, where GetParam() = (\"video/big_buck_bunny.h265\", \"mp4\", 125, 125, false, false)\n[  FAILED  ] videoio_encapsulate.write/16, where GetParam() = (\"video/sample_322x242_15frames.yuv420p.libx264.mp4\", \"ts\", 15, 15, true, true)\n[  FAILED  ] videoio_encapsulate.write/19, where GetParam() = (\"../cv/video/768x576.avi\", \"avi\", 15, 16, false, true)\n[  FAILED  ] Audio.audio/wav_1CN_GSTREAMER, where GetParam() = (\"test_audio.wav\", 1, 132300, 0.0001, GSTREAMER)\n[  FAILED  ] Audio.audio/mp4_1CN_GSTREAMER, where GetParam() = (\"test_audio.mp4\", 1, 132522, 0.15, GSTREAMER)\n[  FAILED  ] Media.audio/mp4_1CN_GSTREAMER, where GetParam() = (\"test_audio.mp4\", 1, 0.15, 64, 240, 320, 90, 132299, 30, 30, GSTREAMER)\n\n41 FAILED TESTS\n  YOU HAVE 15 DISABLED TESTS\n",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    }
+  ],
+  "started_at": "2026-12-17T02:13:06+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "c70305d339ae8fa21040ce476a185c6ccb1343894fe0448942d987300c1fe85f",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/bin/opencv_test_calib",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 809064,
+      "sha256": "1c72be26b119a31c4af0c15dd1ddf50c4db22d4c76dabaeba733b144c14e723f",
+      "entries": [
+        "/usr/bin/opencv_test_calib"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_core",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 8764392,
+      "sha256": "ece596176293916a2dc63ed94dc1d3c1db4efa440520d0a6b45c7683c2ad139c",
+      "entries": [
+        "/usr/bin/opencv_test_core"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_dnn",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 5052608,
+      "sha256": "6fd783a21fd0606eb77aa56b6e0e3e8217fde5ab5aa4bba5f0a7690e79a5f026",
+      "entries": [
+        "/usr/bin/opencv_test_dnn"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_features",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1067112,
+      "sha256": "3a286594d1eb0964918566da0ab1fa5b4f13ccc06ef5140daf5ba0e2b96593b4",
+      "entries": [
+        "/usr/bin/opencv_test_features"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_flann",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 514312,
+      "sha256": "f099477729b4845f1407696b56493e1712f00aa4c0570c5bef2482742a24ab70",
+      "entries": [
+        "/usr/bin/opencv_test_flann"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_geometry",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1869928,
+      "sha256": "1332bb71e1c4f1d136f5115c9d92b6f6c491264cc4a13c73a30e598002648c05",
+      "entries": [
+        "/usr/bin/opencv_test_geometry"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_highgui",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 276576,
+      "sha256": "8ecae2ec3952ef689bff0fd5fbcba61b0218fa0c8f714a45b61a1bc53392c23a",
+      "entries": [
+        "/usr/bin/opencv_test_highgui"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_imgcodecs",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1529960,
+      "sha256": "59769cb7816bb81e35758200a18842961b2a25691c6b9004b141339763eef64a",
+      "entries": [
+        "/usr/bin/opencv_test_imgcodecs"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_imgproc",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 4472632,
+      "sha256": "801aa94d41fe9aa2fed6d0d9c7a8ccaff598b79d4668e8b59146526d00dc53ac",
+      "entries": [
+        "/usr/bin/opencv_test_imgproc"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_objdetect",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1124456,
+      "sha256": "a79f527ec3c969c48e3afbad67a541d51831a37f188fd8e5b360ec39b7619b75",
+      "entries": [
+        "/usr/bin/opencv_test_objdetect"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_photo",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 690280,
+      "sha256": "7533f4c15c5823dcab1381fbbbc862bc147c87b444b4c41b8174c57662c23db6",
+      "entries": [
+        "/usr/bin/opencv_test_photo"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_ptcloud",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1132640,
+      "sha256": "5d56b3f77471eae891456759eb0c14464e8c506de9808f9ff404b6aa727fc510",
+      "entries": [
+        "/usr/bin/opencv_test_ptcloud"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_stereo",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 497768,
+      "sha256": "86c3e6bf61c0a6e21f685c6ca60038e1629cdc04e1b5ab0e5bc8499a27d7ab1f",
+      "entries": [
+        "/usr/bin/opencv_test_stereo"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_stitching",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 436312,
+      "sha256": "bc88058b3141e1843a262e5a2570604918c11ff66c593b4896e51eb52745b78e",
+      "entries": [
+        "/usr/bin/opencv_test_stitching"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_video",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 694376,
+      "sha256": "e7585bc17f97817c70805fce3ff65387309d9303913a2c7a9104fb7b68cc7756",
+      "entries": [
+        "/usr/bin/opencv_test_video"
+      ]
+    },
+    {
+      "path": "/usr/bin/opencv_test_videoio",
+      "owner": "opencv",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1264600,
+      "sha256": "9ab689e04fcc2069bff008231ff9337b455d0a2d2ab8ac2f6221b9cbd430a8bb",
+      "entries": [
+        "/usr/bin/opencv_test_videoio"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/bin/opencv_test_calib",
+      "path": "/usr/bin/opencv_test_calib",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_calib"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 384.901,
+      "log": "entry-00000.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1445924864",
+        "pids_peak": "10"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_core",
+      "path": "/usr/bin/opencv_test_core",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_core"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 928.809,
+      "log": "supplements/extended-core/entry-00000.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1550528512",
+        "pids_peak": "10"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_dnn",
+      "path": "/usr/bin/opencv_test_dnn",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_dnn"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 95.889,
+      "log": "entry-00002.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1595777024",
+        "pids_peak": "10"
+      },
+      "diagnostic_tail": "[       OK ] Layer_AttentionWorkspace.memoryPlan/5 (1 ms)\n[ RUN      ] Layer_AttentionWorkspace.memoryPlan/6, where GetParam() = (true, true, false)\n[       OK ] Layer_AttentionWorkspace.memoryPlan/6 (0 ms)\n[ RUN      ] Layer_AttentionWorkspace.memoryPlan/7, where GetParam() = (true, true, true)\n[       OK ] Layer_AttentionWorkspace.memoryPlan/7 (0 ms)\n[----------] 8 tests from Layer_AttentionWorkspace (1 ms total)\n\n[----------] 2 tests from Layer_AttentionWorkspaceShapes\n[ RUN      ] Layer_AttentionWorkspaceShapes.changingInputShape/0, where GetParam() = false\n[       OK ] Layer_AttentionWorkspaceShapes.changingInputShape/0 (7 ms)\n[ RUN      ] Layer_AttentionWorkspaceShapes.changingInputShape/1, where GetParam() = true\n[       OK ] Layer_AttentionWorkspaceShapes.changingInputShape/1 (7 ms)\n[----------] 2 tests from Layer_AttentionWorkspaceShapes (14 ms total)\n\n[----------] Global test environment tear-down\n[ SKIPSTAT ] 522 tests skipped\n[ SKIPSTAT ] TAG='verylong' skip 1 tests\n[ SKIPSTAT ] TAG='dnn_skip_onnx_conformance' skip 6 tests (163 times in extra skip list)\n[ SKIPSTAT ] TAG='dnn_skip_parser' skip 163 tests\n[ SKIPSTAT ] TAG='skip_other' skip 352 tests\n[==========] 5642 tests from 176 test cases ran. (95671 ms total)\n[  PASSED  ] 5639 tests.\n[  FAILED  ] 3 tests, listed below:\n[  FAILED  ] Test_ONNX_conformance.Layer_Test/test_cast_FLOAT8E5M2FNUZ_to_FLOAT_OCV_CPU, where GetParam() = (test_cast_FLOAT8E5M2FNUZ_to_FLOAT, OCV/CPU)\n[  FAILED  ] Test_ONNX_conformance.Layer_Test/test_castlike_FLOAT8E5M2FNUZ_to_FLOAT_OCV_CPU, where GetParam() = (test_castlike_FLOAT8E5M2FNUZ_to_FLOAT, OCV/CPU)\n[  FAILED  ] Test_ONNX_conformance.Layer_Test/test_castlike_FLOAT8E5M2FNUZ_to_FLOAT_expanded_OCV_CPU, where GetParam() = (test_castlike_FLOAT8E5M2FNUZ_to_FLOAT_expanded, OCV/CPU)\n\n 3 FAILED TESTS\n  YOU HAVE 1 DISABLED TEST\n",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_features",
+      "path": "/usr/bin/opencv_test_features",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_features"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 82.189,
+      "log": "entry-00003.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1669578752",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_flann",
+      "path": "/usr/bin/opencv_test_flann",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_flann"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.622,
+      "log": "entry-00004.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1669578752",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_geometry",
+      "path": "/usr/bin/opencv_test_geometry",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_geometry"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 175.784,
+      "log": "entry-00005.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1669578752",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_highgui",
+      "path": "/usr/bin/opencv_test_highgui",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_highgui"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 7.636,
+      "log": "entry-00006.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1669578752",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_imgcodecs",
+      "path": "/usr/bin/opencv_test_imgcodecs",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_imgcodecs"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 101.388,
+      "log": "entry-00007.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "diagnostic_tail": "[       OK ] Imgcodecs_ImageCollection.animations/3 (10 ms)\n[----------] 4 tests from Imgcodecs_ImageCollection (37 ms total)\n\n[----------] Global test environment tear-down\n[ SKIPSTAT ] 7 tests skipped\n[ SKIPSTAT ] TAG='mem_6gb' skip 3 tests\n[ SKIPSTAT ] TAG='verylong' skip 1 tests (2 times in extra skip list)\n[ SKIPSTAT ] TAG='skip_other' skip 3 tests\n[==========] 790 tests from 51 test cases ran. (101322 ms total)\n[  PASSED  ] 775 tests.\n[  FAILED  ] 15 tests, listed below:\n[  FAILED  ] Imgcodecs_Tiff/Imgcodecs_Tiff_compress_level.normal/0, where GetParam() = (32946, 1, 9)\n[  FAILED  ] Imgcodecs_Tiff/Imgcodecs_Tiff_compress_level.normal/1, where GetParam() = (8, 1, 9)\n[  FAILED  ] Imgcodecs_Png_Encode.params/0, where GetParam() = (\"f00n0g08.png\", IMWRITE_PNG_STRATEGY_DEFAULT, IMWRITE_PNG_FILTER_NONE, 6)\n[  FAILED  ] Imgcodecs_Png_Encode.params/1, where GetParam() = (\"f00n2c08.png\", IMWRITE_PNG_STRATEGY_DEFAULT, IMWRITE_PNG_FILTER_NONE, 6)\n[  FAILED  ] Imgcodecs_Png_Encode.params/6, where GetParam() = (\"f03n0g08.png\", IMWRITE_PNG_STRATEGY_FILTERED, IMWRITE_PNG_FILTER_AVG, 6)\n[  FAILED  ] Imgcodecs_Png_Encode.params/10, where GetParam() = (\"z03n2c08.png\", IMWRITE_PNG_STRATEGY_FILTERED, IMWRITE_PNG_ALL_FILTERS, 3)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/1, where GetParam() = (\"../perf/512x512.png\", 1, 179503)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/2, where GetParam() = (\"../perf/512x512.png\", 2, 176007)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/3, where GetParam() = (\"../perf/512x512.png\", 3, 170497)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/4, where GetParam() = (\"../perf/512x512.png\", 4, 163357)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/5, where GetParam() = (\"../perf/512x512.png\", 5, 159190)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/6, where GetParam() = (\"../perf/512x512.png\", 6, 156621)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/7, where GetParam() = (\"../perf/512x512.png\", 7, 155696)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/8, where GetParam() = (\"../perf/512x512.png\", 8, 153708)\n[  FAILED  ] Imgcodecs_Png_ImwriteFlags.compression_level/9, where GetParam() = (\"../perf/512x512.png\", 9, 152181)\n\n15 FAILED TESTS\n  YOU HAVE 216 DISABLED TESTS\n",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_imgproc",
+      "path": "/usr/bin/opencv_test_imgproc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_imgproc"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": -6,
+      "seconds": 42.923,
+      "log": "entry-00008.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "diagnostic_tail": "[ RUN      ] Imgproc_fitLine_Mat_2dC1.regression\n[       OK ] Imgproc_fitLine_Mat_2dC1.regression (0 ms)\n[----------] 1 test from Imgproc_fitLine_Mat_2dC1 (0 ms total)\n\n[----------] 1 test from Imgproc_fitLine_Mat_3dC3\n[ RUN      ] Imgproc_fitLine_Mat_3dC3.regression\n[       OK ] Imgproc_fitLine_Mat_3dC3.regression (0 ms)\n[----------] 1 test from Imgproc_fitLine_Mat_3dC3 (0 ms total)\n\n[----------] 1 test from Imgproc_fitLine_Mat_3dC1\n[ RUN      ] Imgproc_fitLine_Mat_3dC1.regression\n[       OK ] Imgproc_fitLine_Mat_3dC1.regression (0 ms)\n[----------] 1 test from Imgproc_fitLine_Mat_3dC1 (0 ms total)\n\n[----------] 7 tests from Imgproc_PhaseCorrelationIterative\n[ RUN      ] Imgproc_PhaseCorrelationIterative.256x128_accuracy\n[       OK ] Imgproc_PhaseCorrelationIterative.256x128_accuracy (798 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_1\n[       OK ] Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_1 (188 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_16\n[       OK ] Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_16 (190 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.64x64_float32_accuracy\n[       OK ] Imgproc_PhaseCorrelationIterative.64x64_float32_accuracy (1 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.0x0_image\n[       OK ] Imgproc_PhaseCorrelationIterative.0x0_image (0 ms)\n[ RUN      ] Imgproc_PhaseCorrelationIterative.1x1_image\nterminate called after throwing an instance of 'cv::Exception'\n  what():  OpenCV(5.1.0) /home/abuild/rpmbuild/BUILD/opencv-5.1.0-build/opencv-5.1.0/modules/imgproc/src/phasecorr.cpp:413: error: (-215:Assertion failed) winSize.width > 1 && winSize.height > 1 in function 'createHanningWindow'\n\n*** longjmp causes uninitialized stack frame ***: terminated",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_objdetect",
+      "path": "/usr/bin/opencv_test_objdetect",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_objdetect"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 156.841,
+      "log": "entry-00009.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_photo",
+      "path": "/usr/bin/opencv_test_photo",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_photo"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 103.667,
+      "log": "entry-00010.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_ptcloud",
+      "path": "/usr/bin/opencv_test_ptcloud",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_ptcloud"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 303.704,
+      "log": "entry-00011.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_stereo",
+      "path": "/usr/bin/opencv_test_stereo",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_stereo"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": -6,
+      "seconds": 5.987,
+      "log": "entry-00012.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "diagnostic_tail": "progress: 25%\nprogress: 27%\nprogress: 28%\nprogress: 30%\nprogress: 31%\nprogress: 33%\nprogress: 34%\nprogress: 36%\nprogress: 38%\n[ WARN:0@4.851] global loadsave.cpp:279 findDecoder imread_('/tmp/opencv-fixtures/opencv-extra/testdata/cv/stereomatching/datasets/tsukuba/disp6.png'): can't open/read file: check file path/integrity\nprogress: 39%\n[ WARN:0@4.951] global loadsave.cpp:279 findDecoder imread_('/tmp/opencv-fixtures/opencv-extra/testdata/cv/stereomatching/datasets/tsukuba/disp6.png'): can't open/read file: check file path/integrity\nprogress: 41%\n[ WARN:0@5.065] global loadsave.cpp:279 findDecoder imread_('/tmp/opencv-fixtures/opencv-extra/testdata/cv/stereomatching/datasets/tsukuba/disp6.png'): can't open/read file: check file path/integrity\nprogress: 42%\n[ WARN:0@5.136] global loadsave.cpp:279 findDecoder imread_('/tmp/opencv-fixtures/opencv-extra/testdata/cv/stereomatching/datasets/tsukuba/disp6.png'): can't open/read file: check file path/integrity\nprogress: 44%\nprogress: 45%\nprogress: 47%\nprogress: 48%\n[       OK ] Calib3d_StereoSGBM.regression (4158 ms)\n[ RUN      ] Calib3d_StereoSGBM.deterministic\nterminate called after throwing an instance of 'cv::Exception'\n  what():  OpenCV(5.1.0) /home/abuild/rpmbuild/BUILD/opencv-5.1.0-build/opencv-5.1.0/modules/stereo/src/stereosgbm.cpp:510: error: (-2:Unspecified error) in function 'void cv::computeDisparitySGBM(const Mat&, const Mat&, Mat&, const StereoSGBMParams&)'\n> Your input images are too small for your window size and max disparity, and will result in non-deterministic SGBM results (expected: 'width - (params.minDisparity + params.numDisparities) > params.calcSADWindowSize().width/2'), where\n>     'width - (params.minDisparity + params.numDisparities)' is 1\n> must be greater than\n>     'params.calcSADWindowSize().width/2' is 1\n\n*** longjmp causes uninitialized stack frame ***: terminated",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_stitching",
+      "path": "/usr/bin/opencv_test_stitching",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_stitching"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 8.042,
+      "log": "entry-00013.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_video",
+      "path": "/usr/bin/opencv_test_video",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_video"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 182.488,
+      "log": "entry-00014.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "14"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/opencv_test_videoio",
+      "path": "/usr/bin/opencv_test_videoio",
+      "kind": "native",
+      "command": [
+        "/usr/bin/opencv_test_videoio"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 177.585,
+      "log": "entry-00015.log",
+      "environment": {
+        "DISPLAY": ":99",
+        "OPENCV_TEST_DATA_PATH": "/tmp/opencv-fixtures/opencv-extra/testdata",
+        "OPENCV_SAMPLES_DATA_PATH": "/tmp/opencv-fixtures/opencv-samples"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3587792896",
+        "pids_peak": "56"
+      },
+      "diagnostic_tail": "[  FAILED  ] videoio/Videoio_Writer.write_nothing/avi_MJPG_GSTREAMER, where GetParam() = (FOURCC(MJPG), \"avi\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/avi_H264_GSTREAMER, where GetParam() = (FOURCC(H264), \"avi\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/mkv_MPEG_GSTREAMER, where GetParam() = (FOURCC(MPEG), \"mkv\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/mkv_MJPG_GSTREAMER, where GetParam() = (FOURCC(MJPG), \"mkv\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/mkv_H264_GSTREAMER, where GetParam() = (FOURCC(H264), \"mkv\", GSTREAMER)\n[  FAILED  ] videoio/Videoio_Writer.write_nothing/mkv_NONE_GSTREAMER, where GetParam() = (FOURCC(), \"appsrc ! videoconvert ! video/x-raw, format=(string)I420 ! matroskamux ! filesink location=test.mkv\", GSTREAMER)\n[  FAILED  ] videoio/stream_capture.read/h264_FFMPEG, where GetParam() = (\"h264\", FFMPEG)\n[  FAILED  ] videoio/stream_capture.read/h265_FFMPEG, where GetParam() = (\"h265\", FFMPEG)\n[  FAILED  ] videoio/stream_capture_ffmpeg.raw/h264, where GetParam() = \"h264\"\n[  FAILED  ] videoio/stream_capture_ffmpeg.raw/h265, where GetParam() = \"h265\"\n[  FAILED  ] videoio/PreciseSeekingTest.seek_nonInteger_fps_frame_accurate/FFMPEG, where GetParam() = FFMPEG\n[  FAILED  ] videoio/VideoCaptureAPITests.mp4_orientation_default_auto/FFMPEG, where GetParam() = FFMPEG\n[  FAILED  ] videoio/VideoCaptureAPITests.mp4_orientation_forced/FFMPEG, where GetParam() = FFMPEG\n[  FAILED  ] videoio/VideoCaptureAPITests.mp4_orientation_switch/FFMPEG, where GetParam() = FFMPEG\n[  FAILED  ] videoio/videoio_gstreamer.read_check/14, where GetParam() = (\"jpegenc ! image/jpeg\", 640x480, 640x480, 4)\n[  FAILED  ] videoio/gstreamer_bunny.manual_seek/mov, where GetParam() = \"mov\"\n[  FAILED  ] videoio/gstreamer_bunny.manual_seek/mp4, where GetParam() = \"mp4\"\n[  FAILED  ] videoio/gstreamer_bunny.manual_seek/avi, where GetParam() = \"avi\"\n[  FAILED  ] videoio/gstreamer_bunny.manual_seek/mjpg_avi, where GetParam() = \"mjpg.avi\"\n[  FAILED  ] videoio_encapsulate.write/0, where GetParam() = (\"video/big_buck_bunny.h264\", \"avi\", 125, 125, false, false)\n[  FAILED  ] videoio_encapsulate.write/1, where GetParam() = (\"video/big_buck_bunny.h265\", \"mp4\", 125, 125, false, false)\n[  FAILED  ] videoio_encapsulate.write/16, where GetParam() = (\"video/sample_322x242_15frames.yuv420p.libx264.mp4\", \"ts\", 15, 15, true, true)\n[  FAILED  ] videoio_encapsulate.write/19, where GetParam() = (\"../cv/video/768x576.avi\", \"avi\", 15, 16, false, true)\n[  FAILED  ] Audio.audio/wav_1CN_GSTREAMER, where GetParam() = (\"test_audio.wav\", 1, 132300, 0.0001, GSTREAMER)\n[  FAILED  ] Audio.audio/mp4_1CN_GSTREAMER, where GetParam() = (\"test_audio.mp4\", 1, 132522, 0.15, GSTREAMER)\n[  FAILED  ] Media.audio/mp4_1CN_GSTREAMER, where GetParam() = (\"test_audio.mp4\", 1, 0.15, 64, 240, 320, 90, 132299, 30, 30, GSTREAMER)\n\n41 FAILED TESTS\n  YOU HAVE 15 DISABLED TESTS\n",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "full_fixture_provenance": {
+    "sources": [
+      {
+        "name": "opencv-extra",
+        "url": "https://codeload.github.com/opencv/opencv_extra/tar.gz/c9608cf1253af28797bca7550846d13c7db81de7",
+        "bytes": 523235849,
+        "sha256": "d276f9d909b0d936eb6811b73f9f74f46b3af6025fe21fd045cc0fc986cf5109",
+        "seconds": 108.841
+      },
+      {
+        "name": "opencv-source",
+        "url": "https://codeload.github.com/opencv/opencv/tar.gz/refs/tags/5.1.0",
+        "bytes": 83196865,
+        "sha256": "638c1dae7e37e45afea21aa217dc667ad7cf57acc66cdf652c074f1e0e5ad6d2",
+        "seconds": 20.123
+      }
+    ],
+    "fixture_bundle": "build/validation-full-acceptance-20261204/fixtures/opencv-full-data.tar",
+    "fixture_sha256": "50f758f21a246fd470d1ceadccd804488d88af3c38a401d564f83c9635d1373b",
+    "bytes": 752762880,
+    "scope": "All tracked opencv_extra testdata at the pinned 5.1.0 revision plus OpenCV 5.1.0 samples/data. Externally downloaded DNN models are not implied by this archive."
+  },
+  "status": "FAIL",
+  "entry_counts": {
+    "PASS": 11,
+    "FAIL": 5
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": false,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-17T07:22:43+0000",
+  "entry_contexts": {
+    "original_full_inventory_result": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+    "supplement_result": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/result.json",
+    "per_entry_origins": [
+      {
+        "entry": "/usr/bin/opencv_test_calib",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_core",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/extended-core/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_dnn",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_features",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_flann",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_geometry",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_highgui",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_imgcodecs",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_imgproc",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_objdetect",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_photo",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_ptcloud",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_stereo",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_stitching",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_video",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      },
+      {
+        "entry": "/usr/bin/opencv_test_videoio",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/riscv64/results/riscv64/opencv/ON/official-libtiff/command.json"
+      }
+    ],
+    "all_source_rpm_identities_equal": true,
+    "older_completed_entries_relabelled": false
+  }
+}

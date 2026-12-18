@@ -1,0 +1,346 @@
+{
+  "package": "upower",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/upower/x86_64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "upower",
+    "source_revision": "3",
+    "raw_srcmd5": "d1f56476057e5f2ebab5c27a18558815",
+    "expanded_srcmd5": "e3352ef3b2141a28feea4033648b0029",
+    "spec_sha256": "462f7da56c7f4ccc59ddac98f322e38fa3afd8c85d2fd0e451286d34c2f4891d",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "d1f56476057e5f2ebab5c27a18558815"
+    }
+  },
+  "source_gate": {
+    "package": "upower",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "fe01f24e97be243f87ba4e06c9e9554644590068",
+    "testedhead": "fe01f24e97be243f87ba4e06c9e9554644590068",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "88298a4d053b20e908c957999cdb6b75012d5c76",
+    "spec_sha256": "462f7da56c7f4ccc59ddac98f322e38fa3afd8c85d2fd0e451286d34c2f4891d",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/upower/submission.json",
+    "currenttree": "88298a4d053b20e908c957999cdb6b75012d5c76",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "upower",
+      "version": "1.91.5",
+      "release": "1.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "759d96a26c4357f1f6efc2c28ca04e1651283cc8e65a1ab0aacd01515ca86d52",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/upower/x86_64-tests-on/rpms/upower-1.91.5-1.1.nor.it20261201on.x86_64.rpm",
+      "file": "upower-1.91.5-1.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "name": "umockdev",
+      "version": "0.20.0",
+      "release": "1.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "505cfb282314314022b43cea7111f198bd0cf8c3605dcf1366f2a79c5fd6ea2b",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/umockdev/x86_64/rpms/umockdev-0.20.0-1.1.nor.it20261201on.x86_64.rpm",
+      "file": "umockdev-0.20.0-1.1.nor.it20261201on.x86_64.rpm",
+      "download_url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/umockdev/umockdev-0.20.0-1.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "name": "python-dbusmock",
+      "version": "0.38.1",
+      "release": "1.nor.runtimehelper315",
+      "arch": "noarch",
+      "sha256": "4c465d9d0bfa3ff2b187297351b81c0c3b652b47f9140ebd1a6ce10f287dc1ae",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/native/capture/rpms/python-dbusmock-0.38.1-1.nor.runtimehelper315.noarch.rpm",
+      "file": "python-dbusmock-0.38.1-1.nor.runtimehelper315.noarch.rpm",
+      "transfer_from_local": true
+    }
+  ],
+  "baseline_sha256": "65d5641147943367124fa157956aad244ea904eb215e95b1aa5e5829b2252893",
+  "test_payload": [
+    "/usr/libexec/installed-tests/upower/integration-test.py",
+    "/usr/libexec/installed-tests/upower/output_checker.py",
+    "/usr/libexec/installed-tests/upower/tests/logitech-g903.device",
+    "/usr/libexec/installed-tests/upower/tests/steelseries-headset.device",
+    "/usr/libexec/installed-tests/upower/tests/usb-headset.device",
+    "/usr/libexec/installed-tests/upower/tests/wacom-bluetooth-active.device",
+    "/usr/libexec/installed-tests/upower/tests/wacom-dongle-active.device",
+    "/usr/libexec/installed-tests/upower/tests/wacom-dongle-waiting.device",
+    "/usr/libexec/installed-tests/upower/tests/wacom-pen-digitiser.device",
+    "/usr/share/installed-tests/upower/upower-integration.test"
+  ],
+  "test_owners": {
+    "/usr/libexec/installed-tests/upower/integration-test.py": "upower",
+    "/usr/libexec/installed-tests/upower/output_checker.py": "upower",
+    "/usr/libexec/installed-tests/upower/tests/logitech-g903.device": "upower",
+    "/usr/libexec/installed-tests/upower/tests/steelseries-headset.device": "upower",
+    "/usr/libexec/installed-tests/upower/tests/usb-headset.device": "upower",
+    "/usr/libexec/installed-tests/upower/tests/wacom-bluetooth-active.device": "upower",
+    "/usr/libexec/installed-tests/upower/tests/wacom-dongle-active.device": "upower",
+    "/usr/libexec/installed-tests/upower/tests/wacom-dongle-waiting.device": "upower",
+    "/usr/libexec/installed-tests/upower/tests/wacom-pen-digitiser.device": "upower",
+    "/usr/share/installed-tests/upower/upower-integration.test": "upower"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/etc/UPower/UPower.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/etc/UPower/UPower.conf.d/README.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/bin/upower",
+      "mode": 33261,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib/.build-id/94/5bbb24f2ff8db7671fea2ac6e8b2b4668c9245",
+      "mode": 41471,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib/.build-id/9f/8739876fcfa9e7c8fbcda267e6c8b770afb2e1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib/.build-id/a2/716888bcce9f90780d028eaf0c36071547b00d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib/systemd/system/upower.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib/udev/hwdb.d/60-upower-battery.hwdb",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib/udev/hwdb.d/95-upower-hid.hwdb",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib/udev/rules.d/60-upower-battery.rules",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib/udev/rules.d/95-upower-hid.rules",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib/udev/rules.d/95-upower-wup.rules",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib64/girepository-1.0/UPowerGlib-1.0.typelib",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib64/libupower-glib.so.3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/lib64/libupower-glib.so.3.1.2",
+      "mode": 33261,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/integration-test.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/output_checker.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/logitech-g903.device",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/steelseries-headset.device",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/usb-headset.device",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-bluetooth-active.device",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-dongle-active.device",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-dongle-waiting.device",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-pen-digitiser.device",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/libexec/upowerd",
+      "mode": 33261,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/dbus-1/system-services/org.freedesktop.UPower.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/dbus-1/system.d/org.freedesktop.UPower.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/doc/upower/AUTHORS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/doc/upower/HACKING.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/doc/upower/NEWS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/doc/upower/README.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/installed-tests/upower/upower-integration.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/licenses/upower/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/man/man1/upower.1.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/man/man7/UPower.7.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/man/man8/upowerd.8.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/polkit-1/actions/org.freedesktop.upower.policy",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/polkit-1/rules.d/org.freedesktop.upower.rules",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    },
+    {
+      "path": "/usr/share/zsh/site-functions/_upower",
+      "mode": 33188,
+      "directory": false,
+      "owner": "upower"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "bundle_file_manifest": [],
+  "container_base_image": "5266f6bd135447f69dca05bd5f375c3a50ef36122801456567ad64ba120e422a",
+  "support_source_manifests": [
+    "build/installed-tests-24-validation-20261217/runtime-support/helper-index.json",
+    "build/installed-tests-24-validation-20261217/runtime-support/native/manifest.json"
+  ],
+  "require_systemd_udev": true
+}

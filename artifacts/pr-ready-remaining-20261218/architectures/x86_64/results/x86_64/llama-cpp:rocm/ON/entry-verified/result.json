@@ -1,0 +1,3756 @@
+{
+  "package": "llama-cpp:rocm",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/llama-cpp:rocm/x86_64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "llama-cpp-rocm",
+      "version": "0.4.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "9d37d3f20cdf59488e466036d4a429529524b0f5d961e42900361086ab2ea8b3",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/llama-cpp:rocm/x86_64-tests-on/rpms/llama-cpp-rocm-0.4.1-3.1.nor.it20261201on.x86_64.rpm",
+      "file": "llama-cpp-rocm-0.4.1-3.1.nor.it20261201on.x86_64.rpm",
+      "download_url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp:rocm/llama-cpp-rocm-0.4.1-3.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.026,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.082,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/llama-cpp-rocm-0.4.1-3.1.nor.it20261201on.x86_64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 33.604,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "llama-cpp-rocm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.018,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.221,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.06,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/test-alloc",
+        "/usr/bin/test-arg-parser",
+        "/usr/bin/test-autorelease",
+        "/usr/bin/test-backend-ops",
+        "/usr/bin/test-backend-sampler",
+        "/usr/bin/test-batch-alloc",
+        "/usr/bin/test-chat",
+        "/usr/bin/test-chat-analysis",
+        "/usr/bin/test-chat-auto-parser",
+        "/usr/bin/test-chat-peg-parser",
+        "/usr/bin/test-chat-template",
+        "/usr/bin/test-export-graph-ops",
+        "/usr/bin/test-fusion",
+        "/usr/bin/test-gbnf-validator",
+        "/usr/bin/test-gguf",
+        "/usr/bin/test-grammar-integration",
+        "/usr/bin/test-grammar-parser",
+        "/usr/bin/test-jinja",
+        "/usr/bin/test-json-schema",
+        "/usr/bin/test-json-schema-to-grammar",
+        "/usr/bin/test-llama-archs",
+        "/usr/bin/test-llama-grammar",
+        "/usr/bin/test-log",
+        "/usr/bin/test-model-load-cancel",
+        "/usr/bin/test-model-resolution",
+        "/usr/bin/test-mtmd-c-api",
+        "/usr/bin/test-mtmd-impl",
+        "/usr/bin/test-opt",
+        "/usr/bin/test-peg-parser",
+        "/usr/bin/test-quant-type-selection",
+        "/usr/bin/test-reasoning-budget",
+        "/usr/bin/test-recurrent-state-rollback",
+        "/usr/bin/test-sampling",
+        "/usr/bin/test-save-load-state",
+        "/usr/bin/test-state-restore-fragmented",
+        "/usr/bin/test-thread-safety",
+        "/usr/bin/test-tokenizer-0",
+        "/usr/bin/test-tokenizer-1-bpe",
+        "/usr/bin/test-tokenizer-1-spm",
+        "/usr/bin/test-unicode"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.029,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "llama-cpp-rocm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.581,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "/usr/bin/llama-cli",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.092,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/test-alloc",
+        "/usr/bin/test-arg-parser",
+        "/usr/bin/test-autorelease",
+        "/usr/bin/test-backend-ops",
+        "/usr/bin/test-backend-sampler",
+        "/usr/bin/test-batch-alloc",
+        "/usr/bin/test-chat",
+        "/usr/bin/test-chat-analysis",
+        "/usr/bin/test-chat-auto-parser",
+        "/usr/bin/test-chat-peg-parser",
+        "/usr/bin/test-chat-template",
+        "/usr/bin/test-export-graph-ops",
+        "/usr/bin/test-fusion",
+        "/usr/bin/test-gbnf-validator",
+        "/usr/bin/test-gguf",
+        "/usr/bin/test-grammar-integration",
+        "/usr/bin/test-grammar-parser",
+        "/usr/bin/test-jinja",
+        "/usr/bin/test-json-schema",
+        "/usr/bin/test-json-schema-to-grammar",
+        "/usr/bin/test-llama-archs",
+        "/usr/bin/test-llama-grammar",
+        "/usr/bin/test-log",
+        "/usr/bin/test-model-load-cancel",
+        "/usr/bin/test-model-resolution",
+        "/usr/bin/test-mtmd-c-api",
+        "/usr/bin/test-mtmd-impl",
+        "/usr/bin/test-opt",
+        "/usr/bin/test-peg-parser",
+        "/usr/bin/test-quant-type-selection",
+        "/usr/bin/test-reasoning-budget",
+        "/usr/bin/test-recurrent-state-rollback",
+        "/usr/bin/test-sampling",
+        "/usr/bin/test-save-load-state",
+        "/usr/bin/test-state-restore-fragmented",
+        "/usr/bin/test-thread-safety",
+        "/usr/bin/test-tokenizer-0",
+        "/usr/bin/test-tokenizer-1-bpe",
+        "/usr/bin/test-tokenizer-1-spm",
+        "/usr/bin/test-unicode"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.033,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "llama-cpp-rocm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.557,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "generate-upstream-dummy-models",
+      "command": [
+        "/usr/bin/test-llama-archs",
+        "-o",
+        "/tmp/tester/test-models"
+      ],
+      "exit_code": 255,
+      "timeout": false,
+      "seconds": 0.011,
+      "log": "generate-upstream-dummy-models.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "/usr/bin/test-alloc"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.007,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "/usr/bin/test-arg-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.527,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "/usr/bin/test-autorelease"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.016,
+      "log": "entry-00002.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00003",
+      "command": [
+        "/usr/bin/test-backend-ops"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.082,
+      "log": "entry-00003.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00004",
+      "command": [
+        "/usr/bin/test-backend-sampler"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.013,
+      "log": "entry-00004.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00005",
+      "command": [
+        "/usr/bin/test-batch-alloc"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.013,
+      "log": "entry-00005.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00006",
+      "command": [
+        "/usr/bin/test-chat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 4.316,
+      "log": "entry-00006.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00007",
+      "command": [
+        "/usr/bin/test-chat-analysis"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.397,
+      "log": "entry-00007.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00008",
+      "command": [
+        "/usr/bin/test-chat-auto-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.791,
+      "log": "entry-00008.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00009",
+      "command": [
+        "/usr/bin/test-chat-peg-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.048,
+      "log": "entry-00009.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00010",
+      "command": [
+        "/usr/bin/test-chat-template"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.148,
+      "log": "entry-00010.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00011",
+      "command": [
+        "/usr/bin/test-export-graph-ops",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.14,
+      "log": "entry-00011.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00013",
+      "command": [
+        "/usr/bin/test-gbnf-validator",
+        "grammars/json.gbnf",
+        "/tmp/tester/grammar-input.json"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.01,
+      "log": "entry-00013.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00014",
+      "command": [
+        "/usr/bin/test-gguf"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.108,
+      "log": "entry-00014.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00015",
+      "command": [
+        "/usr/bin/test-grammar-integration"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.023,
+      "log": "entry-00015.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00016",
+      "command": [
+        "/usr/bin/test-grammar-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.008,
+      "log": "entry-00016.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00017",
+      "command": [
+        "/usr/bin/test-jinja"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "entry-00017.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00018",
+      "command": [
+        "/usr/bin/test-json-schema"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.014,
+      "log": "entry-00018.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00019",
+      "command": [
+        "/usr/bin/test-json-schema-to-grammar"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "entry-00019.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00021",
+      "command": [
+        "/usr/bin/test-llama-grammar"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.014,
+      "log": "entry-00021.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00022",
+      "command": [
+        "/usr/bin/test-log"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.05,
+      "log": "entry-00022.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00023",
+      "command": [
+        "/usr/bin/test-model-load-cancel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.011,
+      "log": "entry-00023.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00024",
+      "command": [
+        "/usr/bin/test-model-resolution"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.228,
+      "log": "entry-00024.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00025",
+      "command": [
+        "/usr/bin/test-mtmd-c-api"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.009,
+      "log": "entry-00025.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00026",
+      "command": [
+        "/usr/bin/test-mtmd-impl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.012,
+      "log": "entry-00026.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00027",
+      "command": [
+        "/usr/bin/test-opt"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.116,
+      "log": "entry-00027.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00028",
+      "command": [
+        "/usr/bin/test-peg-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.04,
+      "log": "entry-00028.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00029",
+      "command": [
+        "/usr/bin/test-quant-type-selection"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.495,
+      "log": "entry-00029.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00030",
+      "command": [
+        "/usr/bin/test-reasoning-budget"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.013,
+      "log": "entry-00030.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00032",
+      "command": [
+        "/usr/bin/test-sampling"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.513,
+      "log": "entry-00032.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00034",
+      "command": [
+        "/usr/bin/test-state-restore-fragmented",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-b",
+        "256"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.236,
+      "log": "entry-00034.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00035",
+      "command": [
+        "/usr/bin/test-thread-safety",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-ngl",
+        "0",
+        "-p",
+        "The meaning of life is",
+        "-n",
+        "128",
+        "-c",
+        "256",
+        "-ub",
+        "32",
+        "-np",
+        "4"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.464,
+      "log": "entry-00035.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00036",
+      "command": [
+        "python3",
+        "-c",
+        "import glob,subprocess,sys;paths=sorted(glob.glob(\"models/ggml-vocab-*.gguf\"));rc=0\nfor p in paths:\n print(\"VOCAB\",p,flush=True);c=subprocess.run([sys.argv[1],p]);rc=rc or c.returncode\nsys.exit(rc)",
+        "/usr/bin/test-tokenizer-0"
+      ],
+      "exit_code": 1,
+      "timeout": false,
+      "seconds": 6.654,
+      "log": "entry-00036.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00037",
+      "command": [
+        "/usr/bin/test-tokenizer-1-bpe",
+        "models/ggml-vocab-gpt-2.gguf"
+      ],
+      "exit_code": 2,
+      "timeout": false,
+      "seconds": 0.174,
+      "log": "entry-00037.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00038",
+      "command": [
+        "/usr/bin/test-tokenizer-1-spm",
+        "models/ggml-vocab-llama-spm.gguf"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.405,
+      "log": "entry-00038.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00039",
+      "command": [
+        "/usr/bin/test-unicode"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.012,
+      "log": "entry-00039.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/bin/test-alloc",
+      "path": "/usr/bin/test-alloc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-alloc"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.007,
+      "log": "entry-00000.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-arg-parser",
+      "path": "/usr/bin/test-arg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-arg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.527,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-autorelease",
+      "path": "/usr/bin/test-autorelease",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-autorelease"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00002.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-backend-ops",
+      "path": "/usr/bin/test-backend-ops",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-backend-ops"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.082,
+      "log": "entry-00003.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-backend-sampler",
+      "path": "/usr/bin/test-backend-sampler",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-backend-sampler"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00004.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-batch-alloc",
+      "path": "/usr/bin/test-batch-alloc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-batch-alloc"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00005.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat",
+      "path": "/usr/bin/test-chat",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 4.316,
+      "log": "entry-00006.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-analysis",
+      "path": "/usr/bin/test-chat-analysis",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-analysis"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.397,
+      "log": "entry-00007.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-auto-parser",
+      "path": "/usr/bin/test-chat-auto-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-auto-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.791,
+      "log": "entry-00008.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-peg-parser",
+      "path": "/usr/bin/test-chat-peg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-peg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.048,
+      "log": "entry-00009.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-template",
+      "path": "/usr/bin/test-chat-template",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-template"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.148,
+      "log": "entry-00010.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-export-graph-ops",
+      "path": "/usr/bin/test-export-graph-ops",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-export-graph-ops",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.14,
+      "log": "entry-00011.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-fusion",
+      "path": "/usr/bin/test-fusion",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-fusion"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "reference fusion baseline CSV for CPU or the actual target device",
+        "matching generated test models; supplied by the native installed model generator"
+      ],
+      "reason": "Fusion regression checking requires a trusted device-specific baseline CSV; generating it from the binary under test cannot establish a regression result.",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-gbnf-validator",
+      "path": "/usr/bin/test-gbnf-validator",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-gbnf-validator",
+        "grammars/json.gbnf",
+        "/tmp/tester/grammar-input.json"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.01,
+      "log": "entry-00013.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-gguf",
+      "path": "/usr/bin/test-gguf",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-gguf"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.108,
+      "log": "entry-00014.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-grammar-integration",
+      "path": "/usr/bin/test-grammar-integration",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-grammar-integration"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00015.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-grammar-parser",
+      "path": "/usr/bin/test-grammar-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-grammar-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.008,
+      "log": "entry-00016.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-jinja",
+      "path": "/usr/bin/test-jinja",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-jinja"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00017.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-json-schema",
+      "path": "/usr/bin/test-json-schema",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-json-schema"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00018.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-json-schema-to-grammar",
+      "path": "/usr/bin/test-json-schema-to-grammar",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-json-schema-to-grammar"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.021,
+      "log": "entry-00019.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-llama-archs",
+      "path": "/usr/bin/test-llama-archs",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-llama-archs",
+        "-o",
+        "/tmp/tester/test-models"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 255,
+      "seconds": 0.011,
+      "log": "generate-upstream-dummy-models.log",
+      "reason": "Installed test-llama-archs reports no backends loaded in GGML_BACKEND_DL mode.",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-llama-grammar",
+      "path": "/usr/bin/test-llama-grammar",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-llama-grammar"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00021.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-log",
+      "path": "/usr/bin/test-log",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-log"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.05,
+      "log": "entry-00022.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-model-load-cancel",
+      "path": "/usr/bin/test-model-load-cancel",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-model-load-cancel"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.011,
+      "log": "entry-00023.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-model-resolution",
+      "path": "/usr/bin/test-model-resolution",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-model-resolution"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.228,
+      "log": "entry-00024.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-mtmd-c-api",
+      "path": "/usr/bin/test-mtmd-c-api",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-mtmd-c-api"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.009,
+      "log": "entry-00025.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-mtmd-impl",
+      "path": "/usr/bin/test-mtmd-impl",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-mtmd-impl"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.012,
+      "log": "entry-00026.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-opt",
+      "path": "/usr/bin/test-opt",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-opt"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.116,
+      "log": "entry-00027.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-peg-parser",
+      "path": "/usr/bin/test-peg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-peg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.04,
+      "log": "entry-00028.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-quant-type-selection",
+      "path": "/usr/bin/test-quant-type-selection",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-quant-type-selection"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.495,
+      "log": "entry-00029.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-reasoning-budget",
+      "path": "/usr/bin/test-reasoning-budget",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-reasoning-budget"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00030.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-recurrent-state-rollback",
+      "path": "/usr/bin/test-recurrent-state-rollback",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-c",
+        "import subprocess,sys;rc=0\nfor n in [\"qwen35-dense.gguf\",\"nemotron_h-dense.gguf\",\"deepseek4-moe.gguf\",\"kimi-k3-moe.gguf\"]:\n p=sys.argv[2]+\"/\"+n;print(\"RECURRENT MODEL\",p,flush=True);c=subprocess.run([sys.argv[1],\"-m\",p,\"-t\",\"2\"]);rc=rc or c.returncode\nsys.exit(rc)",
+        "/usr/bin/test-recurrent-state-rollback",
+        "/tmp/tester/test-models"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "qwen35-dense.gguf",
+        "nemotron_h-dense.gguf",
+        "deepseek4-moe.gguf",
+        "kimi-k3-moe.gguf",
+        "working installed test-llama-archs -o generator"
+      ],
+      "reason": "The installed dummy model generator failed; the four exact upstream recurrent model fixtures are unavailable.",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-sampling",
+      "path": "/usr/bin/test-sampling",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-sampling"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.513,
+      "log": "entry-00032.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-save-load-state",
+      "path": "/usr/bin/test-save-load-state",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-save-load-state",
+        "--models",
+        "/tmp/tester/test-models",
+        "-t",
+        "2"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "generated .gguf model directory from test-llama-archs -o",
+        "working dynamic backend initialization in that installed generator; raw failure preserved"
+      ],
+      "reason": "The installed upstream dummy model generator failed before producing the required architecture corpus.",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-state-restore-fragmented",
+      "path": "/usr/bin/test-state-restore-fragmented",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-state-restore-fragmented",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-b",
+        "256"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.236,
+      "log": "entry-00034.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-thread-safety",
+      "path": "/usr/bin/test-thread-safety",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-thread-safety",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-ngl",
+        "0",
+        "-p",
+        "The meaning of life is",
+        "-n",
+        "128",
+        "-c",
+        "256",
+        "-ub",
+        "32",
+        "-np",
+        "4"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.464,
+      "log": "entry-00035.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "20"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-0",
+      "path": "/usr/bin/test-tokenizer-0",
+      "command": [
+        "python3",
+        "-c",
+        "import json,subprocess,sys,pathlib\nrows=[]\nfor model in json.loads(sys.argv[1]):\n command=['/usr/bin/test-tokenizer-0',model];print('COMMAND',json.dumps(command),flush=True)\n child=subprocess.run(command);row={'command':command,'exit_code':child.returncode};rows.append(row);print('RESULT',json.dumps(row),flush=True)\npathlib.Path('/tmp/tester/tokenizer-case-results.json').write_text(json.dumps(rows,indent=2)+'\\n');sys.exit(0 if all(r['exit_code']==0 for r in rows) else 1)\n",
+        "[\"models/ggml-vocab-bert-bge.gguf\", \"models/ggml-vocab-command-r.gguf\", \"models/ggml-vocab-deepseek-coder.gguf\", \"models/ggml-vocab-deepseek-llm.gguf\", \"models/ggml-vocab-falcon.gguf\", \"models/ggml-vocab-gemma-4.gguf\", \"models/ggml-vocab-gpt-2.gguf\", \"models/ggml-vocab-llama-bpe.gguf\", \"models/ggml-vocab-llama-spm.gguf\", \"models/ggml-vocab-mpt.gguf\", \"models/ggml-vocab-phi-3.gguf\", \"models/ggml-vocab-qwen2.gguf\", \"models/ggml-vocab-qwen35.gguf\", \"models/ggml-vocab-refact.gguf\", \"models/ggml-vocab-starcoder.gguf\"]"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "log": "supplements/registered-tokenizer-entry/tokenizer-active-ctest-cases.log",
+      "seconds": 5.899,
+      "subcases": [
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-bert-bge.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-command-r.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-deepseek-coder.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-deepseek-llm.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-falcon.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-gemma-4.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-gpt-2.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-llama-bpe.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-llama-spm.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-mpt.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-phi-3.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-qwen2.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-qwen35.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-refact.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-starcoder.gguf"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "registered_case_count": 15,
+      "untrusted_oracles_generated": false,
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-1-bpe",
+      "path": "/usr/bin/test-tokenizer-1-bpe",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-tokenizer-1-bpe",
+        "models/ggml-vocab-gpt-2.gguf"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 2,
+      "seconds": 0.174,
+      "log": "entry-00037.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "20"
+      },
+      "diagnostic_tail": "load: token to piece cache size = 0.3060 MB\nprint_info: arch                  = gpt2\nprint_info: vocab_only            = 1\nprint_info: no_alloc              = 0\nprint_info: vocab type            = BPE\nprint_info: n_vocab               = 50257\nprint_info: n_merges              = 50000\nprint_info: BOS token             = 50256 '<|endoftext|>'\nprint_info: EOS token             = 50256 '<|endoftext|>'\nprint_info: EOT token             = 50256 '<|endoftext|>'\nprint_info: LF token              = 198 '\u010a'\nprint_info: EOG token             = 50256 '<|endoftext|>'\nprint_info: max token length      = 256\nllama_model_load: vocab only - skipping tensors\nllama_context: constructing llama_context\nllama_context: n_seq_max             = 1\nllama_context: n_ctx                 = 512\nllama_context: n_ctx_seq             = 512\nllama_context: n_batch               = 512\nllama_context: n_ubatch              = 512\nllama_context: causal_attn           = 1\nllama_context: flash_attn            = auto\nllama_context: kv_unified            = false\nllama_context: freq_base             = 0.0\nllama_context: freq_scale            = 1\nllama_context: n_rs_seq              = 0\nllama_context: n_outputs_max         = 512\nllama_context: n_outputs_max_per_seq = 1\nllama_context: n_ctx_seq (512) > n_ctx_train (0) -- possible training context overflow\nmain : error: token 94 detokenizes to '\ufffd'(1) but tokenization of this detokenizes to '\ufffd'(3)",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-1-spm",
+      "path": "/usr/bin/test-tokenizer-1-spm",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-tokenizer-1-spm",
+        "models/ggml-vocab-llama-spm.gguf"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.405,
+      "log": "entry-00038.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "20"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-unicode",
+      "path": "/usr/bin/test-unicode",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-unicode"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.012,
+      "log": "entry-00039.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "20"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    }
+  ],
+  "started_at": "2026-12-16T17:52:28+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "90c741ab88285bf4d8d6e0e273b8b0b367d17abf2fcac76dc2846fa788af4c4a",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": "0x15ad",
+      "driver": "vmwgfx",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/bin/test-alloc",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 35064,
+      "sha256": "5b554d81f62d864068b288df841c2b7b1b721aafb101be068fff94fc7792df27",
+      "entries": [
+        "/usr/bin/test-alloc"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-arg-parser",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 67864,
+      "sha256": "ac5eeee8aaa7110d567f664f419c7aade575d2ab6d5dbe34a166bcaddcadeed6",
+      "entries": [
+        "/usr/bin/test-arg-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-autorelease",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14592,
+      "sha256": "285a660668f322a862d56ee999d8589a37968057293a30d4ed42573db6460e71",
+      "entries": [
+        "/usr/bin/test-autorelease"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-backend-ops",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1096040,
+      "sha256": "2c04f0dc7bad7a84591f9a5ea81cbcbd8387e18fa9f4ae3beb1fc52271df7928",
+      "entries": [
+        "/usr/bin/test-backend-ops"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-backend-sampler",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 129400,
+      "sha256": "917da59db3d1f3ed8b8a98cbbf19d0f83a3d44963228d65e22c182bd42e12772",
+      "entries": [
+        "/usr/bin/test-backend-sampler"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-batch-alloc",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 256272,
+      "sha256": "1ce992120bdb2911f9942453fc584ef62706bf4eb0c27e5f94a78da14f506e97",
+      "entries": [
+        "/usr/bin/test-batch-alloc"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 805432,
+      "sha256": "f7066cc2ad061508737857668e395e74fb37333b72e69870be6ed3375164066a",
+      "entries": [
+        "/usr/bin/test-chat"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat-analysis",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 121104,
+      "sha256": "ef4f0a12268be3c5d717686e8e4e6037e49393a38d947189a7d9e8cc4a0f1474",
+      "entries": [
+        "/usr/bin/test-chat-analysis"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat-auto-parser",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 555288,
+      "sha256": "9c412525d9c9d2f7cf6d1b05c23c4ea08dc36a531103d65dff7a7697abfbef1b",
+      "entries": [
+        "/usr/bin/test-chat-auto-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat-peg-parser",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 420120,
+      "sha256": "4749b9762505eb03c87eedd48c5ec60bb86b4c9dacbbbec814212bff084f8ee8",
+      "entries": [
+        "/usr/bin/test-chat-peg-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat-template",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 178448,
+      "sha256": "beba440611eadb8fdcffe0ea0efed258e6c76893c98f84d5e61d2c2e84e3e449",
+      "entries": [
+        "/usr/bin/test-chat-template"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-export-graph-ops",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 178456,
+      "sha256": "b9d5e980094bd41b90c79127a26670be0f22cd694670b166044a27a55582dd2c",
+      "entries": [
+        "/usr/bin/test-export-graph-ops"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-fusion",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 96520,
+      "sha256": "1e4da2f688505a8f438445a474902243aad67644fac937561761cbd18836fb23",
+      "entries": [
+        "/usr/bin/test-fusion"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-gbnf-validator",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 26880,
+      "sha256": "5453d206b9382c58756dc5c0fbea65f2307a274c316c864265cfd83c21cf47c4",
+      "entries": [
+        "/usr/bin/test-gbnf-validator"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-gguf",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 67768,
+      "sha256": "fa226c62c9679f6cc839c8bf929e8f3845f2bcaccd10905f3cc4d1e12ddeb203",
+      "entries": [
+        "/usr/bin/test-gguf"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-grammar-integration",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 104736,
+      "sha256": "50a21185e91e26deb1e1a49fbf2c9d3cd8fcce6f5c45ee77f70a130f792c5890",
+      "entries": [
+        "/usr/bin/test-grammar-integration"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-grammar-parser",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 39096,
+      "sha256": "d62bc01805bbc5c88052553601cbbf96c12e6b077e84b466fc816f30edcaaa46",
+      "entries": [
+        "/usr/bin/test-grammar-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-jinja",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 571664,
+      "sha256": "bde6b56771ef4a69ce98fa042c294688d5f7755a2af821cc6d9a00a8909b29ff",
+      "entries": [
+        "/usr/bin/test-jinja"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-json-schema",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 293144,
+      "sha256": "adbbc00e46f3c75c93f5ad2cdc233387632fa5b9fa038e8f205063d13845ba26",
+      "entries": [
+        "/usr/bin/test-json-schema"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-json-schema-to-grammar",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 227624,
+      "sha256": "cbcec7b0053a208c330c81f2e0d866ca79cc0066fae7cbf51c64dc316594e672",
+      "entries": [
+        "/usr/bin/test-json-schema-to-grammar"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-llama-archs",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 63760,
+      "sha256": "24e01486cf2459a9bbb728420b0f03d914fb792e4125a7a8f63dec02954a840b",
+      "entries": [
+        "/usr/bin/test-llama-archs"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-llama-grammar",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 35080,
+      "sha256": "ab7f3370e42a109dbf1e8afbbf64edf0eb2e57b90a96be222231d7a3363d4f9c",
+      "entries": [
+        "/usr/bin/test-llama-grammar"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-log",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14584,
+      "sha256": "900da95d6cf0cb802240d68e183af18da7bbba0bd43ba3decc89a1a2e062fe0a",
+      "entries": [
+        "/usr/bin/test-log"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-model-load-cancel",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14432,
+      "sha256": "8b02e57b179735a2621da7eea8c333865361b82186494239fc38270666bcc0fe",
+      "entries": [
+        "/usr/bin/test-model-load-cancel"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-model-resolution",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 117056,
+      "sha256": "7e4f0c9228abd4b4fb7baead7c0fd12a0ca6a6cd27e1a716ce088b347c450e10",
+      "entries": [
+        "/usr/bin/test-model-resolution"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-mtmd-c-api",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14424,
+      "sha256": "78b66c7a8420a5d444e8ecc9ebe59aa14c28c2fa20478fa6db5f393c2f30e44f",
+      "entries": [
+        "/usr/bin/test-mtmd-c-api"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-mtmd-impl",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 182544,
+      "sha256": "becba700f0b3764db6df6b648e169e941b2bc14864f525b84d6dc0f1d70abdfc",
+      "entries": [
+        "/usr/bin/test-mtmd-impl"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-opt",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 51376,
+      "sha256": "d96769c2cbb9734f53dc0a70ab64d00951486865b9f644f94bfb58cb3123277f",
+      "entries": [
+        "/usr/bin/test-opt"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-peg-parser",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 674064,
+      "sha256": "8cc7c8a1177cf30a1834f77bd15bacab4de46c0e0461ea6c26391de650dcf997",
+      "entries": [
+        "/usr/bin/test-peg-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-quant-type-selection",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 182552,
+      "sha256": "327ed475bad07d4a297b862311d44a1d2730f5cbd064d03734c57386d656d8b4",
+      "entries": [
+        "/usr/bin/test-quant-type-selection"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-reasoning-budget",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 39096,
+      "sha256": "d7d72560ada2f3ae5bb39f75da1083bd7d9cc768f0bb662bf9dfd618608b8e69",
+      "entries": [
+        "/usr/bin/test-reasoning-budget"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-recurrent-state-rollback",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 47376,
+      "sha256": "9aa5561b94d3528f2308177ded95e6957d006bac070c183e805da9bdc478a502",
+      "entries": [
+        "/usr/bin/test-recurrent-state-rollback"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-sampling",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 51376,
+      "sha256": "0bf81e56d3ec5ebeae188e9cb62c98af774f780c122498a57b9a5dc30c64a714",
+      "entries": [
+        "/usr/bin/test-sampling"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-save-load-state",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 100624,
+      "sha256": "5d873e4e29c9cea98bf4822cd66a23d6b58801186b870e6214e5bad1a7d20b99",
+      "entries": [
+        "/usr/bin/test-save-load-state"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-state-restore-fragmented",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 30992,
+      "sha256": "82d39750ad6c24b01163503e6822d14b5725617b91bf94133d30147ac6496e34",
+      "entries": [
+        "/usr/bin/test-state-restore-fragmented"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-thread-safety",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 39168,
+      "sha256": "9960e00aa2ff823c114ec0d2ac915668f59ceedc8b20fa3e7d6478c7ea901a89",
+      "entries": [
+        "/usr/bin/test-thread-safety"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-tokenizer-0",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 43272,
+      "sha256": "e964bf6c705ef8ff6df4d3a267970106cd6c852fad3ee71b4143ce0f1334ef5e",
+      "entries": [
+        "/usr/bin/test-tokenizer-0"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-tokenizer-1-bpe",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 22808,
+      "sha256": "fd0ef7e04852ca22057d6ec9ce598e4ddbb634315f70a613a0715fd1d838e782",
+      "entries": [
+        "/usr/bin/test-tokenizer-1-bpe"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-tokenizer-1-spm",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 18696,
+      "sha256": "ce8cada820b7d4cbf00afc8cecf0c4823e04cacffac0ee82010b7d2fc4959480",
+      "entries": [
+        "/usr/bin/test-tokenizer-1-spm"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-unicode",
+      "owner": "llama-cpp-rocm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14592,
+      "sha256": "853381b54703aada668df479122a779d13e0dce7c7690d9451c9b50f56e0112f",
+      "entries": [
+        "/usr/bin/test-unicode"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/bin/test-alloc",
+      "path": "/usr/bin/test-alloc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-alloc"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.007,
+      "log": "entry-00000.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-arg-parser",
+      "path": "/usr/bin/test-arg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-arg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.527,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-autorelease",
+      "path": "/usr/bin/test-autorelease",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-autorelease"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00002.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-backend-ops",
+      "path": "/usr/bin/test-backend-ops",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-backend-ops"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.082,
+      "log": "entry-00003.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-backend-sampler",
+      "path": "/usr/bin/test-backend-sampler",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-backend-sampler"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00004.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-batch-alloc",
+      "path": "/usr/bin/test-batch-alloc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-batch-alloc"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00005.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat",
+      "path": "/usr/bin/test-chat",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 4.316,
+      "log": "entry-00006.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-analysis",
+      "path": "/usr/bin/test-chat-analysis",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-analysis"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.397,
+      "log": "entry-00007.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-auto-parser",
+      "path": "/usr/bin/test-chat-auto-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-auto-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.791,
+      "log": "entry-00008.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-peg-parser",
+      "path": "/usr/bin/test-chat-peg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-peg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.048,
+      "log": "entry-00009.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-template",
+      "path": "/usr/bin/test-chat-template",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-template"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.148,
+      "log": "entry-00010.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-export-graph-ops",
+      "path": "/usr/bin/test-export-graph-ops",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-export-graph-ops",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.14,
+      "log": "entry-00011.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-fusion",
+      "path": "/usr/bin/test-fusion",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-fusion"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "reference fusion baseline CSV for CPU or the actual target device",
+        "matching generated test models; supplied by the native installed model generator"
+      ],
+      "reason": "Fusion regression checking requires a trusted device-specific baseline CSV; generating it from the binary under test cannot establish a regression result.",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-gbnf-validator",
+      "path": "/usr/bin/test-gbnf-validator",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-gbnf-validator",
+        "grammars/json.gbnf",
+        "/tmp/tester/grammar-input.json"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.01,
+      "log": "entry-00013.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-gguf",
+      "path": "/usr/bin/test-gguf",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-gguf"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.108,
+      "log": "entry-00014.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-grammar-integration",
+      "path": "/usr/bin/test-grammar-integration",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-grammar-integration"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00015.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-grammar-parser",
+      "path": "/usr/bin/test-grammar-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-grammar-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.008,
+      "log": "entry-00016.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-jinja",
+      "path": "/usr/bin/test-jinja",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-jinja"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00017.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-json-schema",
+      "path": "/usr/bin/test-json-schema",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-json-schema"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00018.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-json-schema-to-grammar",
+      "path": "/usr/bin/test-json-schema-to-grammar",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-json-schema-to-grammar"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.021,
+      "log": "entry-00019.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-llama-archs",
+      "path": "/usr/bin/test-llama-archs",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-llama-archs",
+        "-o",
+        "/tmp/tester/test-models"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 255,
+      "seconds": 0.011,
+      "log": "generate-upstream-dummy-models.log",
+      "reason": "Installed test-llama-archs reports no backends loaded in GGML_BACKEND_DL mode.",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-llama-grammar",
+      "path": "/usr/bin/test-llama-grammar",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-llama-grammar"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00021.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "9"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-log",
+      "path": "/usr/bin/test-log",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-log"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.05,
+      "log": "entry-00022.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-model-load-cancel",
+      "path": "/usr/bin/test-model-load-cancel",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-model-load-cancel"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.011,
+      "log": "entry-00023.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-model-resolution",
+      "path": "/usr/bin/test-model-resolution",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-model-resolution"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.228,
+      "log": "entry-00024.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-mtmd-c-api",
+      "path": "/usr/bin/test-mtmd-c-api",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-mtmd-c-api"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.009,
+      "log": "entry-00025.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-mtmd-impl",
+      "path": "/usr/bin/test-mtmd-impl",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-mtmd-impl"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.012,
+      "log": "entry-00026.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-opt",
+      "path": "/usr/bin/test-opt",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-opt"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.116,
+      "log": "entry-00027.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-peg-parser",
+      "path": "/usr/bin/test-peg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-peg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.04,
+      "log": "entry-00028.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-quant-type-selection",
+      "path": "/usr/bin/test-quant-type-selection",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-quant-type-selection"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.495,
+      "log": "entry-00029.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-reasoning-budget",
+      "path": "/usr/bin/test-reasoning-budget",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-reasoning-budget"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00030.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-recurrent-state-rollback",
+      "path": "/usr/bin/test-recurrent-state-rollback",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-c",
+        "import subprocess,sys;rc=0\nfor n in [\"qwen35-dense.gguf\",\"nemotron_h-dense.gguf\",\"deepseek4-moe.gguf\",\"kimi-k3-moe.gguf\"]:\n p=sys.argv[2]+\"/\"+n;print(\"RECURRENT MODEL\",p,flush=True);c=subprocess.run([sys.argv[1],\"-m\",p,\"-t\",\"2\"]);rc=rc or c.returncode\nsys.exit(rc)",
+        "/usr/bin/test-recurrent-state-rollback",
+        "/tmp/tester/test-models"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "qwen35-dense.gguf",
+        "nemotron_h-dense.gguf",
+        "deepseek4-moe.gguf",
+        "kimi-k3-moe.gguf",
+        "working installed test-llama-archs -o generator"
+      ],
+      "reason": "The installed dummy model generator failed; the four exact upstream recurrent model fixtures are unavailable.",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-sampling",
+      "path": "/usr/bin/test-sampling",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-sampling"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.513,
+      "log": "entry-00032.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-save-load-state",
+      "path": "/usr/bin/test-save-load-state",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-save-load-state",
+        "--models",
+        "/tmp/tester/test-models",
+        "-t",
+        "2"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "generated .gguf model directory from test-llama-archs -o",
+        "working dynamic backend initialization in that installed generator; raw failure preserved"
+      ],
+      "reason": "The installed upstream dummy model generator failed before producing the required architecture corpus.",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-state-restore-fragmented",
+      "path": "/usr/bin/test-state-restore-fragmented",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-state-restore-fragmented",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-b",
+        "256"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.236,
+      "log": "entry-00034.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "12"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-thread-safety",
+      "path": "/usr/bin/test-thread-safety",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-thread-safety",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-ngl",
+        "0",
+        "-p",
+        "The meaning of life is",
+        "-n",
+        "128",
+        "-c",
+        "256",
+        "-ub",
+        "32",
+        "-np",
+        "4"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.464,
+      "log": "entry-00035.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "20"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-0",
+      "path": "/usr/bin/test-tokenizer-0",
+      "command": [
+        "python3",
+        "-c",
+        "import json,subprocess,sys,pathlib\nrows=[]\nfor model in json.loads(sys.argv[1]):\n command=['/usr/bin/test-tokenizer-0',model];print('COMMAND',json.dumps(command),flush=True)\n child=subprocess.run(command);row={'command':command,'exit_code':child.returncode};rows.append(row);print('RESULT',json.dumps(row),flush=True)\npathlib.Path('/tmp/tester/tokenizer-case-results.json').write_text(json.dumps(rows,indent=2)+'\\n');sys.exit(0 if all(r['exit_code']==0 for r in rows) else 1)\n",
+        "[\"models/ggml-vocab-bert-bge.gguf\", \"models/ggml-vocab-command-r.gguf\", \"models/ggml-vocab-deepseek-coder.gguf\", \"models/ggml-vocab-deepseek-llm.gguf\", \"models/ggml-vocab-falcon.gguf\", \"models/ggml-vocab-gemma-4.gguf\", \"models/ggml-vocab-gpt-2.gguf\", \"models/ggml-vocab-llama-bpe.gguf\", \"models/ggml-vocab-llama-spm.gguf\", \"models/ggml-vocab-mpt.gguf\", \"models/ggml-vocab-phi-3.gguf\", \"models/ggml-vocab-qwen2.gguf\", \"models/ggml-vocab-qwen35.gguf\", \"models/ggml-vocab-refact.gguf\", \"models/ggml-vocab-starcoder.gguf\"]"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "log": "supplements/registered-tokenizer-entry/tokenizer-active-ctest-cases.log",
+      "seconds": 5.899,
+      "subcases": [
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-bert-bge.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-command-r.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-deepseek-coder.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-deepseek-llm.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-falcon.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-gemma-4.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-gpt-2.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-llama-bpe.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-llama-spm.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-mpt.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-phi-3.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-qwen2.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-qwen35.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-refact.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-starcoder.gguf"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "registered_case_count": 15,
+      "untrusted_oracles_generated": false,
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-1-bpe",
+      "path": "/usr/bin/test-tokenizer-1-bpe",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-tokenizer-1-bpe",
+        "models/ggml-vocab-gpt-2.gguf"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 2,
+      "seconds": 0.174,
+      "log": "entry-00037.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "20"
+      },
+      "diagnostic_tail": "load: token to piece cache size = 0.3060 MB\nprint_info: arch                  = gpt2\nprint_info: vocab_only            = 1\nprint_info: no_alloc              = 0\nprint_info: vocab type            = BPE\nprint_info: n_vocab               = 50257\nprint_info: n_merges              = 50000\nprint_info: BOS token             = 50256 '<|endoftext|>'\nprint_info: EOS token             = 50256 '<|endoftext|>'\nprint_info: EOT token             = 50256 '<|endoftext|>'\nprint_info: LF token              = 198 '\u010a'\nprint_info: EOG token             = 50256 '<|endoftext|>'\nprint_info: max token length      = 256\nllama_model_load: vocab only - skipping tensors\nllama_context: constructing llama_context\nllama_context: n_seq_max             = 1\nllama_context: n_ctx                 = 512\nllama_context: n_ctx_seq             = 512\nllama_context: n_batch               = 512\nllama_context: n_ubatch              = 512\nllama_context: causal_attn           = 1\nllama_context: flash_attn            = auto\nllama_context: kv_unified            = false\nllama_context: freq_base             = 0.0\nllama_context: freq_scale            = 1\nllama_context: n_rs_seq              = 0\nllama_context: n_outputs_max         = 512\nllama_context: n_outputs_max_per_seq = 1\nllama_context: n_ctx_seq (512) > n_ctx_train (0) -- possible training context overflow\nmain : error: token 94 detokenizes to '\ufffd'(1) but tokenization of this detokenizes to '\ufffd'(3)",
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-1-spm",
+      "path": "/usr/bin/test-tokenizer-1-spm",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-tokenizer-1-spm",
+        "models/ggml-vocab-llama-spm.gguf"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.405,
+      "log": "entry-00038.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "20"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    },
+    {
+      "name": "/usr/bin/test-unicode",
+      "path": "/usr/bin/test-unicode",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-unicode"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.012,
+      "log": "entry-00039.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2103005184",
+        "pids_peak": "20"
+      },
+      "evidence_context": {
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "model_fixture_generation": {
+    "status": "FAIL",
+    "phase": {
+      "phase": "generate-upstream-dummy-models",
+      "command": [
+        "/usr/bin/test-llama-archs",
+        "-o",
+        "/tmp/tester/test-models"
+      ],
+      "exit_code": 255,
+      "timeout": false,
+      "seconds": 0.011,
+      "log": "generate-upstream-dummy-models.log",
+      "uid": 2000
+    },
+    "reason": "Installed test-llama-archs reports no backends loaded in GGML_BACKEND_DL mode."
+  },
+  "full_fixture_provenance": {
+    "source_archive_sha256": "ef3d5b1907a391500ae11b5e61a8e2022e0deaac9790899cad9c4e02f03bfb9a",
+    "source_version": "0.4.1",
+    "fixture_sha256": "1e43df2d8f8bc7bb9ad059073b639d9ddc1486c25ee997cf0dad986a82fbe203",
+    "bytes": 81356800
+  },
+  "generated_model_files": [],
+  "status": "FAIL",
+  "entry_counts": {
+    "PASS": 35,
+    "BLOCKED_DATA": 3,
+    "FAIL": 2
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": false,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-17T02:24:24+0000",
+  "entry_contexts": {
+    "original_full_inventory_result": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+    "supplement_result": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/result.json",
+    "per_entry_origins": [
+      {
+        "entry": "/usr/bin/test-alloc",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-arg-parser",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-autorelease",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-backend-ops",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-backend-sampler",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-batch-alloc",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-chat",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-chat-analysis",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-chat-auto-parser",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-chat-peg-parser",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-chat-template",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-export-graph-ops",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-fusion",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-gbnf-validator",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-gguf",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-grammar-integration",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-grammar-parser",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-jinja",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-json-schema",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-json-schema-to-grammar",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-llama-archs",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-llama-grammar",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-log",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-model-load-cancel",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-model-resolution",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-mtmd-c-api",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-mtmd-impl",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-opt",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-peg-parser",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-quant-type-selection",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-reasoning-budget",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-recurrent-state-rollback",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-sampling",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-save-load-state",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-state-restore-fragmented",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-thread-safety",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-tokenizer-0",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/registered-tokenizer-entry/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-tokenizer-1-bpe",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-tokenizer-1-spm",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      },
+      {
+        "entry": "/usr/bin/test-unicode",
+        "result_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/result.json",
+        "config_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/config.json",
+        "command_path": "build/installed-tests-24-validation-20261217/architectures/x86_64/results/x86_64/llama-cpp:rocm/ON/coherent-base/command.json"
+      }
+    ],
+    "all_source_rpm_identities_equal": true,
+    "older_completed_entries_relabelled": false
+  }
+}

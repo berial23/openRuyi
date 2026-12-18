@@ -1,0 +1,297 @@
+{
+  "package": "kpipewire",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/kpipewire/riscv64/manifest.json",
+  "source_mapping": {
+    "package": "kpipewire",
+    "source_revision": "6",
+    "raw_srcmd5": "d27970527d0cd3747876de921b5fd8fc",
+    "expanded_srcmd5": "c075b5583e97d1dd87767e70b9bf01f1",
+    "spec_sha256": "392730cf39cc85e7d32c3e886b28fbaec76c0c77bedcca9b2c371b169609fc4f",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "d27970527d0cd3747876de921b5fd8fc"
+    }
+  },
+  "source_gate": {
+    "package": "kpipewire",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "01b4981771fffddd4e0a425ac3bd85d4d098ec20",
+    "testedhead": "01b4981771fffddd4e0a425ac3bd85d4d098ec20",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "2a910581d76e5e906958ecc835fe18f848bdadb8",
+    "spec_sha256": "392730cf39cc85e7d32c3e886b28fbaec76c0c77bedcca9b2c371b169609fc4f",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/kpipewire/submission.json",
+    "currenttree": "2a910581d76e5e906958ecc835fe18f848bdadb8",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "kpipewire",
+      "version": "6.8.2",
+      "release": "6.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "36a925eec56e45c797cbfe66a84610e85c3469f5948df5043b5ab3c05125411e",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/kpipewire/riscv64/rpms/kpipewire-6.8.2-6.1.nor.it20261201off.riscv64.rpm",
+      "file": "kpipewire-6.8.2-6.1.nor.it20261201off.riscv64.rpm"
+    }
+  ],
+  "baseline_sha256": "54f435f1d0f7a84d4937ab15dcc251c984e6543ac38dcf42a6946a4fab065d97",
+  "test_payload": [
+    "/usr/bin/kpipewireheadlesstest",
+    "/usr/bin/recordme",
+    "/usr/bin/xdp-recordme",
+    "/usr/share/applications/org.kde.kpipewireheadlesstest.desktop",
+    "/usr/share/applications/org.kde.recordme.desktop"
+  ],
+  "test_owners": {
+    "/usr/bin/kpipewireheadlesstest": "kpipewire",
+    "/usr/bin/recordme": "kpipewire",
+    "/usr/bin/xdp-recordme": "kpipewire",
+    "/usr/share/applications/org.kde.kpipewireheadlesstest.desktop": "kpipewire",
+    "/usr/share/applications/org.kde.recordme.desktop": "kpipewire"
+  },
+  "negative_test_globs": [
+    "/usr/bin/recordme",
+    "/usr/bin/kpipewireheadlesstest",
+    "/usr/bin/xdp-recordme"
+  ],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/00/2bcb4d61d1ff983fa0228fedec02efd97d4fe2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib/.build-id/1a/3b150455ce94b71102242490c1ca472748f2bf",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib/.build-id/46/19fc1984b2b57e1c8734d0b9fe0e47191d166e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib/.build-id/77/baed904f8c0fa02730eb537467b0fb2a2b24d4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib/.build-id/77/d17cd7473b9f5720c6433b167a48fab56c8337",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib/.build-id/81/7c0366b0229d31335ec8473b0ca1d438864a08",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib/.build-id/b7/dfea841775d1c18bab2d021a0773c9fc5c1d64",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/libKPipeWire.so.6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/libKPipeWire.so.6.8.2",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/libKPipeWireDmaBuf.so.6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/libKPipeWireDmaBuf.so.6.8.2",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/libKPipeWireMonitor.so.6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/libKPipeWireMonitor.so.6.8.2",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/libKPipeWireRecord.so.6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/libKPipeWireRecord.so.6.8.2",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/KPipeWire.qmltypes",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/kde-qmlmodule.version",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/libKPipeWireplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/monitor/KPipeWireMonitor.qmltypes",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/monitor/kde-qmlmodule.version",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/monitor/libKPipeWireMonitorplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/monitor/qmldir",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/qmldir",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/record/KPipeWireRecord.qmltypes",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/record/kde-qmlmodule.version",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/record/libKPipeWireRecordplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/lib64/qt6/qml/org/kde/pipewire/record/qmldir",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/share/doc/kpipewire/README.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/share/licenses/kpipewire/BSD-3-Clause.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/share/licenses/kpipewire/CC0-1.0.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/share/licenses/kpipewire/LGPL-2.1-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/share/licenses/kpipewire/LGPL-3.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/share/licenses/kpipewire/LicenseRef-KDE-Accepted-LGPL.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/share/locale/en_GB/LC_MESSAGES/kpipewire6.mo",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/share/qlogging-categories6/kpipewire.categories",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    },
+    {
+      "path": "/usr/share/qlogging-categories6/kpipewirerecord.categories",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kpipewire"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "smoke_library": "/usr/lib64/libKPipeWire.so.6",
+  "bundle_file_manifest": []
+}

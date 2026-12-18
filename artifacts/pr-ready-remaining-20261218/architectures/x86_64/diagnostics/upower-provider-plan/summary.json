@@ -1,0 +1,29 @@
+{
+  "device_new": {
+    "non_null": true,
+    "errno": 0,
+    "syspath": "/sys/devices/BAT0",
+    "subsystem": "power_supply",
+    "sysname": "BAT0",
+    "POWER_SUPPLY_NAME": "BAT0"
+  },
+  "match_subsystem": 0,
+  "scan_return": 0,
+  "enumerated": [
+    "/sys/devices/BAT0"
+  ],
+  "mock_device_enumerated": true,
+  "normal_provider_swap_success": true,
+  "standard_provider": "systemd-udev-262.2-29.10.or.x86_64",
+  "standard_provider_sigmd5": "c654cd84b86ed7bbdb7c4f40b4ede067",
+  "dnf_check_exit": 0,
+  "target_nevra_preserved": true,
+  "target_suite_rerun": false,
+  "environment_repair_only": true,
+  "mock_framework_unchanged": true,
+  "actual_executed_scripts": {
+    "actual-inside.py": "540dae4e989baa3bf89ecd62b38c31298d95fb190237f4c8c87e91454982265a",
+    "actual-driver.py": "64d9b076a3df303e1eb27255072e419ca4952a56b3eb7fd82d8ca94d964d66bd"
+  },
+  "actual_inside_matches_frozen_driver": true
+}

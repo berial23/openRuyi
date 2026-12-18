@@ -1,0 +1,1330 @@
+{
+  "package": "kronosnet",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/kronosnet/riscv64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "kronosnet",
+    "source_revision": "3",
+    "raw_srcmd5": "bb6953b3eaf92a240346b05d10da9ba7",
+    "expanded_srcmd5": "c105f9c44f23055eca355b666688dbb1",
+    "spec_sha256": "ff04f54bbdfb6eeb440b9b6a08d4acaa1f73271a19ca47b67c3bbcddf2e09574",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "bb6953b3eaf92a240346b05d10da9ba7"
+    }
+  },
+  "source_gate": {
+    "package": "kronosnet",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "ae6e1deac76ed812f3098c1304a5eeec216c3274",
+    "testedhead": "ae6e1deac76ed812f3098c1304a5eeec216c3274",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "bd0cee8bbb8ece7b09012be0f7cd1e7e1e823180",
+    "spec_sha256": "ff04f54bbdfb6eeb440b9b6a08d4acaa1f73271a19ca47b67c3bbcddf2e09574",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/kronosnet/submission.json",
+    "currenttree": "bd0cee8bbb8ece7b09012be0f7cd1e7e1e823180",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "kronosnet",
+      "version": "1.33",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "f5720f7e1eb98055990da76332703e94513c4bfe0f5548c0e78005d05dad6bdb",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/kronosnet/riscv64-tests-on/rpms/kronosnet-1.33-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "kronosnet-1.33-3.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "baseline_sha256": "54f435f1d0f7a84d4937ab15dcc251c984e6543ac38dcf42a6946a4fab065d97",
+  "test_payload": [
+    "/usr/lib64/kronosnet/tests/api_knet_addrtostr_test",
+    "/usr/lib64/kronosnet/tests/api_knet_get_compress_list_test",
+    "/usr/lib64/kronosnet/tests/api_knet_get_crypto_list_test",
+    "/usr/lib64/kronosnet/tests/api_knet_get_transport_id_by_name_test",
+    "/usr/lib64/kronosnet/tests/api_knet_get_transport_list_test",
+    "/usr/lib64/kronosnet/tests/api_knet_get_transport_name_by_id_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_add_datafd_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_clear_stats_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_compress_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_rx_clear_traffic_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_set_config_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_use_config_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_enable_access_lists_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_enable_filter_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_enable_pmtud_notify_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_enable_sock_notify_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_free_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_get_channel_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_get_datafd_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_get_stats_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_get_transport_reconnect_interval_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_new_limit_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_new_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_get_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_getfreq_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_set_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_setfreq_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_remove_datafd_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_set_transport_reconnect_interval_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_setfwd_test",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_setprio_dscp_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_add_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_enable_status_change_notify_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_host_list_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_id_by_host_name_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_name_by_host_id_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_policy_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_status_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_remove_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_set_name_test",
+    "/usr/lib64/kronosnet/tests/api_knet_host_set_policy_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_add_acl_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_clear_acl_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_clear_config_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_config_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_enable_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_link_list_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_ping_timers_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_pong_count_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_priority_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_status_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_insert_acl_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_rm_acl_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_config_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_enable_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_ping_timers_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_pong_count_test",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_priority_test",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_id_test",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_name_test",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_test",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_subsystem_id_test",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_subsystem_name_test",
+    "/usr/lib64/kronosnet/tests/api_knet_log_set_loglevel_test",
+    "/usr/lib64/kronosnet/tests/api_knet_recv_test",
+    "/usr/lib64/kronosnet/tests/api_knet_send_compress_test",
+    "/usr/lib64/kronosnet/tests/api_knet_send_crypto_test",
+    "/usr/lib64/kronosnet/tests/api_knet_send_loopback_test",
+    "/usr/lib64/kronosnet/tests/api_knet_send_sync_test",
+    "/usr/lib64/kronosnet/tests/api_knet_send_test",
+    "/usr/lib64/kronosnet/tests/api_knet_strtoaddr_test",
+    "/usr/lib64/kronosnet/tests/fun_acl_check_test",
+    "/usr/lib64/kronosnet/tests/fun_config_crypto_test",
+    "/usr/lib64/kronosnet/tests/fun_pmtud_crypto_test",
+    "/usr/lib64/kronosnet/tests/int_links_acl_ip_test",
+    "/usr/lib64/kronosnet/tests/int_timediff_test",
+    "/usr/lib64/kronosnet/tests/knet_bench_test",
+    "/usr/lib64/kronosnet/tests/pckt_test"
+  ],
+  "test_owners": {
+    "/usr/lib64/kronosnet/tests/api_knet_addrtostr_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_get_compress_list_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_get_crypto_list_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_get_transport_id_by_name_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_get_transport_list_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_get_transport_name_by_id_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_add_datafd_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_clear_stats_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_compress_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_rx_clear_traffic_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_set_config_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_use_config_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_enable_access_lists_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_enable_filter_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_enable_pmtud_notify_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_enable_sock_notify_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_free_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_get_channel_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_get_datafd_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_get_stats_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_get_transport_reconnect_interval_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_new_limit_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_new_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_get_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_getfreq_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_set_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_setfreq_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_remove_datafd_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_set_transport_reconnect_interval_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_setfwd_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_handle_setprio_dscp_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_add_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_enable_status_change_notify_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_host_list_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_id_by_host_name_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_name_by_host_id_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_policy_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_get_status_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_remove_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_set_name_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_host_set_policy_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_add_acl_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_clear_acl_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_clear_config_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_config_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_enable_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_link_list_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_ping_timers_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_pong_count_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_priority_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_get_status_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_insert_acl_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_rm_acl_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_config_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_enable_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_ping_timers_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_pong_count_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_link_set_priority_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_id_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_name_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_subsystem_id_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_log_get_subsystem_name_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_log_set_loglevel_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_recv_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_send_compress_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_send_crypto_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_send_loopback_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_send_sync_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_send_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/api_knet_strtoaddr_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/fun_acl_check_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/fun_config_crypto_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/fun_pmtud_crypto_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/int_links_acl_ip_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/int_timediff_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/knet_bench_test": "kronosnet",
+    "/usr/lib64/kronosnet/tests/pckt_test": "kronosnet"
+  },
+  "negative_test_globs": [
+    "/usr/lib64/kronosnet/tests/*"
+  ],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/06/5a2ee475b1fa2d0d9baa46df31c24722204816",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/08/0c42375614929a9d4caebaccc474a9cbace988",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/17/818c266246e137e8eb0131b23850d35dde2754",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/19/d5c6a2c7ff3f8db194196a24e084255e8ab0d7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/1a/5ce5b68a24802dd8d7efc8f7d519341ee494f1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/22/28ba2aa479e9566d19e427a7cafdee4516f269",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/22/edfa64af562212ee5f69e071909cb314106d94",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/23/d06ce43e9141940fa25aa4914adadb2da7daf4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/25/9c077241ca1a205e6ddd6789ec09c1a1b56f6e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/29/5e93ffe2ecf1057a82f88c368e104c580d8216",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/2a/c044be802844f4b90f077e93fa10533a005df1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/2e/acd3ef6717dc788447b3bd212efcfc5910d80c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/30/547c7fd0a3fa961f9be81d287a3be9ec535766",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/30/aef8dfe2b212d92577656acf81f4b8d9cd6820",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/33/00fed63790e1249c5feeaf38cc05543748f806",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/35/a90b0929617f6832a4d3a4a789da2469a87afd",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/3a/105583a71dc814f24e8b9711ca5599a3582c9a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/3c/d85f7f698750035e407aee0fb6d3a58c80276c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/43/3e6db4d6e288d73d80b136cfbe9d0b45bd34da",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/44/ae5de197df59572211b028a255c1d7b12bc892",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/47/c406da77735313612aab4489f7951dafaefb21",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/4d/1b54179c322aea84bd7846aa82e9f000ddc5d9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/4e/be08a1a4f31c3dd178f13d8e7f0ce04dd52faf",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/50/16fa4224f56b13a1bb8d1c551ace5d369b2ce7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/50/a4701e62100f9a9ea43d65156711f504294a2c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/54/d2539d926b53c128d7100df265d65b9dc3158d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/58/2594b759c045a7ffdc7f7109b1d8542c800847",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/5a/ad2684c9200ed97c2544795e709fb9a6bfa457",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/60/28233c171b0755c2101a0922cbd183ae462a6c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/60/75b2eb9496bf1e97f1f1c72939cc90a662598f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/65/6ed6d1073127ca7be35347c85fe2d3f3e948f7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/67/ff7a60b847173b387b82289e4c2ec6db69343b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/6a/28d5b559faa8068f9101cde24e665d8ddb8d51",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/70/2ae739c3026ab2f1e23b1c482431e17f01db1a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/70/fc6a0b43411426d6bc3d1d2d5d9e3b55c11ca8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/72/58b1b2f578028788ccae996a6ef3578ce39d39",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/72/8e349f11e83dc83933f7e420a88b195985d755",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/72/b55cea4219c668aaf2483931bcf5a39acd685a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/74/0a20458dd3d8181b8b3ed73cb14b5455b4d264",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/77/53f503ab4874163a241b2fd80cec5c3942662e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/7a/934956c9bbfc37cb778ec7c0c26fc3bf336f7d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/7e/a7b1ec8e00606b58c901d8014a791cfb3cf35e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/7e/f2238fa697709457f422920d329253c4168d5b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/81/ea2efca286a8cb513860b972bdb585a8932a57",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/83/84e72ee317692edf23ddf4267e910bd8f45899",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/89/bdc7e906da539f9b067ec63dedb5c857b4c458",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/96/18efafbbbc32d9fab14e544f72ebcd9818db60",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/9d/6d261a243aa583c65acf362c29bad8eb6b6c83",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/a0/bf6ee01c8842e8935668c24dff2ad119939bfb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/a6/2e82daf942026d863f21de24a8e414ec2be50d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/a9/32209f89287accadff279a2bfe3ba8148654f3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/aa/4a4eeb360f04ca608204568cd0fbeae36d80a8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/ac/2d135dfd8dc81eb82fc36706b4de75c60a8cf6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/ac/346ad12e9cad8bf10b797a692f667508e24710",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/ad/b7b97f5fc5643086a4e119e3582cef02bcd670",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/af/590b92793c123d9830f923b83963157d72ff78",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/b0/d0c01d34c813e620349e62b5c86720e2110d93",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/b1/00d5a529f38a4684d79420d89cc13c1262e13e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/c5/1392824ea652ac8860b3fe798d53b01ba0b9aa",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/c6/46e33ce400555d4b94f973852135ec625eccbe",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/c8/102ffe0f3ea7e6d51c045a2e7ef5b24bf45173",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/c8/5eeb73e79503e07efac43737be3bd3c633ff89",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/c9/bd20964d557f642f782e9942e899ce42997ade",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/cc/f7b8c2f562eca444ea445c12dc072c2422dc80",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/d1/bbafdb8ab2911527ca962d6fbab9151c720b4d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/d2/e73cb44ab8526b053048c384cb479a70594de3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/d4/34bff0fb7c51560ec189773e78797507ffbd64",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/d4/d3746df04f6ac556e34265ab93434f73abcce6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/d4/f4a6d87674ab3508deb85ac2e07de321022f2b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/d5/6c4552a1bc4830f438813f6e5c32e88e11f9c6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/d7/bf3e5fff89765e1386971afc873f04624bd6a0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/dd/36ef5d7c52e1822bbf60c8bf87769d1d88806e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/df/d81a2a47660376bb8375fb348dd84d4b6ee4f3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/e7/79a65c344a46d6bc28145066b521a65b25464f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/e9/ab4c7bb295d2e0ea9393cb271ebf2cd9e510e4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/e9/dc333cdec8171220c527216bfbf4909704b931",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/ea/2507f60b219d10b49d352f125e8530e0b8645a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/ea/74cbcdbe93f259c4aea0757ceebb8e5d496224",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/ea/e642b679c5b9b8a7e29d52a000367f5193fe90",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/ed/0aa82539702e4c4ae0de05d8cf9bb5501a8dff",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/ee/9655b1c68de9245f314943055801ab05cdb88a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/f0/fc1b9aa29de01f14df6989f89e19844a6a652a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/f1/81449c6c803c063ba2d9805a6b5125c323a258",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/f5/77e147699bbb1d350d9678d1678dc8a1fbf551",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/f9/a48a9d177576e8a6a7f2b2c5c4097d3bf6daba",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/fa/b1b1dcb68ed7a05d3a6852484e3f8300200e76",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/fc/2f75c23afce4390c1e297a65f31c01f8393ad7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/fc/efb09d6bc3e501d9da1648abeb25074420ed61",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib/.build-id/ff/2cc71cf251eca9a52bd865ce7f962091e27429",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/compress_bzip2.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/compress_lz4.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/compress_lz4hc.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/compress_lzma.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/compress_lzo2.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/compress_zlib.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/compress_zstd.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/crypto_nss.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/crypto_openssl.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_addrtostr_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_get_compress_list_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_get_crypto_list_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_get_transport_id_by_name_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_get_transport_list_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_get_transport_name_by_id_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_add_datafd_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_clear_stats_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_compress_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_rx_clear_traffic_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_set_config_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_crypto_use_config_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_enable_access_lists_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_enable_filter_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_enable_pmtud_notify_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_enable_sock_notify_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_free_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_get_channel_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_get_datafd_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_get_stats_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_get_transport_reconnect_interval_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_new_limit_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_new_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_get_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_getfreq_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_set_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_pmtud_setfreq_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_remove_datafd_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_set_transport_reconnect_interval_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_setfwd_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_handle_setprio_dscp_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_add_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_enable_status_change_notify_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_get_host_list_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_get_id_by_host_name_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_get_name_by_host_id_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_get_policy_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_get_status_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_remove_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_set_name_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_host_set_policy_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_add_acl_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_clear_acl_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_clear_config_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_get_config_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_get_enable_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_get_link_list_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_get_ping_timers_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_get_pong_count_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_get_priority_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_get_status_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_insert_acl_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_rm_acl_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_set_config_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_set_enable_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_set_ping_timers_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_set_pong_count_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_link_set_priority_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_id_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_name_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_log_get_subsystem_id_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_log_get_subsystem_name_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_log_set_loglevel_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_recv_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_send_compress_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_send_crypto_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_send_loopback_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_send_sync_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_send_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/api_knet_strtoaddr_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/fun_acl_check_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/fun_config_crypto_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/fun_pmtud_crypto_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/int_links_acl_ip_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/int_timediff_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/knet_bench_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/kronosnet/tests/pckt_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/libknet.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/lib64/libknet.so.1.5.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/share/doc/kronosnet/README",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/share/doc/kronosnet/README.licence",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/share/licenses/kronosnet/COPYING.applications",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/share/licenses/kronosnet/COPYING.libraries",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kronosnet"
+    },
+    {
+      "path": "/usr/share/licenses/kronosnet/COPYRIGHT",
+      "mode": 33188,
+      "directory": false,
+      "owner": "kronosnet"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "bundle_file_manifest": []
+}

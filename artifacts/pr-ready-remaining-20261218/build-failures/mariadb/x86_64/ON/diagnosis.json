@@ -1,0 +1,86 @@
+{
+  "package": "mariadb",
+  "base_package": "mariadb",
+  "repository": "x86_64-tests-on",
+  "arch": "x86_64",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "code": "failed",
+  "details": null,
+  "observed_at_utc": "2026-12-16T16:06:00.477639+00:00",
+  "extra_flavor": false,
+  "prefix": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/mariadb",
+  "artifacts": {
+    "_buildinfo": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/mariadb/x86_64/ON/_buildinfo.xml",
+      "bytes": 34598,
+      "sha256": "53c9f16e20f0a60d4ca9c6827123990e1c55b488adccc5611d7fd43b0b83ae33",
+      "HTTP": 200
+    },
+    "_buildenv": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/mariadb/x86_64/ON/_buildenv.log",
+      "HTTP": 404,
+      "reason": "_buildenv  No such file or directory"
+    },
+    "_history": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/mariadb/x86_64/ON/_history.xml",
+      "bytes": 16,
+      "sha256": "85e53a9d81bce2ea1a67861251d529251b02d17fb429bb0443dd2d5cf6cea44d",
+      "HTTP": 200
+    },
+    "_statistics": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/mariadb/x86_64/ON/_statistics.xml",
+      "HTTP": 404,
+      "reason": "_statistics  No such file or directory"
+    },
+    "_log": {
+      "path": "build/installed-tests-24-validation-20261217/build-failures/mariadb/x86_64/ON/_log.log",
+      "bytes": 10660948,
+      "sha256": "7dafb277e1e1f4851763c708b1bd97b7351c578a272f4796f44d1e5fdcc4b0e9",
+      "HTTP": 200
+    }
+  },
+  "source_mapping": {
+    "package": "mariadb",
+    "source_revision": "2",
+    "raw_srcmd5": "0f73354834a9a80308a19fb91c793e4d",
+    "expanded_srcmd5": "b7aff32367ee5db9b9b1d0005a019844",
+    "spec_sha256": "c6ee9d3de8e2641d3fbe414b096ada1ec25a371a70751fff1b365aaa93a0fd0c",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "0f73354834a9a80308a19fb91c793e4d"
+    }
+  },
+  "build_source_bindings": [
+    {
+      "artifact": "_buildinfo",
+      "attrs": {
+        "project": "home:berial:installed-tests-20261126",
+        "repository": "x86_64-tests-on",
+        "package": "mariadb",
+        "downloadurl": "https://repo.build.openruyi.cn",
+        "srcmd5": "b7aff32367ee5db9b9b1d0005a019844",
+        "rev": "2",
+        "verifymd5": "ae549fa57f077cf809748fe3e27d085e",
+        "error": null,
+        "versrel": "11.8.6-2"
+      },
+      "srcmd5_matches": true,
+      "revision_matches": true
+    }
+  ],
+  "build_input_mapping_verified": true,
+  "log_is_current_build_evidence": true,
+  "log_provenance_note": "Current terminal failed job; source buildinfo digest/revision verified.",
+  "classification": "upstream-crypto-and-encrypted-I/O-test-assertions",
+  "reason": "All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.",
+  "proposed_resolution": "No new viable environment fix is supported by current evidence. Historical identical-source original-SPEC and explicit-default-provider controls also reproduced these failures. Preserve the current failures and do not bypass %check or apply the previously deferred source proposal.",
+  "installation_from_this_job": "NOT RUN - no successful current RPM build",
+  "concise_output_excerpt": "[ 3522s] \n[ 3522s] Total Test time (real) = 215.55 sec\n[ 3522s] \n[ 3522s] The following tests FAILED:\n[ 3522s] \t 25 - aes (Failed)\n[ 3522s] \t 32 - mf_iocache (Failed)\n[ 3522s] Errors while running CTest\n[ 3522s] error: Bad exit status from /var/tmp/rpm-tmp.5vJscC (%check)\n[ 3522s] \n[ 3522s] RPM build errors:\n",
+  "concise_output_path": "build/installed-tests-24-validation-20261217/build-failures/mariadb/x86_64/ON/failure-excerpt.log",
+  "recorded_build_or_test_commands": [
+    "[   77s] + /usr/bin/cmake --build x86_64-openruyi-linux -j4 --verbose",
+    "[ 3306s] + /usr/bin/ctest --test-dir x86_64-openruyi-linux --output-on-failure --force-new-ctest-process -j4 -E test-connect"
+  ]
+}

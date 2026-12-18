@@ -1,0 +1,18 @@
+[
+  "podman",
+  "run",
+  "--rm",
+  "--pull=never",
+  "--cpus=1",
+  "--memory=512m",
+  "--pids-limit=256",
+  "bbdc467c3623e34a439ce9bf97e859f1ff8438aea0f461c798e4b5059824442d",
+  "dnf",
+  "-q",
+  "repoquery",
+  "--available",
+  "--qf",
+  "%{name}",
+  "gstreamer*",
+  "gst-plugins*"
+]

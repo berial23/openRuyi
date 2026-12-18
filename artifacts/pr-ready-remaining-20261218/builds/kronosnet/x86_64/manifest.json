@@ -1,0 +1,1051 @@
+{
+  "package": "kronosnet",
+  "base_package": "kronosnet",
+  "repository": "x86_64",
+  "arch": "x86_64",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "code": "succeeded",
+  "details": null,
+  "observed_at_utc": "2026-12-16T16:06:00.477639+00:00",
+  "extra_flavor": false,
+  "files": [
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/kronosnet/x86_64/buildinfo.xml",
+      "bytes": 30884,
+      "sha256": "38a3ed43de734e75ebdd3b252ed7cbc4c3be0c56c7adaea24ed5f592875b211e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/kronosnet/_buildinfo"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/kronosnet/x86_64/buildenv.txt",
+      "bytes": 27813,
+      "sha256": "50666298fc62fc95b951d0eece17b99a57dc68fe0144a85470fb15b50d0b8b43",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/kronosnet/_buildenv"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/kronosnet/x86_64/history.xml",
+      "bytes": 150,
+      "sha256": "3a3c58f654381e27aae42762e6d98c72a88bd545d1d73c902e224b6a246a4461",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/kronosnet/_history?limit=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/kronosnet/x86_64/statistics.xml",
+      "bytes": 823,
+      "sha256": "ea14da2f3e872ef853065109c4d8ee8809d0f2d3b73c89892731a1c7ef960885",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/kronosnet/_statistics"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/kronosnet/x86_64/build.log",
+      "bytes": 383612,
+      "sha256": "8a1ca2d4fe585c44e1166433d565757e3a29cafdab4c5287e523304f1b3c9fc2",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/kronosnet/_log?nostream=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/kronosnet/x86_64/rpms/kronosnet-1.33-3.1.nor.it20261201off.x86_64.rpm",
+      "bytes": 115017,
+      "sha256": "98e23d37407d2ce90f120e7386854a7ad108c4e8066360f1a516186c334f3159",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/kronosnet/kronosnet-1.33-3.1.nor.it20261201off.x86_64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/kronosnet/x86_64/rpms/kronosnet-devel-1.33-3.1.nor.it20261201off.x86_64.rpm",
+      "bytes": 131422,
+      "sha256": "36a2b20f2c32348254f037e769b43da8500768fe1b9d30f7b3697ddeb878e213",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/kronosnet/kronosnet-devel-1.33-3.1.nor.it20261201off.x86_64.rpm"
+    }
+  ],
+  "submission": {
+    "package": "kronosnet",
+    "branch": "installed-tests/kronosnet",
+    "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "old_base": "b030eec1836d4133a5231b66971cfc898f38ce17",
+    "old_fork_head": "37a806518ff386e7b17777bc4e26acd27eb58e45",
+    "before_tree": "bd0cee8bbb8ece7b09012be0f7cd1e7e1e823180",
+    "clone_path": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/remaining_packages/repo",
+    "rebase_completed": true,
+    "format_review_changes": false,
+    "OBS_submitted": false,
+    "auto_polling_enabled": false,
+    "continue_only_after_user_wakeup": true,
+    "head": "ae6e1deac76ed812f3098c1304a5eeec216c3274",
+    "package_tree": "bd0cee8bbb8ece7b09012be0f7cd1e7e1e823180",
+    "commit_count": 1,
+    "status": "ready-to-push",
+    "spec_sha256": "ff04f54bbdfb6eeb440b9b6a08d4acaa1f73271a19ca47b67c3bbcddf2e09574",
+    "precommit_passed": true,
+    "precommit_exit": 3,
+    "commit": "ae6e1deac76ed812f3098c1304a5eeec216c3274",
+    "version": "1.33",
+    "files": [
+      {
+        "name": "kronosnet.spec",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/kronosnet/inputs/kronosnet.spec",
+        "sha256": "ff04f54bbdfb6eeb440b9b6a08d4acaa1f73271a19ca47b67c3bbcddf2e09574",
+        "md5": "160e5d1cab109ea0424e20f97bd41311",
+        "origin": "Git"
+      },
+      {
+        "name": "_service",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/kronosnet/inputs/_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5",
+        "md5": "2ec171a0c02fb8d86db7d66650a05c97",
+        "origin": "established OBS RemoteAsset service"
+      }
+    ],
+    "precommit_log": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/remaining_packages/kronosnet/precommit.log",
+    "semantic_feature_added_removed_lines_identical": true,
+    "format_review_passed": true,
+    "manual_review": "Tests bcond/options, conditional dependencies and file lists remain grouped; existing tag/section order retained; licenses remain in license group. No extra same-group blank line was introduced.",
+    "single_commit": true,
+    "DCO_signed_off_by": [],
+    "DCO_missing": true,
+    "old_new_package_inputs_equal": true,
+    "published": true,
+    "push_verified": true,
+    "publication": {
+      "package": "kronosnet",
+      "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+      "native_rebase_head": "ae6e1deac76ed812f3098c1304a5eeec216c3274",
+      "head": "ae6e1deac76ed812f3098c1304a5eeec216c3274",
+      "expected_old": "37a806518ff386e7b17777bc4e26acd27eb58e45",
+      "published": true,
+      "method": "Git Data objects + atomic GraphQL beforeOid lease",
+      "entire_tree_identical_to_native_rebase": true,
+      "author_and_message_preserved": true
+    },
+    "validation_only": false,
+    "matrix": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on"
+      }
+    ],
+    "multibuild_flavors": [],
+    "source_declarations": [
+      "#!RemoteAsset:  sha256:638fb9bb8e689fa9fbfd6b364583988b8ef6453a277d46114e807b48f8c04674",
+      "Source:         %{url}/releases/%{name}-%{version}.tar.bz2"
+    ],
+    "human_DCO_present": false,
+    "human_DCO_required_before_PR": true,
+    "project": "home:berial:installed-tests-20261126",
+    "build_results_checked": false,
+    "source_revision": "3",
+    "source_srcmd5": "bb6953b3eaf92a240346b05d10da9ba7",
+    "action": "new-source-commit",
+    "verified_files": [
+      {
+        "name": "kronosnet.spec",
+        "sha256": "ff04f54bbdfb6eeb440b9b6a08d4acaa1f73271a19ca47b67c3bbcddf2e09574"
+      },
+      {
+        "name": "_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5"
+      }
+    ],
+    "complete_raw_source_readback_verified": true,
+    "project_config_sha256": "1ba3fe290aa8992ee5cebc7bac19556fee37adaee5c77393c387e4d50b80242c",
+    "explicit_rebuild_requests": [],
+    "package_url": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/kronosnet",
+    "profiles": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64",
+        "source_revision": "3",
+        "source_srcmd5": "bb6953b3eaf92a240346b05d10da9ba7",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64/x86_64/kronosnet/_log"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "bb6953b3eaf92a240346b05d10da9ba7",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/kronosnet/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64",
+        "source_revision": "3",
+        "source_srcmd5": "bb6953b3eaf92a240346b05d10da9ba7",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64/riscv64/kronosnet/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "bb6953b3eaf92a240346b05d10da9ba7",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/kronosnet/_log"
+      }
+    ],
+    "expanded_srcmd5": "c105f9c44f23055eca355b666688dbb1",
+    "source_service": {
+      "code": "succeeded",
+      "lsrcmd5": "bb6953b3eaf92a240346b05d10da9ba7"
+    },
+    "expanded_identity_verified": true
+  },
+  "source_mapping": {
+    "package": "kronosnet",
+    "source_revision": "3",
+    "raw_srcmd5": "bb6953b3eaf92a240346b05d10da9ba7",
+    "expanded_srcmd5": "c105f9c44f23055eca355b666688dbb1",
+    "spec_sha256": "ff04f54bbdfb6eeb440b9b6a08d4acaa1f73271a19ca47b67c3bbcddf2e09574",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "bb6953b3eaf92a240346b05d10da9ba7"
+    }
+  },
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "c105f9c44f23055eca355b666688dbb1",
+        "rev": "3",
+        "bcnt": "1",
+        "versrel": "1.33-3",
+        "time": "1797421833"
+      },
+      "buildenv": {
+        "srcmd5": "c105f9c44f23055eca355b666688dbb1",
+        "verifymd5": "ff3cfd3e9e3701b2ca47967712c0ab8b",
+        "bcnt": "1",
+        "arch": "x86_64",
+        "versrel": "1.33-3"
+      },
+      "statistics": {
+        "srcmd5": "c105f9c44f23055eca355b666688dbb1",
+        "verifymd5": "ff3cfd3e9e3701b2ca47967712c0ab8b",
+        "rev": "3",
+        "jobid": "503a250e4b86dcb1c049116c8d83a8e4",
+        "hostarch": "x86_64"
+      }
+    },
+    "mapping": {
+      "package": "kronosnet",
+      "source_revision": "3",
+      "raw_srcmd5": "bb6953b3eaf92a240346b05d10da9ba7",
+      "expanded_srcmd5": "c105f9c44f23055eca355b666688dbb1",
+      "spec_sha256": "ff04f54bbdfb6eeb440b9b6a08d4acaa1f73271a19ca47b67c3bbcddf2e09574",
+      "expanded_identity_verified": true,
+      "serviceinfo": {
+        "code": "succeeded",
+        "lsrcmd5": "bb6953b3eaf92a240346b05d10da9ba7"
+      }
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/kronosnet/x86_64/rpms/kronosnet-1.33-3.1.nor.it20261201off.x86_64.rpm",
+      "name": "kronosnet",
+      "version": "1.33",
+      "release": "3.1.nor.it20261201off",
+      "arch": "x86_64",
+      "sourcerpm": "kronosnet-1.33-3.1.nor.it20261201off.src.rpm",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "libbz2.so.1.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.14)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.17)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.2.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3.2)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libcrypto.so.4()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libcrypto.so.4(OPENSSL_4.0.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "liblz4.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "liblzma.so.5()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "liblzma.so.5(XZ_5.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "liblzo2.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libnspr4.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libnss3.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libnss3.so(NSS_3.2)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libnssutil3.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libplc4.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libplds4.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libsmime3.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libssl3.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libz.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libzstd.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/0e",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/0e/a7b1fb324157fafbd0b01aaca6443d3cb3d5c6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/57",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/57/1be6a34b2eae4c7bfa906e71bc68566f54816b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/5c",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/5c/ba708d252a159584b938cdf3eb1fdb64310fe0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/6a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/6a/5d90f47b7780c1f5beb292fab1e3d413b5b447",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/75",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/75/9d78aa449af42a2dbcbf96666c1d0d2ea66a6f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/7b",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/7b/a7d0f67415293efb478283327aed0695f4a4d6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/8b",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/8b/df182d5a642639bd813b453257550b6cba6cdf",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/cf",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/cf/cdbec0ccd6837fa1a001cea6ced6d4baed8ac0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/d8",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/d8/a052dece5b00cef9f4736655774e8694a5e78b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/f4",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/f4/fbed12a6ef2cd07379eba0c47a85a03ca88eb5",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/kronosnet",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/kronosnet/compress_bzip2.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/kronosnet/compress_lz4.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/kronosnet/compress_lz4hc.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/kronosnet/compress_lzma.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/kronosnet/compress_lzo2.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/kronosnet/compress_zlib.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/kronosnet/compress_zstd.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/kronosnet/crypto_nss.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/kronosnet/crypto_openssl.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libknet.so.1",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libknet.so.1.5.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/kronosnet",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/kronosnet/README",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/kronosnet/README.licence",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/kronosnet",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/kronosnet/COPYING.applications",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/kronosnet/COPYING.libraries",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/kronosnet/COPYRIGHT",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "98e23d37407d2ce90f120e7386854a7ad108c4e8066360f1a516186c334f3159"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/kronosnet/x86_64/rpms/kronosnet-devel-1.33-3.1.nor.it20261201off.x86_64.rpm",
+      "name": "kronosnet-devel",
+      "version": "1.33",
+      "release": "3.1.nor.it20261201off",
+      "arch": "x86_64",
+      "sourcerpm": "kronosnet-1.33-3.1.nor.it20261201off.src.rpm",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "/usr/bin/pkg-config",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "kronosnet(x86-64)",
+          "version": "1.33-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "pkgconfig",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/include/libknet.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libknet.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/libknet.pc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_addrtostr.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_get_compress_list.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_get_crypto_list.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_get_transport_id_by_name.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_get_transport_list.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_get_transport_name_by_id.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_add_datafd.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_clear_stats.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_compress.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_crypto.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_crypto_rx_clear_traffic.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_crypto_set_config.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_crypto_use_config.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_enable_access_lists.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_enable_filter.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_enable_pmtud_notify.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_enable_sock_notify.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_free.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_get_channel.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_get_datafd.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_get_stats.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_get_transport_reconnect_interval.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_new.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_new_ex.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_pmtud_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_pmtud_getfreq.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_pmtud_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_pmtud_setfreq.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_remove_datafd.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_set_transport_reconnect_interval.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_setfwd.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_handle_setprio_dscp.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_add.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_enable_status_change_notify.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_get_host_list.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_get_id_by_host_name.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_get_name_by_host_id.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_get_policy.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_get_status.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_remove.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_set_name.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_host_set_policy.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_add_acl.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_clear_acl.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_clear_config.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_get_config.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_get_enable.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_get_link_list.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_get_ping_timers.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_get_pong_count.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_get_priority.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_get_status.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_insert_acl.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_rm_acl.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_set_config.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_set_enable.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_set_ping_timers.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_set_pong_count.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_link_set_priority.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_log_get_loglevel.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_log_get_loglevel_id.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_log_get_loglevel_name.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_log_get_subsystem_id.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_log_get_subsystem_name.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_log_set_loglevel.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_recv.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_send.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_send_sync.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/knet_strtoaddr.3.gz",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "36a2b20f2c32348254f037e769b43da8500768fe1b9d30f7b3697ddeb878e213"
+    }
+  ],
+  "artifact_scope": "All non-source/non-debug binary RPMs. Original build and complete binary listing preserved."
+}

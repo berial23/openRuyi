@@ -1,0 +1,103 @@
+{
+  "files": [
+    {
+      "path": "/usr/bin/kpipewireheadlesstest",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 135184,
+      "sha256": "40c5028f0b362cf4faa0f501e2b1ab2bd620c836db871264d016895af87d2310",
+      "entries": [
+        "/usr/bin/kpipewireheadlesstest"
+      ]
+    },
+    {
+      "path": "/usr/bin/recordme",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 72384,
+      "sha256": "3514f41c313f2ed878a7942e9423f9464a5fd9e23f17fba33979144cb9c00517",
+      "entries": [
+        "/usr/bin/recordme"
+      ]
+    },
+    {
+      "path": "/usr/bin/xdp-recordme",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 85456,
+      "sha256": "2fff7d4ae120c47c395e269392200b4003d66f4c7d344ecad4e93997998a14f6",
+      "entries": [
+        "/usr/bin/xdp-recordme"
+      ]
+    },
+    {
+      "path": "/usr/share/applications/org.kde.kpipewireheadlesstest.desktop",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 165,
+      "sha256": "e1cd218a3c950af01ab4df76eeedfe8b9e18d538ebec6ab2c453ad06302c7340"
+    },
+    {
+      "path": "/usr/share/applications/org.kde.recordme.desktop",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 175,
+      "sha256": "0ef8a4efae52f4215ce824d2c729f88500306d0295c67e8d921b3b2b49f3a9cf"
+    }
+  ],
+  "entries": [
+    {
+      "name": "/usr/bin/kpipewireheadlesstest",
+      "path": "/usr/bin/kpipewireheadlesstest",
+      "kind": "native",
+      "command": [
+        "/usr/bin/kpipewireheadlesstest"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "Wayland compositor with screencast protocol",
+        "PipeWire daemon and session manager",
+        "xdg-desktop-portal screencast backend",
+        "portal source selection/permission and recording output verification"
+      ],
+      "reason": "Live recording entry requires an active Wayland desktop session; --help is not counted as test execution."
+    },
+    {
+      "name": "/usr/bin/recordme",
+      "path": "/usr/bin/recordme",
+      "kind": "native",
+      "command": [
+        "/usr/bin/recordme"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "Wayland compositor with screencast protocol",
+        "PipeWire daemon and session manager",
+        "xdg-desktop-portal screencast backend",
+        "portal source selection/permission and recording output verification"
+      ],
+      "reason": "Live recording entry requires an active Wayland desktop session; --help is not counted as test execution."
+    },
+    {
+      "name": "/usr/bin/xdp-recordme",
+      "path": "/usr/bin/xdp-recordme",
+      "kind": "native",
+      "command": [
+        "/usr/bin/xdp-recordme"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "Wayland compositor with screencast protocol",
+        "PipeWire daemon and session manager",
+        "xdg-desktop-portal screencast backend",
+        "portal source selection/permission and recording output verification"
+      ],
+      "reason": "Live recording entry requires an active Wayland desktop session; --help is not counted as test execution."
+    }
+  ]
+}

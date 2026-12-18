@@ -1,0 +1,359 @@
+{
+  "package": "kpipewire",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/kpipewire/riscv64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "kpipewire",
+      "version": "6.8.2",
+      "release": "6.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "fe360f6acbe885545d3639d8f4b2b872bc56f8bd937ea9947dd0644537d1217f",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/kpipewire/riscv64-tests-on/rpms/kpipewire-6.8.2-6.1.nor.it20261201on.riscv64.rpm",
+      "file": "kpipewire-6.8.2-6.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/kpipewire-6.8.2-6.1.nor.it20261201on.riscv64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 243.135,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "kpipewire"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 2.023,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.471,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/kpipewireheadlesstest",
+        "/usr/bin/recordme",
+        "/usr/bin/xdp-recordme",
+        "/usr/share/applications/org.kde.kpipewireheadlesstest.desktop",
+        "/usr/share/applications/org.kde.recordme.desktop"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "kpipewire"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL('/usr/lib64/libKPipeWire.so.6'); print(\"library load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/kpipewireheadlesstest",
+        "/usr/bin/recordme",
+        "/usr/bin/xdp-recordme",
+        "/usr/share/applications/org.kde.kpipewireheadlesstest.desktop",
+        "/usr/share/applications/org.kde.recordme.desktop"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "kpipewire"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/bin/kpipewireheadlesstest",
+      "path": "/usr/bin/kpipewireheadlesstest",
+      "kind": "native",
+      "command": [
+        "/usr/bin/kpipewireheadlesstest"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "Wayland compositor with screencast protocol",
+        "PipeWire daemon and session manager",
+        "xdg-desktop-portal screencast backend",
+        "portal source selection/permission and recording output verification"
+      ],
+      "reason": "Live recording entry requires an active Wayland desktop session; --help is not counted as test execution."
+    },
+    {
+      "name": "/usr/bin/recordme",
+      "path": "/usr/bin/recordme",
+      "kind": "native",
+      "command": [
+        "/usr/bin/recordme"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "Wayland compositor with screencast protocol",
+        "PipeWire daemon and session manager",
+        "xdg-desktop-portal screencast backend",
+        "portal source selection/permission and recording output verification"
+      ],
+      "reason": "Live recording entry requires an active Wayland desktop session; --help is not counted as test execution."
+    },
+    {
+      "name": "/usr/bin/xdp-recordme",
+      "path": "/usr/bin/xdp-recordme",
+      "kind": "native",
+      "command": [
+        "/usr/bin/xdp-recordme"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "Wayland compositor with screencast protocol",
+        "PipeWire daemon and session manager",
+        "xdg-desktop-portal screencast backend",
+        "portal source selection/permission and recording output verification"
+      ],
+      "reason": "Live recording entry requires an active Wayland desktop session; --help is not counted as test execution."
+    }
+  ],
+  "started_at": "2026-12-16T16:19:29+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "44b5f1fd92b192d1340f0a6f1f3f06e66e883c0b6e7bfb0c3896458c7d33b286",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/bin/kpipewireheadlesstest",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 135184,
+      "sha256": "40c5028f0b362cf4faa0f501e2b1ab2bd620c836db871264d016895af87d2310",
+      "entries": [
+        "/usr/bin/kpipewireheadlesstest"
+      ]
+    },
+    {
+      "path": "/usr/bin/recordme",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 72384,
+      "sha256": "3514f41c313f2ed878a7942e9423f9464a5fd9e23f17fba33979144cb9c00517",
+      "entries": [
+        "/usr/bin/recordme"
+      ]
+    },
+    {
+      "path": "/usr/bin/xdp-recordme",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 85456,
+      "sha256": "2fff7d4ae120c47c395e269392200b4003d66f4c7d344ecad4e93997998a14f6",
+      "entries": [
+        "/usr/bin/xdp-recordme"
+      ]
+    },
+    {
+      "path": "/usr/share/applications/org.kde.kpipewireheadlesstest.desktop",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 165,
+      "sha256": "e1cd218a3c950af01ab4df76eeedfe8b9e18d538ebec6ab2c453ad06302c7340"
+    },
+    {
+      "path": "/usr/share/applications/org.kde.recordme.desktop",
+      "owner": "kpipewire",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 175,
+      "sha256": "0ef8a4efae52f4215ce824d2c729f88500306d0295c67e8d921b3b2b49f3a9cf"
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/bin/kpipewireheadlesstest",
+      "path": "/usr/bin/kpipewireheadlesstest",
+      "kind": "native",
+      "command": [
+        "/usr/bin/kpipewireheadlesstest"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "Wayland compositor with screencast protocol",
+        "PipeWire daemon and session manager",
+        "xdg-desktop-portal screencast backend",
+        "portal source selection/permission and recording output verification"
+      ],
+      "reason": "Live recording entry requires an active Wayland desktop session; --help is not counted as test execution."
+    },
+    {
+      "name": "/usr/bin/recordme",
+      "path": "/usr/bin/recordme",
+      "kind": "native",
+      "command": [
+        "/usr/bin/recordme"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "Wayland compositor with screencast protocol",
+        "PipeWire daemon and session manager",
+        "xdg-desktop-portal screencast backend",
+        "portal source selection/permission and recording output verification"
+      ],
+      "reason": "Live recording entry requires an active Wayland desktop session; --help is not counted as test execution."
+    },
+    {
+      "name": "/usr/bin/xdp-recordme",
+      "path": "/usr/bin/xdp-recordme",
+      "kind": "native",
+      "command": [
+        "/usr/bin/xdp-recordme"
+      ],
+      "status": "BLOCKED_ENVIRONMENT",
+      "prerequisites": [
+        "Wayland compositor with screencast protocol",
+        "PipeWire daemon and session manager",
+        "xdg-desktop-portal screencast backend",
+        "portal source selection/permission and recording output verification"
+      ],
+      "reason": "Live recording entry requires an active Wayland desktop session; --help is not counted as test execution."
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "status": "COMPLETE_WITH_BLOCKERS",
+  "entry_counts": {
+    "BLOCKED_ENVIRONMENT": 3
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-16T16:23:36+0000"
+}

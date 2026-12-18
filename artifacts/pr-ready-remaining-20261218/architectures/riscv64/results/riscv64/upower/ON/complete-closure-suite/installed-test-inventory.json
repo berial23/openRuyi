@@ -1,0 +1,108 @@
+{
+  "files": [
+    {
+      "path": "/usr/libexec/installed-tests/upower/integration-test.py",
+      "owner": "upower",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 215090,
+      "sha256": "ec92abd707238f31b20d821d5363989d653e4ca4f8ae95e80589d5540130c839",
+      "entries": [
+        "/usr/share/installed-tests/upower/upower-integration.test",
+        "/usr/share/installed-tests/upower/upower-integration.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/output_checker.py",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 6745,
+      "sha256": "97b71cb5b22a89730d5769e3246e39f0f16d4265591ab22e64a3893347d55efb"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/logitech-g903.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 28875,
+      "sha256": "ca5839b17b01464977ef2bffccc7ae989a534d975324b7e3b3b019c3d886d667"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/steelseries-headset.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 9539,
+      "sha256": "44874d74d43eb70f8283a1f6cf45b8f7c61a93b950d096bc168454f6b8f4d3f5"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/usb-headset.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 10655,
+      "sha256": "381a4d02d308f3307b25f65a6431980c5c22def42c3dc033a505cc548e1fd55b"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-bluetooth-active.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 10243,
+      "sha256": "b54732d80c35312e90253fb34b9d3c9132694273c6a451a79f743ba7c42db48c"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-dongle-active.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 13267,
+      "sha256": "9fad6d09bdb79ed0a7ed5e060f450b711315d79e978308a82be8e0657d565145"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-dongle-waiting.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 4499,
+      "sha256": "dd5fa1f728643f36a4aecd99120196a257d8f23f140c33b7014a73a2d59d08d9"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-pen-digitiser.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 6115,
+      "sha256": "91b94ced105142aaa3cb0d235934390783c1feba23529e371ce5bab205879ab5"
+    },
+    {
+      "path": "/usr/share/installed-tests/upower/upower-integration.test",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 81,
+      "sha256": "a02a36c025ea377690114d74cbdc0805ef38f671b1705eefdae40df9807e5a37",
+      "entries": [
+        "/usr/share/installed-tests/upower/upower-integration.test"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "name": "/usr/share/installed-tests/upower/upower-integration.test",
+      "path": "/usr/share/installed-tests/upower/upower-integration.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/upower/integration-test.py"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/upower/integration-test.py"
+      }
+    }
+  ]
+}

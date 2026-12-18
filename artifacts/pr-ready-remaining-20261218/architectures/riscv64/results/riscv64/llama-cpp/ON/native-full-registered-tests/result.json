@@ -1,0 +1,3125 @@
+{
+  "package": "llama-cpp",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/architectures/riscv64/native-builds/riscv64/llama-cpp/ON/manifest.json",
+  "rpms": [
+    {
+      "name": "llama-cpp",
+      "version": "0.4.1",
+      "release": "1.nor.it20261217nativeon",
+      "arch": "riscv64",
+      "sha256": "d47da97472f43ab1051883e6b5c2a460ee9d63fcd24e37b86876ffa2a2dc91bd",
+      "rpm": "build/installed-tests-24-validation-20261217/architectures/riscv64/native-builds/riscv64/llama-cpp/ON/rpms/llama-cpp-0.4.1-1.nor.it20261217nativeon.riscv64.rpm",
+      "file": "llama-cpp-0.4.1-1.nor.it20261217nativeon.riscv64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/llama-cpp-0.4.1-1.nor.it20261217nativeon.riscv64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 8.339,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "llama-cpp"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.036,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.319,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/test-alloc",
+        "/usr/bin/test-arg-parser",
+        "/usr/bin/test-autorelease",
+        "/usr/bin/test-backend-ops",
+        "/usr/bin/test-backend-sampler",
+        "/usr/bin/test-batch-alloc",
+        "/usr/bin/test-chat",
+        "/usr/bin/test-chat-analysis",
+        "/usr/bin/test-chat-auto-parser",
+        "/usr/bin/test-chat-peg-parser",
+        "/usr/bin/test-chat-template",
+        "/usr/bin/test-export-graph-ops",
+        "/usr/bin/test-fusion",
+        "/usr/bin/test-gbnf-validator",
+        "/usr/bin/test-gguf",
+        "/usr/bin/test-grammar-integration",
+        "/usr/bin/test-grammar-parser",
+        "/usr/bin/test-jinja",
+        "/usr/bin/test-json-schema",
+        "/usr/bin/test-json-schema-to-grammar",
+        "/usr/bin/test-llama-archs",
+        "/usr/bin/test-llama-grammar",
+        "/usr/bin/test-log",
+        "/usr/bin/test-model-load-cancel",
+        "/usr/bin/test-model-resolution",
+        "/usr/bin/test-mtmd-c-api",
+        "/usr/bin/test-mtmd-impl",
+        "/usr/bin/test-opt",
+        "/usr/bin/test-peg-parser",
+        "/usr/bin/test-quant-type-selection",
+        "/usr/bin/test-reasoning-budget",
+        "/usr/bin/test-recurrent-state-rollback",
+        "/usr/bin/test-sampling",
+        "/usr/bin/test-save-load-state",
+        "/usr/bin/test-state-restore-fragmented",
+        "/usr/bin/test-thread-safety",
+        "/usr/bin/test-tokenizer-0",
+        "/usr/bin/test-tokenizer-1-bpe",
+        "/usr/bin/test-tokenizer-1-spm",
+        "/usr/bin/test-unicode"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "llama-cpp"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "/usr/bin/llama-cli",
+        "--version"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.07,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/test-alloc",
+        "/usr/bin/test-arg-parser",
+        "/usr/bin/test-autorelease",
+        "/usr/bin/test-backend-ops",
+        "/usr/bin/test-backend-sampler",
+        "/usr/bin/test-batch-alloc",
+        "/usr/bin/test-chat",
+        "/usr/bin/test-chat-analysis",
+        "/usr/bin/test-chat-auto-parser",
+        "/usr/bin/test-chat-peg-parser",
+        "/usr/bin/test-chat-template",
+        "/usr/bin/test-export-graph-ops",
+        "/usr/bin/test-fusion",
+        "/usr/bin/test-gbnf-validator",
+        "/usr/bin/test-gguf",
+        "/usr/bin/test-grammar-integration",
+        "/usr/bin/test-grammar-parser",
+        "/usr/bin/test-jinja",
+        "/usr/bin/test-json-schema",
+        "/usr/bin/test-json-schema-to-grammar",
+        "/usr/bin/test-llama-archs",
+        "/usr/bin/test-llama-grammar",
+        "/usr/bin/test-log",
+        "/usr/bin/test-model-load-cancel",
+        "/usr/bin/test-model-resolution",
+        "/usr/bin/test-mtmd-c-api",
+        "/usr/bin/test-mtmd-impl",
+        "/usr/bin/test-opt",
+        "/usr/bin/test-peg-parser",
+        "/usr/bin/test-quant-type-selection",
+        "/usr/bin/test-reasoning-budget",
+        "/usr/bin/test-recurrent-state-rollback",
+        "/usr/bin/test-sampling",
+        "/usr/bin/test-save-load-state",
+        "/usr/bin/test-state-restore-fragmented",
+        "/usr/bin/test-thread-safety",
+        "/usr/bin/test-tokenizer-0",
+        "/usr/bin/test-tokenizer-1-bpe",
+        "/usr/bin/test-tokenizer-1-spm",
+        "/usr/bin/test-unicode"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "llama-cpp"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "generate-upstream-dummy-models",
+      "command": [
+        "/usr/bin/test-llama-archs",
+        "-o",
+        "/tmp/tester/test-models"
+      ],
+      "exit_code": 255,
+      "timeout": false,
+      "seconds": 0.024,
+      "log": "generate-upstream-dummy-models.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "/usr/bin/test-alloc"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.014,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "/usr/bin/test-arg-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 4.129,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "/usr/bin/test-autorelease"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.023,
+      "log": "entry-00002.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00003",
+      "command": [
+        "/usr/bin/test-backend-ops"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.071,
+      "log": "entry-00003.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00004",
+      "command": [
+        "/usr/bin/test-backend-sampler"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.023,
+      "log": "entry-00004.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00005",
+      "command": [
+        "/usr/bin/test-batch-alloc"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.023,
+      "log": "entry-00005.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00006",
+      "command": [
+        "/usr/bin/test-chat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 14.148,
+      "log": "entry-00006.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00007",
+      "command": [
+        "/usr/bin/test-chat-analysis"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.073,
+      "log": "entry-00007.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00008",
+      "command": [
+        "/usr/bin/test-chat-auto-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 2.424,
+      "log": "entry-00008.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00009",
+      "command": [
+        "/usr/bin/test-chat-peg-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.171,
+      "log": "entry-00009.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00010",
+      "command": [
+        "/usr/bin/test-chat-template"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.421,
+      "log": "entry-00010.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00011",
+      "command": [
+        "/usr/bin/test-export-graph-ops",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.221,
+      "log": "entry-00011.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00013",
+      "command": [
+        "/usr/bin/test-gbnf-validator",
+        "grammars/json.gbnf",
+        "/tmp/tester/grammar-input.json"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.015,
+      "log": "entry-00013.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00014",
+      "command": [
+        "/usr/bin/test-gguf"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.371,
+      "log": "entry-00014.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00015",
+      "command": [
+        "/usr/bin/test-grammar-integration"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.071,
+      "log": "entry-00015.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00016",
+      "command": [
+        "/usr/bin/test-grammar-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.015,
+      "log": "entry-00016.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00017",
+      "command": [
+        "/usr/bin/test-jinja"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.371,
+      "log": "entry-00017.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00018",
+      "command": [
+        "/usr/bin/test-json-schema"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.023,
+      "log": "entry-00018.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00019",
+      "command": [
+        "/usr/bin/test-json-schema-to-grammar"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.039,
+      "log": "entry-00019.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00021",
+      "command": [
+        "/usr/bin/test-llama-grammar"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.015,
+      "log": "entry-00021.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00022",
+      "command": [
+        "/usr/bin/test-log"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.071,
+      "log": "entry-00022.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00023",
+      "command": [
+        "/usr/bin/test-model-load-cancel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.023,
+      "log": "entry-00023.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00024",
+      "command": [
+        "/usr/bin/test-model-resolution"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.221,
+      "log": "entry-00024.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00025",
+      "command": [
+        "/usr/bin/test-mtmd-c-api"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.015,
+      "log": "entry-00025.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00026",
+      "command": [
+        "/usr/bin/test-mtmd-impl"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.023,
+      "log": "entry-00026.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00027",
+      "command": [
+        "/usr/bin/test-opt"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.121,
+      "log": "entry-00027.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00028",
+      "command": [
+        "/usr/bin/test-peg-parser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.121,
+      "log": "entry-00028.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00029",
+      "command": [
+        "/usr/bin/test-quant-type-selection"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 309.311,
+      "log": "entry-00029.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00030",
+      "command": [
+        "/usr/bin/test-reasoning-budget"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.022,
+      "log": "entry-00030.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00032",
+      "command": [
+        "/usr/bin/test-sampling"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 2.426,
+      "log": "entry-00032.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00034",
+      "command": [
+        "/usr/bin/test-state-restore-fragmented",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-b",
+        "256"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.472,
+      "log": "entry-00034.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00035",
+      "command": [
+        "/usr/bin/test-thread-safety",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-ngl",
+        "0",
+        "-p",
+        "The meaning of life is",
+        "-n",
+        "128",
+        "-c",
+        "256",
+        "-ub",
+        "32",
+        "-np",
+        "4"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 3.997,
+      "log": "entry-00035.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00036",
+      "command": [
+        "python3",
+        "-c",
+        "import json,subprocess,sys,pathlib\nrows=[]\nfor model in json.loads(sys.argv[1]):\n command=['/usr/bin/test-tokenizer-0',model];print('COMMAND',json.dumps(command),flush=True)\n child=subprocess.run(command);row={'command':command,'exit_code':child.returncode};rows.append(row);print('RESULT',json.dumps(row),flush=True)\npathlib.Path('/tmp/tester/tokenizer-case-results.json').write_text(json.dumps(rows,indent=2)+'\\n');sys.exit(0 if all(r['exit_code']==0 for r in rows) else 1)\n",
+        "[\"models/ggml-vocab-bert-bge.gguf\", \"models/ggml-vocab-command-r.gguf\", \"models/ggml-vocab-deepseek-coder.gguf\", \"models/ggml-vocab-deepseek-llm.gguf\", \"models/ggml-vocab-falcon.gguf\", \"models/ggml-vocab-gemma-4.gguf\", \"models/ggml-vocab-gpt-2.gguf\", \"models/ggml-vocab-llama-bpe.gguf\", \"models/ggml-vocab-llama-spm.gguf\", \"models/ggml-vocab-mpt.gguf\", \"models/ggml-vocab-phi-3.gguf\", \"models/ggml-vocab-qwen2.gguf\", \"models/ggml-vocab-qwen35.gguf\", \"models/ggml-vocab-refact.gguf\", \"models/ggml-vocab-starcoder.gguf\"]"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 9.451,
+      "log": "entry-00036.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00037",
+      "command": [
+        "/usr/bin/test-tokenizer-1-bpe",
+        "models/ggml-vocab-gpt-2.gguf"
+      ],
+      "exit_code": 2,
+      "timeout": false,
+      "seconds": 0.322,
+      "log": "entry-00037.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00038",
+      "command": [
+        "/usr/bin/test-tokenizer-1-spm",
+        "models/ggml-vocab-llama-spm.gguf"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.648,
+      "log": "entry-00038.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00039",
+      "command": [
+        "/usr/bin/test-unicode"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.015,
+      "log": "entry-00039.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/bin/test-alloc",
+      "path": "/usr/bin/test-alloc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-alloc"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00000.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "193458176",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-arg-parser",
+      "path": "/usr/bin/test-arg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-arg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 4.129,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-autorelease",
+      "path": "/usr/bin/test-autorelease",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-autorelease"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00002.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-backend-ops",
+      "path": "/usr/bin/test-backend-ops",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-backend-ops"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.071,
+      "log": "entry-00003.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-backend-sampler",
+      "path": "/usr/bin/test-backend-sampler",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-backend-sampler"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00004.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-batch-alloc",
+      "path": "/usr/bin/test-batch-alloc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-batch-alloc"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00005.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat",
+      "path": "/usr/bin/test-chat",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 14.148,
+      "log": "entry-00006.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-analysis",
+      "path": "/usr/bin/test-chat-analysis",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-analysis"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.073,
+      "log": "entry-00007.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-auto-parser",
+      "path": "/usr/bin/test-chat-auto-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-auto-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 2.424,
+      "log": "entry-00008.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-peg-parser",
+      "path": "/usr/bin/test-chat-peg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-peg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.171,
+      "log": "entry-00009.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-template",
+      "path": "/usr/bin/test-chat-template",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-template"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.421,
+      "log": "entry-00010.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-export-graph-ops",
+      "path": "/usr/bin/test-export-graph-ops",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-export-graph-ops",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.221,
+      "log": "entry-00011.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-fusion",
+      "path": "/usr/bin/test-fusion",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-fusion"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "reference fusion baseline CSV for CPU or the actual target device",
+        "matching generated test models; supplied by the native installed model generator"
+      ],
+      "reason": "Fusion regression checking requires a trusted device-specific baseline CSV; generating it from the binary under test cannot establish a regression result."
+    },
+    {
+      "name": "/usr/bin/test-gbnf-validator",
+      "path": "/usr/bin/test-gbnf-validator",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-gbnf-validator",
+        "grammars/json.gbnf",
+        "/tmp/tester/grammar-input.json"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00013.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-gguf",
+      "path": "/usr/bin/test-gguf",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-gguf"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.371,
+      "log": "entry-00014.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-grammar-integration",
+      "path": "/usr/bin/test-grammar-integration",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-grammar-integration"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.071,
+      "log": "entry-00015.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-grammar-parser",
+      "path": "/usr/bin/test-grammar-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-grammar-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00016.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-jinja",
+      "path": "/usr/bin/test-jinja",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-jinja"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.371,
+      "log": "entry-00017.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-json-schema",
+      "path": "/usr/bin/test-json-schema",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-json-schema"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00018.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-json-schema-to-grammar",
+      "path": "/usr/bin/test-json-schema-to-grammar",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-json-schema-to-grammar"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.039,
+      "log": "entry-00019.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-llama-archs",
+      "path": "/usr/bin/test-llama-archs",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-llama-archs",
+        "-o",
+        "/tmp/tester/test-models"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 255,
+      "seconds": 0.024,
+      "log": "generate-upstream-dummy-models.log",
+      "reason": "Installed test-llama-archs reports no backends loaded in GGML_BACKEND_DL mode."
+    },
+    {
+      "name": "/usr/bin/test-llama-grammar",
+      "path": "/usr/bin/test-llama-grammar",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-llama-grammar"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00021.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-log",
+      "path": "/usr/bin/test-log",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-log"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.071,
+      "log": "entry-00022.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-model-load-cancel",
+      "path": "/usr/bin/test-model-load-cancel",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-model-load-cancel"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00023.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-model-resolution",
+      "path": "/usr/bin/test-model-resolution",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-model-resolution"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.221,
+      "log": "entry-00024.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-mtmd-c-api",
+      "path": "/usr/bin/test-mtmd-c-api",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-mtmd-c-api"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00025.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-mtmd-impl",
+      "path": "/usr/bin/test-mtmd-impl",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-mtmd-impl"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00026.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-opt",
+      "path": "/usr/bin/test-opt",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-opt"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.121,
+      "log": "entry-00027.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-peg-parser",
+      "path": "/usr/bin/test-peg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-peg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.121,
+      "log": "entry-00028.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-quant-type-selection",
+      "path": "/usr/bin/test-quant-type-selection",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-quant-type-selection"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 309.311,
+      "log": "entry-00029.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-reasoning-budget",
+      "path": "/usr/bin/test-reasoning-budget",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-reasoning-budget"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.022,
+      "log": "entry-00030.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-recurrent-state-rollback",
+      "path": "/usr/bin/test-recurrent-state-rollback",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-c",
+        "import subprocess,sys;rc=0\nfor n in [\"qwen35-dense.gguf\",\"nemotron_h-dense.gguf\",\"deepseek4-moe.gguf\",\"kimi-k3-moe.gguf\"]:\n p=sys.argv[2]+\"/\"+n;print(\"RECURRENT MODEL\",p,flush=True);c=subprocess.run([sys.argv[1],\"-m\",p,\"-t\",\"2\"]);rc=rc or c.returncode\nsys.exit(rc)",
+        "/usr/bin/test-recurrent-state-rollback",
+        "/tmp/tester/test-models"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "qwen35-dense.gguf",
+        "nemotron_h-dense.gguf",
+        "deepseek4-moe.gguf",
+        "kimi-k3-moe.gguf",
+        "working installed test-llama-archs -o generator"
+      ],
+      "reason": "The installed dummy model generator failed; the four exact upstream recurrent model fixtures are unavailable."
+    },
+    {
+      "name": "/usr/bin/test-sampling",
+      "path": "/usr/bin/test-sampling",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-sampling"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 2.426,
+      "log": "entry-00032.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-save-load-state",
+      "path": "/usr/bin/test-save-load-state",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-save-load-state",
+        "--models",
+        "/tmp/tester/test-models",
+        "-t",
+        "2"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "generated .gguf model directory from test-llama-archs -o",
+        "working dynamic backend initialization in that installed generator; raw failure preserved"
+      ],
+      "reason": "The installed upstream dummy model generator failed before producing the required architecture corpus."
+    },
+    {
+      "name": "/usr/bin/test-state-restore-fragmented",
+      "path": "/usr/bin/test-state-restore-fragmented",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-state-restore-fragmented",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-b",
+        "256"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.472,
+      "log": "entry-00034.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "222257152",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-thread-safety",
+      "path": "/usr/bin/test-thread-safety",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-thread-safety",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-ngl",
+        "0",
+        "-p",
+        "The meaning of life is",
+        "-n",
+        "128",
+        "-c",
+        "256",
+        "-ub",
+        "32",
+        "-np",
+        "4"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 3.997,
+      "log": "entry-00035.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "266706944",
+        "pids_peak": "20"
+      }
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-0",
+      "path": "/usr/bin/test-tokenizer-0",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-c",
+        "import json,subprocess,sys,pathlib\nrows=[]\nfor model in json.loads(sys.argv[1]):\n command=['/usr/bin/test-tokenizer-0',model];print('COMMAND',json.dumps(command),flush=True)\n child=subprocess.run(command);row={'command':command,'exit_code':child.returncode};rows.append(row);print('RESULT',json.dumps(row),flush=True)\npathlib.Path('/tmp/tester/tokenizer-case-results.json').write_text(json.dumps(rows,indent=2)+'\\n');sys.exit(0 if all(r['exit_code']==0 for r in rows) else 1)\n",
+        "[\"models/ggml-vocab-bert-bge.gguf\", \"models/ggml-vocab-command-r.gguf\", \"models/ggml-vocab-deepseek-coder.gguf\", \"models/ggml-vocab-deepseek-llm.gguf\", \"models/ggml-vocab-falcon.gguf\", \"models/ggml-vocab-gemma-4.gguf\", \"models/ggml-vocab-gpt-2.gguf\", \"models/ggml-vocab-llama-bpe.gguf\", \"models/ggml-vocab-llama-spm.gguf\", \"models/ggml-vocab-mpt.gguf\", \"models/ggml-vocab-phi-3.gguf\", \"models/ggml-vocab-qwen2.gguf\", \"models/ggml-vocab-qwen35.gguf\", \"models/ggml-vocab-refact.gguf\", \"models/ggml-vocab-starcoder.gguf\"]"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 9.451,
+      "log": "entry-00036.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "326631424",
+        "pids_peak": "20"
+      },
+      "subcases": [
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-bert-bge.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-command-r.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-deepseek-coder.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-deepseek-llm.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-falcon.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-gemma-4.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-gpt-2.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-llama-bpe.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-llama-spm.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-mpt.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-phi-3.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-qwen2.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-qwen35.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-refact.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-starcoder.gguf"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "registered_case_count": 15
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-1-bpe",
+      "path": "/usr/bin/test-tokenizer-1-bpe",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-tokenizer-1-bpe",
+        "models/ggml-vocab-gpt-2.gguf"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 2,
+      "seconds": 0.322,
+      "log": "entry-00037.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "326631424",
+        "pids_peak": "20"
+      },
+      "diagnostic_tail": "load: token to piece cache size = 0.3060 MB\nprint_info: arch                  = gpt2\nprint_info: vocab_only            = 1\nprint_info: no_alloc              = 0\nprint_info: vocab type            = BPE\nprint_info: n_vocab               = 50257\nprint_info: n_merges              = 50000\nprint_info: BOS token             = 50256 '<|endoftext|>'\nprint_info: EOS token             = 50256 '<|endoftext|>'\nprint_info: EOT token             = 50256 '<|endoftext|>'\nprint_info: LF token              = 198 'Ċ'\nprint_info: EOG token             = 50256 '<|endoftext|>'\nprint_info: max token length      = 256\nllama_model_load: vocab only - skipping tensors\nllama_context: constructing llama_context\nllama_context: n_seq_max             = 1\nllama_context: n_ctx                 = 512\nllama_context: n_ctx_seq             = 512\nllama_context: n_batch               = 512\nllama_context: n_ubatch              = 512\nllama_context: causal_attn           = 1\nllama_context: flash_attn            = auto\nllama_context: kv_unified            = false\nllama_context: freq_base             = 0.0\nllama_context: freq_scale            = 1\nllama_context: n_rs_seq              = 0\nllama_context: n_outputs_max         = 512\nllama_context: n_outputs_max_per_seq = 1\nllama_context: n_ctx_seq (512) > n_ctx_train (0) -- possible training context overflow\nmain : error: token 94 detokenizes to '�'(1) but tokenization of this detokenizes to '�'(3)"
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-1-spm",
+      "path": "/usr/bin/test-tokenizer-1-spm",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-tokenizer-1-spm",
+        "models/ggml-vocab-llama-spm.gguf"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.648,
+      "log": "entry-00038.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "326631424",
+        "pids_peak": "20"
+      }
+    },
+    {
+      "name": "/usr/bin/test-unicode",
+      "path": "/usr/bin/test-unicode",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-unicode"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00039.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "326631424",
+        "pids_peak": "20"
+      }
+    }
+  ],
+  "started_at": "2026-12-17T11:39:17+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "bbfa09874ec0e2eea7c5544775d42f5917eb4c081f47ad5d775e0ebc6089a389",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/bin/test-alloc",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 26648,
+      "sha256": "ffc238b4637d10a626aada2dda43113ba94a1d9563702a95b4986c294292670d",
+      "entries": [
+        "/usr/bin/test-alloc"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-arg-parser",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 59520,
+      "sha256": "32da4d9e302202ee99fc62b3165b646802083bd4313b8014830eeac32a0aac3c",
+      "entries": [
+        "/usr/bin/test-arg-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-autorelease",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 10344,
+      "sha256": "f3847f37bbc97e777465a8082ef4292c5e32ef34abacab940bf35329ab95cd28",
+      "entries": [
+        "/usr/bin/test-autorelease"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-backend-ops",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 956624,
+      "sha256": "c8ee1862cc20c4fb494776acd26e36a06f975cfa6bf6378a4722aebc53581b87",
+      "entries": [
+        "/usr/bin/test-backend-ops"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-backend-sampler",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 108936,
+      "sha256": "c2c62760a152fc549127fe5aac27e30cd06182a62d957a1d6a13883030169694",
+      "entries": [
+        "/usr/bin/test-backend-sampler"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-batch-alloc",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 198776,
+      "sha256": "b62b21283051d23e18c9139ef8da68c3090a3bd4c0d45907acd32fab1492bd8e",
+      "entries": [
+        "/usr/bin/test-batch-alloc"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 625016,
+      "sha256": "2ffe361534cd0e54680f12b3d21a5d0a52bb97dfe471dbef4a20b4c2028d6299",
+      "entries": [
+        "/usr/bin/test-chat"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat-analysis",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 92280,
+      "sha256": "5bf843677c2058095be07bdac8160907ff49687e76e13356d904afe0c4404af5",
+      "entries": [
+        "/usr/bin/test-chat-analysis"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat-auto-parser",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 432256,
+      "sha256": "01da929c0e221777da81b7d6b6379d3ca9e3a9e270c2fa18149c727b95a5307e",
+      "entries": [
+        "/usr/bin/test-chat-auto-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat-peg-parser",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 333952,
+      "sha256": "78d86a97f29fa659992202194280d31a1a2389534e04997ac7f239432d8bb31c",
+      "entries": [
+        "/usr/bin/test-chat-peg-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-chat-template",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 145528,
+      "sha256": "5ab18c1eaf3d3f72d96720c83ebf8e2e39c385574f524e031dc4012f9f58d694",
+      "entries": [
+        "/usr/bin/test-chat-template"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-export-graph-ops",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 141440,
+      "sha256": "c620e66e5b3b5de7dc5ccaf7040a42e826e3e444d0ad2c7c5a18598382e0ad6d",
+      "entries": [
+        "/usr/bin/test-export-graph-ops"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-fusion",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 59432,
+      "sha256": "754e006fef6dd89e13f2808cba7d0976e1f1c2ab7bcdf2ad9aead4f59079cdfb",
+      "entries": [
+        "/usr/bin/test-fusion"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-gbnf-validator",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 18464,
+      "sha256": "ca539c64cfc6cebd039902196a31341816a6143a357f1551b2860c8820962f3f",
+      "entries": [
+        "/usr/bin/test-gbnf-validator"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-gguf",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 59424,
+      "sha256": "0138ce71a94ca24399ee61cd74ece01e4f02aabe5d65a724aaf12e1a2a1fd988",
+      "entries": [
+        "/usr/bin/test-gguf"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-grammar-integration",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 84104,
+      "sha256": "cd113f731691746a70f4498eeffc35779764af26d222ff116a851d890bc5168b",
+      "entries": [
+        "/usr/bin/test-grammar-integration"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-grammar-parser",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 26656,
+      "sha256": "9bc9473e371f6f07d907f7bb98c937a06dac6a663e71e0d52f3fd77bc57d472c",
+      "entries": [
+        "/usr/bin/test-grammar-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-jinja",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 432248,
+      "sha256": "1e80e4a87e771c65876afce9a0db72bde0b032bb166a73a49276d61840c4591e",
+      "entries": [
+        "/usr/bin/test-jinja"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-json-schema",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 231552,
+      "sha256": "cb80ac444679e8877b333ee380625cba583af3d8103d7cdac0684989c6e395ac",
+      "entries": [
+        "/usr/bin/test-json-schema"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-json-schema-to-grammar",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 190616,
+      "sha256": "02fbfb5cf22de66965bf81af57dc875c9f7a485d86d066ce35d23cf0493a02f5",
+      "entries": [
+        "/usr/bin/test-json-schema-to-grammar"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-llama-archs",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 51248,
+      "sha256": "5477a9300d32762a09adaff0057449261026897932282e1066ef20500bd5cd08",
+      "entries": [
+        "/usr/bin/test-llama-archs"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-llama-grammar",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 26664,
+      "sha256": "19ff28b4ea6d7aae15ec95739278c76ad4b96f3241e47fbb970518b2709f43fc",
+      "entries": [
+        "/usr/bin/test-llama-grammar"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-log",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 10336,
+      "sha256": "ab7f26d354746ec4c0da53e7379924fb77958d6fc5941de1391f4a982fc3ecd4",
+      "entries": [
+        "/usr/bin/test-log"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-model-load-cancel",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 6088,
+      "sha256": "9f54ede0e0b339fcce2f8d50e96e3b36336b9577302f8c89e49887124ddf0b95",
+      "entries": [
+        "/usr/bin/test-model-load-cancel"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-model-resolution",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 92312,
+      "sha256": "12c5056b288ca2df42181e4928033e1f3ced648ea1d684f932efb7e7fdcea0b8",
+      "entries": [
+        "/usr/bin/test-model-resolution"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-mtmd-c-api",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 10176,
+      "sha256": "ea03c54e5ab0768393ee02c74efd8bb9fdef919fdd181f566697238f2c62731a",
+      "entries": [
+        "/usr/bin/test-mtmd-c-api"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-mtmd-impl",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 145528,
+      "sha256": "a91521e321de7b55a91c9c939a1b6c3c60be0f4cbed942f14d1aed716b82277d",
+      "entries": [
+        "/usr/bin/test-mtmd-impl"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-opt",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 43032,
+      "sha256": "75653297390153858353c541e7a3f695f8aefd722bdb6a5f01550084829703d1",
+      "entries": [
+        "/usr/bin/test-opt"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-peg-parser",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 546936,
+      "sha256": "6b54a846b2a10b0dc984503437a51c3aa59b9b373e690dd6423ef96f84d52674",
+      "entries": [
+        "/usr/bin/test-peg-parser"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-quant-type-selection",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 141440,
+      "sha256": "b746c5656b9cdaa887ee254325cc88c4b0332371d11807d9de4c33aab7596a02",
+      "entries": [
+        "/usr/bin/test-quant-type-selection"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-reasoning-budget",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 30752,
+      "sha256": "4f64495fe1c4eef729077848f700a77ed1759c41ac226b5be4eefdb83b89add2",
+      "entries": [
+        "/usr/bin/test-reasoning-budget"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-recurrent-state-rollback",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 39032,
+      "sha256": "c52a92de024854e18f40043882c7676d7c993fc4de6b16910ca8861d8b08b833",
+      "entries": [
+        "/usr/bin/test-recurrent-state-rollback"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-sampling",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 34840,
+      "sha256": "ba243162b64a45cd7a1ccde8f125bd4f16d2b354abc0c11b399877c6dcbe4b0d",
+      "entries": [
+        "/usr/bin/test-sampling"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-save-load-state",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 75896,
+      "sha256": "51f0cf27d8c0aacfbf537dbab9776d8c0fd7e9eb4e94f9f3d2e8aee827730d5e",
+      "entries": [
+        "/usr/bin/test-save-load-state"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-state-restore-fragmented",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 26744,
+      "sha256": "494fa866f19e40fcbdf86f098d4975c5b250e63257a453b63060eb08eb4a4c40",
+      "entries": [
+        "/usr/bin/test-state-restore-fragmented"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-thread-safety",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 30824,
+      "sha256": "e51abcea1a5bff5f75132013a32576ef7f19a2e48e80f21918d417728d34debb",
+      "entries": [
+        "/usr/bin/test-thread-safety"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-tokenizer-0",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 30832,
+      "sha256": "4670cdcd6bb2e3bf51858108be549cecbc0bc21d5d9afdd21142c0d55a2e092b",
+      "entries": [
+        "/usr/bin/test-tokenizer-0"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-tokenizer-1-bpe",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14464,
+      "sha256": "703f8394322d95a00c19515c7a0c231c14e284578f4d6cffcebe748f06b54e9b",
+      "entries": [
+        "/usr/bin/test-tokenizer-1-bpe"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-tokenizer-1-spm",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14448,
+      "sha256": "3ebb701c6207cca5ea309c55614f78de116f4c0235b89b3619a08a992729f44f",
+      "entries": [
+        "/usr/bin/test-tokenizer-1-spm"
+      ]
+    },
+    {
+      "path": "/usr/bin/test-unicode",
+      "owner": "llama-cpp",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 10344,
+      "sha256": "929a27c0b389bb7643c9bc5865085190b663a798df07e33f2f54d5ae5bacf2a2",
+      "entries": [
+        "/usr/bin/test-unicode"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/bin/test-alloc",
+      "path": "/usr/bin/test-alloc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-alloc"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00000.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "193458176",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-arg-parser",
+      "path": "/usr/bin/test-arg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-arg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 4.129,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-autorelease",
+      "path": "/usr/bin/test-autorelease",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-autorelease"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00002.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-backend-ops",
+      "path": "/usr/bin/test-backend-ops",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-backend-ops"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.071,
+      "log": "entry-00003.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-backend-sampler",
+      "path": "/usr/bin/test-backend-sampler",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-backend-sampler"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00004.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-batch-alloc",
+      "path": "/usr/bin/test-batch-alloc",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-batch-alloc"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00005.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195334144",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat",
+      "path": "/usr/bin/test-chat",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 14.148,
+      "log": "entry-00006.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-analysis",
+      "path": "/usr/bin/test-chat-analysis",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-analysis"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.073,
+      "log": "entry-00007.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-auto-parser",
+      "path": "/usr/bin/test-chat-auto-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-auto-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 2.424,
+      "log": "entry-00008.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-peg-parser",
+      "path": "/usr/bin/test-chat-peg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-peg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.171,
+      "log": "entry-00009.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-chat-template",
+      "path": "/usr/bin/test-chat-template",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-chat-template"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.421,
+      "log": "entry-00010.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "195657728",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-export-graph-ops",
+      "path": "/usr/bin/test-export-graph-ops",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-export-graph-ops",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.221,
+      "log": "entry-00011.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-fusion",
+      "path": "/usr/bin/test-fusion",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-fusion"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "reference fusion baseline CSV for CPU or the actual target device",
+        "matching generated test models; supplied by the native installed model generator"
+      ],
+      "reason": "Fusion regression checking requires a trusted device-specific baseline CSV; generating it from the binary under test cannot establish a regression result."
+    },
+    {
+      "name": "/usr/bin/test-gbnf-validator",
+      "path": "/usr/bin/test-gbnf-validator",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-gbnf-validator",
+        "grammars/json.gbnf",
+        "/tmp/tester/grammar-input.json"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00013.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-gguf",
+      "path": "/usr/bin/test-gguf",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-gguf"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.371,
+      "log": "entry-00014.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-grammar-integration",
+      "path": "/usr/bin/test-grammar-integration",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-grammar-integration"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.071,
+      "log": "entry-00015.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-grammar-parser",
+      "path": "/usr/bin/test-grammar-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-grammar-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00016.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-jinja",
+      "path": "/usr/bin/test-jinja",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-jinja"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.371,
+      "log": "entry-00017.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-json-schema",
+      "path": "/usr/bin/test-json-schema",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-json-schema"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00018.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-json-schema-to-grammar",
+      "path": "/usr/bin/test-json-schema-to-grammar",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-json-schema-to-grammar"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.039,
+      "log": "entry-00019.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-llama-archs",
+      "path": "/usr/bin/test-llama-archs",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-llama-archs",
+        "-o",
+        "/tmp/tester/test-models"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 255,
+      "seconds": 0.024,
+      "log": "generate-upstream-dummy-models.log",
+      "reason": "Installed test-llama-archs reports no backends loaded in GGML_BACKEND_DL mode."
+    },
+    {
+      "name": "/usr/bin/test-llama-grammar",
+      "path": "/usr/bin/test-llama-grammar",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-llama-grammar"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00021.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/bin/test-log",
+      "path": "/usr/bin/test-log",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-log"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.071,
+      "log": "entry-00022.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-model-load-cancel",
+      "path": "/usr/bin/test-model-load-cancel",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-model-load-cancel"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00023.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-model-resolution",
+      "path": "/usr/bin/test-model-resolution",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-model-resolution"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.221,
+      "log": "entry-00024.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-mtmd-c-api",
+      "path": "/usr/bin/test-mtmd-c-api",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-mtmd-c-api"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00025.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-mtmd-impl",
+      "path": "/usr/bin/test-mtmd-impl",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-mtmd-impl"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00026.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-opt",
+      "path": "/usr/bin/test-opt",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-opt"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.121,
+      "log": "entry-00027.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-peg-parser",
+      "path": "/usr/bin/test-peg-parser",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-peg-parser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.121,
+      "log": "entry-00028.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-quant-type-selection",
+      "path": "/usr/bin/test-quant-type-selection",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-quant-type-selection"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 309.311,
+      "log": "entry-00029.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-reasoning-budget",
+      "path": "/usr/bin/test-reasoning-budget",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-reasoning-budget"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.022,
+      "log": "entry-00030.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-recurrent-state-rollback",
+      "path": "/usr/bin/test-recurrent-state-rollback",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-c",
+        "import subprocess,sys;rc=0\nfor n in [\"qwen35-dense.gguf\",\"nemotron_h-dense.gguf\",\"deepseek4-moe.gguf\",\"kimi-k3-moe.gguf\"]:\n p=sys.argv[2]+\"/\"+n;print(\"RECURRENT MODEL\",p,flush=True);c=subprocess.run([sys.argv[1],\"-m\",p,\"-t\",\"2\"]);rc=rc or c.returncode\nsys.exit(rc)",
+        "/usr/bin/test-recurrent-state-rollback",
+        "/tmp/tester/test-models"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "qwen35-dense.gguf",
+        "nemotron_h-dense.gguf",
+        "deepseek4-moe.gguf",
+        "kimi-k3-moe.gguf",
+        "working installed test-llama-archs -o generator"
+      ],
+      "reason": "The installed dummy model generator failed; the four exact upstream recurrent model fixtures are unavailable."
+    },
+    {
+      "name": "/usr/bin/test-sampling",
+      "path": "/usr/bin/test-sampling",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-sampling"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 2.426,
+      "log": "entry-00032.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "217321472",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-save-load-state",
+      "path": "/usr/bin/test-save-load-state",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-save-load-state",
+        "--models",
+        "/tmp/tester/test-models",
+        "-t",
+        "2"
+      ],
+      "status": "BLOCKED_DATA",
+      "prerequisites": [
+        "generated .gguf model directory from test-llama-archs -o",
+        "working dynamic backend initialization in that installed generator; raw failure preserved"
+      ],
+      "reason": "The installed upstream dummy model generator failed before producing the required architecture corpus."
+    },
+    {
+      "name": "/usr/bin/test-state-restore-fragmented",
+      "path": "/usr/bin/test-state-restore-fragmented",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-state-restore-fragmented",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-b",
+        "256"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.472,
+      "log": "entry-00034.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "222257152",
+        "pids_peak": "12"
+      }
+    },
+    {
+      "name": "/usr/bin/test-thread-safety",
+      "path": "/usr/bin/test-thread-safety",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-thread-safety",
+        "-m",
+        "/bundle/stories15M-q4_0.gguf",
+        "-t",
+        "2",
+        "-ngl",
+        "0",
+        "-p",
+        "The meaning of life is",
+        "-n",
+        "128",
+        "-c",
+        "256",
+        "-ub",
+        "32",
+        "-np",
+        "4"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 3.997,
+      "log": "entry-00035.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "266706944",
+        "pids_peak": "20"
+      }
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-0",
+      "path": "/usr/bin/test-tokenizer-0",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-c",
+        "import json,subprocess,sys,pathlib\nrows=[]\nfor model in json.loads(sys.argv[1]):\n command=['/usr/bin/test-tokenizer-0',model];print('COMMAND',json.dumps(command),flush=True)\n child=subprocess.run(command);row={'command':command,'exit_code':child.returncode};rows.append(row);print('RESULT',json.dumps(row),flush=True)\npathlib.Path('/tmp/tester/tokenizer-case-results.json').write_text(json.dumps(rows,indent=2)+'\\n');sys.exit(0 if all(r['exit_code']==0 for r in rows) else 1)\n",
+        "[\"models/ggml-vocab-bert-bge.gguf\", \"models/ggml-vocab-command-r.gguf\", \"models/ggml-vocab-deepseek-coder.gguf\", \"models/ggml-vocab-deepseek-llm.gguf\", \"models/ggml-vocab-falcon.gguf\", \"models/ggml-vocab-gemma-4.gguf\", \"models/ggml-vocab-gpt-2.gguf\", \"models/ggml-vocab-llama-bpe.gguf\", \"models/ggml-vocab-llama-spm.gguf\", \"models/ggml-vocab-mpt.gguf\", \"models/ggml-vocab-phi-3.gguf\", \"models/ggml-vocab-qwen2.gguf\", \"models/ggml-vocab-qwen35.gguf\", \"models/ggml-vocab-refact.gguf\", \"models/ggml-vocab-starcoder.gguf\"]"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 9.451,
+      "log": "entry-00036.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "326631424",
+        "pids_peak": "20"
+      },
+      "subcases": [
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-bert-bge.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-command-r.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-deepseek-coder.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-deepseek-llm.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-falcon.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-gemma-4.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-gpt-2.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-llama-bpe.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-llama-spm.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-mpt.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-phi-3.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-qwen2.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-qwen35.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-refact.gguf"
+          ],
+          "exit_code": 0
+        },
+        {
+          "command": [
+            "/usr/bin/test-tokenizer-0",
+            "models/ggml-vocab-starcoder.gguf"
+          ],
+          "exit_code": 0
+        }
+      ],
+      "registered_case_count": 15
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-1-bpe",
+      "path": "/usr/bin/test-tokenizer-1-bpe",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-tokenizer-1-bpe",
+        "models/ggml-vocab-gpt-2.gguf"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 2,
+      "seconds": 0.322,
+      "log": "entry-00037.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "326631424",
+        "pids_peak": "20"
+      },
+      "diagnostic_tail": "load: token to piece cache size = 0.3060 MB\nprint_info: arch                  = gpt2\nprint_info: vocab_only            = 1\nprint_info: no_alloc              = 0\nprint_info: vocab type            = BPE\nprint_info: n_vocab               = 50257\nprint_info: n_merges              = 50000\nprint_info: BOS token             = 50256 '<|endoftext|>'\nprint_info: EOS token             = 50256 '<|endoftext|>'\nprint_info: EOT token             = 50256 '<|endoftext|>'\nprint_info: LF token              = 198 'Ċ'\nprint_info: EOG token             = 50256 '<|endoftext|>'\nprint_info: max token length      = 256\nllama_model_load: vocab only - skipping tensors\nllama_context: constructing llama_context\nllama_context: n_seq_max             = 1\nllama_context: n_ctx                 = 512\nllama_context: n_ctx_seq             = 512\nllama_context: n_batch               = 512\nllama_context: n_ubatch              = 512\nllama_context: causal_attn           = 1\nllama_context: flash_attn            = auto\nllama_context: kv_unified            = false\nllama_context: freq_base             = 0.0\nllama_context: freq_scale            = 1\nllama_context: n_rs_seq              = 0\nllama_context: n_outputs_max         = 512\nllama_context: n_outputs_max_per_seq = 1\nllama_context: n_ctx_seq (512) > n_ctx_train (0) -- possible training context overflow\nmain : error: token 94 detokenizes to '�'(1) but tokenization of this detokenizes to '�'(3)"
+    },
+    {
+      "name": "/usr/bin/test-tokenizer-1-spm",
+      "path": "/usr/bin/test-tokenizer-1-spm",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-tokenizer-1-spm",
+        "models/ggml-vocab-llama-spm.gguf"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.648,
+      "log": "entry-00038.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "326631424",
+        "pids_peak": "20"
+      }
+    },
+    {
+      "name": "/usr/bin/test-unicode",
+      "path": "/usr/bin/test-unicode",
+      "kind": "native",
+      "command": [
+        "/usr/bin/test-unicode"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00039.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "326631424",
+        "pids_peak": "20"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "model_fixture_generation": {
+    "status": "FAIL",
+    "phase": {
+      "phase": "generate-upstream-dummy-models",
+      "command": [
+        "/usr/bin/test-llama-archs",
+        "-o",
+        "/tmp/tester/test-models"
+      ],
+      "exit_code": 255,
+      "timeout": false,
+      "seconds": 0.024,
+      "log": "generate-upstream-dummy-models.log",
+      "uid": 2000
+    },
+    "reason": "Installed test-llama-archs reports no backends loaded in GGML_BACKEND_DL mode."
+  },
+  "full_fixture_provenance": {
+    "source_archive_sha256": "ef3d5b1907a391500ae11b5e61a8e2022e0deaac9790899cad9c4e02f03bfb9a",
+    "source_version": "0.4.1",
+    "fixture_sha256": "1e43df2d8f8bc7bb9ad059073b639d9ddc1486c25ee997cf0dad986a82fbe203",
+    "bytes": 81356800
+  },
+  "generated_model_files": [],
+  "status": "FAIL",
+  "entry_counts": {
+    "PASS": 35,
+    "BLOCKED_DATA": 3,
+    "FAIL": 2
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": false,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-17T11:45:19+0000"
+}

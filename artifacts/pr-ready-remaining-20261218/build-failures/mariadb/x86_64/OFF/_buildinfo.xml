@@ -1,0 +1,313 @@
+<buildinfo project="home:berial:installed-tests-20261126" repository="x86_64" package="mariadb" downloadurl="https://repo.build.openruyi.cn">
+  <arch>x86_64</arch>
+  <srcmd5>b7aff32367ee5db9b9b1d0005a019844</srcmd5>
+  <verifymd5>ae549fa57f077cf809748fe3e27d085e</verifymd5>
+  <rev>2</rev>
+  <specfile>mariadb.spec</specfile>
+  <file>mariadb.spec</file>
+  <versrel>11.8.6-2</versrel>
+  <bcnt>1</bcnt>
+  <release>%{lua:print(rpm.expand(string.gsub(&quot;&lt;SPEC_REL&gt;&quot;,&quot;%%{?autorelease}?&quot;,&quot;2.1%%{?dist}&quot;))..&quot;\n&quot;)}</release>
+  <debuginfo>0</debuginfo>
+  <subpack>mariadb</subpack>
+  <subpack>mariadb-bench</subpack>
+  <subpack>mariadb-client</subpack>
+  <subpack>mariadb-devel</subpack>
+  <subpack>mariadb-errormessages</subpack>
+  <subpack>mariadb-libs</subpack>
+  <subpack>mariadb-test</subpack>
+  <subpack>mariadb-tools</subpack>
+  <bdep name="acl" preinstall="1" notmeta="1" version="2.3.2" release="10.76.or" arch="x86_64" hdrmd5="c6180871df877bfeafcffd00facaf372" project="openruyi" repository="x86_64"/>
+  <bdep name="attr" preinstall="1" notmeta="1" version="2.6.0" release="9.3.or" arch="x86_64" hdrmd5="bb0c3c6455c8210522e1106dc552abeb" project="openruyi" repository="x86_64"/>
+  <bdep name="audit" preinstall="1" notmeta="1" version="4.2.1" release="9.3.or" arch="x86_64" hdrmd5="fabf730db2a00de63760b57d1b769856" project="openruyi" repository="x86_64"/>
+  <bdep name="authselect" preinstall="1" notmeta="1" version="1.6.1" release="13.12.or" arch="x86_64" hdrmd5="371239f5dded2b2b72cae3cb28fb45ea" project="openruyi" repository="x86_64"/>
+  <bdep name="bash" preinstall="1" notmeta="1" version="5.3.3" release="9.5.or" arch="x86_64" hdrmd5="8f3d4899bd5ba83445ebef3bf6643331" project="openruyi" repository="x86_64"/>
+  <bdep name="binutils" preinstall="1" notmeta="1" version="2.47+git20261210.ff656a7c4936" release="16.14.or" arch="x86_64" hdrmd5="e54da3e998a8bcfa24022a0fc6529990" project="openruyi" repository="x86_64"/>
+  <bdep name="bzip2" preinstall="1" notmeta="1" version="1.0.8" release="3.126.or" arch="x86_64" hdrmd5="789274d02a01e92f68aa5b7e4bb2da03" project="openruyi" repository="x86_64"/>
+  <bdep name="coreutils" preinstall="1" notmeta="1" version="9.11" release="13.81.or" arch="x86_64" hdrmd5="a46e0340ff3738611485c396ae67d0f7" project="openruyi" repository="x86_64"/>
+  <bdep name="cpio" preinstall="1" notmeta="1" version="2.15" release="3.28.or" arch="x86_64" hdrmd5="1f3cc5605de99314f938bb14417725c8" project="openruyi" repository="x86_64"/>
+  <bdep name="cpp" preinstall="1" notmeta="1" version="16" release="11.4.or" arch="x86_64" hdrmd5="ccbb2849431f98bd6e0762b31678cac8" project="openruyi" repository="x86_64"/>
+  <bdep name="cpp16" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="54a6762033fb9063eebef50bfc7faab4" project="openruyi" repository="x86_64"/>
+  <bdep name="cracklib" preinstall="1" notmeta="1" version="2.10.3" release="5.3.or" arch="x86_64" hdrmd5="2159f310608f2af8442cf5081800e326" project="openruyi" repository="x86_64"/>
+  <bdep name="dbus" preinstall="1" notmeta="1" version="1.16.6" release="20.2.or" arch="x86_64" hdrmd5="ec269769c2a1eba395b721f44c4a3f88" project="openruyi" repository="x86_64"/>
+  <bdep name="dbus-broker" preinstall="1" notmeta="1" version="37" release="7.3.or" arch="x86_64" hdrmd5="be0101d64f0e0de8c69503b25e5ea642" project="openruyi" repository="x86_64"/>
+  <bdep name="dbus-common" preinstall="1" notmeta="1" version="1.16.6" release="20.2.or" arch="noarch" hdrmd5="42929852d0923192cf6486fbec1812b2" project="openruyi" repository="x86_64"/>
+  <bdep name="dbus-tools" preinstall="1" notmeta="1" version="1.16.6" release="20.2.or" arch="x86_64" hdrmd5="91ca6838fb2e7d681de89dfd152cc798" project="openruyi" repository="x86_64"/>
+  <bdep name="debugedit" preinstall="1" notmeta="1" version="5.4" release="9.2.or" arch="x86_64" hdrmd5="bf7013e9e14fbf11f7fb7facad8b7d4b" project="openruyi" repository="x86_64"/>
+  <bdep name="diffutils" preinstall="1" notmeta="1" version="3.12" release="4.29.or" arch="x86_64" hdrmd5="a8f3024da91100d163134458c5b7583c" project="openruyi" repository="x86_64"/>
+  <bdep name="dwz" preinstall="1" notmeta="1" version="0.17" release="10.13.or" arch="x86_64" hdrmd5="33cfc18e994240bd83daa0750c84b0c2" project="openruyi" repository="x86_64"/>
+  <bdep name="elfutils" preinstall="1" notmeta="1" version="0.196" release="18.50.or" arch="x86_64" hdrmd5="2f0f820f4c7a73b1bcffb4afdbf83d73" project="openruyi" repository="x86_64"/>
+  <bdep name="envsubst" preinstall="1" notmeta="1" version="1.0" release="9.50.or" arch="x86_64" hdrmd5="89108c9be95948d855b8b5bb0bacb07c" project="openruyi" repository="x86_64"/>
+  <bdep name="expat" preinstall="1" notmeta="1" version="2.11.0" release="16.2.or" arch="x86_64" hdrmd5="1c67b79416af2de0ddff397c30730241" project="openruyi" repository="x86_64"/>
+  <bdep name="file" preinstall="1" notmeta="1" version="5.47" release="6.64.or" arch="x86_64" hdrmd5="961b3605928e70bc84606269bdabc119" project="openruyi" repository="x86_64"/>
+  <bdep name="filesystem" preinstall="1" notmeta="1" version="3.18" release="16.19.or" arch="x86_64" hdrmd5="1256e3de997a1b16c7a48f32a666a192" project="openruyi" repository="x86_64"/>
+  <bdep name="findutils" preinstall="1" notmeta="1" version="4.10.0" release="3.108.or" arch="x86_64" hdrmd5="2464fe96058ce4db9d58dd1b0a02e828" project="openruyi" repository="x86_64"/>
+  <bdep name="gawk" preinstall="1" notmeta="1" version="5.4.0" release="7.72.or" arch="x86_64" hdrmd5="d4b58f7d2b5fd957f079fe6fb81a0068" project="openruyi" repository="x86_64"/>
+  <bdep name="gcc" preinstall="1" notmeta="1" version="16" release="11.4.or" arch="x86_64" hdrmd5="154295fee627c7f1ca5cace9f963948f" project="openruyi" repository="x86_64"/>
+  <bdep name="gcc-c++" preinstall="1" version="16" release="11.4.or" arch="x86_64" hdrmd5="7db9c1282fed230c9a4b2feb804db5f2" project="openruyi" repository="x86_64"/>
+  <bdep name="gcc16" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="b9884a1bd54a35c7385757f1ecd23b6a" project="openruyi" repository="x86_64"/>
+  <bdep name="gcc16-c++" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="ccc1710e69c7f7f706f058464636d9af" project="openruyi" repository="x86_64"/>
+  <bdep name="gdbm-libs" preinstall="1" notmeta="1" version="1.26" release="4.104.or" arch="x86_64" hdrmd5="ab481772ccc218ab13c76c01dae65510" project="openruyi" repository="x86_64"/>
+  <bdep name="gettext-runtime" preinstall="1" notmeta="1" version="1.0" release="9.50.or" arch="x86_64" hdrmd5="52c2415a99a1e6bef31fa4331d2e2526" project="openruyi" repository="x86_64"/>
+  <bdep name="gettext-tools" preinstall="1" notmeta="1" version="1.0" release="9.50.or" arch="x86_64" hdrmd5="4940bf2b984ba5ea44b9394906d1256d" project="openruyi" repository="x86_64"/>
+  <bdep name="glibc" preinstall="1" notmeta="1" version="2.44+git20261107.c5c6fc6f449d" release="26.20.or" arch="x86_64" hdrmd5="ba9042408052380447968e497e6ea646" project="openruyi" repository="x86_64"/>
+  <bdep name="glibc-devel" preinstall="1" notmeta="1" version="2.44+git20261107.c5c6fc6f449d" release="26.20.or" arch="x86_64" hdrmd5="a8b436f3f4d4daf2c20834e48f04b36a" project="openruyi" repository="x86_64"/>
+  <bdep name="glibc-locale-base" preinstall="1" notmeta="1" version="2.44+git20261107.c5c6fc6f449d" release="26.20.or" arch="x86_64" hdrmd5="8a2167c00788f7c8ba43594fd6f65f1d" project="openruyi" repository="x86_64"/>
+  <bdep name="gmp" preinstall="1" notmeta="1" version="6.3.0" release="3.109.or" arch="x86_64" hdrmd5="0b2508ac207d5232da35a5b2720229a9" project="openruyi" repository="x86_64"/>
+  <bdep name="gnupg" preinstall="1" notmeta="1" version="2.5.24" release="17.3.or" arch="x86_64" hdrmd5="30413da47b475394fdbd8d2c1c59b048" project="openruyi" repository="x86_64"/>
+  <bdep name="grep" preinstall="1" notmeta="1" version="3.12" release="3.33.or" arch="x86_64" hdrmd5="2d5825ee45c8d477b818de3efe45c8e2" project="openruyi" repository="x86_64"/>
+  <bdep name="gzip" preinstall="1" notmeta="1" version="1.14" release="4.112.or" arch="x86_64" hdrmd5="8858471c4f574f675a62f9a5d4f80628" project="openruyi" repository="x86_64"/>
+  <bdep name="isl" preinstall="1" notmeta="1" version="0.28" release="7.68.or" arch="x86_64" hdrmd5="ff77afa89fe1572eff34911e79a4ed07" project="openruyi" repository="x86_64"/>
+  <bdep name="jitterentropy" preinstall="1" notmeta="1" version="3.6.3" release="3.107.or" arch="x86_64" hdrmd5="d22b208653a3c14417f3d4726c153264" project="openruyi" repository="x86_64"/>
+  <bdep name="json-c" preinstall="1" notmeta="1" version="0.19" release="8.19.or" arch="x86_64" hdrmd5="233e95bd411a32c2b1381d64aead4ebc" project="openruyi" repository="x86_64"/>
+  <bdep name="kbd" preinstall="1" notmeta="1" version="2.9.0" release="8.21.or" arch="x86_64" hdrmd5="de765b213a27496658bd976d069dc49b" project="openruyi" repository="x86_64"/>
+  <bdep name="libarchive" preinstall="1" notmeta="1" version="3.8.9" release="9.6.or" arch="x86_64" hdrmd5="cb2b57fd7f5212cf17a0a7ba624aa447" project="openruyi" repository="x86_64"/>
+  <bdep name="libasan" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="3fd3a2b73f5eab162cc358ba92612523" project="openruyi" repository="x86_64"/>
+  <bdep name="libassuan" preinstall="1" notmeta="1" version="3.0.2" release="6.3.or" arch="x86_64" hdrmd5="c7671d77931dafb74cfd8458760ec351" project="openruyi" repository="x86_64"/>
+  <bdep name="libatomic" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="64f495d1f241f1654e129fbb0dcf52f2" project="openruyi" repository="x86_64"/>
+  <bdep name="libblkid" preinstall="1" notmeta="1" version="2.42.4" release="17.11.or" arch="x86_64" hdrmd5="995e48cea28b1d86b9b94f646a3f9c1b" project="openruyi" repository="x86_64"/>
+  <bdep name="libcap" preinstall="1" notmeta="1" version="2.78" release="9.15.or" arch="x86_64" hdrmd5="1595baadb1e54d86e9890829d813efb1" project="openruyi" repository="x86_64"/>
+  <bdep name="libcap-ng" preinstall="1" notmeta="1" version="0.8.5" release="4.111.or" arch="x86_64" hdrmd5="470b738a2b1f08562144624ea50db288" project="openruyi" repository="x86_64"/>
+  <bdep name="libeconf" preinstall="1" notmeta="1" version="0.7.8" release="4.140.or" arch="x86_64" hdrmd5="f57b879f280fc9c10176f62fb8562c52" project="openruyi" repository="x86_64"/>
+  <bdep name="libelf" preinstall="1" notmeta="1" version="0.196" release="18.50.or" arch="x86_64" hdrmd5="1520806901b1cd292250611ae524136d" project="openruyi" repository="x86_64"/>
+  <bdep name="libfdisk" preinstall="1" notmeta="1" version="2.42.4" release="17.11.or" arch="x86_64" hdrmd5="3c93bd51738a5b04f5c90513e626bd70" project="openruyi" repository="x86_64"/>
+  <bdep name="libgcc-s" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="03f5c225918966c6cb92d77f61e4f918" project="openruyi" repository="x86_64"/>
+  <bdep name="libgcrypt" preinstall="1" notmeta="1" version="1.12.4" release="5.3.or" arch="x86_64" hdrmd5="778bbc5a5afadfaa9b08a8a77eea314e" project="openruyi" repository="x86_64"/>
+  <bdep name="libgomp" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="d8be96289c25d0d9d20bc9a1de0f335b" project="openruyi" repository="x86_64"/>
+  <bdep name="libgpg-error" preinstall="1" notmeta="1" version="1.61" release="6.4.or" arch="x86_64" hdrmd5="66cf78a3b5a0e79252fcb8b80f20ab53" project="openruyi" repository="x86_64"/>
+  <bdep name="libhwasan" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="1a16d521abb998180f3b6332514191aa" project="openruyi" repository="x86_64"/>
+  <bdep name="libitm" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="2d1480e64e4de94d4f61f74defb00574" project="openruyi" repository="x86_64"/>
+  <bdep name="libksba" preinstall="1" notmeta="1" version="1.8.1" release="6.3.or" arch="x86_64" hdrmd5="a92931b073df26a686a78dbcae993ea2" project="openruyi" repository="x86_64"/>
+  <bdep name="liblastlog2" preinstall="1" notmeta="1" version="2.42.4" release="17.11.or" arch="x86_64" hdrmd5="15b9dfe7a8fec1d8eb96a6713b23702d" project="openruyi" repository="x86_64"/>
+  <bdep name="liblsan" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="486c07a9c18444bf2e8211861257f38e" project="openruyi" repository="x86_64"/>
+  <bdep name="libmount" preinstall="1" notmeta="1" version="2.42.4" release="17.11.or" arch="x86_64" hdrmd5="2db178c402a96c4003069852bbf600ce" project="openruyi" repository="x86_64"/>
+  <bdep name="libpkgconf8" preinstall="1" notmeta="1" version="3.0.11" release="9.2.or" arch="x86_64" hdrmd5="dd259a08ffe9dded271697cd0facc54e" project="openruyi" repository="x86_64"/>
+  <bdep name="libpwquality" preinstall="1" notmeta="1" version="1.4.5" release="10.84.or" arch="x86_64" hdrmd5="6ee4b831eed9b777f98406e03e1d5498" project="openruyi" repository="x86_64"/>
+  <bdep name="libselinux" preinstall="1" notmeta="1" version="3.10" release="8.94.or" arch="x86_64" hdrmd5="8858c30558e67c8a934ffceb010a6b36" project="openruyi" repository="x86_64"/>
+  <bdep name="libsmartcols" preinstall="1" notmeta="1" version="2.42.4" release="17.11.or" arch="x86_64" hdrmd5="a40e1090193538989994df06220bf862" project="openruyi" repository="x86_64"/>
+  <bdep name="libstdc++" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="36832178993ad7176fd5afa7a5bd24c2" project="openruyi" repository="x86_64"/>
+  <bdep name="libstdc++-devel-gcc16" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="d3026d4ab9bef032aa820879b77ff531" project="openruyi" repository="x86_64"/>
+  <bdep name="libtsan" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="6132e13db9bf5f304f8f1b23fc1136c8" project="openruyi" repository="x86_64"/>
+  <bdep name="libubsan" preinstall="1" notmeta="1" version="16.2.0" release="16.23.or" arch="x86_64" hdrmd5="7ec7b99620362c811f665799448cac4a" project="openruyi" repository="x86_64"/>
+  <bdep name="libunistring" preinstall="1" notmeta="1" version="1.4.2" release="6.12.or" arch="x86_64" hdrmd5="44dc46dddcaee872cf5da3118a33f64a" project="openruyi" repository="x86_64"/>
+  <bdep name="libuuid" preinstall="1" notmeta="1" version="2.42.4" release="17.11.or" arch="x86_64" hdrmd5="02e20659d1207bf41413ff39f18105f9" project="openruyi" repository="x86_64"/>
+  <bdep name="libxcrypt" preinstall="1" notmeta="1" version="4.5.2" release="7.24.or" arch="x86_64" hdrmd5="8bf264261582a087c555fd4894eee65b" project="openruyi" repository="x86_64"/>
+  <bdep name="libxcrypt-devel" preinstall="1" notmeta="1" version="4.5.2" release="7.24.or" arch="x86_64" hdrmd5="e6d9e94eb519279925510ba37d6f3f09" project="openruyi" repository="x86_64"/>
+  <bdep name="libxml2" preinstall="1" notmeta="1" version="2.14.5" release="8.71.or" arch="x86_64" hdrmd5="30a1225984dd6d3d8ed8574a5097688c" project="openruyi" repository="x86_64"/>
+  <bdep name="linux-headers" preinstall="1" notmeta="1" version="7.3.5" release="14.2.or" arch="x86_64" hdrmd5="40d4fa21160d3a8867134fae6addd695" project="openruyi" repository="x86_64"/>
+  <bdep name="lua" preinstall="1" notmeta="1" version="5.4.8" release="6.76.or" arch="x86_64" hdrmd5="bcb14a3c9afda939197580c7e2c4332b" project="openruyi" repository="x86_64"/>
+  <bdep name="lz4" preinstall="1" notmeta="1" version="1.10.0" release="8.77.or" arch="x86_64" hdrmd5="e2ae9fb0b39a14e312e062ee5a776f40" project="openruyi" repository="x86_64"/>
+  <bdep name="make" preinstall="1" notmeta="1" version="4.4.1" release="3.105.or" arch="x86_64" hdrmd5="08891c90b00705b56ba8ce1a781cfbc8" project="openruyi" repository="x86_64"/>
+  <bdep name="mpc" preinstall="1" notmeta="1" version="1.4.1" release="6.78.or" arch="x86_64" hdrmd5="a99c48a03f72a70ab08c499120dc8f2c" project="openruyi" repository="x86_64"/>
+  <bdep name="mpfr" preinstall="1" notmeta="1" version="4.2.2" release="3.98.or" arch="x86_64" hdrmd5="698fcb0e4d056cdb47693ba76ca90ad7" project="openruyi" repository="x86_64"/>
+  <bdep name="ncurses" preinstall="1" notmeta="1" version="6.5" release="9.48.or" arch="x86_64" hdrmd5="ea1d70d7f6c8d9fc0c81130c1aa5b977" project="openruyi" repository="x86_64"/>
+  <bdep name="npth" preinstall="1" notmeta="1" version="1.8" release="5.3.or" arch="x86_64" hdrmd5="feac6cdd9a5015e3b356be64a4543b3e" project="openruyi" repository="x86_64"/>
+  <bdep name="openruyi-authselect-profiles" preinstall="1" notmeta="1" version="1.6.1" release="13.12.or" arch="noarch" hdrmd5="2aa54e709f5921345587bbb007d92f2c" project="openruyi" repository="x86_64"/>
+  <bdep name="openruyi-release" preinstall="1" notmeta="1" version="2" release="11.10.or" arch="x86_64" hdrmd5="0b1117b627f04ad411bbc91055fad231" project="openruyi" repository="x86_64"/>
+  <bdep name="openssl" preinstall="1" notmeta="1" version="4.1.0" release="22.20.or" arch="x86_64" hdrmd5="1ec719226f21b5c85136c67aed672512" project="openruyi" repository="x86_64"/>
+  <bdep name="pam" preinstall="1" notmeta="1" version="1.7.1" release="11.89.or" arch="x86_64" hdrmd5="2274bd0f70551095e13a1d608afaf152" project="openruyi" repository="x86_64"/>
+  <bdep name="patch" preinstall="1" notmeta="1" version="2.8.1" release="5.4.or" arch="x86_64" hdrmd5="4e4a4a75727c59ca67ed8781f3d0a686" project="openruyi" repository="x86_64"/>
+  <bdep name="pcre2" preinstall="1" notmeta="1" version="10.49" release="15.21.or" arch="x86_64" hdrmd5="6dacba57b430e6574312fb309ffc6656" project="openruyi" repository="x86_64"/>
+  <bdep name="pinentry" preinstall="1" notmeta="1" version="1.3.2" release="5.18.or" arch="x86_64" hdrmd5="b872f3d6f2eaf37f319b2926deb21a50" project="openruyi" repository="x86_64"/>
+  <bdep name="pkgconf" preinstall="1" notmeta="1" version="3.0.11" release="9.2.or" arch="x86_64" hdrmd5="50f9f072c07f36761cfc1e28fe080847" project="openruyi" repository="x86_64"/>
+  <bdep name="pkgconf-m4" preinstall="1" notmeta="1" version="3.0.11" release="9.2.or" arch="noarch" hdrmd5="7c62f249fdabb970bbdf6fd0fe4a4bab" project="openruyi" repository="x86_64"/>
+  <bdep name="pkgconf-pkg-config" preinstall="1" notmeta="1" version="3.0.11" release="9.2.or" arch="x86_64" hdrmd5="5574562c8355664a40bf38ccc95ec5d5" project="openruyi" repository="x86_64"/>
+  <bdep name="popt" preinstall="1" notmeta="1" version="1.19" release="5.3.or" arch="x86_64" hdrmd5="ef129462f3956a566cbfd470ef0a9924" project="openruyi" repository="x86_64"/>
+  <bdep name="readline" preinstall="1" notmeta="1" version="8.3" release="5.76.or" arch="x86_64" hdrmd5="0cd075c51205ca3b3cd5108235b269c5" project="openruyi" repository="x86_64"/>
+  <bdep name="rpm" preinstall="1" notmeta="1" version="6.1.0" release="24.2.or" arch="x86_64" hdrmd5="88b5e8c71d4fb196e9aaa0c1cb839c9e" project="openruyi" repository="x86_64"/>
+  <bdep name="rpm-build" preinstall="1" notmeta="1" version="6.1.0" release="24.2.or" arch="x86_64" hdrmd5="55d6a0105d5053ceb0daf243df8ecde1" project="openruyi" repository="x86_64"/>
+  <bdep name="rpm-config-openruyi" preinstall="1" version="20251216" release="43.1.or" arch="noarch" hdrmd5="d4a167f904614f04bcab5b4824435b6d" project="openruyi" repository="x86_64"/>
+  <bdep name="sed" preinstall="1" notmeta="1" version="4.9" release="3.115.or" arch="x86_64" hdrmd5="aade0a497e5126a1dfd898865d601d97" project="openruyi" repository="x86_64"/>
+  <bdep name="setup" preinstall="1" notmeta="1" version="2.15" release="11.33.or" arch="noarch" hdrmd5="4b01ebd3c16797e357434f73279be601" project="openruyi" repository="x86_64"/>
+  <bdep name="sqlite" preinstall="1" notmeta="1" version="3.54.1" release="11.4.or" arch="x86_64" hdrmd5="ceacc1d41e663d03ebcced4c3b7847e4" project="openruyi" repository="x86_64"/>
+  <bdep name="systemd" preinstall="1" notmeta="1" version="262.2" release="29.10.or" arch="x86_64" hdrmd5="8dc227434d787265164f68d596e096d1" project="openruyi" repository="x86_64"/>
+  <bdep name="systemd-libs" preinstall="1" notmeta="1" version="262.2" release="29.10.or" arch="x86_64" hdrmd5="ee6709605c8a8271ba37cceeb4d66e9a" project="openruyi" repository="x86_64"/>
+  <bdep name="systemd-pam" preinstall="1" notmeta="1" version="262.2" release="29.10.or" arch="x86_64" hdrmd5="8a91ad9833a2435e1ab1f83a576c78e0" project="openruyi" repository="x86_64"/>
+  <bdep name="systemd-rpm-macros" preinstall="1" notmeta="1" version="262.2" release="29.10.or" arch="noarch" hdrmd5="e3d515a8fffa51d3e9448c6a721294c4" project="openruyi" repository="x86_64"/>
+  <bdep name="systemd-shared" preinstall="1" notmeta="1" version="262.2" release="29.10.or" arch="x86_64" hdrmd5="c4f305dd56c73f59904da3c3d1a1365b" project="openruyi" repository="x86_64"/>
+  <bdep name="systemd-sysusers" preinstall="1" notmeta="1" version="262.2" release="29.10.or" arch="x86_64" hdrmd5="bc660e5bd26da67aee6f283855448620" project="openruyi" repository="x86_64"/>
+  <bdep name="systemd-udev" preinstall="1" notmeta="1" version="262.2" release="29.10.or" arch="x86_64" hdrmd5="c654cd84b86ed7bbdb7c4f40b4ede067" project="openruyi" repository="x86_64"/>
+  <bdep name="tar" preinstall="1" notmeta="1" version="1.35" release="4.119.or" arch="x86_64" hdrmd5="8b1a83746778c636c962e761dbd3e658" project="openruyi" repository="x86_64"/>
+  <bdep name="update-alternatives" preinstall="1" notmeta="1" version="1.33" release="12.18.or" arch="x86_64" hdrmd5="e9a8e6c2c457a3358648a3c462266971" project="openruyi" repository="x86_64"/>
+  <bdep name="util-linux" preinstall="1" notmeta="1" version="2.42.4" release="17.11.or" arch="x86_64" hdrmd5="631a15a26f4c08812e1971b3e49f4f2d" project="openruyi" repository="x86_64"/>
+  <bdep name="which" preinstall="1" notmeta="1" version="2.23" release="3.32.or" arch="x86_64" hdrmd5="5800b65237857c556473231f64c2ce2d" project="openruyi" repository="x86_64"/>
+  <bdep name="xz" preinstall="1" notmeta="1" version="5.8.4" release="7.5.or" arch="x86_64" hdrmd5="8f1333b0a0f8901c9f898f5bedf24179" project="openruyi" repository="x86_64"/>
+  <bdep name="zlib-ng-compat" preinstall="1" notmeta="1" version="2.3.3" release="10.61.or" arch="x86_64" hdrmd5="30891ad80afe80e23e234022a6e2c9fb" project="openruyi" repository="x86_64"/>
+  <bdep name="zstd" preinstall="1" notmeta="1" version="1.5.7" release="5.13.or" arch="x86_64" hdrmd5="2d60031facc417198576040d527dd124" project="openruyi" repository="x86_64"/>
+  <bdep name="linux-obs-build" vminstall="1" notmeta="1" version="0.0.1" release="3.8.or" arch="x86_64" hdrmd5="46570433248c902f727810445c60beab" project="openruyi" repository="x86_64"/>
+  <bdep name="perl" vminstall="1" notmeta="1" version="5.42.0" release="7.91.or" arch="x86_64" hdrmd5="bf1548d0c82170a5d0b06082507c0bd7" project="openruyi" repository="x86_64"/>
+  <bdep name="bison" version="3.8.2" release="4.133.or" arch="x86_64" hdrmd5="60621bc9557b8cad79e8700f1dfa827a" project="openruyi" repository="x86_64"/>
+  <bdep name="cmake" version="4.4.5" release="19.4.or" arch="x86_64" hdrmd5="47fd235e11cfa1f34ff0c17a6d145f51" project="openruyi" repository="x86_64"/>
+  <bdep name="dos2unix" version="7.5.7" release="9.29.or" arch="x86_64" hdrmd5="dc426d013b0cd229977146a04d16cc9b" project="openruyi" repository="x86_64"/>
+  <bdep name="procps" version="4.0.5" release="5.9.or" arch="x86_64" hdrmd5="f56c439b36fa2a17671177961b00a677" project="openruyi" repository="x86_64"/>
+  <bdep name="fmt-devel" version="12.1.0" release="7.19.or" arch="x86_64" hdrmd5="193a61da9302eccaeace7705ad811d91" project="openruyi" repository="x86_64"/>
+  <bdep name="krb5-devel" version="1.22.3" release="17.2.or" arch="x86_64" hdrmd5="33eeb7360a6eb990ae87c975088f9ad4" project="openruyi" repository="x86_64"/>
+  <bdep name="libaio-devel" version="0.3.113" release="5.3.or" arch="x86_64" hdrmd5="087e03eef48bebad65ee3ff77e3a14f8" project="openruyi" repository="x86_64"/>
+  <bdep name="libarchive-devel" version="3.8.9" release="9.6.or" arch="x86_64" hdrmd5="8b77fecba5c574ca9db1a29af4683c6f" project="openruyi" repository="x86_64"/>
+  <bdep name="bzip2-devel" version="1.0.8" release="3.126.or" arch="x86_64" hdrmd5="43a0f61a01cad0209c68cd2908a1ce91" project="openruyi" repository="x86_64"/>
+  <bdep name="libedit-devel" version="20250104.3.1" release="4.97.or" arch="x86_64" hdrmd5="e6b954dcd6f3022bd3a74e041ec23884" project="openruyi" repository="x86_64"/>
+  <bdep name="libevent-devel" version="2.1.12" release="3.111.or" arch="x86_64" hdrmd5="26494662f66d49918bdf15895cb1a830" project="openruyi" repository="x86_64"/>
+  <bdep name="lz4-devel" version="1.10.0" release="8.77.or" arch="x86_64" hdrmd5="382ba324805a7757f23f8be962d38aeb" project="openruyi" repository="x86_64"/>
+  <bdep name="libxml2-devel" version="2.14.5" release="8.71.or" arch="x86_64" hdrmd5="90d431a701b05b3bdb9c4e6e05724e60" project="openruyi" repository="x86_64"/>
+  <bdep name="ncurses-devel" version="6.5" release="9.48.or" arch="x86_64" hdrmd5="05decf350e8d3d83570157fffd8360dd" project="openruyi" repository="x86_64"/>
+  <bdep name="openssl-devel" version="4.1.0" release="22.20.or" arch="x86_64" hdrmd5="f1636c6ea0fe537c54685babfc2c5978" project="openruyi" repository="x86_64"/>
+  <bdep name="pam-devel" version="1.7.1" release="11.89.or" arch="x86_64" hdrmd5="062e30e126da3fdbe70cda72872a89fd" project="openruyi" repository="x86_64"/>
+  <bdep name="pcre2-devel" version="10.49" release="15.21.or" arch="x86_64" hdrmd5="8f49b826e9553d85b0f06dd65ce10fef" project="openruyi" repository="x86_64"/>
+  <bdep name="systemd-devel" version="262.2" release="29.10.or" arch="x86_64" hdrmd5="4ad9a76d3315076b1fb131f6767b1e62" project="openruyi" repository="x86_64"/>
+  <bdep name="lzo-devel" version="2.10" release="4.4.or" arch="x86_64" hdrmd5="f6511aeed00149ad5d624c48ad547725" project="openruyi" repository="x86_64"/>
+  <bdep name="m4" version="1.4.21" release="10.71.or" arch="x86_64" hdrmd5="f6318e03f6e4f8071212c919b9076526" project="openruyi" repository="x86_64"/>
+  <bdep name="cmake-rpm-macros" version="4.4.5" release="19.4.or" arch="noarch" hdrmd5="461eccb040cc7d417f146f029075d35b" project="openruyi" repository="x86_64"/>
+  <bdep name="cmake-data" version="4.4.5" release="19.4.or" arch="noarch" hdrmd5="6b49e551e22aea00bb8f06180396dd22" project="openruyi" repository="x86_64"/>
+  <bdep name="cmake-filesystem" version="4.4.5" release="19.4.or" arch="x86_64" hdrmd5="7b6058224573300409a646d939a2f7fc" project="openruyi" repository="x86_64"/>
+  <bdep name="fmt" version="12.1.0" release="7.19.or" arch="x86_64" hdrmd5="7230268c0340f4d648bc9c0ee607697d" project="openruyi" repository="x86_64"/>
+  <bdep name="libcom_err-devel" version="1.47.4" release="9.88.or" arch="x86_64" hdrmd5="aaf909c768b2d5086a1c4de1baaed206" project="openruyi" repository="x86_64"/>
+  <bdep name="libverto-devel" version="0.3.2" release="5.3.or" arch="x86_64" hdrmd5="deff16556dfa9228f128f4ea215a15c2" project="openruyi" repository="x86_64"/>
+  <bdep name="keyutils-devel" version="1.6.3" release="6.5.or" arch="x86_64" hdrmd5="0005eadd549bb36e38225e950bcb0081" project="openruyi" repository="x86_64"/>
+  <bdep name="krb5" version="1.22.3" release="17.2.or" arch="x86_64" hdrmd5="bbafa0b578d5c429ae519545be866373" project="openruyi" repository="x86_64"/>
+  <bdep name="libaio" version="0.3.113" release="5.3.or" arch="x86_64" hdrmd5="7b8fb569df1112ea81f8019b2a20575d" project="openruyi" repository="x86_64"/>
+  <bdep name="libedit" version="20250104.3.1" release="4.97.or" arch="x86_64" hdrmd5="fc6d0a6b76414accbe1bef44de5948ee" project="openruyi" repository="x86_64"/>
+  <bdep name="libevent" version="2.1.12" release="3.111.or" arch="x86_64" hdrmd5="4a4e31055cc1606b95a37505d63652b4" project="openruyi" repository="x86_64"/>
+  <bdep name="zlib-ng-compat-devel" version="2.3.3" release="10.61.or" arch="x86_64" hdrmd5="3a81d9bcc52a610e42b75a31c33092f4" project="openruyi" repository="x86_64"/>
+  <bdep name="xz-devel" version="5.8.4" release="7.5.or" arch="x86_64" hdrmd5="cd6375659ae058250161dc8a3f5e6879" project="openruyi" repository="x86_64"/>
+  <bdep name="libidn2-devel" version="2.3.8" release="6.9.or" arch="x86_64" hdrmd5="97c5d8c8854098a7c7c6f1432783c7e4" project="openruyi" repository="x86_64"/>
+  <bdep name="kmod-devel" version="34.2" release="5.5.or" arch="x86_64" hdrmd5="cb276b5e4ccbeab7b9d71eac51a91fdc" project="openruyi" repository="x86_64"/>
+  <bdep name="lzo" version="2.10" release="4.4.or" arch="x86_64" hdrmd5="99f9d6843f8b8c29ab9c8068ce2e5803" project="openruyi" repository="x86_64"/>
+  <bdep name="libcom_err" version="1.47.4" release="9.88.or" arch="x86_64" hdrmd5="b75da099fa46a35b7013c85dfd783f83" project="openruyi" repository="x86_64"/>
+  <bdep name="libverto" version="0.3.2" release="5.3.or" arch="x86_64" hdrmd5="6f62955fa676a7a3efa2bf7a1f04681f" project="openruyi" repository="x86_64"/>
+  <bdep name="keyutils" version="1.6.3" release="6.5.or" arch="x86_64" hdrmd5="de6ef8925326fe8d248929e98af15042" project="openruyi" repository="x86_64"/>
+  <bdep name="lmdb-libs" version="0.9.36" release="12.25.or" arch="x86_64" hdrmd5="062ef169bf5f982eddbd18350c3108a3" project="openruyi" repository="x86_64"/>
+  <bdep name="libverto-libev" version="0.3.2" release="5.3.or" arch="x86_64" hdrmd5="ba97c59b39ffa83aabfcd6ee2802cae4" project="openruyi" repository="x86_64"/>
+  <bdep name="libidn2" version="2.3.8" release="6.9.or" arch="x86_64" hdrmd5="7a31ec490fcb8a6452ec73d7a1f64307" project="openruyi" repository="x86_64"/>
+  <bdep name="kmod-libs" version="34.2" release="5.5.or" arch="x86_64" hdrmd5="e0e6992094febe7f9c018ad08f953690" project="openruyi" repository="x86_64"/>
+  <bdep name="libev" version="4.33" release="6.3.or" arch="x86_64" hdrmd5="3b74c4b1f309a6c73515094186d4e54e" project="openruyi" repository="x86_64"/>
+  <bdep name="perl-rpm-packaging" notmeta="1" version="1.2" release="2.32.or" arch="noarch" hdrmd5="a6d1bd2eb27b753cb4d26cd9006a1700" project="openruyi" repository="x86_64"/>
+  <bdep name="build-compare" notmeta="1" version="20261202T103439.23dc6c9" release="0" arch="noarch" hdrmd5="9fd583dceda40ec01ce04ba45464b267" project="openruyi" repository="x86_64"/>
+  <bdep name="glibc-gconv-modules-extra" notmeta="1" version="2.44+git20261107.c5c6fc6f449d" release="26.20.or" arch="x86_64" hdrmd5="21b45064888030e31f007d087ca299ed" project="openruyi" repository="x86_64"/>
+  <path project="home:berial:installed-tests-20261126" repository="x86_64" url="https://repo.build.openruyi.cn/home:/berial:/installed-tests-20261126/x86_64/"/>
+  <path project="openruyi" repository="x86_64" url="https://repo.build.openruyi.cn/openruyi/x86_64/"/>
+  <preinstallimage project="openruyi" repository="x86_64" package="preinstallimage" filename="_preinstallimage.b4d0bba3b637b9a87f76f8d7ca248612" hdrmd5="b4d0bba3b637b9a87f76f8d7ca248612">
+    <binary>acl</binary>
+    <binary>attr</binary>
+    <binary>audit</binary>
+    <binary>authselect</binary>
+    <binary>bash</binary>
+    <binary>binutils</binary>
+    <binary>build-compare</binary>
+    <binary>bzip2</binary>
+    <binary>coreutils</binary>
+    <binary>cpio</binary>
+    <binary>cpp</binary>
+    <binary>cpp16</binary>
+    <binary>cracklib</binary>
+    <binary>dbus</binary>
+    <binary>dbus-broker</binary>
+    <binary>dbus-common</binary>
+    <binary>dbus-tools</binary>
+    <binary>debugedit</binary>
+    <binary>diffutils</binary>
+    <binary>dwz</binary>
+    <binary>elfutils</binary>
+    <binary>envsubst</binary>
+    <binary>expat</binary>
+    <binary>file</binary>
+    <binary>filesystem</binary>
+    <binary>findutils</binary>
+    <binary>gawk</binary>
+    <binary>gcc</binary>
+    <binary>gcc-c++</binary>
+    <binary>gcc16</binary>
+    <binary>gcc16-c++</binary>
+    <binary>gdbm-libs</binary>
+    <binary>gettext-runtime</binary>
+    <binary>gettext-tools</binary>
+    <binary>glibc</binary>
+    <binary>glibc-devel</binary>
+    <binary>glibc-gconv-modules-extra</binary>
+    <binary>glibc-locale-base</binary>
+    <binary>gmp</binary>
+    <binary>gnupg</binary>
+    <binary>grep</binary>
+    <binary>gzip</binary>
+    <binary>isl</binary>
+    <binary>jitterentropy</binary>
+    <binary>json-c</binary>
+    <binary>kbd</binary>
+    <binary>libarchive</binary>
+    <binary>libasan</binary>
+    <binary>libassuan</binary>
+    <binary>libatomic</binary>
+    <binary>libblkid</binary>
+    <binary>libcap</binary>
+    <binary>libcap-ng</binary>
+    <binary>libeconf</binary>
+    <binary>libelf</binary>
+    <binary>libfdisk</binary>
+    <binary>libgcc-s</binary>
+    <binary>libgcrypt</binary>
+    <binary>libgomp</binary>
+    <binary>libgpg-error</binary>
+    <binary>libhwasan</binary>
+    <binary>libitm</binary>
+    <binary>libksba</binary>
+    <binary>liblastlog2</binary>
+    <binary>liblsan</binary>
+    <binary>libmount</binary>
+    <binary>libpkgconf8</binary>
+    <binary>libpwquality</binary>
+    <binary>libselinux</binary>
+    <binary>libsmartcols</binary>
+    <binary>libstdc++</binary>
+    <binary>libstdc++-devel-gcc16</binary>
+    <binary>libtsan</binary>
+    <binary>libubsan</binary>
+    <binary>libunistring</binary>
+    <binary>libuuid</binary>
+    <binary>libxcrypt</binary>
+    <binary>libxcrypt-devel</binary>
+    <binary>libxml2</binary>
+    <binary>linux-headers</binary>
+    <binary>linux-obs-build</binary>
+    <binary>lua</binary>
+    <binary>lz4</binary>
+    <binary>make</binary>
+    <binary>mpc</binary>
+    <binary>mpfr</binary>
+    <binary>ncurses</binary>
+    <binary>npth</binary>
+    <binary>openruyi-authselect-profiles</binary>
+    <binary>openruyi-release</binary>
+    <binary>openssl</binary>
+    <binary>pam</binary>
+    <binary>patch</binary>
+    <binary>pcre2</binary>
+    <binary>perl</binary>
+    <binary>perl-rpm-packaging</binary>
+    <binary>pinentry</binary>
+    <binary>pkgconf</binary>
+    <binary>pkgconf-m4</binary>
+    <binary>pkgconf-pkg-config</binary>
+    <binary>popt</binary>
+    <binary>readline</binary>
+    <binary>rpm</binary>
+    <binary>rpm-build</binary>
+    <binary>rpm-config-openruyi</binary>
+    <binary>sed</binary>
+    <binary>setup</binary>
+    <binary>sqlite</binary>
+    <binary>systemd</binary>
+    <binary>systemd-libs</binary>
+    <binary>systemd-pam</binary>
+    <binary>systemd-rpm-macros</binary>
+    <binary>systemd-shared</binary>
+    <binary>systemd-sysusers</binary>
+    <binary>systemd-udev</binary>
+    <binary>tar</binary>
+    <binary>update-alternatives</binary>
+    <binary>util-linux</binary>
+    <binary>which</binary>
+    <binary>xz</binary>
+    <binary>zlib-ng-compat</binary>
+    <binary>zstd</binary>
+    <url>https://repo.build.openruyi.cn/openruyi/x86_64/</url>
+  </preinstallimage>
+</buildinfo>

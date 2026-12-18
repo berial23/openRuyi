@@ -1,0 +1,2189 @@
+{
+  "package": "llama-cpp",
+  "base_package": "llama-cpp",
+  "repository": "x86_64-tests-on",
+  "arch": "x86_64",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "code": "succeeded",
+  "details": null,
+  "observed_at_utc": "2026-12-16T16:06:00.477639+00:00",
+  "extra_flavor": false,
+  "files": [
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64-tests-on/buildinfo.xml",
+      "bytes": 30651,
+      "sha256": "3fe693ae5f46f79930dbac737a451397e90fdb5250c57c8abdf004077e29fb98",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/_buildinfo"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64-tests-on/buildenv.txt",
+      "bytes": 27565,
+      "sha256": "770f6c6802186d7669c3db345e67a191190cdca02952da9de16057558383ae85",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/_buildenv"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64-tests-on/history.xml",
+      "bytes": 152,
+      "sha256": "1b64d2fdc127503b34f88a79a4f156606ec86c006a7d80248ba0ab4e5d3a8ce6",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/_history?limit=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64-tests-on/statistics.xml",
+      "bytes": 826,
+      "sha256": "332f17047d5ff56f6f6f7cacc0b09cd0cd8577fc3687c0212a7cd8fc71208958",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/_statistics"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64-tests-on/build.log",
+      "bytes": 883640,
+      "sha256": "c25713763e1c04fa304bbe961564eecbd10f6188200da6fcdbeb8f131e0fde1e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/_log?nostream=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64-tests-on/rpms/llama-cpp-0.4.1-3.1.nor.it20261201on.x86_64.rpm",
+      "bytes": 10817182,
+      "sha256": "4f8deaed381852f224de4c6eceab7bcfc073bb66418e798c5093a97da51dec07",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/llama-cpp-0.4.1-3.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64-tests-on/rpms/llama-cpp-devel-0.4.1-3.1.nor.it20261201on.x86_64.rpm",
+      "bytes": 86847,
+      "sha256": "b8c3021379928da947c6e009d22579a02244ce3f4d23d2eb3fa3015be3960db9",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/llama-cpp-devel-0.4.1-3.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "submission": {
+    "package": "llama-cpp",
+    "branch": "installed-tests/llama-cpp",
+    "previous_base": "b030eec1836d4133a5231b66971cfc898f38ce17",
+    "previous_head": "a140cf1108dcfb3cfd89bf264476628399ed685d",
+    "expected_fork_head": "a140cf1108dcfb3cfd89bf264476628399ed685d",
+    "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "old_package_tree": "064030c49c8ae0f3759d8129bdbeeadf9242ece8",
+    "clone": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/large_packages/repo",
+    "live_main_and_fork_refs_verified": true,
+    "commit": "1ae7e1d3d0dc3884f6ebd2681e1b120bf2466cb6",
+    "package_tree": "064030c49c8ae0f3759d8129bdbeeadf9242ece8",
+    "single_commit": true,
+    "already_upstream": false,
+    "real_native_git_rebase_completed": true,
+    "human_DCO_present": false,
+    "human_DCO_required_before_PR": true,
+    "recipe_bytes_unchanged": true,
+    "upstream_package_changed": false,
+    "spec_sha256": "b28c581e852ae69186c7f8102677ed4a1aec825d547311d3f32f3efb016ef073",
+    "version": "0.4.1",
+    "files": [
+      {
+        "name": "2000-limit-rocm-batch-size.patch",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/llama-cpp/inputs/2000-limit-rocm-batch-size.patch",
+        "sha256": "c6ca66080fef3605ed64c85b373e91a6adad5532edf1dd02c830216169be3508",
+        "md5": "3386bff94ea42d234ed6142bc9565529",
+        "origin": "Git"
+      },
+      {
+        "name": "_multibuild",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/llama-cpp/inputs/_multibuild",
+        "sha256": "4bc6927c66e63ff3459297ed2d29888719ce131b0bbcaf51ce33f586e2705fd3",
+        "md5": "1cf212494c16e2446156d633b55db991",
+        "origin": "Git"
+      },
+      {
+        "name": "llama-cpp.spec",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/llama-cpp/inputs/llama-cpp.spec",
+        "sha256": "b28c581e852ae69186c7f8102677ed4a1aec825d547311d3f32f3efb016ef073",
+        "md5": "42e2ae098f804fc620eed6f09b524cb4",
+        "origin": "Git"
+      },
+      {
+        "name": "_service",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/llama-cpp/inputs/_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5",
+        "md5": "2ec171a0c02fb8d86db7d66650a05c97",
+        "origin": "established OBS RemoteAsset service"
+      }
+    ],
+    "format_review": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/large_packages/llama-cpp/format-review.json",
+    "format_changes_required": false,
+    "precommit_passed": true,
+    "precommit_log": "build/unsubmitted-installed-tests-20261216/lanes/large_packages/llama-cpp/precommit.log",
+    "project": "home:berial:installed-tests-20261126",
+    "matrix": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on"
+      }
+    ],
+    "source_or_SPEC_content_changes": false,
+    "author_and_message_preserved": true,
+    "human_DCO_preserved": false,
+    "status": "reviewed-frozen-awaiting-fork-publication",
+    "clone_path": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/large_packages/repo",
+    "old_fork_head": "a140cf1108dcfb3cfd89bf264476628399ed685d",
+    "head": "1ae7e1d3d0dc3884f6ebd2681e1b120bf2466cb6",
+    "multibuild_xml": "<multibuild>\n  <package>rocm</package>\n</multibuild>",
+    "existing_multibuild_and_arch_constraints_preserved": true,
+    "published": true,
+    "push_verified": true,
+    "publication": {
+      "package": "llama-cpp",
+      "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+      "native_rebase_head": "1ae7e1d3d0dc3884f6ebd2681e1b120bf2466cb6",
+      "head": "1ae7e1d3d0dc3884f6ebd2681e1b120bf2466cb6",
+      "expected_old": "a140cf1108dcfb3cfd89bf264476628399ed685d",
+      "published": true,
+      "method": "Git Data objects + atomic GraphQL beforeOid lease",
+      "entire_tree_identical_to_native_rebase": true,
+      "author_and_message_preserved": true
+    },
+    "validation_only": false,
+    "multibuild_flavors": [
+      "rocm"
+    ],
+    "source_declarations": [
+      "#!RemoteAsset:  sha256:ef3d5b1907a391500ae11b5e61a8e2022e0deaac9790899cad9c4e02f03bfb9a",
+      "Source0:        %{url}/archive/refs/tags/v%{version}.tar.gz",
+      "Patch2000:      2000-limit-rocm-batch-size.patch"
+    ],
+    "build_results_checked": false,
+    "auto_polling_enabled": false,
+    "continue_only_after_user_wakeup": true,
+    "source_revision": "3",
+    "source_srcmd5": "cada77c031e3a1c4e85b0c06264d194c",
+    "action": "new-source-commit",
+    "verified_files": [
+      {
+        "name": "2000-limit-rocm-batch-size.patch",
+        "sha256": "c6ca66080fef3605ed64c85b373e91a6adad5532edf1dd02c830216169be3508"
+      },
+      {
+        "name": "_multibuild",
+        "sha256": "4bc6927c66e63ff3459297ed2d29888719ce131b0bbcaf51ce33f586e2705fd3"
+      },
+      {
+        "name": "llama-cpp.spec",
+        "sha256": "b28c581e852ae69186c7f8102677ed4a1aec825d547311d3f32f3efb016ef073"
+      },
+      {
+        "name": "_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5"
+      }
+    ],
+    "complete_raw_source_readback_verified": true,
+    "project_config_sha256": "1ba3fe290aa8992ee5cebc7bac19556fee37adaee5c77393c387e4d50b80242c",
+    "explicit_rebuild_requests": [],
+    "package_url": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/llama-cpp",
+    "profiles": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64",
+        "source_revision": "3",
+        "source_srcmd5": "cada77c031e3a1c4e85b0c06264d194c",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64/x86_64/llama-cpp/_log"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "cada77c031e3a1c4e85b0c06264d194c",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64",
+        "source_revision": "3",
+        "source_srcmd5": "cada77c031e3a1c4e85b0c06264d194c",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64/riscv64/llama-cpp/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "cada77c031e3a1c4e85b0c06264d194c",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/llama-cpp/_log"
+      }
+    ],
+    "additional_flavor_jobs": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64",
+        "OBS_package": "llama-cpp:rocm",
+        "flavor": "rocm",
+        "architecture_support": "Preserve upstream SPEC/OBS constraints; verify on user wakeup"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on",
+        "OBS_package": "llama-cpp:rocm",
+        "flavor": "rocm",
+        "architecture_support": "Preserve upstream SPEC/OBS constraints; verify on user wakeup"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64",
+        "OBS_package": "llama-cpp:rocm",
+        "flavor": "rocm",
+        "architecture_support": "Preserve upstream SPEC/OBS constraints; verify on user wakeup"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on",
+        "OBS_package": "llama-cpp:rocm",
+        "flavor": "rocm",
+        "architecture_support": "Preserve upstream SPEC/OBS constraints; verify on user wakeup"
+      }
+    ],
+    "expanded_srcmd5": "583ded058757c01187b0f96a3144f2c5",
+    "source_service": {
+      "code": "succeeded",
+      "lsrcmd5": "cada77c031e3a1c4e85b0c06264d194c"
+    },
+    "expanded_identity_verified": true
+  },
+  "source_mapping": {
+    "package": "llama-cpp",
+    "source_revision": "3",
+    "raw_srcmd5": "cada77c031e3a1c4e85b0c06264d194c",
+    "expanded_srcmd5": "583ded058757c01187b0f96a3144f2c5",
+    "spec_sha256": "b28c581e852ae69186c7f8102677ed4a1aec825d547311d3f32f3efb016ef073",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "cada77c031e3a1c4e85b0c06264d194c"
+    }
+  },
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "583ded058757c01187b0f96a3144f2c5",
+        "rev": "3",
+        "bcnt": "1",
+        "versrel": "0.4.1-3",
+        "time": "1797422832"
+      },
+      "buildenv": {
+        "srcmd5": "583ded058757c01187b0f96a3144f2c5",
+        "verifymd5": "c7043f99ca314e4cbd065cc6314935e9",
+        "bcnt": "1",
+        "arch": "x86_64",
+        "versrel": "0.4.1-3"
+      },
+      "statistics": {
+        "srcmd5": "583ded058757c01187b0f96a3144f2c5",
+        "verifymd5": "c7043f99ca314e4cbd065cc6314935e9",
+        "rev": "3",
+        "jobid": "76eb82681accf0b8c474e727247ad1bd",
+        "hostarch": "x86_64"
+      }
+    },
+    "mapping": {
+      "package": "llama-cpp",
+      "source_revision": "3",
+      "raw_srcmd5": "cada77c031e3a1c4e85b0c06264d194c",
+      "expanded_srcmd5": "583ded058757c01187b0f96a3144f2c5",
+      "spec_sha256": "b28c581e852ae69186c7f8102677ed4a1aec825d547311d3f32f3efb016ef073",
+      "expanded_identity_verified": true,
+      "serviceinfo": {
+        "code": "succeeded",
+        "lsrcmd5": "cada77c031e3a1c4e85b0c06264d194c"
+      }
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64-tests-on/rpms/llama-cpp-0.4.1-3.1.nor.it20261201on.x86_64.rpm",
+      "name": "llama-cpp",
+      "version": "0.4.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sourcerpm": "llama-cpp-0.4.1-3.1.nor.it20261201on.src.rpm",
+      "license": "MIT AND Apache-2.0 AND Unlicense",
+      "requires": [
+        {
+          "name": "ld-linux-x86-64.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-x86-64.so.2(GLIBC_2.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.10)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.14)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.15)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.17)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.2.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.29)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.32)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.7)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.9)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libcrypto.so.4()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libcrypto.so.4(OPENSSL_4.0.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libcrypto.so.4(OPENSSL_4.1.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgcc_s.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgcc_s.so.1(GCC_3.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgcc_s.so.1(GCC_3.3.1)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libggml-base.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libggml.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgomp.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgomp.so.1(GOMP_1.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgomp.so.1(GOMP_4.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgomp.so.1(GOMP_4.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgomp.so.1(OMP_1.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libllama-common.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libllama.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.2.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.29)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.43)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libmtmd.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libssl.so.4()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libssl.so.4(OPENSSL_4.0.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.11)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.13)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.2)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.7)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.9)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.11)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.14)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.15)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.17)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.18)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.19)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.20)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.21)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.22)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.25)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.26)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.29)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.30)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.32)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.9)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/llama",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-batched-bench",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-bench",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-cli",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-completion",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-fit-params",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-gguf-split",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-imatrix",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-mtmd-cli",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-perplexity",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-quantize",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-results",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-server",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-tokenize",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/llama-tts",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-alloc",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-arg-parser",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-autorelease",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-backend-ops",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-backend-sampler",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-batch-alloc",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-chat",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-chat-analysis",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-chat-auto-parser",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-chat-peg-parser",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-chat-template",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-export-graph-ops",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-fusion",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-gbnf-validator",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-gguf",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-grammar-integration",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-grammar-parser",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-jinja",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-json-schema",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-json-schema-to-grammar",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-llama-archs",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-llama-grammar",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-log",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-model-load-cancel",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-model-resolution",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-mtmd-c-api",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-mtmd-impl",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-opt",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-peg-parser",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-quant-type-selection",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-reasoning-budget",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-recurrent-state-rollback",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-sampling",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-save-load-state",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-state-restore-fragmented",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-thread-safety",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-tokenizer-0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-tokenizer-1-bpe",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-tokenizer-1-spm",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/test-unicode",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/01",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/01/7de345f8a293664eb01efd939219002927c181",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/04",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/04/5c3a4ee15b647ad2d7607b18416fb107ab73ec",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/06",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/06/4f3d5d02f01b4b48b76b328da183b8a983cb4f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/09",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/09/ca112a9998fb4ec1e53e7871e92cc5851348f8",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/0a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/0a/a26ce2fd5e1b5d4276c6bef984ac91854e1314",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/0d",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/0d/35c090b1773c0aed3043462e6cde85b917a107",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/14",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/14/853394bc71f808cf79e4ec4f9dcde1b3648d03",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/18",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/18/e456070239d9411a840b7bf5888762d359f778",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/1c",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/1c/fa558c702ab454c40c9370167dbdc98e6db05e",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/26",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/26/f0a130cb9f9b92724ada83dbc60bf8093cbd7f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/32",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/32/1f76ae5230da1a54b243af424d21fb37985790",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/33",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/33/2a47ccb6a03947bca49368b62fdf614eef4a9f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/3f",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/3f/95aea61568ad7006d8c870e6f57de54078f687",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/43",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/43/1b9c97b0951f62925214fe17509a1e978b457b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/44",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/44/572ecafca6454a896b2728b25b50558c687288",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/4a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/4a/b5c1df20743abbf56caf9972a0f75bbd3cae33",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/4c",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/4c/8838f44c0d0fa542497134bacf29947b6e2c0b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/4e",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/4e/653dff1ac36e49716344a6b226cc77d9f24c5b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/53",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/53/1068be63b5e4eea06a313ee70f05ed340e1826",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/56",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/56/5507c8745882cc09d42815fc4083458ce56aca",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/58",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/58/0e5879ac285a9c04e5a2f00a521db96f57eea3",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/58/cbcb8f27a7c2201a8d5e85c163c6b075aca3fd",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/5b",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/5b/0fa59fd8934dd870196db5d9506865f6929d3b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/5d",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/5d/9ddf19c9ad3c5a126f4bbb82d66998f6293623",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/60",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/60/901eaebfb103ff70ada299930f1d91c3392fc3",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/65",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/65/1492642771e018a4e833c3db1e3a064b0a9d43",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/68",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/68/426441f724dfcdc25b3e88178a058124427a09",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/69",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/69/0806449471d0860f8b5c07d718179ee6763d8a",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/6f",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/6f/b4f1525797ccec15b46d8ba321f2e3cf64a9e6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/73",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/73/c113d9f606e370616a89eb1307221b468915cf",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/79",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/79/7566cc79769a7857b065ef0ff44121cb7664a7",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/7a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/7a/b37792b5fc8b0cf78bf89c1a645ea82c5bf94c",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/80",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/80/203de5ac0fb1f300e3cf15b515d6fc84a243e2",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/83",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/83/42d425ce1f3206e2b94f64fd98fa86ea180432",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/84",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/84/692ad94cf486834b831746806c0e64ee5b58b6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/85",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/85/71d90a61f3235d05c51fdc832d62dfb8da66aa",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/86",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/86/3e27c798007ff0512b2477605970707926887a",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/8a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/8a/32b8effe030d08bda4cda05c02ed47bff976f6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/8b",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/8b/32660203d8a9fd57e5d3633acb497c8c44dc7d",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/8f",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/8f/22716fa5a2cdf75cdb1b94ad6125afb8f9d639",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/8f/40327b6f3696fc3d665406c43bc94a84dbc6a5",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/94",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/94/12d03fe0716bd9316d7352dd8797f200b94320",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/96",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/96/035ad3d79467c5127149afab6c1a563f72f21b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/97",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/97/44c73f671a31c5d25e10c493e02e76440ba331",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/98",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/98/7542d1a6b6eccca94fdc3648d4008b75c01845",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/9b",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/9b/c3398bebda9833cc520878f1c9509a5a5a1248",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/9f",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/9f/3c317505682119ac096ac1d00339a69750c507",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/a6",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/a6/cae943fad5911b896a734296f51d51a43d1f1d",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/a7",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/a7/d68979842866d46ca4578b277bcb48291f3387",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/a8",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/a8/5e4776bd391ebb5d35380f26ca2f8fc7274267",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b2",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b2/993329523f87c3f8f9a2e32bfa8ce58fd17352",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b4",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b4/14fd802e5672b150ea13f52f3f938c22fe60b6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b5/21c1f3af3a3adb148a21aded0792244678517b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b7",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b7/4cb1e1fe61fc63dc218d840e243e1ced304eec",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b9",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b9/8f39a6899e867039674a35a7356a995436705e",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/bb",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/bb/ffde9ee490a8fb0ab1cada768f5d74bef85e3d",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/be",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/be/369c7c1544802205c1a4403076b2ee4906c1e7",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/c2",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/c2/a677672384d86344ca9bfe87bc3737a10af3fd",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/c3",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/c3/7a1a6ca719ce3eb9c1503dab7fef4cd8647b3e",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/c8",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/c8/9b6c958be835d5b1a47d5f0ec79dac53c13d50",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/cb",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/cb/c0eec48a8a990571a64342c46922b699314050",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ce",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ce/0f299e1890a3b60ca47a2e3432fce981734ee4",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/d1",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/d1/a24e89d750207bba2714e7746822c477bb7423",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/d5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/d5/74d0b1c4385dd6109a07e96455240dff546aa8",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/d5/c9d3aaf727a6783f43465133a6a4d222be3c12",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/d6",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/d6/350d9b1516f820fe13013227184bcd74f668b9",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/d6/3c1b42127d276bc4573360b4e6e6dd4414f66e",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/da",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/da/96158c97b0b4b7f0dcb47854773c179e9047a8",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/db",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/db/01db8355e91d05932b1fa60661625b6ac39045",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/df",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/df/ee16550634df72fa90ea8a62ada7278fbee2f8",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e1",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/e1/90261468e4d4e4c83521c337491d321f7bcabd",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e3",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/e3/ad9e23e83ac0c6dfa2277a4e0bd3bead0a4e57",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e3/f89bbc5a92f9bd374e2e3ceed7a63db10d880f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/e5/f94940c3db80743aa1a0ab38c7ba612b17aebb",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e8",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/e8/653081c47317b6dd7bf3d74354182ecd120e4d",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ec",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ec/d2e5edd439632d28c8ecac8fc6b529d79e053f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ed",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ed/5ed49ff05ba0f097cf4b0bfe0e91af9963a5ff",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ee",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ee/de6ecc2d4e744b415a1b4701d87ec32ad8ad06",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/f4",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/f4/f90a4a2eaec4ce34257afa689cbe6e7dcae137",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/f7",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/f7/2cd423bd3b8d1218ce3a561523eeb8069e826f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/f8",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/f8/48eef2333d255c81e7f0d4f0ec5f36be4a4f54",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/fa",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/fa/2ab1863783ad61a9ed2e539622b251ab28850f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-alderlake.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-cannonlake.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-cascadelake.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-cooperlake.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-haswell.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-icelake.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-ivybridge.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-piledriver.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-sandybridge.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-sapphirerapids.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-skylakex.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-sse42.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-x64.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/ggml/libggml-cpu-zen4.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libggml-base.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libggml-base.so.0.24.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libggml.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libggml.so.0.24.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-batched-bench-impl.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-bench-impl.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-cli-impl.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-common.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-common.so.0.4.1",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-completion-impl.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-fit-params-impl.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-perplexity-impl.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-quantize-impl.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-server-impl.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama.so.0.4.1",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libmtmd.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libmtmd.so.0.4.1",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/llama-cpp",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/llama-cpp/README.md",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/llama-cpp",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/llama-cpp/LICENSE",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/llama-cpp/LICENSE-jsonhpp",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "4f8deaed381852f224de4c6eceab7bcfc073bb66418e798c5093a97da51dec07"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/llama-cpp/x86_64-tests-on/rpms/llama-cpp-devel-0.4.1-3.1.nor.it20261201on.x86_64.rpm",
+      "name": "llama-cpp-devel",
+      "version": "0.4.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sourcerpm": "llama-cpp-0.4.1-3.1.nor.it20261201on.src.rpm",
+      "license": "MIT AND Apache-2.0 AND Unlicense",
+      "requires": [
+        {
+          "name": "/usr/bin/pkg-config",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "cmake-filesystem",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "llama-cpp(x86-64)",
+          "version": "0.4.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/include/ggml-alloc.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-backend.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-blas.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-cann.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-cpp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-cpu.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-cuda.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-metal.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-openvino.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-opt.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-rpc.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-sycl.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-virtgpu.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-vulkan.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-webgpu.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml-zendnn.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ggml.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/gguf.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/llama-cpp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/llama.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/mtmd-debug.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/mtmd-helper.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/mtmd.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/ggml",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/cmake/ggml/ggml-config-version.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/ggml/ggml-config.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/llama",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/cmake/llama/llama-config-version.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/llama/llama-config.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libggml-base.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libggml.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama-common.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libllama.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libmtmd.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/llama.pc",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b8c3021379928da947c6e009d22579a02244ce3f4d23d2eb3fa3015be3960db9"
+    }
+  ],
+  "artifact_scope": "All non-source/non-debug binary RPMs. Original build and complete binary listing preserved."
+}

@@ -1,0 +1,576 @@
+{
+  "package": "upower",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/upower/riscv64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "upower",
+      "version": "1.91.5",
+      "release": "1.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "7958b03360e59eeec2b417ffa188f95f80278d48db7ff67d13bd0a507fd79668",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/upower/riscv64-tests-on/rpms/upower-1.91.5-1.1.nor.it20261201on.riscv64.rpm",
+      "file": "upower-1.91.5-1.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "name": "umockdev",
+      "version": "0.20.0",
+      "release": "1.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "d84f182fea1a6447b99fc3878d1788a9fa2f3bea183a711ee0e8a43c5941f398",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/umockdev/riscv64/rpms/umockdev-0.20.0-1.1.nor.it20261201on.riscv64.rpm",
+      "file": "umockdev-0.20.0-1.1.nor.it20261201on.riscv64.rpm",
+      "stage_local_only": true,
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/umockdev/riscv64/manifest.json",
+      "dependency_role": "umockdev-test-prerequisite"
+    },
+    {
+      "name": "python-dbusmock",
+      "version": "0.38.1",
+      "release": "1.nor.runtimehelper315",
+      "arch": "noarch",
+      "sha256": "4c465d9d0bfa3ff2b187297351b81c0c3b652b47f9140ebd1a6ce10f287dc1ae",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/native/capture/rpms/python-dbusmock-0.38.1-1.nor.runtimehelper315.noarch.rpm",
+      "file": "python-dbusmock-0.38.1-1.nor.runtimehelper315.noarch.rpm",
+      "stage_local_only": true,
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/native/manifest.json",
+      "dependency_role": "matching-python-3.15-dbusmock"
+    },
+    {
+      "name": "python-dbus-python",
+      "version": "1.5.1",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "233499b8e51008395183d63ba29aaa44143d6ef2d41db1bceb59294ab7d2b43e",
+      "rpm": "build/installed-tests-24-validation-20261217/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64/rpms/python-dbus-python-1.5.1-2.1.nor.it20261201off.riscv64.rpm",
+      "file": "python-dbus-python-1.5.1-2.1.nor.it20261201off.riscv64.rpm",
+      "stage_local_only": true,
+      "source_manifest": "build/installed-tests-24-validation-20261217/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64/manifest.json",
+      "dependency_role": "matching-python-3.15-dbus"
+    },
+    {
+      "name": "python3",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "riscv64",
+      "sha256": "92063bc73d3ee34218fdc84500bc47394ed9c66294ee3762d8c4e2c8909a6ac4",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python/python3-3.15.2-18.14.or.riscv64.rpm",
+      "file": "python3-3.15.2-18.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python3-libs",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "riscv64",
+      "sha256": "997f0ed51b7b51526f8d34239dd2e9e078164639ad431213d417c12a95e74c19",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python/python3-libs-3.15.2-18.14.or.riscv64.rpm",
+      "file": "python3-libs-3.15.2-18.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-pygobject",
+      "version": "3.56.0",
+      "release": "3.20.or",
+      "arch": "riscv64",
+      "sha256": "bd38cf9cec52429359ab11f92fe23b2c9b26bf78f87ad76b6aad6254a61dbc1a",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python-pygobject/python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+      "file": "python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.0",
+      "release": "8.5.or",
+      "arch": "riscv64",
+      "sha256": "0d31cc21cd2f874689f2b4dd36350da49dae4bd946aded163ef6d8c3e3b77c77",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/libffi/libffi-3.8.0-8.5.or.riscv64.rpm",
+      "file": "libffi-3.8.0-8.5.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-unversioned-command",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "noarch",
+      "sha256": "7a28518fde25fde0ee68de7c7a7eaf9bed68eb2f3689eeed5a482f9ff13709f2",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python/python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "file": "python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-packaging",
+      "version": "26.4",
+      "release": "7.2.or",
+      "arch": "noarch",
+      "sha256": "657a6bd8cd92c69110d23b81eb8ca86c37af82f55726a3b50d1368403664211c",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python-packaging/python-packaging-26.4-7.2.or.noarch.rpm",
+      "file": "python-packaging-26.4-7.2.or.noarch.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    },
+    {
+      "name": "at-spi2-core",
+      "version": "2.58.2",
+      "release": "5.14.or",
+      "arch": "riscv64",
+      "sha256": "beb4a6d355475d9ce6d9c1e2d0f38ff7e0bcac05f488420845aedf0e15573151",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/at-spi2-core/at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+      "file": "at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.022,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.17,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "udev-zero-provider-check",
+      "command": [
+        "rpm",
+        "-q",
+        "libudev-zero"
+      ],
+      "exit_code": 1,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "udev-zero-provider-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/upower-1.91.5-1.1.nor.it20261201on.riscv64.rpm",
+        "/bundle/rpms/umockdev-0.20.0-1.1.nor.it20261201on.riscv64.rpm",
+        "/bundle/rpms/python-dbusmock-0.38.1-1.nor.runtimehelper315.noarch.rpm",
+        "/bundle/rpms/python-dbus-python-1.5.1-2.1.nor.it20261201off.riscv64.rpm",
+        "/bundle/rpms/python3-3.15.2-18.14.or.riscv64.rpm",
+        "/bundle/rpms/python3-libs-3.15.2-18.14.or.riscv64.rpm",
+        "/bundle/rpms/python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+        "/bundle/rpms/libffi-3.8.0-8.5.or.riscv64.rpm",
+        "/bundle/rpms/python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+        "/bundle/rpms/python-packaging-26.4-7.2.or.noarch.rpm",
+        "/bundle/rpms/at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+        "systemd-udev"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 19.517,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "udev-standard-library-owner",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "/usr/lib64/libudev.so.1"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "udev-standard-library-owner.log",
+      "uid": 0
+    },
+    {
+      "phase": "udev-provider-versions",
+      "command": [
+        "rpm",
+        "-q",
+        "systemd-udev",
+        "systemd-libs",
+        "glibc"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "udev-provider-versions.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "upower",
+        "umockdev",
+        "python-dbusmock",
+        "python-dbus-python",
+        "python3",
+        "python3-libs",
+        "python-pygobject",
+        "libffi",
+        "python-unversioned-command",
+        "python-packaging",
+        "at-spi2-core"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.37,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.17,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/libexec/installed-tests/upower/integration-test.py",
+        "/usr/libexec/installed-tests/upower/output_checker.py",
+        "/usr/libexec/installed-tests/upower/tests/logitech-g903.device",
+        "/usr/libexec/installed-tests/upower/tests/steelseries-headset.device",
+        "/usr/libexec/installed-tests/upower/tests/usb-headset.device",
+        "/usr/libexec/installed-tests/upower/tests/wacom-bluetooth-active.device",
+        "/usr/libexec/installed-tests/upower/tests/wacom-dongle-active.device",
+        "/usr/libexec/installed-tests/upower/tests/wacom-dongle-waiting.device",
+        "/usr/libexec/installed-tests/upower/tests/wacom-pen-digitiser.device",
+        "/usr/share/installed-tests/upower/upower-integration.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "upower",
+        "umockdev",
+        "python-dbusmock",
+        "python-dbus-python",
+        "python3",
+        "python3-libs",
+        "python-pygobject",
+        "libffi",
+        "python-unversioned-command",
+        "python-packaging",
+        "at-spi2-core"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.37,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL(\"libupower-glib.so.3\"); print(\"UPower library load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/libexec/installed-tests/upower/integration-test.py",
+        "/usr/libexec/installed-tests/upower/output_checker.py",
+        "/usr/libexec/installed-tests/upower/tests/logitech-g903.device",
+        "/usr/libexec/installed-tests/upower/tests/steelseries-headset.device",
+        "/usr/libexec/installed-tests/upower/tests/usb-headset.device",
+        "/usr/libexec/installed-tests/upower/tests/wacom-bluetooth-active.device",
+        "/usr/libexec/installed-tests/upower/tests/wacom-dongle-active.device",
+        "/usr/libexec/installed-tests/upower/tests/wacom-dongle-waiting.device",
+        "/usr/libexec/installed-tests/upower/tests/wacom-pen-digitiser.device",
+        "/usr/share/installed-tests/upower/upower-integration.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "upower",
+        "umockdev",
+        "python-dbusmock",
+        "python-dbus-python",
+        "python3",
+        "python3-libs",
+        "python-pygobject",
+        "libffi",
+        "python-unversioned-command",
+        "python-packaging",
+        "at-spi2-core"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.37,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "/usr/libexec/installed-tests/upower/integration-test.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 368.778,
+      "log": "entry-00000.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/share/installed-tests/upower/upower-integration.test",
+      "path": "/usr/share/installed-tests/upower/upower-integration.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/upower/integration-test.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/upower/integration-test.py"
+      },
+      "exit_code": 0,
+      "seconds": 368.778,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "385683456",
+        "pids_peak": "27"
+      }
+    }
+  ],
+  "started_at": "2026-12-17T02:30:03+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "a1498810ea6338b834c3e3c380033def4c8a2cc75574c2abff3d852936fd2f37",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/libexec/installed-tests/upower/integration-test.py",
+      "owner": "upower",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 215090,
+      "sha256": "ec92abd707238f31b20d821d5363989d653e4ca4f8ae95e80589d5540130c839",
+      "entries": [
+        "/usr/share/installed-tests/upower/upower-integration.test",
+        "/usr/share/installed-tests/upower/upower-integration.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/output_checker.py",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 6745,
+      "sha256": "97b71cb5b22a89730d5769e3246e39f0f16d4265591ab22e64a3893347d55efb"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/logitech-g903.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 28875,
+      "sha256": "ca5839b17b01464977ef2bffccc7ae989a534d975324b7e3b3b019c3d886d667"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/steelseries-headset.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 9539,
+      "sha256": "44874d74d43eb70f8283a1f6cf45b8f7c61a93b950d096bc168454f6b8f4d3f5"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/usb-headset.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 10655,
+      "sha256": "381a4d02d308f3307b25f65a6431980c5c22def42c3dc033a505cc548e1fd55b"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-bluetooth-active.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 10243,
+      "sha256": "b54732d80c35312e90253fb34b9d3c9132694273c6a451a79f743ba7c42db48c"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-dongle-active.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 13267,
+      "sha256": "9fad6d09bdb79ed0a7ed5e060f450b711315d79e978308a82be8e0657d565145"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-dongle-waiting.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 4499,
+      "sha256": "dd5fa1f728643f36a4aecd99120196a257d8f23f140c33b7014a73a2d59d08d9"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/upower/tests/wacom-pen-digitiser.device",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 6115,
+      "sha256": "91b94ced105142aaa3cb0d235934390783c1feba23529e371ce5bab205879ab5"
+    },
+    {
+      "path": "/usr/share/installed-tests/upower/upower-integration.test",
+      "owner": "upower",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 81,
+      "sha256": "a02a36c025ea377690114d74cbdc0805ef38f671b1705eefdae40df9807e5a37",
+      "entries": [
+        "/usr/share/installed-tests/upower/upower-integration.test"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/share/installed-tests/upower/upower-integration.test",
+      "path": "/usr/share/installed-tests/upower/upower-integration.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/upower/integration-test.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/upower/integration-test.py"
+      },
+      "exit_code": 0,
+      "seconds": 368.778,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "385683456",
+        "pids_peak": "27"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "status": "PASS_ALL_AUTOMATABLE",
+  "entry_counts": {
+    "PASS": 1
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-17T02:36:34+0000"
+}

@@ -1,0 +1,515 @@
+{
+  "package": "opencv",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/opencv/x86_64/manifest.json",
+  "source_mapping": {
+    "package": "opencv",
+    "source_revision": "3",
+    "raw_srcmd5": "2b917d51174e9b490515ed641df44d9c",
+    "expanded_srcmd5": "8972556aee97512573aab1eb1a9cd05f",
+    "spec_sha256": "6cd1c04ebfc3bb47b1257ca50a8dcec9825f58c7576116846aca1068e5101868",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "2b917d51174e9b490515ed641df44d9c"
+    }
+  },
+  "source_gate": {
+    "package": "opencv",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "aee01238c37675edf7197622c96e9a78eb76ac8c",
+    "testedhead": "aee01238c37675edf7197622c96e9a78eb76ac8c",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "295c12c0ec813ef60a366f42a7b8e23956044957",
+    "spec_sha256": "6cd1c04ebfc3bb47b1257ca50a8dcec9825f58c7576116846aca1068e5101868",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/opencv/submission.json",
+    "currenttree": "295c12c0ec813ef60a366f42a7b8e23956044957",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "opencv",
+      "version": "5.1.0",
+      "release": "3.1.nor.it20261201off",
+      "arch": "x86_64",
+      "sha256": "ec757aeb35196fd13fac47b1f81fd88f134b72b8f774d96f37c4e8ee559cce2c",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/opencv/x86_64/rpms/opencv-5.1.0-3.1.nor.it20261201off.x86_64.rpm",
+      "file": "opencv-5.1.0-3.1.nor.it20261201off.x86_64.rpm"
+    }
+  ],
+  "baseline_sha256": "65d5641147943367124fa157956aad244ea904eb215e95b1aa5e5829b2252893",
+  "test_payload": [
+    "/usr/bin/opencv_test_calib",
+    "/usr/bin/opencv_test_core",
+    "/usr/bin/opencv_test_dnn",
+    "/usr/bin/opencv_test_features",
+    "/usr/bin/opencv_test_flann",
+    "/usr/bin/opencv_test_geometry",
+    "/usr/bin/opencv_test_highgui",
+    "/usr/bin/opencv_test_imgcodecs",
+    "/usr/bin/opencv_test_imgproc",
+    "/usr/bin/opencv_test_objdetect",
+    "/usr/bin/opencv_test_photo",
+    "/usr/bin/opencv_test_ptcloud",
+    "/usr/bin/opencv_test_stereo",
+    "/usr/bin/opencv_test_stitching",
+    "/usr/bin/opencv_test_video",
+    "/usr/bin/opencv_test_videoio"
+  ],
+  "test_owners": {
+    "/usr/bin/opencv_test_calib": "opencv",
+    "/usr/bin/opencv_test_core": "opencv",
+    "/usr/bin/opencv_test_dnn": "opencv",
+    "/usr/bin/opencv_test_features": "opencv",
+    "/usr/bin/opencv_test_flann": "opencv",
+    "/usr/bin/opencv_test_geometry": "opencv",
+    "/usr/bin/opencv_test_highgui": "opencv",
+    "/usr/bin/opencv_test_imgcodecs": "opencv",
+    "/usr/bin/opencv_test_imgproc": "opencv",
+    "/usr/bin/opencv_test_objdetect": "opencv",
+    "/usr/bin/opencv_test_photo": "opencv",
+    "/usr/bin/opencv_test_ptcloud": "opencv",
+    "/usr/bin/opencv_test_stereo": "opencv",
+    "/usr/bin/opencv_test_stitching": "opencv",
+    "/usr/bin/opencv_test_video": "opencv",
+    "/usr/bin/opencv_test_videoio": "opencv"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/bin/opencv_camera_enumerate",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/bin/opencv_interactive-calibration",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/bin/opencv_model_diagnostics",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/bin/opencv_version",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/0d/dca95913c438f582ea0c347a95700d938c21fb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/0f/1cfd79eb90ec964e2a672a2ffed21aa27d5e91",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/14/8e9fe84052f5a16a9d2eed04a2a6cab64f3fcf",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/24/7d9d5eb486be81a584c77736ecdfbb3ddccac8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/2a/aa8018829767381bf793f1404fc698677bd240",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/2d/e0a157eebad55736c81f4b44a69252b7d05cda",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/63/64acc3b3ec5051c5be445cf99c747be5c4855a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/64/08e8cb047ffeb846e3b024bc58c967ca596e01",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/79/ba67abd3f3312d98cec181792847689b88d825",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/7d/8281b5898ee35ce24a8e925593d4898d6447f3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/87/af05101edf40511a3606b61d15a5a41d896eab",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/9c/d3e809b6dd1d419fddbeb5f0a2e578cdde36f4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/c0/7fb96625040071fb81f68c102d321457a4d61a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/c2/1279fdb1c991866ab38c4c501a94f792d9a188",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/c6/119bd454bca49d069a781f1198f3fa670512d0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/cd/9074e5c7c9b47ef799a184f5fae570c7d5cb91",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/d3/fe96b2cc5b669c0199301082dd7055e82eea84",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/e5/fd1eba8b79fab3caa1912c6ad6b82bec44306e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/ea/90fe618287c52c5fc9c3ffaa1e73bc07e76475",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib/.build-id/f9/56291a523b5aafb7b42db7a60d55d55f0b92b2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_calib.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_calib.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_core.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_core.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_dnn.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_dnn.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_features.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_features.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_flann.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_flann.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_geometry.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_geometry.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_highgui.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_highgui.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_imgcodecs.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_imgcodecs.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_imgproc.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_imgproc.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_objdetect.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_objdetect.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_photo.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_photo.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_ptcloud.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_ptcloud.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_stereo.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_stereo.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_stitching.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_stitching.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_video.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_video.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_videoio.so.5.1.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/lib64/libopencv_videoio.so.501",
+      "mode": 41471,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/doc/opencv/README.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv/LICENSE",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv5/SoftFloat-COPYING.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv5/annoylib-LICENSE",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv5/dlpack-LICENSE",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv5/flatbuffers-LICENSE.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv5/fonts-Rubik_OFL.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv5/ittnotify-BSD-3-Clause.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv5/ittnotify-GPL-2.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv5/mscr-chi_table_LICENSE.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/licenses/opencv5/opencl-headers-LICENSE.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/opencv5/valgrind.supp",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    },
+    {
+      "path": "/usr/share/opencv5/valgrind_3rdparty.supp",
+      "mode": 33188,
+      "directory": false,
+      "owner": "opencv"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "smoke_library": "/usr/lib64/libopencv_core.so.501",
+  "bundle_file_manifest": [],
+  "container_base_image": "5266f6bd135447f69dca05bd5f375c3a50ef36122801456567ad64ba120e422a",
+  "baseline_transition_provenance": "coherent-base/image.json: fresh original baseline normal distribution upgrade; no personal OBS artifacts"
+}

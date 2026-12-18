@@ -1,0 +1,517 @@
+{
+  "project": "openruyi",
+  "package": "python-pygobject",
+  "repository": "riscv64",
+  "arch": "riscv64",
+  "code": "succeeded",
+  "source_revision": "3",
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "971e3856dfdac046e828e1f02d8c66f1",
+        "rev": "3",
+        "bcnt": "20",
+        "versrel": "3.56.0-3",
+        "time": "1797366910"
+      },
+      "buildenv": {
+        "srcmd5": "971e3856dfdac046e828e1f02d8c66f1",
+        "verifymd5": "52a16730a3676055eec758d870ff60a4",
+        "bcnt": "20",
+        "arch": "riscv64",
+        "versrel": "3.56.0-3"
+      },
+      "statistics": {
+        "srcmd5": "971e3856dfdac046e828e1f02d8c66f1",
+        "verifymd5": "52a16730a3676055eec758d870ff60a4",
+        "rev": "3",
+        "jobid": "895875b5e23c372ba893d115cdf97463",
+        "hostarch": "riscv64"
+      }
+    },
+    "mapping": {
+      "expanded_srcmd5": "971e3856dfdac046e828e1f02d8c66f1"
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python-pygobject/python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+      "name": "python-pygobject",
+      "version": "3.56.0",
+      "release": "3.20.or",
+      "arch": "riscv64",
+      "sourcerpm": "python-pygobject-3.56.0-3.20.or.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libffi.so.8()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libffi.so.8(LIBFFI_BASE_8.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgirepository-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libglib-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgobject-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "python(abi)",
+          "version": "3.15",
+          "flags": 16392
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/55",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/55/5a0176b1c8520d8ee52758e30c1b8cdf62dc80",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/PyGObject-3.56.0.dist-info",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/PyGObject-3.56.0.dist-info/METADATA",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__init__.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/__init__.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/_constants.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/_enum.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/_error.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/_gtktemplate.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/_ossighelper.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/_propertyhelper.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/_signalhelper.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/_signature.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/docstring.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/events.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/importer.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/module.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/__pycache__/types.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/_constants.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/_enum.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/_error.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/_gi.cpython-315-riscv64-linux-gnu.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/_gtktemplate.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/_ossighelper.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/_propertyhelper.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/_signalhelper.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/_signature.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/docstring.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/events.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/importer.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/module.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/GIMarshallingTests.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/GLib.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/GLibUnix.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/GObject.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/Gdk.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/GdkPixbuf.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/Gio.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/GioUnix.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/Gtk.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/Pango.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__init__.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/GIMarshallingTests.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/GLib.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/GLibUnix.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/GObject.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/Gdk.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/GdkPixbuf.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/Gio.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/GioUnix.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/Gtk.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/Pango.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/__init__.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/repository",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/repository/__init__.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/repository/__pycache__",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/repository/__pycache__/__init__.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/types.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/python-pygobject",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/python-pygobject/NEWS",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/python-pygobject",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/python-pygobject/COPYING",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "provides": [
+        {
+          "name": "python-gobject",
+          "version": "3.56.0-3.20.or",
+          "flags": 8
+        },
+        {
+          "name": "python-pygobject",
+          "version": "3.56.0-3.20.or",
+          "flags": 8
+        },
+        {
+          "name": "python-pygobject(riscv-64)",
+          "version": "3.56.0-3.20.or",
+          "flags": 8
+        },
+        {
+          "name": "python3-gobject",
+          "version": "3.56.0-3.20.or",
+          "flags": 8
+        },
+        {
+          "name": "python3-gobject(riscv-64)",
+          "version": "3.56.0-3.20.or",
+          "flags": 8
+        },
+        {
+          "name": "python3.15-gobject",
+          "version": "3.56.0-3.20.or",
+          "flags": 8
+        },
+        {
+          "name": "python3.15dist(pygobject)",
+          "version": "3.56",
+          "flags": 32776
+        },
+        {
+          "name": "python3dist(pygobject)",
+          "version": "3.56",
+          "flags": 32776
+        }
+      ],
+      "sha256": "bd38cf9cec52429359ab11f92fe23b2c9b26bf78f87ad76b6aad6254a61dbc1a",
+      "signature_md5": "1dffd8ecc71f4291b441443865340a3a",
+      "planned_bdep_digest_matches": true
+    }
+  ],
+  "source_mapping": {
+    "source_revision": "3",
+    "expanded_srcmd5": "971e3856dfdac046e828e1f02d8c66f1"
+  },
+  "role": "Normal additional runtime providers for official OBS Python 3.15 artifacts; not an update to the native build baseline."
+}
