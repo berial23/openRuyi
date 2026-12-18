@@ -1,0 +1,132 @@
+{
+  "package": "libqb",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/manifest.json",
+  "rpms": [
+    {
+      "name": "libqb",
+      "version": "2.0.9",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "8e33d514ff5e47d57bd139fab223c0db2c0c0685a7905465a3abb3c376253f6e",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/rpms/libqb-2.0.9-3.1.nor.it20261201off.riscv64.rpm",
+      "file": "libqb-2.0.9-3.1.nor.it20261201off.riscv64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/libqb-2.0.9-3.1.nor.it20261201off.riscv64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 12.596,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "libqb"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.319,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL(\"libqb.so.100\"); print(\"libqb load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.068,
+      "log": "smoke-0.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [],
+  "started_at": "2026-12-16T16:19:45+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "44b5f1fd92b192d1340f0a6f1f3f06e66e883c0b6e7bfb0c3896458c7d33b286",
+  "installation": "PASS",
+  "payload_check": "PASS_ABSENT",
+  "production_smoke": "PASS",
+  "status": "PASS_NO_TEST_PAYLOAD",
+  "macro_controlled_payload_absence": "PASS_ABSENT",
+  "test_inventory": [],
+  "test_entries": [],
+  "inventory_complete": true,
+  "all_automatable_attempted": true,
+  "finished_at": "2026-12-16T16:19:58+0000"
+}

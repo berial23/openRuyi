@@ -1,0 +1,1422 @@
+{
+  "package": "python-dbus-python",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "python-dbus-python",
+      "version": "1.5.1",
+      "release": "2.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "6a9b17792d351378b72ebc47df9d265bcd8eb1f38086ed15681bf8db0f3a6441",
+      "rpm": "build/installed-tests-24-validation-20261217/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64-tests-on/rpms/python-dbus-python-1.5.1-2.1.nor.it20261201on.riscv64.rpm",
+      "file": "python-dbus-python-1.5.1-2.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "name": "python3",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "riscv64",
+      "sha256": "92063bc73d3ee34218fdc84500bc47394ed9c66294ee3762d8c4e2c8909a6ac4",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python/python3-3.15.2-18.14.or.riscv64.rpm",
+      "file": "python3-3.15.2-18.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python3-libs",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "riscv64",
+      "sha256": "997f0ed51b7b51526f8d34239dd2e9e078164639ad431213d417c12a95e74c19",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python/python3-libs-3.15.2-18.14.or.riscv64.rpm",
+      "file": "python3-libs-3.15.2-18.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-pygobject",
+      "version": "3.56.0",
+      "release": "3.20.or",
+      "arch": "riscv64",
+      "sha256": "bd38cf9cec52429359ab11f92fe23b2c9b26bf78f87ad76b6aad6254a61dbc1a",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python-pygobject/python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+      "file": "python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.0",
+      "release": "8.5.or",
+      "arch": "riscv64",
+      "sha256": "0d31cc21cd2f874689f2b4dd36350da49dae4bd946aded163ef6d8c3e3b77c77",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/libffi/libffi-3.8.0-8.5.or.riscv64.rpm",
+      "file": "libffi-3.8.0-8.5.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-unversioned-command",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "noarch",
+      "sha256": "7a28518fde25fde0ee68de7c7a7eaf9bed68eb2f3689eeed5a482f9ff13709f2",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python/python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "file": "python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-packaging",
+      "version": "26.4",
+      "release": "7.2.or",
+      "arch": "noarch",
+      "sha256": "657a6bd8cd92c69110d23b81eb8ca86c37af82f55726a3b50d1368403664211c",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python-packaging/python-packaging-26.4-7.2.or.noarch.rpm",
+      "file": "python-packaging-26.4-7.2.or.noarch.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    },
+    {
+      "name": "at-spi2-core",
+      "version": "2.58.2",
+      "release": "5.14.or",
+      "arch": "riscv64",
+      "sha256": "beb4a6d355475d9ce6d9c1e2d0f38ff7e0bcac05f488420845aedf0e15573151",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/at-spi2-core/at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+      "file": "at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/python-dbus-python-1.5.1-2.1.nor.it20261201on.riscv64.rpm",
+        "/bundle/rpms/python3-3.15.2-18.14.or.riscv64.rpm",
+        "/bundle/rpms/python3-libs-3.15.2-18.14.or.riscv64.rpm",
+        "/bundle/rpms/python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+        "/bundle/rpms/libffi-3.8.0-8.5.or.riscv64.rpm",
+        "/bundle/rpms/python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+        "/bundle/rpms/python-packaging-26.4-7.2.or.noarch.rpm",
+        "/bundle/rpms/at-spi2-core-2.58.2-5.14.or.riscv64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 30.428,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "python-dbus-python",
+        "python3",
+        "python3-libs",
+        "python-pygobject",
+        "libffi",
+        "python-unversioned-command",
+        "python-packaging",
+        "at-spi2-core"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.369,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-client.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-server.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/crosstest.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/dbus_test_utils.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-client.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-exception-py3.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-p2p.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-service.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-signals.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-standalone.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-unusable-main-loop.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/wait-for-name.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-client.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-server.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/crosstest.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_py_test.cpython-315-riscv64-linux-gnu.so",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_test_utils.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/services/TestSuitePythonService.service",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-service.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/wait-for-name.py",
+        "/usr/share/installed-tests/dbus-python/run-test.sh.test",
+        "/usr/share/installed-tests/dbus-python/test-client.py.test",
+        "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test",
+        "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test",
+        "/usr/share/installed-tests/dbus-python/test-p2p.py.test",
+        "/usr/share/installed-tests/dbus-python/test-signals.py.test",
+        "/usr/share/installed-tests/dbus-python/test-standalone.py.test",
+        "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "python-dbus-python",
+        "python3",
+        "python3-libs",
+        "python-pygobject",
+        "libffi",
+        "python-unversioned-command",
+        "python-packaging",
+        "at-spi2-core"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.376,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import dbus; print(dbus.__version__)"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.17,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-client.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-server.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/crosstest.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/dbus_test_utils.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-client.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-exception-py3.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-p2p.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-service.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-signals.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-standalone.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-unusable-main-loop.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/wait-for-name.cpython-315.pyc",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-client.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-server.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/crosstest.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_py_test.cpython-315-riscv64-linux-gnu.so",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_test_utils.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/services/TestSuitePythonService.service",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-service.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/wait-for-name.py",
+        "/usr/share/installed-tests/dbus-python/run-test.sh.test",
+        "/usr/share/installed-tests/dbus-python/test-client.py.test",
+        "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test",
+        "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test",
+        "/usr/share/installed-tests/dbus-python/test-p2p.py.test",
+        "/usr/share/installed-tests/dbus-python/test-signals.py.test",
+        "/usr/share/installed-tests/dbus-python/test-standalone.py.test",
+        "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "python-dbus-python",
+        "python3",
+        "python3-libs",
+        "python-pygobject",
+        "libffi",
+        "python-unversioned-command",
+        "python-packaging",
+        "at-spi2-core"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.322,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.276,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 5.13,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.372,
+      "log": "entry-00002.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00003",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "entry-00003.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00004",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.872,
+      "log": "entry-00004.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00005",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 4.928,
+      "log": "entry-00005.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00006",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.42,
+      "log": "entry-00006.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00007",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.32,
+      "log": "entry-00007.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/share/installed-tests/dbus-python/run-test.sh.test",
+      "path": "/usr/share/installed-tests/dbus-python/run-test.sh.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh"
+      },
+      "exit_code": 0,
+      "seconds": 1.276,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-client.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-client.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py"
+      },
+      "exit_code": 0,
+      "seconds": 5.13,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py"
+      },
+      "exit_code": 0,
+      "seconds": 0.372,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.169,
+      "log": "entry-00003.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-p2p.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-p2p.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py"
+      },
+      "exit_code": 0,
+      "seconds": 0.872,
+      "log": "entry-00004.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-signals.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-signals.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py"
+      },
+      "exit_code": 0,
+      "seconds": 4.928,
+      "log": "entry-00005.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-standalone.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-standalone.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py"
+      },
+      "exit_code": 0,
+      "seconds": 0.42,
+      "log": "entry-00006.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py"
+      },
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log": "entry-00007.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    }
+  ],
+  "started_at": "2026-12-17T02:29:07+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "c70305d339ae8fa21040ce476a185c6ccb1343894fe0448942d987300c1fe85f",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-client.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 22879,
+      "sha256": "36e35671c49aaa645456a3e0b661919559bc03a92e1fd8c9487c38bd14bc7051"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-server.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 18969,
+      "sha256": "2b0a2dc7529095049281a930d3d29f481e0e63baf294b3d5bf57e43f619a0ab5"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/crosstest.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1473,
+      "sha256": "f7e5da1f0999c9a02a42acc4d92579b66eebd8b4f8ba1caedc6dc6071660d0d0"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/dbus_test_utils.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1163,
+      "sha256": "b874bcdcbff3df34437fcb951d3d1d08a437ea0f642c411d5d294b25396389f7"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-client.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 44647,
+      "sha256": "b5ba241d09d861b38ff8649a3599e058276ba508531b81d863b85e59377fc4c0"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-exception-py3.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1999,
+      "sha256": "5bacc46081eb8f2571dad765279596835a15e27d8416bb00f99068c0f7326ee4"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-p2p.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 5243,
+      "sha256": "ff7acc32c5e8734f787b2cb5dc89e5ea15c8d46b6596d078518899480d9ab583"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-service.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 24244,
+      "sha256": "8230bc78ac35700e7e8687f760cbeb83a4c15d961db94824e168c297f29478ba"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-signals.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 9503,
+      "sha256": "6611561b6a816442ec24da9eb79841b01dcaf76624287e48112f43ead313b537"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-standalone.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 49905,
+      "sha256": "88d86d2ec853846e9923f7bc1ec599bf4556bb3e684cdd6dffa3fe2431033765"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-unusable-main-loop.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1259,
+      "sha256": "c938ba0e92e49ef59107cf9e66a3520b0c5edf03f1afcd0f311bc05492b0573c"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/wait-for-name.cpython-315.pyc",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1349,
+      "sha256": "7867c93ae5bb0adc6c869511f2236191adf04591adf8e543dddb6d84e98de11c"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-client.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 20467,
+      "sha256": "a2453b34a65f1a6e5ee506f5abe475042da363cebaf03d36a36d62e42753bc39",
+      "reason": "Fixture/service/helper consumed by the installed python-dbus-python test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-server.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 12318,
+      "sha256": "ac3c9860295ef637e291224246e313f5e06c5478db8c62e4c3481c14cb38550f",
+      "reason": "Fixture/service/helper consumed by the installed python-dbus-python test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/crosstest.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1881,
+      "sha256": "df56bae3b8dba0547755ebb44f29a2067bba5217bf1af07c31a72d606e8b5929"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_py_test.cpython-315-riscv64-linux-gnu.so",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 10096,
+      "sha256": "28866783704e11a54e9bb63700b53193fc418fd53659cf412d60a3c2606f12f2"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_test_utils.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1914,
+      "sha256": "0f6292575848b76827139342864bd8076dd73443c26307226d6fae93c790223f"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 4547,
+      "sha256": "5d779f20f5c8bd55994ddc433284003ec9080ff90c9a6598ec08fcd4acc4d73b",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/run-test.sh.test",
+        "/usr/share/installed-tests/dbus-python/run-test.sh.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/services/TestSuitePythonService.service",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 184,
+      "sha256": "75de4e05385b1e0ce42a3aeb1d08f0ad6ea85a4991ef580307332b66fdd63572"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 32410,
+      "sha256": "38dd7425a340f7682e7d04b10f64cbb2af98966ecf3a427f37be959fe58f43af",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-client.py.test",
+        "/usr/share/installed-tests/dbus-python/test-client.py.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 959,
+      "sha256": "4c7d8ef032b76d8c10c079e6a0345b26857a61711e8b8e0dd3f5353a60edee03",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test",
+        "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 6024,
+      "sha256": "bd0edadcad3a0dc462a3e64db902a340055d3d8887e318c2e5139c56b4a98826",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test",
+        "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 4348,
+      "sha256": "8f53da52324f4f9e73717b9c2675b93aa4b66cdb7b3f395d051d1ffc9a31f9cb",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-p2p.py.test",
+        "/usr/share/installed-tests/dbus-python/test-p2p.py.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-service.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 15135,
+      "sha256": "2134292a5837a6028417715ee834749e699cf771851d292bd33d42054bb925b2",
+      "reason": "Fixture/service/helper consumed by the installed python-dbus-python test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 6459,
+      "sha256": "8fda1e0fbfda5069c55614d6517423537148b0783197a93e1b78b82658340c50",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-signals.py.test",
+        "/usr/share/installed-tests/dbus-python/test-signals.py.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 28432,
+      "sha256": "85734d4dbfc15e921d8d46d10efeb1927b40d2030b2d1c08abbee4d956426bd1",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-standalone.py.test",
+        "/usr/share/installed-tests/dbus-python/test-standalone.py.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 1555,
+      "sha256": "968bb74a40214a918ea298d35f825463eb92670c6254f9104caa36cf9d0f9b15",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test",
+        "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 827,
+      "sha256": "7cae8ca1d2628e630f0fa1b0e9c887d12c7893185272bb325ca37b7ca386415b"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/wait-for-name.py",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 1761,
+      "sha256": "f9b4bfcf16d44120b753b70001cc5126206d02ded4d8cc52bb564caf28fdef9f",
+      "reason": "Fixture/service/helper consumed by the installed python-dbus-python test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus-python/run-test.sh.test",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 461,
+      "sha256": "3bb936d47ee215fa9c56a508a5f8f0ac2d8418f420f7ede234e4d5f1436ddb10",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/run-test.sh.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus-python/test-client.py.test",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 481,
+      "sha256": "f9076c736d96f9c1abeee3732b42e7f6271671d118a6e94553d55ef8772eb41f",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-client.py.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 488,
+      "sha256": "39bbe567f2b09dd3ea43e5980202c35fd8b731130b270ae0a90dab64bb18552c",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 488,
+      "sha256": "b91c6dd15258bae96802a2659a023478b7c1dcc423f9bff1630110f39e0e5869",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus-python/test-p2p.py.test",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 478,
+      "sha256": "d6a79bd6e076507b316dc75b5c19bba3ece58a4b6c1f58f78677fcdbfa87ceb8",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-p2p.py.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus-python/test-signals.py.test",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 482,
+      "sha256": "7783745c58482f9ade6b1e7bfdb914de1534d377ad82de495cd8111bc0abb5d9",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-signals.py.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus-python/test-standalone.py.test",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 485,
+      "sha256": "4d2b8428448fdc271d8cd5e27bc768239e266efd40fe409cf4146837f76d51fe",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-standalone.py.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test",
+      "owner": "python-dbus-python",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 493,
+      "sha256": "ad2c1360067cb9b11f23b70c54af6016dc59bdcac5c0a934186140911c35efe8",
+      "entries": [
+        "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/share/installed-tests/dbus-python/run-test.sh.test",
+      "path": "/usr/share/installed-tests/dbus-python/run-test.sh.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh"
+      },
+      "exit_code": 0,
+      "seconds": 1.276,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-client.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-client.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py"
+      },
+      "exit_code": 0,
+      "seconds": 5.13,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py"
+      },
+      "exit_code": 0,
+      "seconds": 0.372,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.169,
+      "log": "entry-00003.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-p2p.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-p2p.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py"
+      },
+      "exit_code": 0,
+      "seconds": 0.872,
+      "log": "entry-00004.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-signals.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-signals.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py"
+      },
+      "exit_code": 0,
+      "seconds": 4.928,
+      "log": "entry-00005.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-standalone.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-standalone.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py"
+      },
+      "exit_code": 0,
+      "seconds": 0.42,
+      "log": "entry-00006.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test",
+      "path": "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "env",
+        "PYTHON=/usr/bin/python3",
+        "DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests",
+        "/bin/dbus-run-session",
+        "--config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+        "--",
+        "/usr/bin/python3",
+        "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf --  /usr/bin/python3 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py"
+      },
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log": "entry-00007.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "251990016",
+        "pids_peak": "9"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "status": "PASS_ALL_AUTOMATABLE",
+  "entry_counts": {
+    "PASS": 8
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-17T02:29:53+0000"
+}

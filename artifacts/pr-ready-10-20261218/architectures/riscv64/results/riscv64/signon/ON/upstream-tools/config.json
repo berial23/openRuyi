@@ -1,0 +1,2971 @@
+{
+  "package": "signon",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/signon/riscv64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "signon",
+    "source_revision": "3",
+    "raw_srcmd5": "09961a778d2e44562b8590f634eabe2b",
+    "expanded_srcmd5": "3c348c884b6b88105a1d04642287c7f8",
+    "spec_sha256": "febad05a9bb9cd257ce578863956fc116a8c12d71e7d459fde64edb2f4a49699",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "09961a778d2e44562b8590f634eabe2b"
+    }
+  },
+  "source_gate": {
+    "package": "signon",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "909fae2b925ab3684695ddef79ff84a1ac471ff5",
+    "testedhead": "909fae2b925ab3684695ddef79ff84a1ac471ff5",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "08cb8523b44cd8d13a7d01a8e0df88e3a1927c17",
+    "spec_sha256": "febad05a9bb9cd257ce578863956fc116a8c12d71e7d459fde64edb2f4a49699",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/signon/submission.json",
+    "currenttree": "08cb8523b44cd8d13a7d01a8e0df88e3a1927c17",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "signon",
+      "version": "8.61",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "8897ae631b68d867b7011f815584eb95a750d4683a7cdd942415b014d3025e7c",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/signon/riscv64-tests-on/rpms/signon-8.61-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "signon-8.61-3.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "name": "signon-devel",
+      "version": "8.61",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "7c1035b9df197788ddba7405e395bde3af1f4d7c567e9de17bb3ddf4a61f2391",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/signon/riscv64-tests-on/rpms/signon-devel-8.61-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "signon-devel-8.61-3.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "baseline_sha256": "e0f2d47b9d95b446998c115504281761f0430e3b3e7f1b83f02c4b86f34de902",
+  "test_payload": [
+    "/usr/lib64/signon/libsignon-mock-ac.so",
+    "/usr/lib64/signon/libsignon-qt-tests",
+    "/usr/lib64/signon/signon-passwordplugin-tests",
+    "/usr/lib64/signon/tst_access_control",
+    "/usr/lib64/signon/tst_access_control_manager",
+    "/usr/lib64/signon/tst_access_control_manager_helper",
+    "/usr/lib64/signon/tst_database",
+    "/usr/lib64/signon/tst_pluginproxy",
+    "/usr/lib64/signon/tst_timeouts"
+  ],
+  "test_owners": {
+    "/usr/lib64/signon/libsignon-mock-ac.so": "signon",
+    "/usr/lib64/signon/libsignon-qt-tests": "signon",
+    "/usr/lib64/signon/signon-passwordplugin-tests": "signon",
+    "/usr/lib64/signon/tst_access_control": "signon",
+    "/usr/lib64/signon/tst_access_control_manager": "signon",
+    "/usr/lib64/signon/tst_access_control_manager_helper": "signon",
+    "/usr/lib64/signon/tst_database": "signon",
+    "/usr/lib64/signon/tst_pluginproxy": "signon",
+    "/usr/lib64/signon/tst_timeouts": "signon"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/etc/signond.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/bin/signond",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/bin/signonpluginprocess",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/04/213c7bd1ea757c806977a67a1402b286ab88b2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/0b/5a925e4951e5fd5a91271d45825576565adf48",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/0f/3e8163dc9b4dc08cc72b8e277e17d50640eeb0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/26/385cce01e822983828b9385d726382b90d8de2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/3d/ae01ef12b6a6e6d9b5201eaf28a8ce92a13250",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/46/150add85ba3bd462c3251df8e7ba687ef94d32",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/55/98c0209f90ef9ef9b65dc7f2f471fbd9525d9e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/62/eac0213d1a6c6b21f5336038a54b6d019d3da9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/65/6a74a84ae1b481723fd602d6fc3c90c33f90c6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/7d/b82c7da70bb1d888b5b5b85d453599d23436b7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/81/88e9e865ee98f0e8649a590b3a9efdfda82d5d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/93/4eac921da814d48a5ddcd53cc0118206e7ceac",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/98/be90e68e9a5545c37a2ee35dd87538d58fcbd2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/ae/3a25cce4cd92d45df2e5352f4647f515d1aecb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/bf/1c4dea67c43dc8e6793a198aa2f53352cf5a39",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/c9/a20e818fcd51b337ecf5c522ce1b2648856bf8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/e0/1febe3fafbbb2f5fde14123961390f6911cf12",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/e1/bff1e39ca7c523d1081c953df979d8d6d93577",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/f8/0ab57faaa1f271fd9049cd5ea6d05d0d5abf51",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libexampleplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libpasswordplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libsignon-mock-ac.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libsignon-qt-tests",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libssotest2plugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libssotestplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/signon-passwordplugin-tests",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_access_control",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_access_control_manager",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_access_control_manager_helper",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_database",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_pluginproxy",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_timeouts",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/share/dbus-1/services/com.google.code.AccountsSSO.SingleSignOn.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/share/dbus-1/services/com.nokia.SingleSignOn.Backup.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/share/licenses/signon/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/AbstractAccessControlManager",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/AbstractCryptoManager",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/AbstractKeyAuthorizer",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/AbstractKeyManager",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/AbstractSecretsStorage",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/Debug",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/ExtensionInterface",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/KeyHandler",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/abstract-access-control-manager.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/abstract-crypto-manager.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/abstract-key-authorizer.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/abstract-key-manager.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/abstract-secrets-storage.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/debug.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/export.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/extension-interface.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-extension/SignOn/key-handler.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/SignOn/AuthPluginInterface",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/SignOn/UiSessionData",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/SignOn/authpluginif.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/SignOn/blobiohandler.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/SignOn/signonplugincommon.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/SignOn/uisessiondata.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/SignOn/uisessiondata_priv.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/exampledata.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/exampleplugin.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/passwordplugin.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/ssotest2data.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/ssotest2plugin.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-plugins/ssotestplugin.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/AuthService",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/AuthSession",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/Error",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/Identity",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/IdentityInfo",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/SecurityContext",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/SessionData",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/authservice.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/authsession.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/identity.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/identityinfo.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/libsignoncommon.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/securitycontext.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/sessiondata.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/signon.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signon-qt6/SignOn/signonerror.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/accesscontrolmanagerhelper.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/credentialsaccessmanager.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/credentialsdb.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/credentialsdb_p.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/default-crypto-manager.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/default-key-authorizer.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/default-secrets-storage.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/error.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/peercontext.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/pluginproxy.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signonauthsession.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signonauthsessionadaptor.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signoncommon.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signond-common.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signondaemon.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signondaemonadaptor.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signondisposable.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signonidentity.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signonidentityadaptor.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signonidentityinfo.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signonsecuritycontext.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signonsessioncore.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signonsessioncoretools.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signontrace.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/include/signond/signonui_interface.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/cmake/SignOnQt6/SignOnQt6Config.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/cmake/SignOnQt6/SignOnQt6ConfigVersion.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/SignOnExtension.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/libsignon-qt6.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/signon-plugins-common.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/signon-plugins.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/signond.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/annotated.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/annotated_dup.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/async-dbus-proxy_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/async-dbus-proxy_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/authservice_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/authservice_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/authsession_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/authsession_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/bc_s.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/bc_sd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthService-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthService.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthService.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthService_1_1IdentityRegExp-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthService_1_1IdentityRegExp.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthService_1_1IdentityRegExp.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthService__inherit__graph.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthService__inherit__graph.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthService__inherit__graph.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthSession-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthSession.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthSession.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthSession__inherit__graph.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthSession__inherit__graph.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1AuthSession__inherit__graph.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1ConnectionManager-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1ConnectionManager.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1ConnectionManager__inherit__graph.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1ConnectionManager__inherit__graph.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1ConnectionManager__inherit__graph.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1DBusInterface-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1DBusInterface.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1DBusInterface__inherit__graph.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1DBusInterface__inherit__graph.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1DBusInterface__inherit__graph.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1Error-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1Error.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1Error.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1Identity-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1Identity.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1Identity.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1IdentityInfo-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1IdentityInfo.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1IdentityInfo.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1Identity__inherit__graph.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1Identity__inherit__graph.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1Identity__inherit__graph.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1SecurityContext-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1SecurityContext.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1SecurityContext.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1SessionData-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1SessionData.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classSignOn_1_1SessionData.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/classes.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/clipboard.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/closed.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/connection-manager_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/connection-manager_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/cookie.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/dbusinterface_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/dbusinterface_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/debug_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/debug_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/deprecated.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/dir_61c9e5842729cb34568d93cb98ad85b9.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/dir_61c9e5842729cb34568d93cb98ad85b9_dep.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/dir_61c9e5842729cb34568d93cb98ad85b9_dep.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/dir_61c9e5842729cb34568d93cb98ad85b9_dep.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/dir_e68e8157741866f444e17edd764ebbae.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/doc.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/docd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/doxygen.css",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/doxygen.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/doxygen_blank.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/doxygen_crawl.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/dynsections.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/files.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/files_dup.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/folderclosed.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/folderclosedd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/folderopen.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/folderopend.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/functions.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/functions_enum.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/functions_eval.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/functions_func.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/functions_type.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/functions_vars.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/graph_legend.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/graph_legend.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/graph_legend.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/hierarchy.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/hierarchy.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/identity_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/identity_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/identityinfo_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/identityinfo_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/index.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/index.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/index.qhp",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_0.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_0.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_0.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_1.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_1.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_1.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_2.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_2.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_2.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_3.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_3.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_3.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_4.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_4.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_4.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_5.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_5.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_5.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_6.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_6.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherit_graph_6.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/inherits.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/jquery.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/libsignoncommon_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/menu.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/menudata.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/minus.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/minusd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/namespaceSignOn.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/namespaceSignOnTests.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/namespacemembers.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/namespacemembers_enum.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/namespacemembers_eval.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/namespacemembers_type.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/nav_f.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/nav_fd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/nav_g.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/nav_h.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/nav_hd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/navtree.css",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/navtree.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/navtreedata.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/navtreeindex0.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/navtreeindex1.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/open.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/pages.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/plus.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/plusd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/resize.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/securitycontext_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/securitycontext_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/securitycontextpriv_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/sessiondata_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/signon_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/signonerror_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/splitbar.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/splitbard.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/sync_off.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/sync_on.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/tab_a.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/tab_ad.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/tab_b.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/tab_bd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/tab_h.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/tab_hd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/tab_s.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/tab_sd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/tabs.css",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/libsignon-qt/html/todo.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins-dev/example/exampledata.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins-dev/example/exampleplugin.cpp",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins-dev/example/exampleplugin.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins-dev/example/exampleplugin.pro",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/annotated.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/annotated_dup.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/authpluginif_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/bc_s.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/bc_sd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/blobiohandler_8cpp_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/blobiohandler_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classAuthPluginInterface-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classAuthPluginInterface.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classAuthPluginInterface.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classAuthPluginInterface_1_1Interface.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classAuthPluginInterface__inherit__graph.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classAuthPluginInterface__inherit__graph.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classAuthPluginInterface__inherit__graph.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1BlobIOHandler-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1BlobIOHandler.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1BlobIOHandler__inherit__graph.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1BlobIOHandler__inherit__graph.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1BlobIOHandler__inherit__graph.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1UiSessionData-members.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1UiSessionData.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1UiSessionData.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1UiSessionData__inherit__graph.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1UiSessionData__inherit__graph.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classSignOn_1_1UiSessionData__inherit__graph.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/classes.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/clipboard.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/closed.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/cookie.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_255383846029633073d68bbe3f80a8e9.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_255383846029633073d68bbe3f80a8e9.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_61c9e5842729cb34568d93cb98ad85b9.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_61c9e5842729cb34568d93cb98ad85b9_dep.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_61c9e5842729cb34568d93cb98ad85b9_dep.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_61c9e5842729cb34568d93cb98ad85b9_dep.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_af34ae28ea23134a8ded716ce53b273a.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_af34ae28ea23134a8ded716ce53b273a.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_d823c49a50e17c23ae924694bd3125c3.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_d823c49a50e17c23ae924694bd3125c3.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_d823c49a50e17c23ae924694bd3125c3_dep.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_d823c49a50e17c23ae924694bd3125c3_dep.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_d823c49a50e17c23ae924694bd3125c3_dep.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dir_e68e8157741866f444e17edd764ebbae.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/doc.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/docd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/doxygen.css",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/doxygen.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/doxygen_blank.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/doxygen_crawl.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/dynsections.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/files.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/files_dup.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/folderclosed.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/folderclosedd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/folderopen.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/folderopend.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/functions.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/functions_func.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/graph_legend.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/graph_legend.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/graph_legend.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/hierarchy.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/hierarchy.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/index.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/index.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/index.qhp",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherit_graph_0.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherit_graph_0.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherit_graph_0.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherit_graph_1.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherit_graph_1.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherit_graph_1.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherit_graph_2.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherit_graph_2.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherit_graph_2.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/inherits.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/ipc_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/jquery.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/menu.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/menudata.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/minus.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/minusd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/namespaceSignOn.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/namespacemembers.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/namespacemembers_enum.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/namespacemembers_eval.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/nav_f.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/nav_fd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/nav_g.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/nav_h.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/nav_hd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/navtree.css",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/navtree.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/navtreedata.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/navtreeindex0.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/open.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/plus.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/plusd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/resize.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/signonplugincommon_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/splitbar.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/splitbard.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/sync_off.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/sync_on.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/tab_a.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/tab_ad.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/tab_b.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/tab_bd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/tab_h.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/tab_hd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/tab_s.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/tab_sd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/tabs.css",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/uisessiondata_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon-plugins/html/uisessiondata__priv_8h_source.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/bc_s.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/bc_sd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/clipboard.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/closed.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/cookie.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/dir_61c9e5842729cb34568d93cb98ad85b9.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/dir_61c9e5842729cb34568d93cb98ad85b9_dep.map",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/dir_61c9e5842729cb34568d93cb98ad85b9_dep.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/dir_61c9e5842729cb34568d93cb98ad85b9_dep.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/dir_e68e8157741866f444e17edd764ebbae.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/doc.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/docd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/doxygen.css",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/doxygen.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/doxygen_crawl.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/dynsections.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/folderclosed.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/folderclosedd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/folderopen.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/folderopend.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/graph_legend.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/graph_legend.md5",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/graph_legend.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/index.html",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/index.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/index.qhp",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/jquery.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/menu.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/menudata.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/minus.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/minusd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/nav_f.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/nav_fd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/nav_g.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/nav_h.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/nav_hd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/navtree.css",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/navtree.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/navtreedata.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/navtreeindex0.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/open.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/plus.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/plusd.svg",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/resize.js",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/splitbar.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/splitbard.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/sync_off.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/sync_on.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/tab_a.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/tab_ad.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/tab_b.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/tab_bd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/tab_h.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/tab_hd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/tab_s.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/tab_sd.png",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    },
+    {
+      "path": "/usr/share/doc/signon/html/tabs.css",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon-devel"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [
+    "dbus-tools",
+    "gcc-c++",
+    "make",
+    "qt6-qtbase-devel",
+    "pkgconf-pkg-config"
+  ],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "bundle_file_manifest": [
+    {
+      "name": "signon-fixture.tar",
+      "local_path": "build/installed-tests-24-validation-20261217/runtime-support/signon-fixture.tar",
+      "sha256": "cb63d155cf1e2c56a0b602a12056e7377c78fed5d609cceb1c9e2f9fec472e16",
+      "bytes": 30720
+    }
+  ],
+  "baseline_image": "bbdc467c3623e34a439ce9bf97e859f1ff8438aea0f461c798e4b5059824442d",
+  "signon_access_control_fixture": true,
+  "signon_fixture_archive": "signon-fixture.tar"
+}

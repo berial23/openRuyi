@@ -1,0 +1,919 @@
+{
+  "package": "libqb",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "libqb",
+      "version": "2.0.9",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "ec2a66fa78fc0f248426e517e908bf1f0d527fb5cd17c4a003963d49d7c59eb5",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64-tests-on/rpms/libqb-2.0.9-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "libqb-2.0.9-3.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.022,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.17,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/libqb-2.0.9-3.1.nor.it20261201on.riscv64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 13.847,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "libqb"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.319,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.12,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib64/libqb/tests/array.test",
+        "/usr/lib64/libqb/tests/blackbox-segfault.sh",
+        "/usr/lib64/libqb/tests/crash_test_dummy",
+        "/usr/lib64/libqb/tests/file_change_bytes",
+        "/usr/lib64/libqb/tests/ipc.test",
+        "/usr/lib64/libqb/tests/ipc_sock.test",
+        "/usr/lib64/libqb/tests/list.test",
+        "/usr/lib64/libqb/tests/log.test",
+        "/usr/lib64/libqb/tests/loop.test",
+        "/usr/lib64/libqb/tests/map.test",
+        "/usr/lib64/libqb/tests/rb.test",
+        "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+        "/usr/lib64/libqb/tests/test.conf",
+        "/usr/lib64/libqb/tests/tlist.test",
+        "/usr/lib64/libqb/tests/util.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "libqb"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL(\"libqb.so.100\"); print(\"libqb load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.071,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib64/libqb/tests/array.test",
+        "/usr/lib64/libqb/tests/blackbox-segfault.sh",
+        "/usr/lib64/libqb/tests/crash_test_dummy",
+        "/usr/lib64/libqb/tests/file_change_bytes",
+        "/usr/lib64/libqb/tests/ipc.test",
+        "/usr/lib64/libqb/tests/ipc_sock.test",
+        "/usr/lib64/libqb/tests/list.test",
+        "/usr/lib64/libqb/tests/log.test",
+        "/usr/lib64/libqb/tests/loop.test",
+        "/usr/lib64/libqb/tests/map.test",
+        "/usr/lib64/libqb/tests/rb.test",
+        "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+        "/usr/lib64/libqb/tests/test.conf",
+        "/usr/lib64/libqb/tests/tlist.test",
+        "/usr/lib64/libqb/tests/util.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "libqb"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "/usr/lib64/libqb/tests/array.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.02,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "/usr/lib64/libqb/tests/ipc.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 124.943,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "/usr/lib64/libqb/tests/list.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.008,
+      "log": "entry-00002.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00003",
+      "command": [
+        "/usr/lib64/libqb/tests/log.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.229,
+      "log": "entry-00003.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00004",
+      "command": [
+        "/usr/lib64/libqb/tests/loop.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 19.853,
+      "log": "entry-00004.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00005",
+      "command": [
+        "/usr/lib64/libqb/tests/map.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "entry-00005.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00006",
+      "command": [
+        "/usr/lib64/libqb/tests/rb.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.67,
+      "log": "entry-00006.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00007",
+      "command": [
+        "/usr/lib64/libqb/tests/sock_ipc_wrapper.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 124.493,
+      "log": "entry-00007.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00008",
+      "command": [
+        "/usr/lib64/libqb/tests/tlist.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.47,
+      "log": "entry-00008.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00009",
+      "command": [
+        "/usr/lib64/libqb/tests/util.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.269,
+      "log": "entry-00009.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/lib64/libqb/tests/array.test",
+      "path": "/usr/lib64/libqb/tests/array.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/array.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.02,
+      "log": "entry-00000.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/ipc.test",
+      "path": "/usr/lib64/libqb/tests/ipc.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/ipc.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 124.943,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/list.test",
+      "path": "/usr/lib64/libqb/tests/list.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/list.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.008,
+      "log": "entry-00002.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/log.test",
+      "path": "/usr/lib64/libqb/tests/log.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/log.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.229,
+      "log": "entry-00003.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/loop.test",
+      "path": "/usr/lib64/libqb/tests/loop.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/loop.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 19.853,
+      "log": "entry-00004.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/map.test",
+      "path": "/usr/lib64/libqb/tests/map.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/map.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.037,
+      "log": "entry-00005.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/rb.test",
+      "path": "/usr/lib64/libqb/tests/rb.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/rb.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.67,
+      "log": "entry-00006.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+      "path": "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/sock_ipc_wrapper.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 124.493,
+      "log": "entry-00007.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/tlist.test",
+      "path": "/usr/lib64/libqb/tests/tlist.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/tlist.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.47,
+      "log": "entry-00008.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/util.test",
+      "path": "/usr/lib64/libqb/tests/util.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/util.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.269,
+      "log": "entry-00009.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "9"
+      }
+    }
+  ],
+  "started_at": "2026-12-16T16:19:59+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "44b5f1fd92b192d1340f0a6f1f3f06e66e883c0b6e7bfb0c3896458c7d33b286",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/lib64/libqb/tests/array.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 10176,
+      "sha256": "c0659c5a8ac4ce963e241e209bae7331955dd2a708370752d0870a8e6546562a",
+      "entries": [
+        "/usr/lib64/libqb/tests/array.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/blackbox-segfault.sh",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 722,
+      "sha256": "cdcff31f944dd6a87bd14990324b598e18b91d30a2a4f9f8f25668a8b5757a06",
+      "reason": "Fixture/service/helper consumed by the installed libqb test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/crash_test_dummy",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 10112,
+      "sha256": "3f94927759bd8380af7083e97d37cd69bb1112a259695fc5dd4cad1c9f803c57",
+      "reason": "Fixture/service/helper consumed by the installed libqb test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/file_change_bytes",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 10112,
+      "sha256": "6f4345df78906b55b2389c7279d6363096fa446f906275838996a0fc1ce76bfd",
+      "reason": "Fixture/service/helper consumed by the installed libqb test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/ipc.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 55328,
+      "sha256": "2c76abf455ba624edcd006e7a43e460dd2d323102bc46e3d10024ed345cbdd1b",
+      "entries": [
+        "/usr/lib64/libqb/tests/ipc.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/ipc_sock.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 55336,
+      "sha256": "c44f55860331c9512d46a27f0a64374404c08f67448559cc38076754a1ab576b",
+      "reason": "Fixture/service/helper consumed by the installed libqb test runner; not an independent test suite.",
+      "covered_by": "sock_ipc_wrapper.test"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/list.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 10176,
+      "sha256": "a5a61b255926a5ed826515e07f344bc39b942b323a75263f9ed55c115c1525b9",
+      "entries": [
+        "/usr/lib64/libqb/tests/list.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/log.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 51144,
+      "sha256": "69f6a8a5a3e7f015a08752f2c3345c94adcf38d1bdde940ae7ae318737359200",
+      "entries": [
+        "/usr/lib64/libqb/tests/log.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/loop.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 30712,
+      "sha256": "88073141a69bf6f3753d4e22daf513ca0e64019c9bfef562132dc3eeeb6a223b",
+      "entries": [
+        "/usr/lib64/libqb/tests/loop.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/map.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 43040,
+      "sha256": "8ed6d31c2b1a42366928caa076b37db2feb9db2039b2f2e3e56094bcb8bdd4c9",
+      "entries": [
+        "/usr/lib64/libqb/tests/map.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/rb.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14272,
+      "sha256": "5234463eab22d978beb1e7a5dbd339f27c0b638af2583450d55477eb187cff17",
+      "entries": [
+        "/usr/lib64/libqb/tests/rb.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 125,
+      "sha256": "49d7c0f1b61d3bda481c63856467ed4269af4517b29818e572ff08acf167f456",
+      "entries": [
+        "/usr/lib64/libqb/tests/sock_ipc_wrapper.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/test.conf",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 76,
+      "sha256": "67cb3a0b646c6aa8663d7dcc8e23a1a1a99a331f66ec66237f9cfd9c0ab2d19c"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/tlist.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 18368,
+      "sha256": "4c701e3b1e62e8b452fdeac88f3b4b67ae4df125dee4b1f19f552210a65e38df",
+      "entries": [
+        "/usr/lib64/libqb/tests/tlist.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/util.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14272,
+      "sha256": "f8364cf325bdb49912ee91246f2b518a50f4b8196ee67fde098f3aeaa94c25ca",
+      "entries": [
+        "/usr/lib64/libqb/tests/util.test"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/lib64/libqb/tests/array.test",
+      "path": "/usr/lib64/libqb/tests/array.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/array.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.02,
+      "log": "entry-00000.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/ipc.test",
+      "path": "/usr/lib64/libqb/tests/ipc.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/ipc.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 124.943,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/list.test",
+      "path": "/usr/lib64/libqb/tests/list.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/list.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.008,
+      "log": "entry-00002.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/log.test",
+      "path": "/usr/lib64/libqb/tests/log.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/log.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.229,
+      "log": "entry-00003.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/loop.test",
+      "path": "/usr/lib64/libqb/tests/loop.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/loop.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 19.853,
+      "log": "entry-00004.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/map.test",
+      "path": "/usr/lib64/libqb/tests/map.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/map.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.037,
+      "log": "entry-00005.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/rb.test",
+      "path": "/usr/lib64/libqb/tests/rb.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/rb.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.67,
+      "log": "entry-00006.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "8"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+      "path": "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/sock_ipc_wrapper.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 124.493,
+      "log": "entry-00007.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/tlist.test",
+      "path": "/usr/lib64/libqb/tests/tlist.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/tlist.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.47,
+      "log": "entry-00008.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/util.test",
+      "path": "/usr/lib64/libqb/tests/util.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/util.test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.269,
+      "log": "entry-00009.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "209588224",
+        "pids_peak": "9"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "status": "PASS_ALL_AUTOMATABLE",
+  "entry_counts": {
+    "PASS": 10
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-16T16:24:50+0000"
+}

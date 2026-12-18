@@ -1,0 +1,261 @@
+{
+  "package": "gcab",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/gcab/x86_64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "gcab",
+    "source_revision": "3",
+    "raw_srcmd5": "f45fbd6b4f4ad38ba9d83fdf7601f376",
+    "expanded_srcmd5": "fca9a66752462555e9c97e1ac56ab8a8",
+    "spec_sha256": "50ba0cad65f5bb28b9a0e73b5a8bc6c423a6af90798638553cbda11c4e71e89b",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "f45fbd6b4f4ad38ba9d83fdf7601f376"
+    }
+  },
+  "source_gate": {
+    "package": "gcab",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "6524a9271b25dd1fb78329d609532c698b2d846c",
+    "testedhead": "6524a9271b25dd1fb78329d609532c698b2d846c",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "16b2486cebe1b8f26bb2c3d3b5aaf324cc7391c1",
+    "spec_sha256": "50ba0cad65f5bb28b9a0e73b5a8bc6c423a6af90798638553cbda11c4e71e89b",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/gcab/submission.json",
+    "currenttree": "16b2486cebe1b8f26bb2c3d3b5aaf324cc7391c1",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "gcab",
+      "version": "1.6",
+      "release": "3.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "e4e30e3a5abff0870ecab4ed87e9058486f7294e78146e8b5bef806dd5492681",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/gcab/x86_64-tests-on/rpms/gcab-1.6-3.1.nor.it20261201on.x86_64.rpm",
+      "file": "gcab-1.6-3.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "name": "gcab-libs",
+      "version": "1.6",
+      "release": "3.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "b1693d48ed789fff41a11a9696f1d254ea36e8bb0f0f7d7f753a87189e262a76",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/gcab/x86_64-tests-on/rpms/gcab-libs-1.6-3.1.nor.it20261201on.x86_64.rpm",
+      "file": "gcab-libs-1.6-3.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "baseline_sha256": "07c12ae1fd2d4968d5c6aed89543fdfe77be7f633a633bcec3f3c2ea9fbc52b3",
+  "test_payload": [
+    "/usr/libexec/installed-tests/libgcab-1.0/CVE-2014-9556.cab",
+    "/usr/libexec/installed-tests/libgcab-1.0/CVE-2014-9732.cab",
+    "/usr/libexec/installed-tests/libgcab-1.0/CVE-2015-4470.cab",
+    "/usr/libexec/installed-tests/libgcab-1.0/CVE-2015-4471.cab",
+    "/usr/libexec/installed-tests/libgcab-1.0/gcab-self-test",
+    "/usr/libexec/installed-tests/libgcab-1.0/privkey.pem",
+    "/usr/libexec/installed-tests/libgcab-1.0/src/test.sh",
+    "/usr/libexec/installed-tests/libgcab-1.0/src/test.txt",
+    "/usr/libexec/installed-tests/libgcab-1.0/test-mszip.cab",
+    "/usr/libexec/installed-tests/libgcab-1.0/test-ncbytes-overflow.cab",
+    "/usr/libexec/installed-tests/libgcab-1.0/test-none.cab",
+    "/usr/libexec/installed-tests/libgcab-1.0/test-signed.cab",
+    "/usr/share/installed-tests/libgcab-1.0/gcab-self-test.test"
+  ],
+  "test_owners": {
+    "/usr/libexec/installed-tests/libgcab-1.0/CVE-2014-9556.cab": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/CVE-2014-9732.cab": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/CVE-2015-4470.cab": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/CVE-2015-4471.cab": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/gcab-self-test": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/privkey.pem": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/src/test.sh": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/src/test.txt": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/test-mszip.cab": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/test-ncbytes-overflow.cab": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/test-none.cab": "gcab",
+    "/usr/libexec/installed-tests/libgcab-1.0/test-signed.cab": "gcab",
+    "/usr/share/installed-tests/libgcab-1.0/gcab-self-test.test": "gcab"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/bin/gcab",
+      "mode": 33261,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/lib/.build-id/02/0777ee4b2cb9a63e01500ac3aa86e25c95989c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/lib/.build-id/2e/e18b3e6484b5ae722ec4edf24a08ef461c09c3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/CVE-2014-9556.cab",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/CVE-2014-9732.cab",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/CVE-2015-4470.cab",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/CVE-2015-4471.cab",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/gcab-self-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/privkey.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/src/test.sh",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/src/test.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/test-mszip.cab",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/test-ncbytes-overflow.cab",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/test-none.cab",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/test-signed.cab",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/share/doc/gcab/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/share/doc/gcab/NEWS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/share/installed-tests/libgcab-1.0/gcab-self-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/share/locale/en_GB/LC_MESSAGES/gcab.mo",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/share/man/man1/gcab.1.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab"
+    },
+    {
+      "path": "/usr/lib/.build-id/3b/b35df9540454c1d98069f8ab8b49a6df15a465",
+      "mode": 41471,
+      "directory": false,
+      "owner": "gcab-libs"
+    },
+    {
+      "path": "/usr/lib64/girepository-1.0/GCab-1.0.typelib",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab-libs"
+    },
+    {
+      "path": "/usr/lib64/libgcab-1.0.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "gcab-libs"
+    },
+    {
+      "path": "/usr/lib64/libgcab-1.0.so.0.3.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "gcab-libs"
+    },
+    {
+      "path": "/usr/share/doc/gcab-libs/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab-libs"
+    },
+    {
+      "path": "/usr/share/doc/gcab-libs/NEWS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "gcab-libs"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "test_environment": {
+    "G_TEST_SRCDIR": "/usr/libexec/installed-tests/libgcab-1.0",
+    "G_TEST_BUILDDIR": "/usr/libexec/installed-tests/libgcab-1.0"
+  },
+  "bundle_file_manifest": []
+}

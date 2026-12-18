@@ -1,0 +1,118 @@
+{
+  "project": "openruyi",
+  "package": "python",
+  "repository": "riscv64",
+  "arch": "riscv64",
+  "code": "succeeded",
+  "source_revision": "18",
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "6a3f9cbc3ddcc1adc4a0727813acba48",
+        "rev": "18",
+        "bcnt": "14",
+        "versrel": "3.15.2-18",
+        "time": "1797333716"
+      },
+      "buildenv": {
+        "srcmd5": "6a3f9cbc3ddcc1adc4a0727813acba48",
+        "verifymd5": "98bb183567d55b19025dd43dff1a7e4b",
+        "bcnt": "14",
+        "arch": "riscv64",
+        "versrel": "3.15.2-18"
+      },
+      "statistics": {
+        "srcmd5": "6a3f9cbc3ddcc1adc4a0727813acba48",
+        "verifymd5": "98bb183567d55b19025dd43dff1a7e4b",
+        "rev": "18",
+        "jobid": "88874c3dd05c7f02ecf9c2070ddb962a",
+        "hostarch": "riscv64"
+      }
+    },
+    "mapping": {
+      "expanded_srcmd5": "6a3f9cbc3ddcc1adc4a0727813acba48"
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python/python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "name": "python-unversioned-command",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "noarch",
+      "sourcerpm": "python-3.15.2-18.14.or.src.rpm",
+      "license": "Python-2.0.1",
+      "requires": [
+        {
+          "name": "python3",
+          "version": "3.15.2-18.14.or",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/python",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/python.1.gz",
+          "mode": 41471,
+          "directory": false
+        }
+      ],
+      "provides": [
+        {
+          "name": "python",
+          "version": "3.15.2-18.14.or",
+          "flags": 8
+        },
+        {
+          "name": "python-is-python3",
+          "version": "3.15.2-18.14.or",
+          "flags": 8
+        },
+        {
+          "name": "python-unversioned-command",
+          "version": "3.15.2-18.14.or",
+          "flags": 8
+        }
+      ],
+      "same_source_as_verified_python_core": true,
+      "sha256": "7a28518fde25fde0ee68de7c7a7eaf9bed68eb2f3689eeed5a482f9ff13709f2",
+      "signature_md5": "c0c25694a2f7e88dbdab5cb0731be3f6",
+      "planned_bdep_digest_matches": false
+    }
+  ],
+  "source_mapping": {
+    "source_revision": "18",
+    "expanded_srcmd5": "6a3f9cbc3ddcc1adc4a0727813acba48"
+  },
+  "role": "Normal additional runtime providers for official OBS Python 3.15 artifacts; not an update to the native build baseline."
+}

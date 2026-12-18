@@ -1,0 +1,230 @@
+{
+  "package": "python-dbus-python",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "source_manifest": "build/installed-tests-24-validation-20261217/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64/manifest.json",
+  "rpms": [
+    {
+      "name": "python-dbus-python",
+      "version": "1.5.1",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "233499b8e51008395183d63ba29aaa44143d6ef2d41db1bceb59294ab7d2b43e",
+      "rpm": "build/installed-tests-24-validation-20261217/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64/rpms/python-dbus-python-1.5.1-2.1.nor.it20261201off.riscv64.rpm",
+      "file": "python-dbus-python-1.5.1-2.1.nor.it20261201off.riscv64.rpm"
+    },
+    {
+      "name": "python3",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "riscv64",
+      "sha256": "92063bc73d3ee34218fdc84500bc47394ed9c66294ee3762d8c4e2c8909a6ac4",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python/python3-3.15.2-18.14.or.riscv64.rpm",
+      "file": "python3-3.15.2-18.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python3-libs",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "riscv64",
+      "sha256": "997f0ed51b7b51526f8d34239dd2e9e078164639ad431213d417c12a95e74c19",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python/python3-libs-3.15.2-18.14.or.riscv64.rpm",
+      "file": "python3-libs-3.15.2-18.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-pygobject",
+      "version": "3.56.0",
+      "release": "3.20.or",
+      "arch": "riscv64",
+      "sha256": "bd38cf9cec52429359ab11f92fe23b2c9b26bf78f87ad76b6aad6254a61dbc1a",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python-pygobject/python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+      "file": "python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.0",
+      "release": "8.5.or",
+      "arch": "riscv64",
+      "sha256": "0d31cc21cd2f874689f2b4dd36350da49dae4bd946aded163ef6d8c3e3b77c77",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/libffi/libffi-3.8.0-8.5.or.riscv64.rpm",
+      "file": "libffi-3.8.0-8.5.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-unversioned-command",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "noarch",
+      "sha256": "7a28518fde25fde0ee68de7c7a7eaf9bed68eb2f3689eeed5a482f9ff13709f2",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python/python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "file": "python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-packaging",
+      "version": "26.4",
+      "release": "7.2.or",
+      "arch": "noarch",
+      "sha256": "657a6bd8cd92c69110d23b81eb8ca86c37af82f55726a3b50d1368403664211c",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python-packaging/python-packaging-26.4-7.2.or.noarch.rpm",
+      "file": "python-packaging-26.4-7.2.or.noarch.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    },
+    {
+      "name": "at-spi2-core",
+      "version": "2.58.2",
+      "release": "5.14.or",
+      "arch": "riscv64",
+      "sha256": "beb4a6d355475d9ce6d9c1e2d0f38ff7e0bcac05f488420845aedf0e15573151",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/at-spi2-core/at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+      "file": "at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/python-dbus-python-1.5.1-2.1.nor.it20261201off.riscv64.rpm",
+        "/bundle/rpms/python3-3.15.2-18.14.or.riscv64.rpm",
+        "/bundle/rpms/python3-libs-3.15.2-18.14.or.riscv64.rpm",
+        "/bundle/rpms/python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+        "/bundle/rpms/libffi-3.8.0-8.5.or.riscv64.rpm",
+        "/bundle/rpms/python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+        "/bundle/rpms/python-packaging-26.4-7.2.or.noarch.rpm",
+        "/bundle/rpms/at-spi2-core-2.58.2-5.14.or.riscv64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 13.1,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "python-dbus-python",
+        "python3",
+        "python3-libs",
+        "python-pygobject",
+        "libffi",
+        "python-unversioned-command",
+        "python-packaging",
+        "at-spi2-core"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.036,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.37,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import dbus; print(dbus.__version__)"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "smoke-0.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [],
+  "started_at": "2026-12-17T02:28:52+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "c70305d339ae8fa21040ce476a185c6ccb1343894fe0448942d987300c1fe85f",
+  "installation": "PASS",
+  "payload_check": "PASS_ABSENT",
+  "production_smoke": "PASS",
+  "status": "PASS_NO_TEST_PAYLOAD",
+  "macro_controlled_payload_absence": "PASS_ABSENT",
+  "test_inventory": [],
+  "test_entries": [],
+  "inventory_complete": true,
+  "all_automatable_attempted": true,
+  "finished_at": "2026-12-17T02:29:06+0000"
+}

@@ -1,0 +1,409 @@
+{
+  "package": "signon",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/signon/x86_64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "signon",
+    "source_revision": "3",
+    "raw_srcmd5": "09961a778d2e44562b8590f634eabe2b",
+    "expanded_srcmd5": "3c348c884b6b88105a1d04642287c7f8",
+    "spec_sha256": "febad05a9bb9cd257ce578863956fc116a8c12d71e7d459fde64edb2f4a49699",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "09961a778d2e44562b8590f634eabe2b"
+    }
+  },
+  "source_gate": {
+    "package": "signon",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "909fae2b925ab3684695ddef79ff84a1ac471ff5",
+    "testedhead": "909fae2b925ab3684695ddef79ff84a1ac471ff5",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "08cb8523b44cd8d13a7d01a8e0df88e3a1927c17",
+    "spec_sha256": "febad05a9bb9cd257ce578863956fc116a8c12d71e7d459fde64edb2f4a49699",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/signon/submission.json",
+    "currenttree": "08cb8523b44cd8d13a7d01a8e0df88e3a1927c17",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "signon",
+      "version": "8.61",
+      "release": "3.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "c29a4e26654bb7646d583bc8701597899d4e75e82fe0be398c750115a12b6f1f",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/signon/x86_64-tests-on/rpms/signon-8.61-3.1.nor.it20261201on.x86_64.rpm",
+      "file": "signon-8.61-3.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "name": "signon-devel",
+      "version": "8.61",
+      "release": "3.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "58983428b2637338fce887c3dbbd48dcc0c6a4308885576e92b213961aa64893",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/signon/x86_64-tests-on/rpms/signon-devel-8.61-3.1.nor.it20261201on.x86_64.rpm",
+      "file": "signon-devel-8.61-3.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "baseline_sha256": "65d5641147943367124fa157956aad244ea904eb215e95b1aa5e5829b2252893",
+  "test_payload": [
+    "/usr/lib64/signon/libsignon-mock-ac.so",
+    "/usr/lib64/signon/libsignon-qt-tests",
+    "/usr/lib64/signon/signon-passwordplugin-tests",
+    "/usr/lib64/signon/tst_access_control",
+    "/usr/lib64/signon/tst_access_control_manager",
+    "/usr/lib64/signon/tst_access_control_manager_helper",
+    "/usr/lib64/signon/tst_database",
+    "/usr/lib64/signon/tst_pluginproxy",
+    "/usr/lib64/signon/tst_timeouts"
+  ],
+  "test_owners": {
+    "/usr/lib64/signon/libsignon-mock-ac.so": "signon",
+    "/usr/lib64/signon/libsignon-qt-tests": "signon",
+    "/usr/lib64/signon/signon-passwordplugin-tests": "signon",
+    "/usr/lib64/signon/tst_access_control": "signon",
+    "/usr/lib64/signon/tst_access_control_manager": "signon",
+    "/usr/lib64/signon/tst_access_control_manager_helper": "signon",
+    "/usr/lib64/signon/tst_database": "signon",
+    "/usr/lib64/signon/tst_pluginproxy": "signon",
+    "/usr/lib64/signon/tst_timeouts": "signon"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/etc/signond.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/bin/signond",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/bin/signonpluginprocess",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/3a/d9d806ac05013d5fa02525fb872808db1ddedb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/3b/9b95f1e2a9b4cffbe959d137ef8231ae0a2ba6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/40/1dd386f6f745706dfc7ff54ba45d45f78b8d25",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/46/0316741872b12108306a33a565e641bbf64921",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/6b/02aaabcdbc2171150faa9ba6a7453d94c7f48f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/6e/96cd60254e9d1f255c4f1bc91cfa3c768c2b6d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/7b/60e7f963793b067c9e3b629e13e9bf3f7d008f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/82/46f790d116bb90cc8a2ea1fd8cec7b7a047cc9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/92/b490e86ba62d747ed82310fd0db05b4368d7c0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/98/7585f0edca101991d58fe68ec5f5510a5edf43",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/98/f770d3b428cdd98a48e727d1ef4beaa9159230",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/a0/31da284f01f5292eecd8c164d25f23bb7338f2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/b7/aaec804d1cbda31cb58f84bf67ad1ab4362d39",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/b8/d06994964ccb3290d02422df25ddd2966235b9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/cd/1cda1ffc6f10023e45b03aaf92a0ca849a1614",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/d1/eab47dc39532aa67e1aa0f4899b55e34d9a127",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/d2/f3a3d988b84bf38a30a9b6e30a78aedee028ca",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/e9/cbb7d73728e6e3c8d2f58613c69cd5bca5930e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/ea/5b9eda6fe88162dea2028e2e0181fa76f3f47c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libexampleplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libpasswordplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libsignon-mock-ac.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libsignon-qt-tests",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libssotest2plugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libssotestplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/signon-passwordplugin-tests",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_access_control",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_access_control_manager",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_access_control_manager_helper",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_database",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_pluginproxy",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/tst_timeouts",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/share/dbus-1/services/com.google.code.AccountsSSO.SingleSignOn.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/share/dbus-1/services/com.nokia.SingleSignOn.Backup.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/share/licenses/signon/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [
+    "dbus-tools",
+    "gcc-c++",
+    "make",
+    "qt6-qtbase-devel",
+    "pkgconfig"
+  ],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "bundle_file_manifest": [
+    {
+      "name": "signon-fixture.tar",
+      "local_path": "build/installed-tests-24-validation-20261217/runtime-support/signon-fixture.tar",
+      "sha256": "cb63d155cf1e2c56a0b602a12056e7377c78fed5d609cceb1c9e2f9fec472e16",
+      "bytes": 30720
+    }
+  ],
+  "signon_access_control_fixture": true,
+  "signon_fixture_archive": "signon-fixture.tar",
+  "container_base_image": "5266f6bd135447f69dca05bd5f375c3a50ef36122801456567ad64ba120e422a"
+}

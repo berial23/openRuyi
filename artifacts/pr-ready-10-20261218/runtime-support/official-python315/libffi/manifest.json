@@ -1,0 +1,305 @@
+{
+  "project": "openruyi",
+  "package": "libffi",
+  "repository": "riscv64",
+  "arch": "riscv64",
+  "code": "succeeded",
+  "source_revision": "8",
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "da2c1f72b6eb464849f5a06415627d7e",
+        "rev": "8",
+        "bcnt": "5",
+        "versrel": "3.8.0-8",
+        "time": "1797190634"
+      },
+      "buildenv": {
+        "srcmd5": "da2c1f72b6eb464849f5a06415627d7e",
+        "verifymd5": "9fe0e8c124aee047163a3819af22fe2b",
+        "bcnt": "5",
+        "arch": "riscv64",
+        "versrel": "3.8.0-8"
+      },
+      "statistics": {
+        "srcmd5": "da2c1f72b6eb464849f5a06415627d7e",
+        "verifymd5": "9fe0e8c124aee047163a3819af22fe2b",
+        "rev": "8",
+        "jobid": "4f1ab518bd6f5f8e6f649e85961ce496",
+        "hostarch": "riscv64"
+      }
+    },
+    "mapping": {
+      "expanded_srcmd5": "da2c1f72b6eb464849f5a06415627d7e"
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/libffi/libffi-3.8.0-8.5.or.riscv64.rpm",
+      "name": "libffi",
+      "version": "3.8.0",
+      "release": "8.5.or",
+      "arch": "riscv64",
+      "sourcerpm": "libffi-3.8.0-8.5.or.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b9",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b9/1ae9e84565d9e966f77bad95546eaad3cdfd73",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libffi.so.8",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libffi.so.8.5.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/libffi",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/libffi/LICENSE",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "provides": [
+        {
+          "name": "libffi",
+          "version": "3.8.0-8.5.or",
+          "flags": 8
+        },
+        {
+          "name": "libffi(riscv-64)",
+          "version": "3.8.0-8.5.or",
+          "flags": 8
+        },
+        {
+          "name": "libffi.so.8()(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libffi.so.8(LIBFFI_BASE_8.0)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libffi.so.8(LIBFFI_BASE_8.1)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libffi.so.8(LIBFFI_CALL_PLAN_8.4)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libffi.so.8(LIBFFI_CALL_PLAN_8.5)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libffi.so.8(LIBFFI_CLOSURE_8.0)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libffi.so.8(LIBFFI_GO_CLOSURE_8.0)(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libffi.so.8(LIBFFI_INT128_8.3)(64bit)",
+          "version": "",
+          "flags": 32768
+        }
+      ],
+      "sha256": "0d31cc21cd2f874689f2b4dd36350da49dae4bd946aded163ef6d8c3e3b77c77",
+      "signature_md5": "7405d0babdeee96c2d898940bb9d28c4",
+      "planned_bdep_digest_matches": true
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/libffi/libffi-devel-3.8.0-8.5.or.riscv64.rpm",
+      "name": "libffi-devel",
+      "version": "3.8.0",
+      "release": "8.5.or",
+      "arch": "riscv64",
+      "sourcerpm": "libffi-3.8.0-8.5.or.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "/usr/bin/pkg-config",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libffi(riscv-64)",
+          "version": "3.8.0-8.5.or",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/include/ffi.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/ffitarget.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libffi.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/libffi.pc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/info/libffi.info.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/ffi.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/ffi_call.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/ffi_prep_cif.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/ffi_prep_cif_var.3.gz",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "provides": [
+        {
+          "name": "libffi-devel",
+          "version": "3.8.0-8.5.or",
+          "flags": 8
+        },
+        {
+          "name": "libffi-devel(riscv-64)",
+          "version": "3.8.0-8.5.or",
+          "flags": 8
+        },
+        {
+          "name": "pkgconfig(libffi)",
+          "version": "3.8.0",
+          "flags": 32776
+        }
+      ],
+      "sha256": "80806a60f2cb942e07dd060f3d2d6008b76876d7ff76de2be0ccea829515d30f",
+      "signature_md5": "a9f5cfa25f242c6ca91530ba1a7eb68e",
+      "planned_bdep_digest_matches": true
+    }
+  ],
+  "source_mapping": {
+    "source_revision": "8",
+    "expanded_srcmd5": "da2c1f72b6eb464849f5a06415627d7e"
+  },
+  "role": "Normal additional runtime providers for official OBS Python 3.15 artifacts; not an update to the native build baseline."
+}

@@ -1,0 +1,3668 @@
+{
+  "package": "libsoup",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/libsoup/x86_64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "libsoup",
+      "version": "3.7.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "715279d32a0014026f05c4ddd97afb99c01c0c0a431420a691dbcaf0580c00d9",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/libsoup/x86_64-tests-on/rpms/libsoup-3.7.1-3.1.nor.it20261201on.x86_64.rpm",
+      "file": "libsoup-3.7.1-3.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.024,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.123,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/libsoup-3.7.1-3.1.nor.it20261201on.x86_64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 11.548,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "libsoup"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.048,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.326,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.125,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/libexec/installed-tests/libsoup-3.0/cache-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/coding-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.br",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.zst",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.br",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.zst",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/uncompressed.txt",
+        "/usr/libexec/installed-tests/libsoup-3.0/context-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/continue-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/cookies-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/date-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/forms-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/index.txt",
+        "/usr/libexec/installed-tests/libsoup-3.0/libtest-utils.so",
+        "/usr/libexec/installed-tests/libsoup-3.0/logger-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/misc-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/mock-pkcs11.so",
+        "/usr/libexec/installed-tests/libsoup-3.0/multipart-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/multithread-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test-helper",
+        "/usr/libexec/installed-tests/libsoup-3.0/range-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/redirect-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/request-body-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/samesite-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/server-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/session-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/soup-tests.gresource",
+        "/usr/libexec/installed-tests/libsoup-3.0/ssl-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/streaming-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/test-cert-2.pem",
+        "/usr/libexec/installed-tests/libsoup-3.0/test-cert.pem",
+        "/usr/libexec/installed-tests/libsoup-3.0/test-key-2.pem",
+        "/usr/libexec/installed-tests/libsoup-3.0/test-key.pem",
+        "/usr/libexec/installed-tests/libsoup-3.0/timeout-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/tld-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/websocket-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/ws-test-helper",
+        "/usr/share/installed-tests/libsoup-3.0/cache-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/coding-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/context-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/continue-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/cookies-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/date-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/forms-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/hsts-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/http2-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/logger-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/misc-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/multipart-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/multithread-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/range-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/redirect-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/request-body-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/samesite-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/server-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/session-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/ssl-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/streaming-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/timeout-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/tld-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/websocket-test.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "libsoup"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.071,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL('/usr/lib64/libsoup-3.0.so.0'); print(\"library load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.07,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/libexec/installed-tests/libsoup-3.0/cache-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/coding-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.br",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.zst",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.br",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.zst",
+        "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/uncompressed.txt",
+        "/usr/libexec/installed-tests/libsoup-3.0/context-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/continue-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/cookies-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/date-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/forms-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/index.txt",
+        "/usr/libexec/installed-tests/libsoup-3.0/libtest-utils.so",
+        "/usr/libexec/installed-tests/libsoup-3.0/logger-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/misc-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/mock-pkcs11.so",
+        "/usr/libexec/installed-tests/libsoup-3.0/multipart-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/multithread-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test-helper",
+        "/usr/libexec/installed-tests/libsoup-3.0/range-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/redirect-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/request-body-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/samesite-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/server-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/session-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/soup-tests.gresource",
+        "/usr/libexec/installed-tests/libsoup-3.0/ssl-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/streaming-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/test-cert-2.pem",
+        "/usr/libexec/installed-tests/libsoup-3.0/test-cert.pem",
+        "/usr/libexec/installed-tests/libsoup-3.0/test-key-2.pem",
+        "/usr/libexec/installed-tests/libsoup-3.0/test-key.pem",
+        "/usr/libexec/installed-tests/libsoup-3.0/timeout-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/tld-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/websocket-test",
+        "/usr/libexec/installed-tests/libsoup-3.0/ws-test-helper",
+        "/usr/share/installed-tests/libsoup-3.0/cache-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/coding-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/context-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/continue-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/cookies-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/date-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/forms-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/hsts-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/http2-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/logger-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/misc-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/multipart-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/multithread-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/range-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/redirect-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/request-body-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/samesite-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/server-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/session-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/ssl-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/streaming-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/timeout-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/tld-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test",
+        "/usr/share/installed-tests/libsoup-3.0/websocket-test.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.07,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "libsoup"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.073,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/cache-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.174,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.273,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/coding-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.074,
+      "log": "entry-00002.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00003",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/context-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.879,
+      "log": "entry-00003.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00004",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/continue-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.073,
+      "log": "entry-00004.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00005",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/cookies-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.176,
+      "log": "entry-00005.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00006",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/date-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.04,
+      "log": "entry-00006.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00007",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.04,
+      "log": "entry-00007.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00008",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/forms-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.374,
+      "log": "entry-00008.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00009",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.023,
+      "log": "entry-00009.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00010",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.172,
+      "log": "entry-00010.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00011",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 12.392,
+      "log": "entry-00011.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00012",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 3.701,
+      "log": "entry-00012.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00013",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 6.105,
+      "log": "entry-00013.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00014",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/logger-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 85.175,
+      "log": "entry-00014.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00015",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/misc-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.4,
+      "log": "entry-00015.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00016",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/multipart-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.047,
+      "log": "entry-00016.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00017",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/multithread-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.138,
+      "log": "entry-00017.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00018",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.042,
+      "log": "entry-00018.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00019",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.297,
+      "log": "entry-00019.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00020",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/range-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.04,
+      "log": "entry-00020.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00021",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/redirect-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.128,
+      "log": "entry-00021.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00022",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/request-body-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.124,
+      "log": "entry-00022.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00023",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/samesite-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.044,
+      "log": "entry-00023.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00024",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.282,
+      "log": "entry-00024.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00025",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.865,
+      "log": "entry-00025.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00026",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/server-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.36,
+      "log": "entry-00026.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00027",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/session-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.301,
+      "log": "entry-00027.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00028",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.187,
+      "log": "entry-00028.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00029",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/ssl-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.539,
+      "log": "entry-00029.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00030",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/streaming-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.086,
+      "log": "entry-00030.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00031",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/timeout-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 4.248,
+      "log": "entry-00031.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00032",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/tld-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.048,
+      "log": "entry-00032.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00033",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.068,
+      "log": "entry-00033.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00034",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.027,
+      "log": "entry-00034.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00035",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/websocket-test",
+        "--tap"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 4.931,
+      "log": "entry-00035.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/cache-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/cache-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/cache-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/cache-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.174,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.273,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/coding-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/coding-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/coding-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/coding-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.074,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/context-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/context-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/context-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/context-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.879,
+      "log": "entry-00003.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/continue-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/continue-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/continue-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/continue-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.073,
+      "log": "entry-00004.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/cookies-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/cookies-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/cookies-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/cookies-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.176,
+      "log": "entry-00005.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/date-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/date-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/date-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/date-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.04,
+      "log": "entry-00006.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.04,
+      "log": "entry-00007.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/forms-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/forms-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/forms-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/forms-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.374,
+      "log": "entry-00008.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00009.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.172,
+      "log": "entry-00010.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/hsts-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/hsts-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/hsts-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 12.392,
+      "log": "entry-00011.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 3.701,
+      "log": "entry-00012.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1238122496",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/http2-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/http2-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/http2-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 6.105,
+      "log": "entry-00013.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1238122496",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/logger-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/logger-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/logger-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/logger-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 85.175,
+      "log": "entry-00014.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/misc-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/misc-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/misc-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/misc-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.4,
+      "log": "entry-00015.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/multipart-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/multipart-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/multipart-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/multipart-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.047,
+      "log": "entry-00016.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/multithread-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/multithread-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/multithread-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/multithread-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.138,
+      "log": "entry-00017.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.042,
+      "log": "entry-00018.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.297,
+      "log": "entry-00019.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/range-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/range-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/range-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session-exclusive",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/range-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.04,
+      "log": "entry-00020.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/redirect-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/redirect-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/redirect-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/redirect-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.128,
+      "log": "entry-00021.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/request-body-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/request-body-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/request-body-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/request-body-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.124,
+      "log": "entry-00022.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/samesite-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/samesite-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/samesite-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/samesite-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.044,
+      "log": "entry-00023.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 1.282,
+      "log": "entry-00024.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.865,
+      "log": "entry-00025.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/server-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/server-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/server-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.36,
+      "log": "entry-00026.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/session-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/session-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/session-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/session-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.301,
+      "log": "entry-00027.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.187,
+      "log": "entry-00028.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/ssl-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/ssl-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/ssl-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/ssl-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.539,
+      "log": "entry-00029.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/streaming-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/streaming-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/streaming-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/streaming-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.086,
+      "log": "entry-00030.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/timeout-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/timeout-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/timeout-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/timeout-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 4.248,
+      "log": "entry-00031.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/tld-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/tld-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/tld-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/tld-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.048,
+      "log": "entry-00032.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.068,
+      "log": "entry-00033.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.027,
+      "log": "entry-00034.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/websocket-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/websocket-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/websocket-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/websocket-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 4.931,
+      "log": "entry-00035.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    }
+  ],
+  "started_at": "2026-12-16T16:24:26+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "44b5f1fd92b192d1340f0a6f1f3f06e66e883c0b6e7bfb0c3896458c7d33b286",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": "0x15ad",
+      "driver": "vmwgfx",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/cache-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 47184,
+      "sha256": "9556f359cb0fb098fcc8f28945773d1b2a714beaa0501556264e367e804ee9a7",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/cache-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 22688,
+      "sha256": "68d07dc9f7fb99aa4c0aeec64f6c7e523dd357ce600e1f9af8019990d235218d",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/coding-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 22608,
+      "sha256": "10a4677aa4ba9b417fe414547fb50cfc9cc4c34c0d5c415c1d06436a1364e04f",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/coding-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.br",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1218,
+      "sha256": "f0a703ce581271fa6c99618e4acb56474f03dcba3907ae40d4c539b250869c76"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.zst",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1241,
+      "sha256": "ea83598b0687b6f4d9f185ea5b994bbc24f7f990f5a292c3fc023c384e59d620"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.br",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1218,
+      "sha256": "a344663175a038076daafbb4b12afbf84c8d9c9840eae226638b36bbc65491b0"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.zst",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 13,
+      "sha256": "fe1a36f784ddcdc551dc730be852cba538eb015790e5d3e17f461ad515bfbf70"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/uncompressed.txt",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 3005,
+      "sha256": "dfcd702cdbbf0e7cc205618a1d46ecdfeac6bedc4f5f991e2c50adaba57cc7b6"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/context-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 18520,
+      "sha256": "e5d42c4759b3f8bd0a4a94d9826ab9678d70f74e2332fc5830bb4dfdfa4926c3",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/context-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/continue-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 30880,
+      "sha256": "dbe38ebe6ffeb2a3ffe0dcc9785440bd504c2f8a7667634fc5195bda3c535ecf",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/continue-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/cookies-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 84128,
+      "sha256": "c0bb4980595e1b60d2de5f87799e899f93b5fc9557064285ffafc73eefd023ca",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/cookies-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/date-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 22688,
+      "sha256": "cda3ee2e07f751dd9c65c3734e5e2a05d634b3e46538f883ad5cb15210e14085",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/date-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 14504,
+      "sha256": "f55e1fb22bf3aa344155ad4f9b5f418bcdc71227a6ad64638fcee02de7174662",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/forms-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 35088,
+      "sha256": "65eda56c6a6e0491b8e0a526fe03c68e6505f7c4c9a5f3777653df6363af52d4",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/forms-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 80472,
+      "sha256": "5dda12766bf96128130570a9a6895814c8719d066742402c48b539c739274415",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 34976,
+      "sha256": "5b7b0b23e19cdd9cd1f947df69a85158e0e89ac46475e29caf2844546b13ba57",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/hsts-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 47264,
+      "sha256": "21e805fbfb0807c038630c51460c003aa492f913e5f845fb751d4a5a79fa0b48",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/hsts-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 14504,
+      "sha256": "0d32e13f0c6843f2721f0847b3b3ad8e2c86d514a8144668db170b2a959f8439",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/http2-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 71840,
+      "sha256": "3b873519c688ce6178ccdec481a01e01dd1064a9b9ae35f09d866718ea1acd63",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/http2-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/index.txt",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 30716,
+      "sha256": "e127804166cd1afb083875148dde8c79012f1a822034c269b819d0383a28a148"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/libtest-utils.so",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 600880,
+      "sha256": "83c86ca1725af530f3c75c2d756aa87fe477e47be0b78b20aff47771356eef32"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/logger-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 59552,
+      "sha256": "db999fa0c1ad10d25cf387d71d04602156c651cd03299e1807c1c8778b0a50f9",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/logger-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/misc-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 55456,
+      "sha256": "cd39a711123b3bc3c91d47e4080b3083e98e634ddc5d2bd0ccac54bac7a3adea",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/misc-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/mock-pkcs11.so",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 39992,
+      "sha256": "7428b838f30be2757e905a1718ae4add84f02f432a432b774c0f70361f695767"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/multipart-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 39072,
+      "sha256": "0e35864e77d41c2e543e58857527ff9b8b305d82a43c0946f355d99349f0bc2f",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/multipart-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/multithread-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 26712,
+      "sha256": "22a616d354ee9e4392efb47ca75f47ce932003cc11eed73fa3e19e1e67befb6b",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/multithread-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 14416,
+      "sha256": "ee0f2c5b3d101981db0d97858216c30b618b8a13d451804d60bebe0635c12415",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 51360,
+      "sha256": "ebbb9daa3f4aa23f395b7768524489706f5740175d221d41c28e534a88bd364d",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test-helper",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 14680,
+      "sha256": "368c4121b3a0b2abea75f5cccf755ed90d9fb9a1e2ad5e17662e6339371cc1c7",
+      "reason": "Fixture/service/helper consumed by the installed libsoup test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/range-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 22608,
+      "sha256": "2f506362a00f3ebfce7f9c355564413e49ea3eb3f6846ff096b913fee3bf9e23",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/range-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/redirect-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 29280,
+      "sha256": "220c4bbfa7b02ce6b67da6ff6aea88432b5086ead31e3ed8a5f74e445d3b2e9f",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/redirect-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/request-body-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 22616,
+      "sha256": "e69db6efe4c95d51f9c7e111430db46d7839d232bea143059498ffaf662891e4",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/request-body-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/samesite-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 39072,
+      "sha256": "8e31045b749f833818f2600e77ccd437e119ec6db63f8e09499366b699549d69",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/samesite-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 31000,
+      "sha256": "49d0137a708a77d6b336ea9be8e36b62156e8170d94a7ae302b5be7173c31768",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 18528,
+      "sha256": "a745161a8affc058934c913d320991d162412472c084d4b509d74a1b93b87a71",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/server-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 55456,
+      "sha256": "740a385cba1f99d8a04713fcbbe93ce8a22b019be8c5561eae5d52c15259fcf5",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/server-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/session-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 30808,
+      "sha256": "ef720d2362c7a2b67cd7f453ea39bfce4815d63620f0771b4a0acb000ddbabb0",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/session-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 26784,
+      "sha256": "dd718726a07c2ddb557036e124c64ebf29ff58622d6fdee0f362aa6d628daa27",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/soup-tests.gresource",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1186712,
+      "sha256": "f9e8bf67befcca0838110170ba90ebca8c8e60df1f5bb3ac40a0864aacd80c1e"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/ssl-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 34976,
+      "sha256": "7cc0de1a484122e29bb2531cd70d1481ecbb28e2a1550a39a7cb3b209f84d117",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/ssl-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/streaming-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 22616,
+      "sha256": "2c3d8ae9918a25a2c71281382926b4a2f52c580a083a959f677ffda2a11d86c8",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/streaming-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/test-cert-2.pem",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 587,
+      "sha256": "389aa4549202b84b9dc4d2758a7cb4c7b9a7082538bad4b3eaf72d05cb080af8"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/test-cert.pem",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1050,
+      "sha256": "7d135a7276f4c5ca03fb9e0cdd97f8c755d3b06a34e39ecd52e3ccea75de09ce"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/test-key-2.pem",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 869,
+      "sha256": "7db9835e0930666a0b039f9748e90abdfc7f152e8dec1687872dc1f17287e4a1"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/test-key.pem",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1675,
+      "sha256": "c620a84c65db78dc73f14ece9c6c16ffdd82bc614a536a3a24482edd87a702fb"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/timeout-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 18520,
+      "sha256": "cbae6a209d865c2824b8f696591674170aa9724c64782c4e4da81e5e641d5a10",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/timeout-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/tld-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 22688,
+      "sha256": "2ed6144910dca883e0c612c683ef1733023e33ce271ef8f46eb837eff96b3bf7",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/tld-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 18520,
+      "sha256": "7a4c28dd30d8a453fb533cab103c272f55c0011ff55fd090048b1ba353f28e7a",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 22696,
+      "sha256": "eddc17550ba34ac7d24b43c8ed577d1019eeec725345f0e48333035187857880",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/websocket-test",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 113000,
+      "sha256": "60c71a5cb1af8faaeeaf69fd2682c9a92902690ff24b7ee33e17c7968b2f3cc0",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/websocket-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/ws-test-helper",
+      "owner": "libsoup",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 14424,
+      "sha256": "9ab04acbb2214f756793438068af8df008bd2e4a55a8520d6e0105d755e918eb",
+      "reason": "Fixture/service/helper consumed by the installed libsoup test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/cache-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 94,
+      "sha256": "ef9c43c78e5c067dc5b01fd660ee5543c0a8fc176282ce3e89b9aa6ddfdeccd0",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/cache-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 97,
+      "sha256": "c8d3bf6f5e9e325e76d20c4a9a2fe80433d595596186a7ebb184c82e4df4e629",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/coding-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 95,
+      "sha256": "c1438e00381f6ac32589d8b5353ba0b711bcbaad178dec1764da08f6af379e93",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/coding-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/context-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 96,
+      "sha256": "07cb48c318e4eb46c410b672b6007e2f39edd9fc0e1242239d4900fd3008c464",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/context-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/continue-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 97,
+      "sha256": "b4424027995b42547df453349f286dad7b71b2b45da9fdb48cc3e929cd9ef31e",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/continue-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/cookies-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 96,
+      "sha256": "d8017fbe2da65711b1cb78d8daf09c7e5e431414ef0fa95c49f920987198c4d2",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/cookies-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/date-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 93,
+      "sha256": "e81c37eb6db75cd665308cde5ace9ee0f4dd27c74214682dedc3599e83b65c1b",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/date-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 101,
+      "sha256": "8c8f2cd05425fd700b4c613a137c141e2244572392bddd6889c2c8a5f5233db6",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/forms-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 94,
+      "sha256": "70f5d98c1cfa8061d1cfab16774c18864d959436eea39c0d32b0c17d1becbac5",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/forms-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 103,
+      "sha256": "629d99e9a1f404920231fe6348c733734cce4a91e02106e503613c2f3bfcd532",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 96,
+      "sha256": "eb0fdf84e34810a92aa01d4fd608b59737fc2668c2ed9f1b0a51675be0cc2f19",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/hsts-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 93,
+      "sha256": "aac80e37c23138ba6a3459c75c82fe52be1e816eb05fbc7cebebb36863727b32",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/hsts-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 106,
+      "sha256": "80f43350711fc7e038fbc449762e899ebcda87e1475e4a9c94cf732306ec7420",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/http2-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 94,
+      "sha256": "15b1f75f1dd162c4455b1686b78745a10215b62aea064ee66d0ed319fdfc82ea",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/http2-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/logger-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 95,
+      "sha256": "c1a6d973bec5f2b6a6660c6f96d7104d6d8fb000a0961408fd976af047a02b3b",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/logger-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/misc-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 93,
+      "sha256": "514a05c681d9c3b6e08df2aea4e6ffa656ddff79b27bb0ea0f64890ea3f22a44",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/misc-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/multipart-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 98,
+      "sha256": "aac07eeb1a91e7bb815b8fca0692a19c77ffd8ade677291baf50c8f056ce50f1",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/multipart-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/multithread-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 100,
+      "sha256": "00153769e5efe9c21a3d418e1f5848249793f884499245bda4f6cb13f37b545c",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/multithread-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 95,
+      "sha256": "7b0ae82864f8ec0a7062cf4e64b70885624e150f72ef12859e5c5fbddcd78462",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 93,
+      "sha256": "4145172cb281d62bb48763c649ea89295b5ec2ff7381212c86b6d152e46bf889",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/range-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 104,
+      "sha256": "998c153548d8aac5eccb0960b8759b21337a352e2289d87b12d98cff9450fc9e",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/range-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/redirect-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 97,
+      "sha256": "8b6e545651b4529cbcad2629d6b8e289288eaa9217bdfed323048393e7dd463d",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/redirect-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/request-body-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 101,
+      "sha256": "ff688914604673802531be5cda61bbd08bece5e77f2d81e572a338acd468c937",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/request-body-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/samesite-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 97,
+      "sha256": "38239cc08b5cb3696d4c0a89cbcbfdfb28f6ff1080f8017ec708bace166d27ed",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/samesite-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 100,
+      "sha256": "405d9f02a3ef710ff6a0e7cb331b20a228d342ec6736f73b0e630bd0530d8e94",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 105,
+      "sha256": "d89454ec5bdb0364e29f3cfea34790529089a5f6551d9a8d61262aa4c07200b2",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 95,
+      "sha256": "c014751d9457acb82eda7c10ac4129ba08fc669e17dcffee1becdd6504f8e50e",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/server-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/session-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 96,
+      "sha256": "7f7970ddaf83f308ca8c686e921e211c330f370f9a99a717416e9ce86c2e2be1",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/session-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 97,
+      "sha256": "6934abca55d1d27738a7b4f4572ca55c93a9c307742c768dcd4a1a54908b5826",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/ssl-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 92,
+      "sha256": "1797f62b88ec278b478bec7304ab01c6b65915f233ea7d50499c1e073e16ae16",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/ssl-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/streaming-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 98,
+      "sha256": "f893d7258141156f1869b2d5198b6d81ca79da22855f33c539b7b9b30bddb167",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/streaming-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/timeout-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 96,
+      "sha256": "ca268636fe2d84f51ccba4150b4df2cc9c902e9f609393b56cffac17d268b986",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/timeout-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/tld-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 92,
+      "sha256": "1af0a0b3043c04ca22bce02d35ccd2a3adc32e11ad067805ee34f6891f24edd2",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/tld-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 100,
+      "sha256": "9bc749acf6cce68b299260a8bb572a13c6d305ce601b36d72c3351694df259d5",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 100,
+      "sha256": "ad0a5ee9dbc62569685f3e9a51661f6dce357870c6239cd0a42197923a2a4bae",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/websocket-test.test",
+      "owner": "libsoup",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 98,
+      "sha256": "71067292905da488e73ba23c3673659cdce12367d9c386bb09255dcca828ae33",
+      "entries": [
+        "/usr/share/installed-tests/libsoup-3.0/websocket-test.test"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/cache-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/cache-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/cache-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/cache-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.174,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.273,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/coding-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/coding-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/coding-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/coding-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.074,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/context-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/context-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/context-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/context-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.879,
+      "log": "entry-00003.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/continue-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/continue-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/continue-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/continue-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.073,
+      "log": "entry-00004.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/cookies-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/cookies-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/cookies-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/cookies-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.176,
+      "log": "entry-00005.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/date-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/date-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/date-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/date-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.04,
+      "log": "entry-00006.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.04,
+      "log": "entry-00007.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/forms-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/forms-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/forms-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/forms-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.374,
+      "log": "entry-00008.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.023,
+      "log": "entry-00009.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.172,
+      "log": "entry-00010.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/hsts-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/hsts-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/hsts-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/hsts-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 12.392,
+      "log": "entry-00011.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "271482880",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 3.701,
+      "log": "entry-00012.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1238122496",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/http2-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/http2-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/http2-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/http2-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 6.105,
+      "log": "entry-00013.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "1238122496",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/logger-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/logger-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/logger-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/logger-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 85.175,
+      "log": "entry-00014.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/misc-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/misc-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/misc-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/misc-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.4,
+      "log": "entry-00015.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/multipart-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/multipart-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/multipart-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/multipart-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.047,
+      "log": "entry-00016.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/multithread-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/multithread-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/multithread-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/multithread-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.138,
+      "log": "entry-00017.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.042,
+      "log": "entry-00018.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.297,
+      "log": "entry-00019.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/range-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/range-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/range-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session-exclusive",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/range-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.04,
+      "log": "entry-00020.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/redirect-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/redirect-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/redirect-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/redirect-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.128,
+      "log": "entry-00021.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/request-body-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/request-body-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/request-body-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/request-body-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.124,
+      "log": "entry-00022.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/samesite-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/samesite-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/samesite-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/samesite-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.044,
+      "log": "entry-00023.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 1.282,
+      "log": "entry-00024.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.865,
+      "log": "entry-00025.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/server-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/server-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/server-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.36,
+      "log": "entry-00026.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/session-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/session-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/session-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/session-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.301,
+      "log": "entry-00027.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.187,
+      "log": "entry-00028.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/ssl-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/ssl-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/ssl-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/ssl-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.539,
+      "log": "entry-00029.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/streaming-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/streaming-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/streaming-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/streaming-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.086,
+      "log": "entry-00030.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/timeout-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/timeout-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/timeout-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/timeout-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 4.248,
+      "log": "entry-00031.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/tld-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/tld-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/tld-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/tld-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.048,
+      "log": "entry-00032.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.068,
+      "log": "entry-00033.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 0.027,
+      "log": "entry-00034.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/libsoup-3.0/websocket-test.test",
+      "path": "/usr/share/installed-tests/libsoup-3.0/websocket-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libsoup-3.0/websocket-test",
+        "--tap"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libsoup-3.0/websocket-test --tap",
+        "output": "TAP"
+      },
+      "exit_code": 0,
+      "seconds": 4.931,
+      "log": "entry-00035.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 4923\n",
+        "memory_peak": "4332044288",
+        "pids_peak": "13"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "status": "PASS_ALL_AUTOMATABLE",
+  "entry_counts": {
+    "PASS": 36
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-16T16:26:43+0000"
+}

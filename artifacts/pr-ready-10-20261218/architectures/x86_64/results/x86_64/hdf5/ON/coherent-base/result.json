@@ -1,0 +1,401 @@
+{
+  "package": "hdf5",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "hdf5",
+      "version": "2.2.0",
+      "release": "5.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "2c25c3e9d6e25d7a0557f42c5f816283a5af52a1d0591d927125efd120424f41",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64-tests-on/rpms/hdf5-2.2.0-5.1.nor.it20261201on.x86_64.rpm",
+      "file": "hdf5-2.2.0-5.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "name": "hdf5-devel",
+      "version": "2.2.0",
+      "release": "5.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "24d3bbf652553269d0c116c3050af67b3988ee6ec39080ac6455ab24f88751b3",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64-tests-on/rpms/hdf5-devel-2.2.0-5.1.nor.it20261201on.x86_64.rpm",
+      "file": "hdf5-devel-2.2.0-5.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.025,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.072,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/hdf5-2.2.0-5.1.nor.it20261201on.x86_64.rpm",
+        "/bundle/rpms/hdf5-devel-2.2.0-5.1.nor.it20261201on.x86_64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 6.745,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "hdf5",
+        "hdf5-devel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.255,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.074,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/h5_api_test",
+        "/usr/bin/testhdf5",
+        "/usr/lib64/libhdf5_test.so",
+        "/usr/lib64/libhdf5_test.so.320",
+        "/usr/lib64/libhdf5_test.so.320.2.0"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.026,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "hdf5",
+        "hdf5-devel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.063,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL('/usr/lib64/libhdf5.so'); print(\"HDF5 library load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.059,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/h5_api_test",
+        "/usr/bin/testhdf5",
+        "/usr/lib64/libhdf5_test.so",
+        "/usr/lib64/libhdf5_test.so.320",
+        "/usr/lib64/libhdf5_test.so.320.2.0"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "hdf5",
+        "hdf5-devel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.061,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "test-0000",
+      "command": [
+        "/usr/bin/testhdf5"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 48.059,
+      "log": "test-0000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "test-0001",
+      "command": [
+        "/usr/bin/h5_api_test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.503,
+      "log": "test-0001.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "h5_api_test",
+      "path": "/usr/bin/h5_api_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/h5_api_test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "log": "test-0001.log",
+      "tap": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "reason": null,
+      "environment": {
+        "srcdir": "/tmp/hdf5-source-data"
+      },
+      "gtest_summary": {
+        "passed": null,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "testhdf5",
+      "path": "/usr/bin/testhdf5",
+      "kind": "native",
+      "command": [
+        "/usr/bin/testhdf5"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "log": "test-0000.log",
+      "tap": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "reason": null,
+      "environment": {
+        "srcdir": "/tmp/hdf5-source-data"
+      },
+      "gtest_summary": {
+        "passed": null,
+        "failed": 0,
+        "skipped": 0
+      }
+    }
+  ],
+  "started_at": "2026-12-16T16:57:51+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "44b5f1fd92b192d1340f0a6f1f3f06e66e883c0b6e7bfb0c3896458c7d33b286",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": "0x15ad",
+      "driver": "vmwgfx",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/bin/h5_api_test",
+      "owner": "hdf5",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1202392,
+      "sha256": "e5f165f2f4cd534c479d8cfc7049304cc45a2f47a592dc9a3b46e3e61a4a370e",
+      "entries": [
+        "/usr/bin/h5_api_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/testhdf5",
+      "owner": "hdf5",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 2472448,
+      "sha256": "0aa9075627bba3843ba06f528d0000a94ece2c419a27cb4215a4b737f7104c5b",
+      "entries": [
+        "/usr/bin/testhdf5"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libhdf5_test.so",
+      "owner": "hdf5-devel",
+      "rpm_mode": 41471,
+      "role": "symlink",
+      "bytes": 109256,
+      "sha256": "e0189c6728c486cd0ce6366c12b3543f4103363dcc898cf7987bcac5e1960e7a",
+      "target": "libhdf5_test.so.320"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_test.so.320",
+      "owner": "hdf5",
+      "rpm_mode": 41471,
+      "role": "symlink",
+      "bytes": 109256,
+      "sha256": "e0189c6728c486cd0ce6366c12b3543f4103363dcc898cf7987bcac5e1960e7a",
+      "target": "libhdf5_test.so.320.2.0"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_test.so.320.2.0",
+      "owner": "hdf5",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 109256,
+      "sha256": "e0189c6728c486cd0ce6366c12b3543f4103363dcc898cf7987bcac5e1960e7a"
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "h5_api_test",
+      "path": "/usr/bin/h5_api_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/h5_api_test"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "log": "test-0001.log",
+      "tap": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "reason": null,
+      "environment": {
+        "srcdir": "/tmp/hdf5-source-data"
+      },
+      "gtest_summary": {
+        "passed": null,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "testhdf5",
+      "path": "/usr/bin/testhdf5",
+      "kind": "native",
+      "command": [
+        "/usr/bin/testhdf5"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "log": "test-0000.log",
+      "tap": {
+        "pass": 0,
+        "fail": 0,
+        "skip": 0
+      },
+      "reason": null,
+      "environment": {
+        "srcdir": "/tmp/hdf5-source-data"
+      },
+      "gtest_summary": {
+        "passed": null,
+        "failed": 0,
+        "skipped": 0
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "status": "PASS_ALL_AUTOMATABLE",
+  "entry_counts": {
+    "PASS": 2
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "finished_at": "2026-12-16T16:58:47+0000"
+}

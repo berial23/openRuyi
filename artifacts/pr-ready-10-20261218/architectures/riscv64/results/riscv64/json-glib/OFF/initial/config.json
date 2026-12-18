@@ -1,0 +1,177 @@
+{
+  "package": "json-glib",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/manifest.json",
+  "source_mapping": {
+    "package": "json-glib",
+    "source_revision": "3",
+    "raw_srcmd5": "04541f9b50f8263bf2ec0c50c612c012",
+    "expanded_srcmd5": "b4f0c05f62a5f2a837140f8480572017",
+    "spec_sha256": "28ce6c5e22981d29814f55cfc96a8d8ce6a255b8ba333986967dd1ed5b0c8a2c",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "04541f9b50f8263bf2ec0c50c612c012"
+    }
+  },
+  "source_gate": {
+    "package": "json-glib",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "594c15259ada66226ac2e4d7b46e0b44cda21c72",
+    "testedhead": "594c15259ada66226ac2e4d7b46e0b44cda21c72",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "a81b0878f5b5128e8a6c9556af615159d36ea00d",
+    "spec_sha256": "28ce6c5e22981d29814f55cfc96a8d8ce6a255b8ba333986967dd1ed5b0c8a2c",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/json-glib/submission.json",
+    "currenttree": "a81b0878f5b5128e8a6c9556af615159d36ea00d",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "json-glib",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "1a7f0034653e4367e942eeaaf75eb0935e1ab08dda22ac475d401a49b1b9ec18",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-1.10.8-3.1.nor.it20261201off.riscv64.rpm",
+      "file": "json-glib-1.10.8-3.1.nor.it20261201off.riscv64.rpm"
+    }
+  ],
+  "baseline_sha256": "54f435f1d0f7a84d4937ab15dcc251c984e6543ac38dcf42a6946a4fab065d97",
+  "test_payload": [
+    "/usr/libexec/installed-tests/json-glib-1.0/array",
+    "/usr/libexec/installed-tests/json-glib-1.0/boxed",
+    "/usr/libexec/installed-tests/json-glib-1.0/builder",
+    "/usr/libexec/installed-tests/json-glib-1.0/generator",
+    "/usr/libexec/installed-tests/json-glib-1.0/gvariant",
+    "/usr/libexec/installed-tests/json-glib-1.0/invalid",
+    "/usr/libexec/installed-tests/json-glib-1.0/invalid.json",
+    "/usr/libexec/installed-tests/json-glib-1.0/node",
+    "/usr/libexec/installed-tests/json-glib-1.0/object",
+    "/usr/libexec/installed-tests/json-glib-1.0/parser",
+    "/usr/libexec/installed-tests/json-glib-1.0/path",
+    "/usr/libexec/installed-tests/json-glib-1.0/reader",
+    "/usr/libexec/installed-tests/json-glib-1.0/serialize-complex",
+    "/usr/libexec/installed-tests/json-glib-1.0/serialize-full",
+    "/usr/libexec/installed-tests/json-glib-1.0/serialize-simple",
+    "/usr/libexec/installed-tests/json-glib-1.0/skip-bom.json",
+    "/usr/libexec/installed-tests/json-glib-1.0/stream-load.json",
+    "/usr/share/installed-tests/json-glib-1.0/array.test",
+    "/usr/share/installed-tests/json-glib-1.0/boxed.test",
+    "/usr/share/installed-tests/json-glib-1.0/builder.test",
+    "/usr/share/installed-tests/json-glib-1.0/generator.test",
+    "/usr/share/installed-tests/json-glib-1.0/gvariant.test",
+    "/usr/share/installed-tests/json-glib-1.0/invalid.test",
+    "/usr/share/installed-tests/json-glib-1.0/node.test",
+    "/usr/share/installed-tests/json-glib-1.0/object.test",
+    "/usr/share/installed-tests/json-glib-1.0/parser.test",
+    "/usr/share/installed-tests/json-glib-1.0/path.test",
+    "/usr/share/installed-tests/json-glib-1.0/reader.test",
+    "/usr/share/installed-tests/json-glib-1.0/serialize-complex.test",
+    "/usr/share/installed-tests/json-glib-1.0/serialize-full.test",
+    "/usr/share/installed-tests/json-glib-1.0/serialize-simple.test"
+  ],
+  "test_owners": {
+    "/usr/libexec/installed-tests/json-glib-1.0/array": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/boxed": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/builder": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/generator": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/gvariant": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/invalid": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/invalid.json": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/node": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/object": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/parser": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/path": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/reader": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/serialize-complex": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/serialize-full": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/serialize-simple": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/skip-bom.json": "json-glib",
+    "/usr/libexec/installed-tests/json-glib-1.0/stream-load.json": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/array.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/boxed.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/builder.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/generator.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/gvariant.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/invalid.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/node.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/object.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/parser.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/path.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/reader.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/serialize-complex.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/serialize-full.test": "json-glib",
+    "/usr/share/installed-tests/json-glib-1.0/serialize-simple.test": "json-glib"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/b5/6fe79b6d0cdd7033caaebb2dc1c415187a8544",
+      "mode": 41471,
+      "directory": false,
+      "owner": "json-glib"
+    },
+    {
+      "path": "/usr/lib64/girepository-1.0/Json-1.0.typelib",
+      "mode": 33188,
+      "directory": false,
+      "owner": "json-glib"
+    },
+    {
+      "path": "/usr/lib64/libjson-glib-1.0.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "json-glib"
+    },
+    {
+      "path": "/usr/lib64/libjson-glib-1.0.so.0.1000.8",
+      "mode": 33261,
+      "directory": false,
+      "owner": "json-glib"
+    },
+    {
+      "path": "/usr/share/doc/json-glib/NEWS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "json-glib"
+    },
+    {
+      "path": "/usr/share/doc/json-glib/README.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "json-glib"
+    },
+    {
+      "path": "/usr/share/licenses/json-glib/LGPL-2.1-or-later.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "json-glib"
+    },
+    {
+      "path": "/usr/share/locale/en_GB/LC_MESSAGES/json-glib-1.0.mo",
+      "mode": 33188,
+      "directory": false,
+      "owner": "json-glib"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "smoke_library": "/usr/lib64/libjson-glib-1.0.so.0",
+  "bundle_file_manifest": []
+}

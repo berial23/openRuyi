@@ -1,0 +1,278 @@
+{
+  "package": "signon",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/signon/riscv64/manifest.json",
+  "source_mapping": {
+    "package": "signon",
+    "source_revision": "3",
+    "raw_srcmd5": "09961a778d2e44562b8590f634eabe2b",
+    "expanded_srcmd5": "3c348c884b6b88105a1d04642287c7f8",
+    "spec_sha256": "febad05a9bb9cd257ce578863956fc116a8c12d71e7d459fde64edb2f4a49699",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "09961a778d2e44562b8590f634eabe2b"
+    }
+  },
+  "source_gate": {
+    "package": "signon",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "909fae2b925ab3684695ddef79ff84a1ac471ff5",
+    "testedhead": "909fae2b925ab3684695ddef79ff84a1ac471ff5",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "08cb8523b44cd8d13a7d01a8e0df88e3a1927c17",
+    "spec_sha256": "febad05a9bb9cd257ce578863956fc116a8c12d71e7d459fde64edb2f4a49699",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/signon/submission.json",
+    "currenttree": "08cb8523b44cd8d13a7d01a8e0df88e3a1927c17",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "signon",
+      "version": "8.61",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "80616c615b0b5ad6af19e0c08e2f46db8d485a2bb4f0e22702ae96494eba3db6",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/signon/riscv64/rpms/signon-8.61-3.1.nor.it20261201off.riscv64.rpm",
+      "file": "signon-8.61-3.1.nor.it20261201off.riscv64.rpm"
+    }
+  ],
+  "baseline_sha256": "54f435f1d0f7a84d4937ab15dcc251c984e6543ac38dcf42a6946a4fab065d97",
+  "test_payload": [
+    "/usr/lib64/signon/libsignon-mock-ac.so",
+    "/usr/lib64/signon/libsignon-qt-tests",
+    "/usr/lib64/signon/signon-passwordplugin-tests",
+    "/usr/lib64/signon/tst_access_control",
+    "/usr/lib64/signon/tst_access_control_manager",
+    "/usr/lib64/signon/tst_access_control_manager_helper",
+    "/usr/lib64/signon/tst_database",
+    "/usr/lib64/signon/tst_pluginproxy",
+    "/usr/lib64/signon/tst_timeouts"
+  ],
+  "test_owners": {
+    "/usr/lib64/signon/libsignon-mock-ac.so": "signon",
+    "/usr/lib64/signon/libsignon-qt-tests": "signon",
+    "/usr/lib64/signon/signon-passwordplugin-tests": "signon",
+    "/usr/lib64/signon/tst_access_control": "signon",
+    "/usr/lib64/signon/tst_access_control_manager": "signon",
+    "/usr/lib64/signon/tst_access_control_manager_helper": "signon",
+    "/usr/lib64/signon/tst_database": "signon",
+    "/usr/lib64/signon/tst_pluginproxy": "signon",
+    "/usr/lib64/signon/tst_timeouts": "signon"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/etc/signond.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/bin/signond",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/bin/signonpluginprocess",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/04/213c7bd1ea757c806977a67a1402b286ab88b2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/0b/5a925e4951e5fd5a91271d45825576565adf48",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/26/385cce01e822983828b9385d726382b90d8de2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/46/150add85ba3bd462c3251df8e7ba687ef94d32",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/55/98c0209f90ef9ef9b65dc7f2f471fbd9525d9e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/62/eac0213d1a6c6b21f5336038a54b6d019d3da9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/65/6a74a84ae1b481723fd602d6fc3c90c33f90c6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/7d/b82c7da70bb1d888b5b5b85d453599d23436b7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/93/4eac921da814d48a5ddcd53cc0118206e7ceac",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib/.build-id/bf/1c4dea67c43dc8e6793a198aa2f53352cf5a39",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-extension.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins-common.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-plugins.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so.1.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/libsignon-qt6.so.1.0.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libexampleplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libpasswordplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libssotest2plugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/lib64/signon/libssotestplugin.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/share/dbus-1/services/com.google.code.AccountsSSO.SingleSignOn.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/share/dbus-1/services/com.nokia.SingleSignOn.Backup.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    },
+    {
+      "path": "/usr/share/licenses/signon/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "signon"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [
+    "dbus-tools"
+  ],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "bundle_file_manifest": []
+}

@@ -1,0 +1,1182 @@
+{
+  "package": "hdf5",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/hdf5/riscv64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "hdf5",
+    "source_revision": "5",
+    "raw_srcmd5": "604f51c8cd65340857134f593790c954",
+    "expanded_srcmd5": "3a053a376dc3c66f301e0f7079950600",
+    "spec_sha256": "9f6caab8211d8e16db9a274032e26b93bad002a3e23f9b1989854fbf90064b85",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "604f51c8cd65340857134f593790c954"
+    }
+  },
+  "source_gate": {
+    "package": "hdf5",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "70088c81e7f882ca0e82302a00f95b0a8f504655",
+    "testedhead": "70088c81e7f882ca0e82302a00f95b0a8f504655",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "8cbac377b05410ff564c0ab8fc0155410261d868",
+    "spec_sha256": "9f6caab8211d8e16db9a274032e26b93bad002a3e23f9b1989854fbf90064b85",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/hdf5/submission.json",
+    "currenttree": "8cbac377b05410ff564c0ab8fc0155410261d868",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "hdf5",
+      "version": "2.2.0",
+      "release": "5.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "5b102a5c60da3463a29a6b59434eedfb49e70cb6bc08390ba81ec1c14a4085d2",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/hdf5/riscv64-tests-on/rpms/hdf5-2.2.0-5.1.nor.it20261201on.riscv64.rpm",
+      "file": "hdf5-2.2.0-5.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "name": "hdf5-devel",
+      "version": "2.2.0",
+      "release": "5.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "b5addccadb7672607a55844e0cef2eb25122301b1305dd6c1ecf7b08a0c3aab1",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/hdf5/riscv64-tests-on/rpms/hdf5-devel-2.2.0-5.1.nor.it20261201on.riscv64.rpm",
+      "file": "hdf5-devel-2.2.0-5.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "baseline_sha256": "54f435f1d0f7a84d4937ab15dcc251c984e6543ac38dcf42a6946a4fab065d97",
+  "test_payload": [
+    "/usr/bin/h5_api_test",
+    "/usr/bin/testhdf5",
+    "/usr/lib64/libhdf5_test.so",
+    "/usr/lib64/libhdf5_test.so.320",
+    "/usr/lib64/libhdf5_test.so.320.2.0"
+  ],
+  "test_owners": {
+    "/usr/bin/h5_api_test": "hdf5",
+    "/usr/bin/testhdf5": "hdf5",
+    "/usr/lib64/libhdf5_test.so": "hdf5-devel",
+    "/usr/lib64/libhdf5_test.so.320": "hdf5",
+    "/usr/lib64/libhdf5_test.so.320.2.0": "hdf5"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/bin/h5_api_test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5clear",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5copy",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5debug",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5delete",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5diff",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5dump",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5format_convert",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5import",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5jam",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5ls",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5mkgrp",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5perf_serial",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5repack",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5repart",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5stat",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5unjam",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5watch",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/testhdf5",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/11/2a05a1bcd3a93730a505c601089d8811d47584",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/14/9e43cfe4697bc7c3b27366eb32db7e628e4939",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/15/38f739e20e44b2dc79bd20fc310908d0225add",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/19/e25236bd077b7098ef6e2e6271a884b99ceb03",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/31/ee03a3c1dc23956ffb85a3e338b8848aa6d14b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/4b/3a1e581421e16ffc8d97d85e1fb17e954a3cfe",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/52/bc611829320b0fee27a3c083beb966051518ab",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/5b/d6eaf6e1748f35d183e86e1ebc3ebb64fb03b4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/63/fada8825de6e76d421e5b4df2bb3273577da3e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/6a/2decb2f1556a7c09333b12f198b5ea1d19d33a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/7a/e28aad5eb87d85a1d22829957b9839715345b2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/96/39719a43932376ee1bf8ed26cdeffef514c195",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/97/ace8f58e2e56aa378fe68e4dee05685c55a7c8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/98/4e0c92c81d7f832b3ed1844f36c7e4ff2e4aaa",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/a4/170780c556d37833e2d9121acd19e867faddff",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/a7/1167a17b60a995c4e1a7932f2dcdb8b6c87234",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/a8/37cfd15cffb5803657bbd8c94f78479fff1e63",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/a9/0f1e3414331bec28f7d10cb5a3f502b7e1aa08",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/a9/45124ccf21ae001ca96c552427c52a94d64380",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/aa/a9a87a392babf4e70d2eb0ce021f22549cf559",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/bb/fdad4b35aebd409a5cdc027184256c2469211d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/c0/82ea17bfaef288bcf13e3430c60875dbb49e53",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/ca/9f567f0ba34d7ff75504be949514934c95f0ea",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/e3/3d0ef9dbb52fcfd36f3566bdf83e292ae26e44",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib/.build-id/f9/bcea29748774702627eca82c85c9673d70795a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5.so.320",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5.so.320.2.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_cpp.so.320",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_cpp.so.320.2.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_hl.so.320",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_hl.so.320.0.3",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_hl_cpp.so.320",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_hl_cpp.so.320.0.3",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_test.so.320",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_test.so.320.2.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_tools.so.320",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_tools.so.320.0.3",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/share/LICENSE",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/share/doc/HDF5/CHANGELOG.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/share/doc/hdf5/ACKNOWLEDGMENTS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/share/doc/hdf5/README.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5"
+    },
+    {
+      "path": "/usr/bin/h5c++",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/bin/h5cc",
+      "mode": 33261,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5ACpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5AbstractDs.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Alltypes.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Apublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5ArrayType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5AtomType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Attribute.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Classes.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5CommonFG.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5CompType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Cpp.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Cpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5DOpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5DSpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5DaccProp.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5DataSet.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5DataSpace.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5DataType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5DcreatProp.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Dpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5DxferProp.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5ESdevelop.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5ESpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5EnumType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Epubgen.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Epublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Exception.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDcore.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDdevelop.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDdirect.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDfamily.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDhdfs.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDioc.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDlog.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDmirror.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDmpi.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDmpio.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDmulti.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDonion.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDros3.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDsec2.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDsplitter.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDstdio.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDsubfiling.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FDwindows.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FaccProp.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FcreatProp.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5File.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5FloatType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Fpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Gpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Group.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5IMpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5IdComponent.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Idevelop.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Include.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5IntType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Ipublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5LDpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5LTpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5LaccProp.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5LcreatProp.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Ldevelop.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Library.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Location.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Lpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5MMpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Mpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Object.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5OcreatProp.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Opublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5PLextern.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5PLpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5PTpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5PacketTable.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Ppublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5PredType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5PropList.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Rpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Spublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5StrType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5TBpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5TSdevelop.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Tdevelop.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Tpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5VLconnector.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5VLconnector_passthru.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5VLnative.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5VLpassthru.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5VLpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5VarLenType.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Zdevelop.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5Zpublic.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5api_adpt.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5overflow.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5pubconf.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5public.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/H5version.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/hdf5.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/include/hdf5_hl.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/cmake/hdf5/Modules/FindZLIBNG.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/cmake/hdf5/Modules/Findlibaec.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/cmake/hdf5/hdf5-config-version.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/cmake/hdf5/hdf5-config.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/cmake/hdf5/hdf5-targets-relwithdebinfo.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/cmake/hdf5/hdf5-targets.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/libhdf5.settings",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/libhdf5.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_cpp.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_hl.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_hl_cpp.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_test.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_tools.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/hdf5.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/hdf5_cpp.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/hdf5_hl.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/hdf5_hl_cpp.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    },
+    {
+      "path": "/usr/share/doc/HDF5/USING_HDF5_CMake.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "hdf5-devel"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "smoke_library": "/usr/lib64/libhdf5.so",
+  "fixture_archive": "hdf5-test-data.tar",
+  "fixture_sha256": "8b2e8d095239f396ab7a2026c6c5de0e8e251c57646e2d72ac1740ffe3a74726",
+  "fixture_source_sha256": "1a1ab8209b35586fbc1aa279ba76d102130b95badcb20ca329587219112d8c16",
+  "bundle_file_manifest": [
+    {
+      "name": "hdf5-test-data.tar",
+      "local_path": "build/validation-followup-20261203/hdf5-test-data.tar",
+      "sha256": "8b2e8d095239f396ab7a2026c6c5de0e8e251c57646e2d72ac1740ffe3a74726",
+      "bytes": 6236160
+    }
+  ]
+}

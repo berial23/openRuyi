@@ -1,0 +1,4558 @@
+{
+  "package": "glib-networking",
+  "base_package": "glib-networking",
+  "repository": "riscv64-tests-on",
+  "arch": "riscv64",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "code": "succeeded",
+  "details": null,
+  "observed_at_utc": "2026-12-16T16:06:00.477639+00:00",
+  "extra_flavor": false,
+  "files": [
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/buildinfo.xml",
+      "bytes": 39150,
+      "sha256": "8ad68a9aebd0e041e3ab4295382025c40ce06b74ca2af53ba677177ddc612040",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/_buildinfo"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/buildenv.txt",
+      "bytes": 32973,
+      "sha256": "7f13eb3ecb7485b2a51a9cf04919788e8c54211a54a62309ed98258287ffed78",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/_buildenv"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/history.xml",
+      "bytes": 153,
+      "sha256": "4acb819935797a723324402b1abc5ff9dd0a0d83cfb76620cd34581f1c4de133",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/_history?limit=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/statistics.xml",
+      "bytes": 829,
+      "sha256": "28191a922b67d5319b0bcb0f3d72d3ceb584e763c4c40f3b84b6d0ada7bb96fc",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/_statistics"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/build.log",
+      "bytes": 139622,
+      "sha256": "6651bebc593bc798452002e63294a37839920244bf89d419c9167b3fefc5d9c9",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/_log?nostream=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-2.80.1-3.1.nor.it20261201on.riscv64.rpm",
+      "bytes": 230591,
+      "sha256": "87accf4f32b0dba4c86a413bd137f49b71609337c67d983d79ab46d2b417fa6b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-2.80.1-3.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ab-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 7631,
+      "sha256": "3ef38c9687f14526c806544c98a71c86b4e1286752e642fab61efb39bfdb0c7d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ab-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-an-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8843,
+      "sha256": "07b4cdc0cdf5b939a10e95ef0c5d3a4ccbfbb6e620f7998d6537e3d57a6ed3b7",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-an-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ar-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9065,
+      "sha256": "d000ce689385e2a6d77d5410e6e475b842899eafb6fae3a1a1c5e42ee454547c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ar-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-as-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9224,
+      "sha256": "0bab5a8072c30267620c740ab4708a6cdc57b848cca8d8f2648391556c87deb5",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-as-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-be-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11343,
+      "sha256": "8df41ab48ef974eab0905dcb25055263e260b6f33303779733c18db55b3c121b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-be-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-bg-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11335,
+      "sha256": "9d5ddc214a24ee80711e5b743a21b82aaa313c19952cb76bcf3eadf9576d246c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-bg-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-bn-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8497,
+      "sha256": "e38278d697fe6d8210f217c502aa94f920ffc58c17cb229f28a677c837b70a7a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-bn-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-bs-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8870,
+      "sha256": "3b5140abf2c9b9390c7bc6dd8366eb1601978ac1f00e544cf932339ced54a7f2",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-bs-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ca-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11943,
+      "sha256": "ad97e88cc0e86fa92a65506ebe2bc10a49ea9163640964cecff826c828c90fd6",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ca-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-cs-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10654,
+      "sha256": "8f30ce69f268f817fe69c41b649e924b853ef0c42147b0f2d183d55131471389",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-cs-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-da-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10535,
+      "sha256": "9989904f1d72ff5502c77546c759be2e0b4d6d3b5f87dc00a764d2e5796d1906",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-da-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-de-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10762,
+      "sha256": "b326a6c884405d64cb9f0b9c73d565e2fdad44ef7644d083662016091dc4d38b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-de-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-el-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10189,
+      "sha256": "57e102f0842c032339a98146ab98dee218a2ae81febda70245f6d8bb156a4dee",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-el-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-eo-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10409,
+      "sha256": "dbcb57cf062b92f9dc2afdcfaa2a29c774f89df6bc97672f3ed20d42e524996a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-eo-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-es-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10547,
+      "sha256": "b2fd03e3203f6360a61292c62fcdecbbaaf99cbe029749a20ff6c684c7b0af66",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-es-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-et-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8840,
+      "sha256": "534057aa35e163246e5376a8ba09cdba6f7b026c068100f0aac18fa873892d5b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-et-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-eu-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10561,
+      "sha256": "72076c3f28fffb50929dd11373dc97f2729dd9e8d1f6ce5d96ec8c745c083fc8",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-eu-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-fa-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11258,
+      "sha256": "70fa8653af4fc062b927f96786c7def38a65ee31dacba0dc74f012a14e2ffc27",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-fa-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-fi-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9875,
+      "sha256": "254b8532614dd59d25cba864cc93da2a55ce9e309aac4afc9b1e98565da9f159",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-fi-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-fr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10770,
+      "sha256": "10fa29d0240fa36d7545095573753df74872f9828481a0f83c30789f4f885eb1",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-fr-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-fur-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10651,
+      "sha256": "03b3ec39a81c9f857c8d25526e8d2520acc2e3d6bbd2cd3954609f1e3b16415f",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-fur-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-gd-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9040,
+      "sha256": "238376db7ffbb33866dc94f70576d0d65dd722780259a7699e3d205f63b57f69",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-gd-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-gl-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10709,
+      "sha256": "1770aec3bb897f52f49cadb9ee9eafe863ad18c6849229819889281474eea1d3",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-gl-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-gu-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8467,
+      "sha256": "30088d67b8ca6ffa5956c97b1d6a43598c25613b950cda3575a93fb05668b02d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-gu-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-he-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11003,
+      "sha256": "af4e29b0c5d147b84a0bb9f5d956727127ea0edae000020d241ab01f22485c00",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-he-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-hi-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11203,
+      "sha256": "07fdccbe29893c7e7cf9840ced95414163589fb6682e60df090b8344ac2f792e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-hi-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-hr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10502,
+      "sha256": "d734ece462f7dea71f4bdf0eb4935511135d5a1be3d707f76e1e14282258e2dc",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-hr-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-hu-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10741,
+      "sha256": "13ffb903f5459d56f5b359f8e6e18405a930dc209d2e27dfbf768c38d63b2117",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-hu-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-id-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10472,
+      "sha256": "215badd62dc296e9a019b8053300310c2a0c1d7745e1d866a8bb0cbf3baf9ebf",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-id-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-it-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10533,
+      "sha256": "28e9d26dac0ecb6fbee8b6919f67a1b9e81abc5cc5e74699e99631b29a73a435",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-it-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ja-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9123,
+      "sha256": "f75aefc725b639b7723cd8394fa8584bea8440bef90ca477926b48bd6b50732c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ja-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ka-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11215,
+      "sha256": "857722db2249ebc5e316df63581ad1ae2cf98f1d8a8e86b64fc44ff8ed29f2a2",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ka-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-kab-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10627,
+      "sha256": "17f98cf856514db2086e204e58e5ed8e261e24d14c574692be07a3f0a99c6e17",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-kab-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-kk-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11165,
+      "sha256": "2ddc8a8cac63c4de8370f5ec59259f9b6647184ff13ff446d69f48da0935fd88",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-kk-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-km-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9078,
+      "sha256": "e56461f524a503c785783241e42de679586926de17931613416ccb98832c634a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-km-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-kn-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8554,
+      "sha256": "7636133fed5ab476db1e721a5ed8cd43e66817c91dec6b556d30c57d96505a37",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-kn-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ko-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10923,
+      "sha256": "56242adc93a09dfe6d489015fc7af51edd29cdab1dd8c71692984a3535230fd5",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ko-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-lt-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10729,
+      "sha256": "dd5735fbb23ce1d446a143d2eb2e99e9121ef3f89afebb906af5555356a1b735",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-lt-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-lv-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10728,
+      "sha256": "65274a5a4f5c2437fe80c85e4998374fdf067648aa356abef5c26e3ed9569891",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-lv-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ml-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9458,
+      "sha256": "81b76f00b963f2c2c2daf87756084a864271d3cd85238f8d859dbcb9f775aea1",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ml-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-mr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8987,
+      "sha256": "d6f4078a1c18ee646ca23f7690454bb65d67c5830db670a174d86813d28b0559",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-mr-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ms-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9243,
+      "sha256": "d2b8cffa18ef6294a1c4ecb6430c21f3b9a9259fe940dd4a2020f21b412a7abf",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ms-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-nb-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8978,
+      "sha256": "14eeca1a26dd27d655a2d49c43445468f00ceb38a3568769e9114615ef78993c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-nb-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ne-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11234,
+      "sha256": "2a60bac3de6645978027e95b8908184eaf8f5a6365871a18f07ed3ee248d1eb3",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ne-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-nl-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10532,
+      "sha256": "9970503ac1a5f0ee2c942424d244070386a245e2027f39ad9019122f60dc14fd",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-nl-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-oc-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10733,
+      "sha256": "58a14a5f026e1dc515163924005628bcfc65efe50979a51c2114019c9b56c4c6",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-oc-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-or-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9016,
+      "sha256": "d18159e34c0d45059b1d017d8f026e81e21192ab145f048f9d8ea682cde48482",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-or-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-pa-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9190,
+      "sha256": "5e18651daf2fd37cb04a71bef18d57227a02f31721f841a5bd755697116d7d2c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-pa-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-pl-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10822,
+      "sha256": "475cbc6ac0ca02b3c03ffaa264025f3d543b269272e52bee8a4c438d1d5beb17",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-pl-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-pt-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 12033,
+      "sha256": "db26657a3ed3c128e1b8050954bfb3767c477e68eaa20aefeadb2712b93b9179",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-pt-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ro-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10787,
+      "sha256": "d7255739856f7fbed85886d7fc6455704ec76f8f442b78a54c5f5b8f1de04119",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ro-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ru-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11403,
+      "sha256": "fb61e772f0aecd6710b8e02924410f37a3f19528bf20ba630c949b31e4d82fdf",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ru-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-sk-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10863,
+      "sha256": "fd001383b1f06f97eee218a2d76e4c17a41c8ee488a12a0db19443d9a3df41ad",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-sk-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-sl-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10735,
+      "sha256": "bba5679898dec84f82d77aa93bdad855f5a02e85dd8f9fde04b7803cd249ad17",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-sl-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-sr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 13125,
+      "sha256": "661adac67e03bfc3a94c738f6fc4fa89d3c3a4a9c18e4374663054fc4dd2763e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-sr-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-sv-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10572,
+      "sha256": "3925a6ce811ea3da00d69c239abae52fed3672346d9f4d2077839c000a7b7a22",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-sv-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ta-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 8520,
+      "sha256": "be8977da5ec1bf0ecd60d5368dbc08e583da3b04a625a6ba4c35be4b8c96deb7",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ta-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-te-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9316,
+      "sha256": "7a11459e35c4168971179b1a07f5e5b72788993e890fe64d3f23a30a204cab3c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-te-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-tg-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9204,
+      "sha256": "e47c6e1aa96769ecaaea84bafbbe1b9767aa6071a550fafa0c6ea0bd4e7a6db4",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-tg-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-th-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9138,
+      "sha256": "9cf2e668ba8f55550306ca4795a8f0f8fed1f544c94ae8414d49455328a98c6f",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-th-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-tr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 10594,
+      "sha256": "4f533aaf23c3c409353c24475a49d4f51c1aa31367797bc5a4d9a8ca0a2aa8d5",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-tr-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ug-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9191,
+      "sha256": "d1ee03d88967a8326ba7e21896068e844d783abdedc89fcfe166ac6ad6d120af",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-ug-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-uk-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 11526,
+      "sha256": "16d26fee1ea04afd50a8d0c2940a6fe2f234fa792d2ff57aea8fd29fbdfe2f9e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-uk-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-vi-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 9017,
+      "sha256": "6ba36c4da3e3f6d53843d842a6f9cf827924fca27e396c3d269dc91064d18f1c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-vi-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-zh-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "bytes": 13540,
+      "sha256": "1683799999eb22f5e74626c5e3ac662a23096da3954326a3a0b610070ca4db97",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/glib-networking-langpack-zh-2.80.1-3.1.nor.it20261201on.noarch.rpm"
+    }
+  ],
+  "submission": {
+    "package": "glib-networking",
+    "branch": "installed-tests/glib-networking",
+    "old_base": "b030eec1836d4133a5231b66971cfc898f38ce17",
+    "old_fork_head": "7d0a122cc1c3991f3c3b10f18648d66b5a6c9639",
+    "previous_head": "7d0a122cc1c3991f3c3b10f18648d66b5a6c9639",
+    "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "head": "35989da30c2ec04755951f4fd799422e8ae87d41",
+    "commit": "35989da30c2ec04755951f4fd799422e8ae87d41",
+    "single_commit": true,
+    "commits_ahead": 1,
+    "status": "ready-for-publication",
+    "clone_path": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/gnome_packages/repo",
+    "package_tree": "660b2823b02488fa402f296039f8fd2b8568cac9",
+    "old_package_tree": "660b2823b02488fa402f296039f8fd2b8568cac9",
+    "spec_sha256": "599ebb2eef09150202e824229b5b1519c55872e8c20eaab2e1e305cb4bc4e959",
+    "recipe_bytes_unchanged_by_rebase": true,
+    "patch_unchanged_by_rebase": true,
+    "upstream_package_changed": false,
+    "author_and_message_preserved": true,
+    "human_DCO_present": false,
+    "real_git_rebase_completed": true,
+    "live_refs_verified": true,
+    "changed_files": [
+      "SPECS/glib-networking/glib-networking.spec"
+    ],
+    "format_review_passed": true,
+    "format_changes_made": false,
+    "precommit_command": [
+      "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/check-env/bin/python",
+      "-m",
+      "pre_commit",
+      "run",
+      "--show-diff-on-failure",
+      "--files",
+      "SPECS/glib-networking/glib-networking.spec"
+    ],
+    "precommit_passed": true,
+    "precommit_exit_code": 0,
+    "precommit_log": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/gnome_packages/glib-networking/precommit.log",
+    "human_DCO_required_before_PR": true,
+    "published": true,
+    "push_verified": true,
+    "publication": {
+      "package": "glib-networking",
+      "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+      "native_rebase_head": "35989da30c2ec04755951f4fd799422e8ae87d41",
+      "head": "35989da30c2ec04755951f4fd799422e8ae87d41",
+      "expected_old": "7d0a122cc1c3991f3c3b10f18648d66b5a6c9639",
+      "published": true,
+      "method": "Git Data objects + atomic GraphQL beforeOid lease",
+      "entire_tree_identical_to_native_rebase": true,
+      "author_and_message_preserved": true
+    },
+    "validation_only": false,
+    "version": "2.80.1",
+    "files": [
+      {
+        "name": "glib-networking.spec",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/glib-networking/inputs/glib-networking.spec",
+        "sha256": "599ebb2eef09150202e824229b5b1519c55872e8c20eaab2e1e305cb4bc4e959",
+        "md5": "99f800045e0659a65c522a364dbc1cfb",
+        "origin": "Git"
+      },
+      {
+        "name": "_service",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/glib-networking/inputs/_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5",
+        "md5": "2ec171a0c02fb8d86db7d66650a05c97",
+        "origin": "established OBS RemoteAsset service"
+      }
+    ],
+    "matrix": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on"
+      }
+    ],
+    "multibuild_flavors": [],
+    "source_declarations": [
+      "#!RemoteAsset:  sha256:b80e2874157cd55071f1b6710fa0b911d5ac5de106a9ee2a4c9c7bee61782f8e",
+      "Source:         https://download.gnome.org/sources/glib-networking/2.80/glib-networking-%{version}.tar.xz"
+    ],
+    "project": "home:berial:installed-tests-20261126",
+    "build_results_checked": false,
+    "auto_polling_enabled": false,
+    "continue_only_after_user_wakeup": true,
+    "source_revision": "3",
+    "source_srcmd5": "ecae23f25f9025af62c5475ee5c8bdcc",
+    "action": "new-source-commit",
+    "verified_files": [
+      {
+        "name": "glib-networking.spec",
+        "sha256": "599ebb2eef09150202e824229b5b1519c55872e8c20eaab2e1e305cb4bc4e959"
+      },
+      {
+        "name": "_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5"
+      }
+    ],
+    "complete_raw_source_readback_verified": true,
+    "project_config_sha256": "1ba3fe290aa8992ee5cebc7bac19556fee37adaee5c77393c387e4d50b80242c",
+    "explicit_rebuild_requests": [],
+    "package_url": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/glib-networking",
+    "profiles": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64",
+        "source_revision": "3",
+        "source_srcmd5": "ecae23f25f9025af62c5475ee5c8bdcc",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64/x86_64/glib-networking/_log"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "ecae23f25f9025af62c5475ee5c8bdcc",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/glib-networking/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64",
+        "source_revision": "3",
+        "source_srcmd5": "ecae23f25f9025af62c5475ee5c8bdcc",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64/riscv64/glib-networking/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "ecae23f25f9025af62c5475ee5c8bdcc",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/_log"
+      }
+    ],
+    "expanded_srcmd5": "4c3e344e20b7f4c3e24170a01e402f41",
+    "source_service": {
+      "code": "succeeded",
+      "lsrcmd5": "ecae23f25f9025af62c5475ee5c8bdcc"
+    },
+    "expanded_identity_verified": true
+  },
+  "source_mapping": {
+    "package": "glib-networking",
+    "source_revision": "3",
+    "raw_srcmd5": "ecae23f25f9025af62c5475ee5c8bdcc",
+    "expanded_srcmd5": "4c3e344e20b7f4c3e24170a01e402f41",
+    "spec_sha256": "599ebb2eef09150202e824229b5b1519c55872e8c20eaab2e1e305cb4bc4e959",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "ecae23f25f9025af62c5475ee5c8bdcc"
+    }
+  },
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "4c3e344e20b7f4c3e24170a01e402f41",
+        "rev": "3",
+        "bcnt": "1",
+        "versrel": "2.80.1-3",
+        "time": "1797422111"
+      },
+      "buildenv": {
+        "srcmd5": "4c3e344e20b7f4c3e24170a01e402f41",
+        "verifymd5": "02f9ea08b54adea1f5f6863e3922c439",
+        "bcnt": "1",
+        "arch": "riscv64",
+        "versrel": "2.80.1-3"
+      },
+      "statistics": {
+        "srcmd5": "4c3e344e20b7f4c3e24170a01e402f41",
+        "verifymd5": "02f9ea08b54adea1f5f6863e3922c439",
+        "rev": "3",
+        "jobid": "619b5a0a7a96955ecbfbbf188fb7b5fc",
+        "hostarch": "riscv64"
+      }
+    },
+    "mapping": {
+      "package": "glib-networking",
+      "source_revision": "3",
+      "raw_srcmd5": "ecae23f25f9025af62c5475ee5c8bdcc",
+      "expanded_srcmd5": "4c3e344e20b7f4c3e24170a01e402f41",
+      "spec_sha256": "599ebb2eef09150202e824229b5b1519c55872e8c20eaab2e1e305cb4bc4e959",
+      "expanded_identity_verified": true,
+      "serviceinfo": {
+        "code": "succeeded",
+        "lsrcmd5": "ecae23f25f9025af62c5475ee5c8bdcc"
+      }
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-2.80.1-3.1.nor.it20261201on.riscv64.rpm",
+      "name": "glib-networking",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "/bin/bash",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "/bin/sh",
+          "version": "",
+          "flags": 1280
+        },
+        {
+          "name": "/bin/sh",
+          "version": "",
+          "flags": 4352
+        },
+        {
+          "name": "/usr/bin/env",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ca-certificates-mozilla",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgio-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libglib-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgnutls.so.30()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgnutls.so.30(GNUTLS_3_4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgnutls.so.30(GNUTLS_3_6_0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgnutls.so.30(GNUTLS_3_6_3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgnutls.so.30(GNUTLS_3_7_4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgobject-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libproxy.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libproxy.so.1(LIBPROXY_0.4.16)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/0a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/0a/6883e1d942799748089691e13830b2a3624899",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/13",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/13/7e7eb4057c34531e44da6c07d50d0daa803560",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/40",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/40/447bcb75fb799e63407ff5e0c08e9b1239c9bb",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/67",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/67/1c1f340a721d31626f8ad8ddfc6264842a6b63",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/78",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/78/cf2d0b7d0d756a37546422fc4f5e4026ce5b4b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/a3",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/a3/305743822bf0f311d6750a3d0d55e55c2d6ff3",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b1",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b1/7b6b70ce2125ddfbee5120e31ba2bd18a07e25",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/c9",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/c9/f62bbb170394b89aa965d375b4456ae64151c6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/systemd/user/glib-pacrunner.service",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/gio/modules/libgiognutls.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/gio/modules/libgiolibproxy.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/glib-pacrunner",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/certificate-gnutls",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/connection-gnutls",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/environment-libproxy",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/file-database-gnutls",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ca-alternative.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ca-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ca-ocsp.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ca-roots-bad.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ca-roots.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ca-verisign-sha1.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ca.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/chain-with-verisign-md2.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/chain.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key-fullchain.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key-password-enckey.p12",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key-password.p12",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key.p12",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client-future.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client-past.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client2-and-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client2-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client2-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/client2.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/create-files.sh",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/garbage.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/non-ca.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/old-ca-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/old-ca.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/root-ca-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-and-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-intermediate-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-intermediate-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-intermediate.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-key-pkcs8.der",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-key-pkcs8.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-key.der",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing-and-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca-and-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server-and-key.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-oscp-req.der",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server-self.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server.csr.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server.der",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/server.pem",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ssl",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/ca.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/client.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/intermediate-ca.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/old-ca.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/server-intermediate.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/server-muststaple.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/server.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/update-certificate-test.py",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/update-chain-with-new-root.py",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/files/update-test-database.py",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/installed-tests/glib-networking/mock-pkcs11.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/dbus-1/services/org.gtk.GLib.PACRunner.service",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/glib-networking",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/glib-networking/NEWS",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/glib-networking/README",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/installed-tests/glib-networking",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/installed-tests/glib-networking/certificate-gnutls.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/glib-networking/connection-gnutls.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/glib-networking/environment-libproxy.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/installed-tests/glib-networking/file-database-gnutls.test",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/glib-networking",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/glib-networking/COPYING",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/en_CA/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/en_GB/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "87accf4f32b0dba4c86a413bd137f49b71609337c67d983d79ab46d2b417fa6b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ab-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ab",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ab/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "3ef38c9687f14526c806544c98a71c86b4e1286752e642fab61efb39bfdb0c7d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-an-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-an",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/an/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "07b4cdc0cdf5b939a10e95ef0c5d3a4ccbfbb6e620f7998d6537e3d57a6ed3b7"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ar-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ar",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ar/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d000ce689385e2a6d77d5410e6e475b842899eafb6fae3a1a1c5e42ee454547c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-as-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-as",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/as/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "0bab5a8072c30267620c740ab4708a6cdc57b848cca8d8f2648391556c87deb5"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-be-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-be",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/be/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "8df41ab48ef974eab0905dcb25055263e260b6f33303779733c18db55b3c121b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-bg-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-bg",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/bg/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9d5ddc214a24ee80711e5b743a21b82aaa313c19952cb76bcf3eadf9576d246c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-bn-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-bn",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/bn_IN/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "e38278d697fe6d8210f217c502aa94f920ffc58c17cb229f28a677c837b70a7a"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-bs-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-bs",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/bs/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "3b5140abf2c9b9390c7bc6dd8366eb1601978ac1f00e544cf932339ced54a7f2"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ca-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ca",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ca/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/ca@valencia/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "ad97e88cc0e86fa92a65506ebe2bc10a49ea9163640964cecff826c828c90fd6"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-cs-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-cs",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/cs/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "8f30ce69f268f817fe69c41b649e924b853ef0c42147b0f2d183d55131471389"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-da-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-da",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/da/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9989904f1d72ff5502c77546c759be2e0b4d6d3b5f87dc00a764d2e5796d1906"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-de-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-de",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/de/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b326a6c884405d64cb9f0b9c73d565e2fdad44ef7644d083662016091dc4d38b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-el-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-el",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/el/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "57e102f0842c032339a98146ab98dee218a2ae81febda70245f6d8bb156a4dee"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-eo-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-eo",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/eo/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "dbcb57cf062b92f9dc2afdcfaa2a29c774f89df6bc97672f3ed20d42e524996a"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-es-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-es",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/es/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b2fd03e3203f6360a61292c62fcdecbbaaf99cbe029749a20ff6c684c7b0af66"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-et-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-et",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/et/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "534057aa35e163246e5376a8ba09cdba6f7b026c068100f0aac18fa873892d5b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-eu-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-eu",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/eu/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "72076c3f28fffb50929dd11373dc97f2729dd9e8d1f6ce5d96ec8c745c083fc8"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-fa-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-fa",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fa/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "70fa8653af4fc062b927f96786c7def38a65ee31dacba0dc74f012a14e2ffc27"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-fi-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-fi",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fi/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "254b8532614dd59d25cba864cc93da2a55ce9e309aac4afc9b1e98565da9f159"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-fr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-fr",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fr/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "10fa29d0240fa36d7545095573753df74872f9828481a0f83c30789f4f885eb1"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-fur-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-fur",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fur/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "03b3ec39a81c9f857c8d25526e8d2520acc2e3d6bbd2cd3954609f1e3b16415f"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-gd-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-gd",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/gd/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "238376db7ffbb33866dc94f70576d0d65dd722780259a7699e3d205f63b57f69"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-gl-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-gl",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/gl/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "1770aec3bb897f52f49cadb9ee9eafe863ad18c6849229819889281474eea1d3"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-gu-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-gu",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/gu/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "30088d67b8ca6ffa5956c97b1d6a43598c25613b950cda3575a93fb05668b02d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-he-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-he",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/he/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "af4e29b0c5d147b84a0bb9f5d956727127ea0edae000020d241ab01f22485c00"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-hi-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-hi",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/hi/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "07fdccbe29893c7e7cf9840ced95414163589fb6682e60df090b8344ac2f792e"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-hr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-hr",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/hr/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d734ece462f7dea71f4bdf0eb4935511135d5a1be3d707f76e1e14282258e2dc"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-hu-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-hu",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/hu/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "13ffb903f5459d56f5b359f8e6e18405a930dc209d2e27dfbf768c38d63b2117"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-id-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-id",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/id/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "215badd62dc296e9a019b8053300310c2a0c1d7745e1d866a8bb0cbf3baf9ebf"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-it-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-it",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/it/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "28e9d26dac0ecb6fbee8b6919f67a1b9e81abc5cc5e74699e99631b29a73a435"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ja-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ja",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ja/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "f75aefc725b639b7723cd8394fa8584bea8440bef90ca477926b48bd6b50732c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ka-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ka",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ka/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "857722db2249ebc5e316df63581ad1ae2cf98f1d8a8e86b64fc44ff8ed29f2a2"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-kab-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-kab",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/kab/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "17f98cf856514db2086e204e58e5ed8e261e24d14c574692be07a3f0a99c6e17"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-kk-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-kk",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/kk/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "2ddc8a8cac63c4de8370f5ec59259f9b6647184ff13ff446d69f48da0935fd88"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-km-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-km",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/km/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "e56461f524a503c785783241e42de679586926de17931613416ccb98832c634a"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-kn-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-kn",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/kn/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "7636133fed5ab476db1e721a5ed8cd43e66817c91dec6b556d30c57d96505a37"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ko-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ko",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ko/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "56242adc93a09dfe6d489015fc7af51edd29cdab1dd8c71692984a3535230fd5"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-lt-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-lt",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/lt/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "dd5735fbb23ce1d446a143d2eb2e99e9121ef3f89afebb906af5555356a1b735"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-lv-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-lv",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/lv/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "65274a5a4f5c2437fe80c85e4998374fdf067648aa356abef5c26e3ed9569891"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ml-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ml",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ml/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "81b76f00b963f2c2c2daf87756084a864271d3cd85238f8d859dbcb9f775aea1"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-mr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-mr",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/mr/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d6f4078a1c18ee646ca23f7690454bb65d67c5830db670a174d86813d28b0559"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ms-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ms",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ms/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d2b8cffa18ef6294a1c4ecb6430c21f3b9a9259fe940dd4a2020f21b412a7abf"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-nb-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-nb",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/nb/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "14eeca1a26dd27d655a2d49c43445468f00ceb38a3568769e9114615ef78993c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ne-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ne",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ne/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "2a60bac3de6645978027e95b8908184eaf8f5a6365871a18f07ed3ee248d1eb3"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-nl-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-nl",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/nl/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9970503ac1a5f0ee2c942424d244070386a245e2027f39ad9019122f60dc14fd"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-oc-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-oc",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/oc/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "58a14a5f026e1dc515163924005628bcfc65efe50979a51c2114019c9b56c4c6"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-or-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-or",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/or/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d18159e34c0d45059b1d017d8f026e81e21192ab145f048f9d8ea682cde48482"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-pa-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-pa",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/pa/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "5e18651daf2fd37cb04a71bef18d57227a02f31721f841a5bd755697116d7d2c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-pl-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-pl",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/pl/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "475cbc6ac0ca02b3c03ffaa264025f3d543b269272e52bee8a4c438d1d5beb17"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-pt-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-pt",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/pt/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/pt_BR/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "db26657a3ed3c128e1b8050954bfb3767c477e68eaa20aefeadb2712b93b9179"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ro-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ro",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ro/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d7255739856f7fbed85886d7fc6455704ec76f8f442b78a54c5f5b8f1de04119"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ru-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ru",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ru/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "fb61e772f0aecd6710b8e02924410f37a3f19528bf20ba630c949b31e4d82fdf"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-sk-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-sk",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sk/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "fd001383b1f06f97eee218a2d76e4c17a41c8ee488a12a0db19443d9a3df41ad"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-sl-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-sl",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sl/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "bba5679898dec84f82d77aa93bdad855f5a02e85dd8f9fde04b7803cd249ad17"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-sr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-sr",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sr/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/sr@latin/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "661adac67e03bfc3a94c738f6fc4fa89d3c3a4a9c18e4374663054fc4dd2763e"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-sv-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-sv",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sv/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "3925a6ce811ea3da00d69c239abae52fed3672346d9f4d2077839c000a7b7a22"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ta-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ta",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ta/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "be8977da5ec1bf0ecd60d5368dbc08e583da3b04a625a6ba4c35be4b8c96deb7"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-te-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-te",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/te/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "7a11459e35c4168971179b1a07f5e5b72788993e890fe64d3f23a30a204cab3c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-tg-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-tg",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/tg/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "e47c6e1aa96769ecaaea84bafbbe1b9767aa6071a550fafa0c6ea0bd4e7a6db4"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-th-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-th",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/th/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9cf2e668ba8f55550306ca4795a8f0f8fed1f544c94ae8414d49455328a98c6f"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-tr-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-tr",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/tr/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "4f533aaf23c3c409353c24475a49d4f51c1aa31367797bc5a4d9a8ca0a2aa8d5"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-ug-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-ug",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ug/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d1ee03d88967a8326ba7e21896068e844d783abdedc89fcfe166ac6ad6d120af"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-uk-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-uk",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/uk/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "16d26fee1ea04afd50a8d0c2940a6fe2f234fa792d2ff57aea8fd29fbdfe2f9e"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-vi-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-vi",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/vi/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "6ba36c4da3e3f6d53843d842a6f9cf827924fca27e396c3d269dc91064d18f1c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-langpack-zh-2.80.1-3.1.nor.it20261201on.noarch.rpm",
+      "name": "glib-networking-langpack-zh",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "noarch",
+      "sourcerpm": "glib-networking-2.80.1-3.1.nor.it20261201on.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "glib-networking",
+          "version": "2.80.1-3.1.nor.it20261201on",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/zh_CN/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/zh_HK/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/zh_TW/LC_MESSAGES/glib-networking.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "1683799999eb22f5e74626c5e3ac662a23096da3954326a3a0b610070ca4db97"
+    }
+  ],
+  "artifact_scope": "All non-source/non-debug binary RPMs. Original build and complete binary listing preserved."
+}

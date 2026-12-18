@@ -1,0 +1,1057 @@
+{
+  "package": "libsoup",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/libsoup/riscv64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "libsoup",
+    "source_revision": "3",
+    "raw_srcmd5": "998c8724649ba05e7d26bc266036fdf1",
+    "expanded_srcmd5": "008f5c040816f5c1ed148aa94357bdbf",
+    "spec_sha256": "e7cbe7dc79cccbb08e9aa159279c1a7293ec60bbfaa04adec972b0e41515964b",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "998c8724649ba05e7d26bc266036fdf1"
+    }
+  },
+  "source_gate": {
+    "package": "libsoup",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "9aeeb48c79fe6dffcddfcec3decfc33ff6814c14",
+    "testedhead": "9aeeb48c79fe6dffcddfcec3decfc33ff6814c14",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "085d32d19145b4afcec21bccf335e39181ce116b",
+    "spec_sha256": "e7cbe7dc79cccbb08e9aa159279c1a7293ec60bbfaa04adec972b0e41515964b",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/libsoup/submission.json",
+    "currenttree": "085d32d19145b4afcec21bccf335e39181ce116b",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "libsoup",
+      "version": "3.7.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "90a488d55145ce96c00b6f04734eb9f60a1030847bdcd4625a96d4239b083b48",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/libsoup/riscv64-tests-on/rpms/libsoup-3.7.1-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "libsoup-3.7.1-3.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "baseline_sha256": "54f435f1d0f7a84d4937ab15dcc251c984e6543ac38dcf42a6946a4fab065d97",
+  "test_payload": [
+    "/usr/libexec/installed-tests/libsoup-3.0/cache-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/coding-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.br",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.zst",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.br",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.zst",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/uncompressed.txt",
+    "/usr/libexec/installed-tests/libsoup-3.0/context-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/continue-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/cookies-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/date-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/forms-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/hsts-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/http2-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/index.txt",
+    "/usr/libexec/installed-tests/libsoup-3.0/libtest-utils.so",
+    "/usr/libexec/installed-tests/libsoup-3.0/logger-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/misc-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/mock-pkcs11.so",
+    "/usr/libexec/installed-tests/libsoup-3.0/multipart-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/multithread-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test-helper",
+    "/usr/libexec/installed-tests/libsoup-3.0/range-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/redirect-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/request-body-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/samesite-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/server-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/session-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/soup-tests.gresource",
+    "/usr/libexec/installed-tests/libsoup-3.0/ssl-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/streaming-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/test-cert-2.pem",
+    "/usr/libexec/installed-tests/libsoup-3.0/test-cert.pem",
+    "/usr/libexec/installed-tests/libsoup-3.0/test-key-2.pem",
+    "/usr/libexec/installed-tests/libsoup-3.0/test-key.pem",
+    "/usr/libexec/installed-tests/libsoup-3.0/timeout-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/tld-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/websocket-test",
+    "/usr/libexec/installed-tests/libsoup-3.0/ws-test-helper",
+    "/usr/share/installed-tests/libsoup-3.0/cache-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/coding-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/context-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/continue-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/cookies-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/date-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/forms-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/hsts-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/http2-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/logger-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/misc-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/multipart-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/multithread-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/range-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/redirect-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/request-body-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/samesite-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/server-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/session-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/ssl-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/streaming-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/timeout-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/tld-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test",
+    "/usr/share/installed-tests/libsoup-3.0/websocket-test.test"
+  ],
+  "test_owners": {
+    "/usr/libexec/installed-tests/libsoup-3.0/cache-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/coding-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.br": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.zst": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.br": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.zst": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/uncompressed.txt": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/context-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/continue-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/cookies-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/date-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/forms-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/hsts-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/http2-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/index.txt": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/libtest-utils.so": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/logger-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/misc-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/mock-pkcs11.so": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/multipart-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/multithread-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test-helper": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/range-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/redirect-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/request-body-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/samesite-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/server-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/session-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/soup-tests.gresource": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/ssl-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/streaming-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/test-cert-2.pem": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/test-cert.pem": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/test-key-2.pem": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/test-key.pem": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/timeout-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/tld-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/websocket-test": "libsoup",
+    "/usr/libexec/installed-tests/libsoup-3.0/ws-test-helper": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/cache-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/coding-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/context-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/continue-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/cookies-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/date-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/forms-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/hsts-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/http2-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/logger-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/misc-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/multipart-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/multithread-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/range-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/redirect-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/request-body-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/samesite-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/server-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/session-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/ssl-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/streaming-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/timeout-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/tld-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test": "libsoup",
+    "/usr/share/installed-tests/libsoup-3.0/websocket-test.test": "libsoup"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/0d/1d974b2f0aefae47fb5e1ac1e195a88c58b245",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/19/d21cee4c890a8170ad328195340055914cf013",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/1b/b69154548a97220c7d464bf1f6bc906499b2d0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/1b/b9f8e0b81b847d1087eb03afc27fbaee0e7a21",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/1d/e04fdf348caf163d40e28b364bf950cd3637aa",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/20/c9fcbc0687a583f95728cb6db9d4006d18eced",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/24/ff71cf4b7dedb43c2f5ad91bc2f95f72435634",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/25/7ab914781448a94b93bb20577533b9914d95d2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/2b/be28e1fad9df2c22316920e9a0023d7ee5e95f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/30/5972241e1f7cd9de5bb6c5b2372ef0779325ae",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/34/8b79a264719c365105ef5ae827da232b6a5788",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/3e/6b97e0d49b104890079a531c165e9019d0038f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/3f/5f0d8257c0bf4bba73665928a812fb66a2a077",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/50/eaa8d4e53cef50e8e8645aa6469deea0b94ac7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/6a/9043755ba7e423589c4f1946a254a51d8da2d6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/6b/b50be9b97fb55a30d0449ecd2f19e02de051e8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/6c/d685051cc958986894747bfeca0a547a770044",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/71/f3c64619a2f099ec27cd3550d39ba6a589c88b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/75/6c9cdc273d1a4de1103d706e74709534676d5a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/75/8b188a78ae556e5902e84ce55d053e60ce7e7e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/77/3c6333748e6bb591280ba1bec4c9e32ec89459",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/7e/667460f93ceb25fe29b2635bc46d11582622ef",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/7e/95df2c105b2814487b3e9e11e484acd20051df",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/83/fd15aa85de5de70b5e6f72cd0da7031ce71e4e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/85/316f47612abf8af391d3bb685e93901119da13",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/86/5c721ba57fa3476aeb3fa28862bfd10eaaf320",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/87/436f8921c77f0dc0963b7530eff2787dd0d707",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/8a/a49eb3fb2d0de879f5e43b89995aed850a4b49",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/8c/57d67dd2073cdf5d003c817a086ed3c7b0a98a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/93/e80d0c53348a614f4806ecee03b14c86200f04",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/9f/b34a8463efce94df82e5bc5dfdea2ad7f79d86",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/a7/ee932ac96b7d50c5849e4d1796ef99b4665c15",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/a9/ff01252d5962de40c7221e58b6afb78153ecaf",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/b1/a1209490a05dbdc29291bbb320111074e57d41",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/ca/72890b2222b4080e9cb17fe32ed5fb4fdb4262",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/d6/9d735e6f276000298d7512879b67255ec35107",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/d9/120b83a1a4530a3852c84dc91e42b43228da97",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/de/82ba8a84a19ecee6dc986770afb65d05f2f80c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/e1/5dce0062e594e5372734979c6f51bc0b99c2f5",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/ec/1e9bf895352949af7bab3a66f06b312f43d3bf",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib/.build-id/f2/4ce51d849539750dba2498ade7abe8ac0d11af",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib64/girepository-1.0/Soup-3.0.typelib",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib64/libsoup-3.0.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/lib64/libsoup-3.0.so.0.7.3",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/cache-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/chunk-io-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/coding-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.br",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/compressed.zst",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.br",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/corrupt.zst",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/compressed-data/uncompressed.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/context-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/continue-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/cookies-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/date-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/decompressor-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/forms-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/header-parsing-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/hsts-db-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/hsts-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/http2-body-stream-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/http2-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/index.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/libtest-utils.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/logger-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/misc-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/mock-pkcs11.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/multipart-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/multithread-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/no-ssl-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/ntlm-test-helper",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/range-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/redirect-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/request-body-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/samesite-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/server-auth-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/server-mem-limit-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/server-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/session-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/sniffing-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/soup-tests.gresource",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/ssl-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/streaming-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/test-cert-2.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/test-cert.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/test-key-2.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/test-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/timeout-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/tld-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/unix-socket-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/uri-parsing-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/websocket-test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libsoup-3.0/ws-test-helper",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/doc/libsoup/AUTHORS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/doc/libsoup/NEWS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/doc/libsoup/README",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/cache-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/chunk-io-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/coding-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/context-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/continue-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/cookies-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/date-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/decompressor-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/forms-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/header-parsing-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/hsts-db-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/hsts-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/http2-body-stream-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/http2-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/logger-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/misc-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/multipart-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/multithread-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/no-ssl-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/ntlm-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/range-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/redirect-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/request-body-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/samesite-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-auth-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-mem-limit-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/server-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/session-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/sniffing-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/ssl-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/streaming-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/timeout-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/tld-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/unix-socket-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/uri-parsing-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/installed-tests/libsoup-3.0/websocket-test.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/licenses/libsoup/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    },
+    {
+      "path": "/usr/share/locale/en_GB/LC_MESSAGES/libsoup-3.0.mo",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libsoup"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "smoke_library": "/usr/lib64/libsoup-3.0.so.0",
+  "bundle_file_manifest": []
+}

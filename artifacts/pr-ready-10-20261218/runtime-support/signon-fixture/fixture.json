@@ -1,0 +1,48 @@
+{
+  "source_archive_sha256": "3dd57c25e1bf1583b2cb857f96831e38e73d40264ff66ca43e63bb7233f76828",
+  "source_files": {
+    "identity-tool.cpp": {
+      "source_member": "signond-VERSION_8.61/tests/signond-tests/identity-tool.cpp",
+      "sha256": "c189f09557e1778ee5e3fdc995307be263ae44836cccef0077aacbe80c30e1c0"
+    },
+    "identity-ac-helper.cpp": {
+      "source_member": "signond-VERSION_8.61/tests/signond-tests/mock-ac-plugin/identity-ac-helper.cpp",
+      "sha256": "ab73c0e4ef0f0c9194a7db65e131916a2c283d98b6679b4d6aa320233326d974"
+    },
+    "signond.conf": {
+      "source_member": "signond-VERSION_8.61/tests/signond-tests/mock-ac-plugin/signond.conf",
+      "sha256": "e32b4ebc7922c67430543ab325b642f18a4104399d7d6221b2067abffbab3a14"
+    }
+  },
+  "generated_build_projects": "Only fixture qmake link configuration uses the installed Qt6/SignOn pkg-config module; original C++ helper sources unchanged.",
+  "embedded_helper_paths": {
+    "x86_64": {
+      "identity_ac_helper_path": "/home/abuild/rpmbuild/BUILD/signon-8.61-build/signon-8.61/tests/signond-tests/mock-ac-plugin/identity-ac-helper",
+      "unmodified_plugin_sha256": "e73299bb83afe025d2f51697e82f74b1fa09fb0764b0ad1776c39d859336cf72",
+      "plugin_path": "/usr/lib64/signon/libsignon-mock-ac.so",
+      "target_RPM_sha256": "c29a4e26654bb7646d583bc8701597899d4e75e82fe0be398c750115a12b6f1f"
+    },
+    "riscv64": {
+      "identity_ac_helper_path": "/home/abuild/rpmbuild/BUILD/signon-8.61-build/signon-8.61/tests/signond-tests/mock-ac-plugin/identity-ac-helper",
+      "unmodified_plugin_sha256": "7e4c285e9ae89c7dc3178ea317370a6d2e0e96d5be5d0796ad7a392f60446634",
+      "plugin_path": "/usr/lib64/signon/libsignon-mock-ac.so",
+      "target_RPM_sha256": "8897ae631b68d867b7011f815584eb95a750d4683a7cdd942415b014d3025e7c"
+    }
+  },
+  "needed_normal_packages": [
+    "gcc-c++",
+    "make",
+    "qt6-qtbase-devel",
+    "pkgconfig",
+    "exact same-profile signon-devel RPM"
+  ],
+  "fixture_runtime": {
+    "cwd": "private helper directory containing identity-tool",
+    "XDG_RUNTIME_DIR_permissions": "0700",
+    "SSO_CONFIG_FILE_DIR": "private configuration directory containing unchanged source signond.conf",
+    "SSO_EXTENSIONS_DIR": "private directory containing a symlink to the unmodified installed libsignon-mock-ac.so",
+    "SSO_PLUGINS_DIR": "/usr/lib64/signon",
+    "identity_ac_helper": "Provide the compiled original helper at the exact unmodified plugin embedded path inside the disposable container."
+  },
+  "installed_test_or_plugin_modified": false
+}

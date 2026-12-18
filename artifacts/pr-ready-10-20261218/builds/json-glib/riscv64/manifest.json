@@ -1,0 +1,3813 @@
+{
+  "package": "json-glib",
+  "base_package": "json-glib",
+  "repository": "riscv64",
+  "arch": "riscv64",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "code": "succeeded",
+  "details": null,
+  "observed_at_utc": "2026-12-16T16:06:00.477639+00:00",
+  "extra_flavor": false,
+  "files": [
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/buildinfo.xml",
+      "bytes": 35420,
+      "sha256": "3de32148cb0167299e69d681a1f70bbefe9e0a63286e754a7cf4de1329dbebac",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/_buildinfo"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/buildenv.txt",
+      "bytes": 29943,
+      "sha256": "9c47d81c7a8abfd64cdc47f5d1d4e80b6aae77794d1d38d7709a80397e5680f7",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/_buildenv"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/history.xml",
+      "bytes": 153,
+      "sha256": "76cd36019b0bde0ce15b514ac836090e9c385ba9318fae858e1f7be4c1829c4c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/_history?limit=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/statistics.xml",
+      "bytes": 823,
+      "sha256": "3f844c1749d8effd7a436a908236eda12e67ea255f446e275db310b46297b34b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/_statistics"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/build.log",
+      "bytes": 111324,
+      "sha256": "9568c1d1db557c2bcb99004e45b06748d8484c5574bfc08fd3df4eadae623509",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/_log?nostream=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-1.10.8-3.1.nor.it20261201off.riscv64.rpm",
+      "bytes": 103924,
+      "sha256": "1a7f0034653e4367e942eeaaf75eb0935e1ab08dda22ac475d401a49b1b9ec18",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-1.10.8-3.1.nor.it20261201off.riscv64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-devel-1.10.8-3.1.nor.it20261201off.riscv64.rpm",
+      "bytes": 70877,
+      "sha256": "a36a43d596daf783e86d9d32db5eb694009dd1f9d82c5a67a0b573e19ff5d092",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-devel-1.10.8-3.1.nor.it20261201off.riscv64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ab-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10035,
+      "sha256": "3f36ba8b58c5e0de63ad50447ab187062838fa9ce89a2f68f434d95ff3afc434",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ab-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-as-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9962,
+      "sha256": "5c6666e2ab1fa2e700f93b55cda7a583d90f746f2925c8b1572c0322abb38e24",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-as-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-be-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10133,
+      "sha256": "b595345b60fb39dc84a1925df4251567bdd2e0a0894ef463ca4314477389e316",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-be-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-bg-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10030,
+      "sha256": "95b1f0c6d0532abce5ea4fcb8546c3c316b4fd4ce9ce5089194d77eaab0efb89",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-bg-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-bn-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9288,
+      "sha256": "bcc3630d5f8f149f6ca171a95fee806b9be108c8a947984cf457addc6c1742ca",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-bn-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-bs-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9577,
+      "sha256": "c923048c711437c808c964cceef7e4bf6627dbcfbcfa24774c5eca3af28eda0d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-bs-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ca-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10538,
+      "sha256": "443f1e338a126c5e38834a79a4aca331a2cfd924bdbedd2eba5fd40a1cc5d622",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ca-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-cs-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9796,
+      "sha256": "17e3aca7912a5c7df3b1c1b2ae91a2cf3d279e75c5b4cfabc179ef4a3a515d6a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-cs-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-da-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9599,
+      "sha256": "f9641269943b462e34430d9199b08601f0d93c2c7d2d109982b15c1af7451a4c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-da-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-de-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9783,
+      "sha256": "3a08e38800ba0f69a1c729b7668b0a8d81d34d7661d9ea3168590728c0282e9f",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-de-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-el-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10217,
+      "sha256": "534053736e320712378f17bd11461f0c6d8da0e55c03aefdd92950a5c00a9a5c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-el-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-eo-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9601,
+      "sha256": "de67895fa7ad7fce9502229025465c01bacd5de576d3e7568c0df1f811654f74",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-eo-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-es-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9710,
+      "sha256": "d9811ec06c551e6096b0837d492f7648f01de452862bbfaeaf16a84bd217122a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-es-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-et-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 8907,
+      "sha256": "e4b8b028cd152a9266c5de35a49670aa3a78ca8fc0dd6b3b1738690dbb5169dd",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-et-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-eu-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9667,
+      "sha256": "1fac0e27f473f6a5e128a2ae35dd4c4b4c4f58ef4a92bd87f8246bc7481ceda4",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-eu-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-fa-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10045,
+      "sha256": "92c784fdf1668c21093f299d8f1d64197ba5fd845df01fc2b1da0cb90fc4670e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-fa-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-fr-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9754,
+      "sha256": "0933e509175995a6c8fa36b9b531a73cb32f059e94d18c4d645ba2a793074302",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-fr-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-fur-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9615,
+      "sha256": "b85399f7553ca751169ff9dab0fb7c481f44b598c04b3541bfc5b5e24de029f2",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-fur-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-gl-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9704,
+      "sha256": "2d50793c8d3286b8c30996b61c68ef0da440903f59329bea519f59f966b0b73b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-gl-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-he-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 8939,
+      "sha256": "a666e600368236ed1aac95d3ccfc82ed3606716f74e6b60ba9837631a20d9d22",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-he-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-hi-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10102,
+      "sha256": "f5e677058a427fee985c552c4377dc90532ed9f3abc6ab52845f5b30a58baa0b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-hi-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-hr-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9635,
+      "sha256": "8bb40b9023410aa112ff83eb55882d86c16400c8f23392fe129d6f3608fe79af",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-hr-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-hu-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9797,
+      "sha256": "5f5db8b2d17b5e981f344c44e1a9e9b9eab944f51deb4019f81994be396673c2",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-hu-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-id-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9606,
+      "sha256": "08948bd692ebf8938b18f84ebf6684c473f421b0593f53cfbedc76a1bf7f691d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-id-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-it-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9623,
+      "sha256": "2c5808918ce088523fc3f57b7410d5de0f6a3ce4858de3d17c301a83e8b36648",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-it-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ja-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9556,
+      "sha256": "753098c75cd9557ee40efdc54f370d226f3454386fd1dd49e6ca8fadb82338d8",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ja-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ka-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10021,
+      "sha256": "a43d410810dff169df6c5ebb3b6452b2df4326372e9b9cdba00369b79b2b645c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ka-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-kab-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9702,
+      "sha256": "26383aefd97de1b843ffacaf43c4441dd7483a4dd978d0c6648c9cf2d6b1156d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-kab-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ko-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9912,
+      "sha256": "e141b5b2f14ef5d09c1bc7e79afb23917127bf930dd07772bcf1c562a58f5560",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ko-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ky-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9216,
+      "sha256": "9c695369ee247a1ce213e9995ad06bc4dd2da9df52ce9537752597593ca6a512",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ky-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-lt-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9752,
+      "sha256": "fcb026e840e398ac2141721f9cf52aae313ae69b650d9f3bb25206e1dd5ec66d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-lt-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-lv-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9713,
+      "sha256": "6cd09ee523a5fc9b49d8c895bbbc84afc391c336661ab3fadb63afb41c3aace1",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-lv-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ml-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9291,
+      "sha256": "d3dfb85d021845d314278ab8617afabe23a93663bb373f09455ee431af3f6ca1",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ml-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ms-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9539,
+      "sha256": "2c7ac663ac121b50d4406c8c8bccc34148934c33928f0e9054d0e7e16d5cedef",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ms-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-nb-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 8709,
+      "sha256": "771ef40caa9fd99169b6d6c47e1ff10bd417b244030c4349be13190db62046cc",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-nb-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ne-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10116,
+      "sha256": "cd1c41161f38ab476619a4c36bb5d8ae9e048b21a6a370666af1919820389df8",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ne-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-nl-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9618,
+      "sha256": "87c5f47c6a4df99525b835fcb9f2fbe226029cd95674b2e984871fe436c1eeb5",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-nl-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-oc-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9762,
+      "sha256": "9ec5f3ad963264644d2820a78646691641fda364c7dde192522c8e52011654c0",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-oc-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-or-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9302,
+      "sha256": "53766aba1819e927962171933cd22e5b5456abc64600a7607b0ea556974f058d",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-or-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-pa-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9161,
+      "sha256": "b6d3fa613584a56a2b0f4584ea1784f1d9235a952e8916907381989d8d87004b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-pa-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-pl-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9815,
+      "sha256": "ebe38ccaf3afac84a9a575c327cf1a0f3f391e48f94faa7334dc144586a734ab",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-pl-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-pt-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10612,
+      "sha256": "64b0323e06ad0259392c22ccedb1ea54305a06b0ce049ba4e4b313cb4846c272",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-pt-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ro-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9794,
+      "sha256": "a7f8d81b4f6d1b641529737e9bbfe7b5b1f6500593c836ddafdb6c1d1be0b4b3",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ro-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ru-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10200,
+      "sha256": "56bff68247f5e778f341a9f52cc8146010af5226d424280edf411038d6f33e9b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ru-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-sk-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9796,
+      "sha256": "a27716f3ba3d7a590fc1a93fd1b42f99d54c67c0c23743f1def240ca724ca4ec",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-sk-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-sl-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9789,
+      "sha256": "cee43d2108be3d0226cdaa8ddf6aaca946567cfebf3c26d90885f56086157ff5",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-sl-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-sr-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 11777,
+      "sha256": "1f1371128baf3f44c5279badf9a65476ad79c30c4f75cc79ab2c2b3514a18e5e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-sr-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-sv-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9612,
+      "sha256": "6019bf4b1c57978bdfc5f2e1f4a9aace17fe3b79e5eb8603a39853ee71bb9fda",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-sv-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-te-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9290,
+      "sha256": "bd762be225f6340488e42d830ab80011fd86c3aaa8d876d4bb8310499e6f5cd0",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-te-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-tg-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10039,
+      "sha256": "9e151714274c6fa5f5bf808dadefb49bb27cb704e0cf9e682c6bb0caa4a90e39",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-tg-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-th-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9948,
+      "sha256": "9dfc9bd26610dda8fc7e6c600235b194ff169dcdbb73d33984554439298f1ef6",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-th-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-tr-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9696,
+      "sha256": "43fbf149be05134e163ef6788235a0672d494405b4a48a11bf93faf7d0420f2a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-tr-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ug-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9185,
+      "sha256": "bc4829ae9047bd601ee2259dc2aa3496e33f11cfc9355af40082f3e08e01c2c1",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-ug-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-uk-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 10275,
+      "sha256": "683c9ad0df5714feb59a80526025ecd546de21d252373183c52ff32e2aec9866",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-uk-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-uz-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9598,
+      "sha256": "2b7a4a709f5adbda377fdb0ddc06770692f99c56afec4af0b36d466aa7264a06",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-uz-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-vi-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 9100,
+      "sha256": "af89a3b1a317959fed6f20ba51a1d2808bbca87097953f1ef3336d7a8f045e81",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-vi-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-zh-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "bytes": 12190,
+      "sha256": "706c90829763d9380616a0d194abb4895a04d6e9ec50992b5ca65e2e3a0d51e0",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/json-glib-langpack-zh-1.10.8-3.1.nor.it20261201off.noarch.rpm"
+    }
+  ],
+  "submission": {
+    "package": "json-glib",
+    "branch": "installed-tests/json-glib",
+    "old_base": "b030eec1836d4133a5231b66971cfc898f38ce17",
+    "old_fork_head": "b8c7afd77525154ccf8c9526debc20df155b7204",
+    "previous_head": "b8c7afd77525154ccf8c9526debc20df155b7204",
+    "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "head": "594c15259ada66226ac2e4d7b46e0b44cda21c72",
+    "commit": "594c15259ada66226ac2e4d7b46e0b44cda21c72",
+    "single_commit": true,
+    "commits_ahead": 1,
+    "status": "ready-for-publication",
+    "clone_path": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/gnome_packages/repo",
+    "package_tree": "a81b0878f5b5128e8a6c9556af615159d36ea00d",
+    "old_package_tree": "a81b0878f5b5128e8a6c9556af615159d36ea00d",
+    "spec_sha256": "28ce6c5e22981d29814f55cfc96a8d8ce6a255b8ba333986967dd1ed5b0c8a2c",
+    "recipe_bytes_unchanged_by_rebase": true,
+    "patch_unchanged_by_rebase": true,
+    "upstream_package_changed": false,
+    "author_and_message_preserved": true,
+    "human_DCO_present": false,
+    "real_git_rebase_completed": true,
+    "live_refs_verified": true,
+    "changed_files": [
+      "SPECS/json-glib/json-glib.spec"
+    ],
+    "format_review_passed": true,
+    "format_changes_made": false,
+    "precommit_command": [
+      "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/check-env/bin/python",
+      "-m",
+      "pre_commit",
+      "run",
+      "--show-diff-on-failure",
+      "--files",
+      "SPECS/json-glib/json-glib.spec"
+    ],
+    "precommit_passed": true,
+    "precommit_exit_code": 0,
+    "precommit_log": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/gnome_packages/json-glib/precommit.log",
+    "human_DCO_required_before_PR": true,
+    "published": true,
+    "push_verified": true,
+    "publication": {
+      "package": "json-glib",
+      "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+      "native_rebase_head": "594c15259ada66226ac2e4d7b46e0b44cda21c72",
+      "head": "594c15259ada66226ac2e4d7b46e0b44cda21c72",
+      "expected_old": "b8c7afd77525154ccf8c9526debc20df155b7204",
+      "published": true,
+      "method": "Git Data objects + atomic GraphQL beforeOid lease",
+      "entire_tree_identical_to_native_rebase": true,
+      "author_and_message_preserved": true
+    },
+    "validation_only": false,
+    "version": "1.10.8",
+    "files": [
+      {
+        "name": "json-glib.spec",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/json-glib/inputs/json-glib.spec",
+        "sha256": "28ce6c5e22981d29814f55cfc96a8d8ce6a255b8ba333986967dd1ed5b0c8a2c",
+        "md5": "d57ea007ffe9ead9efe8fe59b91cd1b6",
+        "origin": "Git"
+      },
+      {
+        "name": "_service",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/json-glib/inputs/_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5",
+        "md5": "2ec171a0c02fb8d86db7d66650a05c97",
+        "origin": "established OBS RemoteAsset service"
+      }
+    ],
+    "matrix": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on"
+      }
+    ],
+    "multibuild_flavors": [],
+    "source_declarations": [
+      "#!RemoteAsset:  sha256:55c5c141a564245b8f8fbe7698663c87a45a7333c2a2c56f06f811ab73b212dd",
+      "Source:         https://download.gnome.org/sources/json-glib/1.10/json-glib-%{version}.tar.xz"
+    ],
+    "project": "home:berial:installed-tests-20261126",
+    "build_results_checked": false,
+    "auto_polling_enabled": false,
+    "continue_only_after_user_wakeup": true,
+    "source_revision": "3",
+    "source_srcmd5": "04541f9b50f8263bf2ec0c50c612c012",
+    "action": "new-source-commit",
+    "verified_files": [
+      {
+        "name": "json-glib.spec",
+        "sha256": "28ce6c5e22981d29814f55cfc96a8d8ce6a255b8ba333986967dd1ed5b0c8a2c"
+      },
+      {
+        "name": "_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5"
+      }
+    ],
+    "complete_raw_source_readback_verified": true,
+    "project_config_sha256": "1ba3fe290aa8992ee5cebc7bac19556fee37adaee5c77393c387e4d50b80242c",
+    "explicit_rebuild_requests": [],
+    "package_url": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/json-glib",
+    "profiles": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64",
+        "source_revision": "3",
+        "source_srcmd5": "04541f9b50f8263bf2ec0c50c612c012",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64/x86_64/json-glib/_log"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "04541f9b50f8263bf2ec0c50c612c012",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/json-glib/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64",
+        "source_revision": "3",
+        "source_srcmd5": "04541f9b50f8263bf2ec0c50c612c012",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64/riscv64/json-glib/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "04541f9b50f8263bf2ec0c50c612c012",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/json-glib/_log"
+      }
+    ],
+    "expanded_srcmd5": "b4f0c05f62a5f2a837140f8480572017",
+    "source_service": {
+      "code": "succeeded",
+      "lsrcmd5": "04541f9b50f8263bf2ec0c50c612c012"
+    },
+    "expanded_identity_verified": true
+  },
+  "source_mapping": {
+    "package": "json-glib",
+    "source_revision": "3",
+    "raw_srcmd5": "04541f9b50f8263bf2ec0c50c612c012",
+    "expanded_srcmd5": "b4f0c05f62a5f2a837140f8480572017",
+    "spec_sha256": "28ce6c5e22981d29814f55cfc96a8d8ce6a255b8ba333986967dd1ed5b0c8a2c",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "04541f9b50f8263bf2ec0c50c612c012"
+    }
+  },
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "b4f0c05f62a5f2a837140f8480572017",
+        "rev": "3",
+        "bcnt": "1",
+        "versrel": "1.10.8-3",
+        "time": "1797422102"
+      },
+      "buildenv": {
+        "srcmd5": "b4f0c05f62a5f2a837140f8480572017",
+        "verifymd5": "23e27557dabaa9ef1d74c1f172ebd6d1",
+        "bcnt": "1",
+        "arch": "riscv64",
+        "versrel": "1.10.8-3"
+      },
+      "statistics": {
+        "srcmd5": "b4f0c05f62a5f2a837140f8480572017",
+        "verifymd5": "23e27557dabaa9ef1d74c1f172ebd6d1",
+        "rev": "3",
+        "jobid": "4ddd29cef1fdf8ef5fe42d4e6c03317d",
+        "hostarch": "riscv64"
+      }
+    },
+    "mapping": {
+      "package": "json-glib",
+      "source_revision": "3",
+      "raw_srcmd5": "04541f9b50f8263bf2ec0c50c612c012",
+      "expanded_srcmd5": "b4f0c05f62a5f2a837140f8480572017",
+      "spec_sha256": "28ce6c5e22981d29814f55cfc96a8d8ce6a255b8ba333986967dd1ed5b0c8a2c",
+      "expanded_identity_verified": true,
+      "serviceinfo": {
+        "code": "succeeded",
+        "lsrcmd5": "04541f9b50f8263bf2ec0c50c612c012"
+      }
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-1.10.8-3.1.nor.it20261201off.riscv64.rpm",
+      "name": "json-glib",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgio-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libglib-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgobject-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b5/6fe79b6d0cdd7033caaebb2dc1c415187a8544",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/girepository-1.0",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/girepository-1.0/Json-1.0.typelib",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libjson-glib-1.0.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libjson-glib-1.0.so.0.1000.8",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/json-glib",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/json-glib/NEWS",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/json-glib/README.md",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/json-glib",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/json-glib/LGPL-2.1-or-later.txt",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/en_GB/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "1a7f0034653e4367e942eeaaf75eb0935e1ab08dda22ac475d401a49b1b9ec18"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-devel-1.10.8-3.1.nor.it20261201off.riscv64.rpm",
+      "name": "json-glib-devel",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "/usr/bin/pkg-config",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "json-glib(riscv-64)",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgio-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libglib-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgobject-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libjson-glib-1.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libjson-glib-1.0.so.0(libjson-glib-1.0.so.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "pkgconfig(gio-2.0)",
+          "version": "2.72.0",
+          "flags": 16396
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/json-glib-format",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/json-glib-validate",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-builder.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-enum-types.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-generator.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-glib.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-gobject.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-gvariant.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-parser.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-path.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-reader.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-types.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-utils.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-version-macros.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/json-glib-1.0/json-glib/json-version.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/12",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/12/df14ea08f5489b5e63b596f16e55bbe46214c6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/4e",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/4e/7d9cefe52210c7072f6c2bc2dc5f6ceeefc70f",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libjson-glib-1.0.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/json-glib-1.0.pc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/gir-1.0",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/gir-1.0/Json-1.0.gir",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/json-glib-format.1.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/json-glib-validate.1.gz",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "a36a43d596daf783e86d9d32db5eb694009dd1f9d82c5a67a0b573e19ff5d092"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ab-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ab",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ab/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "3f36ba8b58c5e0de63ad50447ab187062838fa9ce89a2f68f434d95ff3afc434"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-as-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-as",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/as/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "5c6666e2ab1fa2e700f93b55cda7a583d90f746f2925c8b1572c0322abb38e24"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-be-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-be",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/be/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b595345b60fb39dc84a1925df4251567bdd2e0a0894ef463ca4314477389e316"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-bg-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-bg",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/bg/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "95b1f0c6d0532abce5ea4fcb8546c3c316b4fd4ce9ce5089194d77eaab0efb89"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-bn-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-bn",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/bn_IN/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "bcc3630d5f8f149f6ca171a95fee806b9be108c8a947984cf457addc6c1742ca"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-bs-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-bs",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/bs/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "c923048c711437c808c964cceef7e4bf6627dbcfbcfa24774c5eca3af28eda0d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ca-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ca",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ca/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/ca@valencia/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "443f1e338a126c5e38834a79a4aca331a2cfd924bdbedd2eba5fd40a1cc5d622"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-cs-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-cs",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/cs/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "17e3aca7912a5c7df3b1c1b2ae91a2cf3d279e75c5b4cfabc179ef4a3a515d6a"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-da-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-da",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/da/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "f9641269943b462e34430d9199b08601f0d93c2c7d2d109982b15c1af7451a4c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-de-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-de",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/de/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "3a08e38800ba0f69a1c729b7668b0a8d81d34d7661d9ea3168590728c0282e9f"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-el-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-el",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/el/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "534053736e320712378f17bd11461f0c6d8da0e55c03aefdd92950a5c00a9a5c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-eo-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-eo",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/eo/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "de67895fa7ad7fce9502229025465c01bacd5de576d3e7568c0df1f811654f74"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-es-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-es",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/es/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d9811ec06c551e6096b0837d492f7648f01de452862bbfaeaf16a84bd217122a"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-et-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-et",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/et/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "e4b8b028cd152a9266c5de35a49670aa3a78ca8fc0dd6b3b1738690dbb5169dd"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-eu-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-eu",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/eu/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "1fac0e27f473f6a5e128a2ae35dd4c4b4c4f58ef4a92bd87f8246bc7481ceda4"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-fa-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-fa",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fa/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "92c784fdf1668c21093f299d8f1d64197ba5fd845df01fc2b1da0cb90fc4670e"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-fr-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-fr",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fr/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "0933e509175995a6c8fa36b9b531a73cb32f059e94d18c4d645ba2a793074302"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-fur-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-fur",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/fur/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b85399f7553ca751169ff9dab0fb7c481f44b598c04b3541bfc5b5e24de029f2"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-gl-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-gl",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/gl/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "2d50793c8d3286b8c30996b61c68ef0da440903f59329bea519f59f966b0b73b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-he-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-he",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/he/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "a666e600368236ed1aac95d3ccfc82ed3606716f74e6b60ba9837631a20d9d22"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-hi-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-hi",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/hi/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "f5e677058a427fee985c552c4377dc90532ed9f3abc6ab52845f5b30a58baa0b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-hr-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-hr",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/hr/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "8bb40b9023410aa112ff83eb55882d86c16400c8f23392fe129d6f3608fe79af"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-hu-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-hu",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/hu/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "5f5db8b2d17b5e981f344c44e1a9e9b9eab944f51deb4019f81994be396673c2"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-id-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-id",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/id/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "08948bd692ebf8938b18f84ebf6684c473f421b0593f53cfbedc76a1bf7f691d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-it-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-it",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/it/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "2c5808918ce088523fc3f57b7410d5de0f6a3ce4858de3d17c301a83e8b36648"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ja-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ja",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ja/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "753098c75cd9557ee40efdc54f370d226f3454386fd1dd49e6ca8fadb82338d8"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ka-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ka",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ka/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "a43d410810dff169df6c5ebb3b6452b2df4326372e9b9cdba00369b79b2b645c"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-kab-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-kab",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/kab/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "26383aefd97de1b843ffacaf43c4441dd7483a4dd978d0c6648c9cf2d6b1156d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ko-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ko",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ko/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "e141b5b2f14ef5d09c1bc7e79afb23917127bf930dd07772bcf1c562a58f5560"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ky-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ky",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ky/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9c695369ee247a1ce213e9995ad06bc4dd2da9df52ce9537752597593ca6a512"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-lt-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-lt",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/lt/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "fcb026e840e398ac2141721f9cf52aae313ae69b650d9f3bb25206e1dd5ec66d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-lv-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-lv",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/lv/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "6cd09ee523a5fc9b49d8c895bbbc84afc391c336661ab3fadb63afb41c3aace1"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ml-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ml",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ml/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d3dfb85d021845d314278ab8617afabe23a93663bb373f09455ee431af3f6ca1"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ms-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ms",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ms/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "2c7ac663ac121b50d4406c8c8bccc34148934c33928f0e9054d0e7e16d5cedef"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-nb-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-nb",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/nb/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "771ef40caa9fd99169b6d6c47e1ff10bd417b244030c4349be13190db62046cc"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ne-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ne",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ne/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "cd1c41161f38ab476619a4c36bb5d8ae9e048b21a6a370666af1919820389df8"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-nl-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-nl",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/nl/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "87c5f47c6a4df99525b835fcb9f2fbe226029cd95674b2e984871fe436c1eeb5"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-oc-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-oc",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/oc/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9ec5f3ad963264644d2820a78646691641fda364c7dde192522c8e52011654c0"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-or-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-or",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/or/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "53766aba1819e927962171933cd22e5b5456abc64600a7607b0ea556974f058d"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-pa-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-pa",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/pa/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b6d3fa613584a56a2b0f4584ea1784f1d9235a952e8916907381989d8d87004b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-pl-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-pl",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/pl/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "ebe38ccaf3afac84a9a575c327cf1a0f3f391e48f94faa7334dc144586a734ab"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-pt-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-pt",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/pt/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/pt_BR/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "64b0323e06ad0259392c22ccedb1ea54305a06b0ce049ba4e4b313cb4846c272"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ro-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ro",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ro/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "a7f8d81b4f6d1b641529737e9bbfe7b5b1f6500593c836ddafdb6c1d1be0b4b3"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ru-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ru",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ru/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "56bff68247f5e778f341a9f52cc8146010af5226d424280edf411038d6f33e9b"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-sk-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-sk",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sk/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "a27716f3ba3d7a590fc1a93fd1b42f99d54c67c0c23743f1def240ca724ca4ec"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-sl-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-sl",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sl/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "cee43d2108be3d0226cdaa8ddf6aaca946567cfebf3c26d90885f56086157ff5"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-sr-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-sr",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sr/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/sr@latin/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "1f1371128baf3f44c5279badf9a65476ad79c30c4f75cc79ab2c2b3514a18e5e"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-sv-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-sv",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/sv/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "6019bf4b1c57978bdfc5f2e1f4a9aace17fe3b79e5eb8603a39853ee71bb9fda"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-te-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-te",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/te/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "bd762be225f6340488e42d830ab80011fd86c3aaa8d876d4bb8310499e6f5cd0"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-tg-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-tg",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/tg/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9e151714274c6fa5f5bf808dadefb49bb27cb704e0cf9e682c6bb0caa4a90e39"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-th-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-th",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/th/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "9dfc9bd26610dda8fc7e6c600235b194ff169dcdbb73d33984554439298f1ef6"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-tr-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-tr",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/tr/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "43fbf149be05134e163ef6788235a0672d494405b4a48a11bf93faf7d0420f2a"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-ug-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-ug",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/ug/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "bc4829ae9047bd601ee2259dc2aa3496e33f11cfc9355af40082f3e08e01c2c1"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-uk-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-uk",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/uk/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "683c9ad0df5714feb59a80526025ecd546de21d252373183c52ff32e2aec9866"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-uz-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-uz",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/uz/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "2b7a4a709f5adbda377fdb0ddc06770692f99c56afec4af0b36d466aa7264a06"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-vi-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-vi",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/vi/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "af89a3b1a317959fed6f20ba51a1d2808bbca87097953f1ef3336d7a8f045e81"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/json-glib/riscv64/rpms/json-glib-langpack-zh-1.10.8-3.1.nor.it20261201off.noarch.rpm",
+      "name": "json-glib-langpack-zh",
+      "version": "1.10.8",
+      "release": "3.1.nor.it20261201off",
+      "arch": "noarch",
+      "sourcerpm": "json-glib-1.10.8-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "json-glib",
+          "version": "1.10.8-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(RichDependencies)",
+          "version": "4.12.0-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/locale/zh_CN/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/zh_HK/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/zh_TW/LC_MESSAGES/json-glib-1.0.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "706c90829763d9380616a0d194abb4895a04d6e9ec50992b5ca65e2e3a0d51e0"
+    }
+  ],
+  "artifact_scope": "All non-source/non-debug binary RPMs. Original build and complete binary listing preserved."
+}

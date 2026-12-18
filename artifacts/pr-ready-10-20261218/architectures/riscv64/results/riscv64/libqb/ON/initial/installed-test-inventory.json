@@ -1,0 +1,261 @@
+{
+  "files": [
+    {
+      "path": "/usr/lib64/libqb/tests/array.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 10176,
+      "sha256": "c0659c5a8ac4ce963e241e209bae7331955dd2a708370752d0870a8e6546562a",
+      "entries": [
+        "/usr/lib64/libqb/tests/array.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/blackbox-segfault.sh",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 722,
+      "sha256": "cdcff31f944dd6a87bd14990324b598e18b91d30a2a4f9f8f25668a8b5757a06",
+      "reason": "Fixture/service/helper consumed by the installed libqb test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/crash_test_dummy",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 10112,
+      "sha256": "3f94927759bd8380af7083e97d37cd69bb1112a259695fc5dd4cad1c9f803c57",
+      "reason": "Fixture/service/helper consumed by the installed libqb test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/file_change_bytes",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 10112,
+      "sha256": "6f4345df78906b55b2389c7279d6363096fa446f906275838996a0fc1ce76bfd",
+      "reason": "Fixture/service/helper consumed by the installed libqb test runner; not an independent test suite."
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/ipc.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 55328,
+      "sha256": "2c76abf455ba624edcd006e7a43e460dd2d323102bc46e3d10024ed345cbdd1b",
+      "entries": [
+        "/usr/lib64/libqb/tests/ipc.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/ipc_sock.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "helper",
+      "bytes": 55336,
+      "sha256": "c44f55860331c9512d46a27f0a64374404c08f67448559cc38076754a1ab576b",
+      "reason": "Fixture/service/helper consumed by the installed libqb test runner; not an independent test suite.",
+      "covered_by": "sock_ipc_wrapper.test"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/list.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 10176,
+      "sha256": "a5a61b255926a5ed826515e07f344bc39b942b323a75263f9ed55c115c1525b9",
+      "entries": [
+        "/usr/lib64/libqb/tests/list.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/log.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 51144,
+      "sha256": "69f6a8a5a3e7f015a08752f2c3345c94adcf38d1bdde940ae7ae318737359200",
+      "entries": [
+        "/usr/lib64/libqb/tests/log.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/loop.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 30712,
+      "sha256": "88073141a69bf6f3753d4e22daf513ca0e64019c9bfef562132dc3eeeb6a223b",
+      "entries": [
+        "/usr/lib64/libqb/tests/loop.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/map.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 43040,
+      "sha256": "8ed6d31c2b1a42366928caa076b37db2feb9db2039b2f2e3e56094bcb8bdd4c9",
+      "entries": [
+        "/usr/lib64/libqb/tests/map.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/rb.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14272,
+      "sha256": "5234463eab22d978beb1e7a5dbd339f27c0b638af2583450d55477eb187cff17",
+      "entries": [
+        "/usr/lib64/libqb/tests/rb.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 125,
+      "sha256": "49d7c0f1b61d3bda481c63856467ed4269af4517b29818e572ff08acf167f456",
+      "entries": [
+        "/usr/lib64/libqb/tests/sock_ipc_wrapper.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/test.conf",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 76,
+      "sha256": "67cb3a0b646c6aa8663d7dcc8e23a1a1a99a331f66ec66237f9cfd9c0ab2d19c"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/tlist.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 18368,
+      "sha256": "4c701e3b1e62e8b452fdeac88f3b4b67ae4df125dee4b1f19f552210a65e38df",
+      "entries": [
+        "/usr/lib64/libqb/tests/tlist.test"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/util.test",
+      "owner": "libqb",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14272,
+      "sha256": "f8364cf325bdb49912ee91246f2b518a50f4b8196ee67fde098f3aeaa94c25ca",
+      "entries": [
+        "/usr/lib64/libqb/tests/util.test"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "name": "/usr/lib64/libqb/tests/array.test",
+      "path": "/usr/lib64/libqb/tests/array.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/array.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/ipc.test",
+      "path": "/usr/lib64/libqb/tests/ipc.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/ipc.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/list.test",
+      "path": "/usr/lib64/libqb/tests/list.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/list.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/log.test",
+      "path": "/usr/lib64/libqb/tests/log.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/log.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/loop.test",
+      "path": "/usr/lib64/libqb/tests/loop.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/loop.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/map.test",
+      "path": "/usr/lib64/libqb/tests/map.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/map.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/rb.test",
+      "path": "/usr/lib64/libqb/tests/rb.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/rb.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+      "path": "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/sock_ipc_wrapper.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/tlist.test",
+      "path": "/usr/lib64/libqb/tests/tlist.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/tlist.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/lib64/libqb/tests/util.test",
+      "path": "/usr/lib64/libqb/tests/util.test",
+      "kind": "native",
+      "command": [
+        "/usr/lib64/libqb/tests/util.test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    }
+  ]
+}

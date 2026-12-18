@@ -1,0 +1,300 @@
+{
+  "package": "libqb",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/libqb/x86_64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "libqb",
+    "source_revision": "3",
+    "raw_srcmd5": "947c388539aa64ac45878fe46561fc5b",
+    "expanded_srcmd5": "0da7d94e895a4698c9b58b1b8a8d450c",
+    "spec_sha256": "7732bc5337437c59e98fbdcb6df5bc74e2ec5bef1a2f17c96052804154c8e25b",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "947c388539aa64ac45878fe46561fc5b"
+    }
+  },
+  "source_gate": {
+    "package": "libqb",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "6d4915a2b94b8e5f3b7b7fab3c6680ab6d9d8a8a",
+    "testedhead": "6d4915a2b94b8e5f3b7b7fab3c6680ab6d9d8a8a",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "b3febbd273deaa4ca8cbcc78c14929615be39b37",
+    "spec_sha256": "7732bc5337437c59e98fbdcb6df5bc74e2ec5bef1a2f17c96052804154c8e25b",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/libqb/submission.json",
+    "currenttree": "b3febbd273deaa4ca8cbcc78c14929615be39b37",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "libqb",
+      "version": "2.0.9",
+      "release": "3.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "872253b3ece256130cc023f0902c21704582c0277c7ca773ff60245210649060",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/libqb/x86_64-tests-on/rpms/libqb-2.0.9-3.1.nor.it20261201on.x86_64.rpm",
+      "file": "libqb-2.0.9-3.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "baseline_sha256": "07c12ae1fd2d4968d5c6aed89543fdfe77be7f633a633bcec3f3c2ea9fbc52b3",
+  "test_payload": [
+    "/usr/lib64/libqb/tests/array.test",
+    "/usr/lib64/libqb/tests/blackbox-segfault.sh",
+    "/usr/lib64/libqb/tests/crash_test_dummy",
+    "/usr/lib64/libqb/tests/file_change_bytes",
+    "/usr/lib64/libqb/tests/ipc.test",
+    "/usr/lib64/libqb/tests/ipc_sock.test",
+    "/usr/lib64/libqb/tests/list.test",
+    "/usr/lib64/libqb/tests/log.test",
+    "/usr/lib64/libqb/tests/loop.test",
+    "/usr/lib64/libqb/tests/map.test",
+    "/usr/lib64/libqb/tests/rb.test",
+    "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+    "/usr/lib64/libqb/tests/test.conf",
+    "/usr/lib64/libqb/tests/tlist.test",
+    "/usr/lib64/libqb/tests/util.test"
+  ],
+  "test_owners": {
+    "/usr/lib64/libqb/tests/array.test": "libqb",
+    "/usr/lib64/libqb/tests/blackbox-segfault.sh": "libqb",
+    "/usr/lib64/libqb/tests/crash_test_dummy": "libqb",
+    "/usr/lib64/libqb/tests/file_change_bytes": "libqb",
+    "/usr/lib64/libqb/tests/ipc.test": "libqb",
+    "/usr/lib64/libqb/tests/ipc_sock.test": "libqb",
+    "/usr/lib64/libqb/tests/list.test": "libqb",
+    "/usr/lib64/libqb/tests/log.test": "libqb",
+    "/usr/lib64/libqb/tests/loop.test": "libqb",
+    "/usr/lib64/libqb/tests/map.test": "libqb",
+    "/usr/lib64/libqb/tests/rb.test": "libqb",
+    "/usr/lib64/libqb/tests/sock_ipc_wrapper.test": "libqb",
+    "/usr/lib64/libqb/tests/test.conf": "libqb",
+    "/usr/lib64/libqb/tests/tlist.test": "libqb",
+    "/usr/lib64/libqb/tests/util.test": "libqb"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/bin/qb-blackbox",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/1f/7a4dc69a4a9cf3a34c8f2414c3dc4b43dd45f5",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/20/d57f334daeec139d922bc629e04d4a7eb5351c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/31/df4f5f8977ca59955d1ec60268cf9ceb28dc3c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/37/ebd2a73e502b8a05627d119e3e0c7ea4ab8b5b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/42/79d9e0c9c6da02bfe4b57caccd6f87361ec123",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/52/5a94555399a5a4a588122417cc6718c28a552a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/7f/07c128123003860c0054408f3c1c5a9226d515",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/8b/f93ce062eb30b9c452975a68bfb0c4d1c5703c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/8e/f37b960cbeea910daa8f96e41de2be67353508",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/93/290f30d27530fbe1c95a92986556ece09dca79",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/ac/c3cc3c9c5cc3951ea6214d06ed38686203e78f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/ae/0cec61a467ea485c754945f38b028feb81cc17",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/b6/9df9e07bfa277c9dd2c0cb86b73ca79f782ae1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib/.build-id/fd/181a78befad7be317e07312eb7ae14e168bd90",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb.so.100",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb.so.100.3.2",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/array.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/blackbox-segfault.sh",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/crash_test_dummy",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/file_change_bytes",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/ipc.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/ipc_sock.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/list.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/log.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/loop.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/map.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/rb.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/sock_ipc_wrapper.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/test.conf",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/tlist.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/lib64/libqb/tests/util.test",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/share/licenses/libqb/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libqb"
+    },
+    {
+      "path": "/usr/share/man/man8/qb-blackbox.8.gz",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libqb"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "bundle_file_manifest": []
+}

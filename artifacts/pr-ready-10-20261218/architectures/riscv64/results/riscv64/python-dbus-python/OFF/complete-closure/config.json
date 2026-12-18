@@ -1,0 +1,527 @@
+{
+  "package": "python-dbus-python",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "source_manifest": "build/installed-tests-24-validation-20261217/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64/manifest.json",
+  "source_mapping": {
+    "package": "python-dbus-python",
+    "source_revision": "4",
+    "raw_srcmd5": "1a9daf23a70726df47d5f0e5f62ca508",
+    "expanded_srcmd5": "8fd770573c515b2d33c34e048b332515",
+    "spec_sha256": "966e20f58967b796189d1eb87e74d18b471e4b41d0d8d2d4d681765b4643c595",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "1a9daf23a70726df47d5f0e5f62ca508"
+    }
+  },
+  "source_gate": {
+    "package": "python-dbus-python",
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "1a6880fbf597c0f8dcb21ebc148f917c9f1c063a",
+    "currenttree": "0bb00627a0253334885fe68526bb352a31411f62",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedhead": "1a6880fbf597c0f8dcb21ebc148f917c9f1c063a",
+    "testedtree": "0bb00627a0253334885fe68526bb352a31411f62",
+    "spec_sha256": "966e20f58967b796189d1eb87e74d18b471e4b41d0d8d2d4d681765b4643c595",
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/installed-tests-24-validation-20261217/ready/python-dbus-python/submission.json",
+    "validation_only": false,
+    "gate_status": "explicit-user-wakeup-new-revision-identity-verified",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "python-dbus-python",
+      "version": "1.5.1",
+      "release": "2.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "233499b8e51008395183d63ba29aaa44143d6ef2d41db1bceb59294ab7d2b43e",
+      "rpm": "build/installed-tests-24-validation-20261217/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64/rpms/python-dbus-python-1.5.1-2.1.nor.it20261201off.riscv64.rpm",
+      "file": "python-dbus-python-1.5.1-2.1.nor.it20261201off.riscv64.rpm"
+    },
+    {
+      "name": "python3",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "riscv64",
+      "sha256": "92063bc73d3ee34218fdc84500bc47394ed9c66294ee3762d8c4e2c8909a6ac4",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python/python3-3.15.2-18.14.or.riscv64.rpm",
+      "file": "python3-3.15.2-18.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python3-libs",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "riscv64",
+      "sha256": "997f0ed51b7b51526f8d34239dd2e9e078164639ad431213d417c12a95e74c19",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python/python3-libs-3.15.2-18.14.or.riscv64.rpm",
+      "file": "python3-libs-3.15.2-18.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-pygobject",
+      "version": "3.56.0",
+      "release": "3.20.or",
+      "arch": "riscv64",
+      "sha256": "bd38cf9cec52429359ab11f92fe23b2c9b26bf78f87ad76b6aad6254a61dbc1a",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/python-pygobject/python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+      "file": "python-pygobject-3.56.0-3.20.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "libffi",
+      "version": "3.8.0",
+      "release": "8.5.or",
+      "arch": "riscv64",
+      "sha256": "0d31cc21cd2f874689f2b4dd36350da49dae4bd946aded163ef6d8c3e3b77c77",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/libffi/libffi-3.8.0-8.5.or.riscv64.rpm",
+      "file": "libffi-3.8.0-8.5.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json",
+      "dependency_role": "Official matching Python3.15 runtime provider",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-unversioned-command",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "noarch",
+      "sha256": "7a28518fde25fde0ee68de7c7a7eaf9bed68eb2f3689eeed5a482f9ff13709f2",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python/python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "file": "python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    },
+    {
+      "name": "python-packaging",
+      "version": "26.4",
+      "release": "7.2.or",
+      "arch": "noarch",
+      "sha256": "657a6bd8cd92c69110d23b81eb8ca86c37af82f55726a3b50d1368403664211c",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python-packaging/python-packaging-26.4-7.2.or.noarch.rpm",
+      "file": "python-packaging-26.4-7.2.or.noarch.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    },
+    {
+      "name": "at-spi2-core",
+      "version": "2.58.2",
+      "release": "5.14.or",
+      "arch": "riscv64",
+      "sha256": "beb4a6d355475d9ce6d9c1e2d0f38ff7e0bcac05f488420845aedf0e15573151",
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/at-spi2-core/at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+      "file": "at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+      "source_manifest": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/index.json",
+      "dependency_role": "Exact matching Python3.15 closure",
+      "stage_local_only": true
+    }
+  ],
+  "baseline_sha256": "e0f2d47b9d95b446998c115504281761f0430e3b3e7f1b83f02c4b86f34de902",
+  "test_payload": [
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-client.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-server.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/crosstest.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/dbus_test_utils.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-client.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-exception-py3.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-p2p.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-service.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-signals.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-standalone.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-unusable-main-loop.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/wait-for-name.cpython-315.pyc",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-client.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-server.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/crosstest.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_py_test.cpython-315-riscv64-linux-gnu.so",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_test_utils.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/services/TestSuitePythonService.service",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-service.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/wait-for-name.py",
+    "/usr/share/installed-tests/dbus-python/run-test.sh.test",
+    "/usr/share/installed-tests/dbus-python/test-client.py.test",
+    "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test",
+    "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test",
+    "/usr/share/installed-tests/dbus-python/test-p2p.py.test",
+    "/usr/share/installed-tests/dbus-python/test-signals.py.test",
+    "/usr/share/installed-tests/dbus-python/test-standalone.py.test",
+    "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test"
+  ],
+  "test_owners": {
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-client.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/cross-test-server.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/crosstest.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/dbus_test_utils.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-client.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-exception-py3.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-p2p.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-service.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-signals.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-standalone.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/test-unusable-main-loop.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/__pycache__/wait-for-name.cpython-315.pyc": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-client.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-server.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/crosstest.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_py_test.cpython-315-riscv64-linux-gnu.so": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/dbus_test_utils.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/run-test.sh": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/services/TestSuitePythonService.service": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-client.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-exception-py3.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-p2p.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-service.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-signals.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-standalone.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-unusable-main-loop.py": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf": "python-dbus-python",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/wait-for-name.py": "python-dbus-python",
+    "/usr/share/installed-tests/dbus-python/run-test.sh.test": "python-dbus-python",
+    "/usr/share/installed-tests/dbus-python/test-client.py.test": "python-dbus-python",
+    "/usr/share/installed-tests/dbus-python/test-exception-py3.py.test": "python-dbus-python",
+    "/usr/share/installed-tests/dbus-python/test-import-repeatedly.test": "python-dbus-python",
+    "/usr/share/installed-tests/dbus-python/test-p2p.py.test": "python-dbus-python",
+    "/usr/share/installed-tests/dbus-python/test-signals.py.test": "python-dbus-python",
+    "/usr/share/installed-tests/dbus-python/test-standalone.py.test": "python-dbus-python",
+    "/usr/share/installed-tests/dbus-python/test-unusable-main-loop.py.test": "python-dbus-python"
+  },
+  "negative_test_globs": [
+    "/usr/libexec/installed-tests/dbus-python/*",
+    "/usr/share/installed-tests/dbus-python/*",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/*"
+  ],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/c1/435e842fe800b75836929562b56f8490c1553f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib/.build-id/d2/78a261648754ee82b9b9cf571ad78f238e4a8e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/_dbus_bindings.cpython-315-riscv64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/_dbus_glib_bindings.cpython-315-riscv64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__init__.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/__init__.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/_compat.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/_dbus.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/_expat_introspect_parser.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/bus.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/connection.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/decorators.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/exceptions.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/gi_service.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/glib.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/lowlevel.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/proxies.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/server.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/service.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/__pycache__/types.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/_compat.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/_dbus.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/_expat_introspect_parser.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/bus.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/connection.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/decorators.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/exceptions.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/gi_service.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/glib.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/lowlevel.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/mainloop/__init__.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/mainloop/__pycache__/__init__.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/mainloop/__pycache__/glib.cpython-315.pyc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/mainloop/glib.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/proxies.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/server.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/service.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus/types.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus_python-1.5.1.dist-info/INSTALLER",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus_python-1.5.1.dist-info/METADATA",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus_python-1.5.1.dist-info/WHEEL",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus_python-1.5.1.dist-info/licenses/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus_python-1.5.1.dist-info/licenses/LICENSES/MIT.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus_python-1.5.1.dist-info/licenses/subprojects/dbus-gmain/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus_python-1.5.1.dist-info/licenses/subprojects/dbus-gmain/LICENSES/AFL-2.1.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus_python-1.5.1.dist-info/licenses/subprojects/dbus-gmain/LICENSES/GPL-2.0-or-later.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/dbus_python-1.5.1.dist-info/licenses/subprojects/dbus-gmain/LICENSES/MIT.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/share/doc/python-dbus-python/NEWS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    },
+    {
+      "path": "/usr/share/licenses/python-dbus-python/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-dbus-python"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/",
+    "/dbus/installed-tests/",
+    "/usr/lib64/python3.15/site-packages/dbus/installed-tests/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "bundle_file_manifest": [],
+  "baseline_image": "bbdc467c3623e34a439ce9bf97e859f1ff8438aea0f461c798e4b5059824442d",
+  "baseline_audit": "build/installed-tests-24-validation-20261217/architectures/riscv64/environment/coherent-base/receipt.json",
+  "runtime_support_manifests": [
+    "build/installed-tests-24-validation-20261217/runtime-support/official-python315/index.json"
+  ]
+}

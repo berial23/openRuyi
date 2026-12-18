@@ -1,0 +1,133 @@
+{
+  "files": [
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/CVE-2014-9556.cab",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 268,
+      "sha256": "2e6f57d26e12f3f1c0f1f968d7ebb92e77ea7720ea6f9e18f11eb00ef0e845ad"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/CVE-2014-9732.cab",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 1846,
+      "sha256": "74ac16930035ac566fb60d61c0b411816588229867fa4dc9b1d70bc00f4ff481"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/CVE-2015-4470.cab",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 212,
+      "sha256": "24e64dd19eb6fba1cac21017bf38327acd773453d1b8fe77b27bf7a06237f32a"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/CVE-2015-4471.cab",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 152,
+      "sha256": "4afbf92314b20625970123acc9dc9682b745765ce16ae1e08ae857e333c74e85"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/gcab-self-test",
+      "owner": "gcab",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 34976,
+      "sha256": "2e0e92f3160425a3a1d4fbb003c9f11bfacdce47f5edbcd14001e0550a5fb80c",
+      "entries": [
+        "/usr/share/installed-tests/libgcab-1.0/gcab-self-test.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/privkey.pem",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 8177,
+      "sha256": "5e78b80b4c1ceb0ce900e05442962a3eb2f8ec1319fa9570b421983aff96212b"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/src/test.sh",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 9,
+      "sha256": "9b6e4abf522b4803c7674c9f26e3ce83c57811192e77a2643ffe1bcc1057ba81"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/src/test.txt",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 5,
+      "sha256": "a5d9766c2e39a261439b1f001022bbdde1c1e6d00fa68366ff27ecbaa0eff40e"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/test-mszip.cab",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 119,
+      "sha256": "ac45f7bb2d35cd9c7a06cfd5b894022012aeeff146be3db2b6ecf44feea1f2a0"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/test-ncbytes-overflow.cab",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 95066,
+      "sha256": "3700a93801ae0b32b484643563bafbed328c7d2b6f5c68fc2fc829ea600c3248"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/test-none.cab",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 115,
+      "sha256": "dc808e1741f2e7b91e0028b76ed7c86376c5714d385be1524c8ed0e41fc83dd8"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/libgcab-1.0/test-signed.cab",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 2179,
+      "sha256": "520f93cecc0087e32e172a5b99b45eee7e49b81eaa961276da5c95b595d2dbb0"
+    },
+    {
+      "path": "/usr/share/installed-tests/libgcab-1.0/gcab-self-test.test",
+      "owner": "gcab",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 98,
+      "sha256": "dafd25f2b82b76da8fb86873f0f8472987aef16a78e894b680f39caffe2a2eb0",
+      "entries": [
+        "/usr/share/installed-tests/libgcab-1.0/gcab-self-test.test"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "name": "/usr/share/installed-tests/libgcab-1.0/gcab-self-test.test",
+      "path": "/usr/share/installed-tests/libgcab-1.0/gcab-self-test.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/libgcab-1.0/gcab-self-test",
+        "--tap"
+      ],
+      "status": "PENDING",
+      "prerequisites": [],
+      "environment": {},
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/libgcab-1.0/gcab-self-test --tap",
+        "output": "TAP"
+      }
+    }
+  ]
+}

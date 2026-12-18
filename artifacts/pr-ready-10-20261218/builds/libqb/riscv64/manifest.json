@@ -1,0 +1,1656 @@
+{
+  "package": "libqb",
+  "base_package": "libqb",
+  "repository": "riscv64",
+  "arch": "riscv64",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "code": "succeeded",
+  "details": null,
+  "observed_at_utc": "2026-12-16T16:06:00.477639+00:00",
+  "extra_flavor": false,
+  "files": [
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/buildinfo.xml",
+      "bytes": 28710,
+      "sha256": "c7429b1a6866f580a424423cf9155d73a6b9a583ca4d621d65fbdd4a5a124d13",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/libqb/_buildinfo"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/buildenv.txt",
+      "bytes": 25691,
+      "sha256": "c598b2c66b66c5aaf3bd79c390be6fb14d9b3bf4efbb9a019d4a663693399922",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/libqb/_buildenv"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/history.xml",
+      "bytes": 152,
+      "sha256": "2b98cdfd50c0c5b39ebdfeae9360401189f31c38154197804ed3924bf81e6094",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/libqb/_history?limit=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/statistics.xml",
+      "bytes": 818,
+      "sha256": "ec91a8abbf5477109ec01f66d6d10fceba86de203884f10f09c5b5c3939c02e4",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/libqb/_statistics"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/build.log",
+      "bytes": 180975,
+      "sha256": "71440953795352fbbae9cc7f1df4531d761eeaf71f4a28d641d617dc1fe35b1a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/libqb/_log?nostream=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/rpms/libqb-2.0.9-3.1.nor.it20261201off.riscv64.rpm",
+      "bytes": 101300,
+      "sha256": "8e33d514ff5e47d57bd139fab223c0db2c0c0685a7905465a3abb3c376253f6e",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/libqb/libqb-2.0.9-3.1.nor.it20261201off.riscv64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/rpms/libqb-devel-2.0.9-3.1.nor.it20261201off.riscv64.rpm",
+      "bytes": 237025,
+      "sha256": "ec86bb4a5b687d57f6f266b92a875e43dc0737cf33d47b6f1880a174c0246b99",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/libqb/libqb-devel-2.0.9-3.1.nor.it20261201off.riscv64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/rpms/libqb-doxygen2man-2.0.9-3.1.nor.it20261201off.riscv64.rpm",
+      "bytes": 27926,
+      "sha256": "e6c366f2e61b367d4f049059705923b1df8cdfb43c89fa2750af6ec985b36e6c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/libqb/libqb-doxygen2man-2.0.9-3.1.nor.it20261201off.riscv64.rpm"
+    }
+  ],
+  "submission": {
+    "package": "libqb",
+    "branch": "installed-tests/libqb",
+    "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "old_base": "b030eec1836d4133a5231b66971cfc898f38ce17",
+    "old_fork_head": "ce488d2f61df7be49f665a7c4d8d0705cf128ec3",
+    "before_tree": "b3febbd273deaa4ca8cbcc78c14929615be39b37",
+    "clone_path": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/remaining_packages/repo",
+    "rebase_completed": true,
+    "format_review_changes": false,
+    "OBS_submitted": false,
+    "auto_polling_enabled": false,
+    "continue_only_after_user_wakeup": true,
+    "head": "6d4915a2b94b8e5f3b7b7fab3c6680ab6d9d8a8a",
+    "package_tree": "b3febbd273deaa4ca8cbcc78c14929615be39b37",
+    "commit_count": 1,
+    "status": "ready-to-push",
+    "spec_sha256": "7732bc5337437c59e98fbdcb6df5bc74e2ec5bef1a2f17c96052804154c8e25b",
+    "precommit_passed": true,
+    "precommit_exit": 3,
+    "commit": "6d4915a2b94b8e5f3b7b7fab3c6680ab6d9d8a8a",
+    "version": "2.0.9",
+    "files": [
+      {
+        "name": "libqb.spec",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/libqb/inputs/libqb.spec",
+        "sha256": "7732bc5337437c59e98fbdcb6df5bc74e2ec5bef1a2f17c96052804154c8e25b",
+        "md5": "950179e8880362636011c28a6315d58c",
+        "origin": "Git"
+      },
+      {
+        "name": "_service",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/libqb/inputs/_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5",
+        "md5": "2ec171a0c02fb8d86db7d66650a05c97",
+        "origin": "established OBS RemoteAsset service"
+      }
+    ],
+    "precommit_log": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/remaining_packages/libqb/precommit.log",
+    "semantic_feature_added_removed_lines_identical": true,
+    "format_review_passed": true,
+    "manual_review": "Tests bcond/options, conditional dependencies and file lists remain grouped; existing tag/section order retained; licenses remain in license group. No extra same-group blank line was introduced.",
+    "single_commit": true,
+    "DCO_signed_off_by": [],
+    "DCO_missing": true,
+    "old_new_package_inputs_equal": true,
+    "published": true,
+    "push_verified": true,
+    "publication": {
+      "package": "libqb",
+      "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+      "native_rebase_head": "6d4915a2b94b8e5f3b7b7fab3c6680ab6d9d8a8a",
+      "head": "6d4915a2b94b8e5f3b7b7fab3c6680ab6d9d8a8a",
+      "expected_old": "ce488d2f61df7be49f665a7c4d8d0705cf128ec3",
+      "published": true,
+      "method": "Git Data objects + atomic GraphQL beforeOid lease",
+      "entire_tree_identical_to_native_rebase": true,
+      "author_and_message_preserved": true
+    },
+    "validation_only": false,
+    "matrix": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on"
+      }
+    ],
+    "multibuild_flavors": [],
+    "source_declarations": [
+      "#!RemoteAsset:  sha256:57288f02c64a67b096fc73641f90db5b885dc1edcdb0e66b6d861c600d4e000d",
+      "Source:         %{url}/releases/download/v%{version}/%{name}-%{version}.tar.gz"
+    ],
+    "human_DCO_present": false,
+    "human_DCO_required_before_PR": true,
+    "project": "home:berial:installed-tests-20261126",
+    "build_results_checked": false,
+    "source_revision": "3",
+    "source_srcmd5": "947c388539aa64ac45878fe46561fc5b",
+    "action": "new-source-commit",
+    "verified_files": [
+      {
+        "name": "libqb.spec",
+        "sha256": "7732bc5337437c59e98fbdcb6df5bc74e2ec5bef1a2f17c96052804154c8e25b"
+      },
+      {
+        "name": "_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5"
+      }
+    ],
+    "complete_raw_source_readback_verified": true,
+    "project_config_sha256": "1ba3fe290aa8992ee5cebc7bac19556fee37adaee5c77393c387e4d50b80242c",
+    "explicit_rebuild_requests": [],
+    "package_url": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/libqb",
+    "profiles": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64",
+        "source_revision": "3",
+        "source_srcmd5": "947c388539aa64ac45878fe46561fc5b",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64/x86_64/libqb/_log"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "947c388539aa64ac45878fe46561fc5b",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/libqb/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64",
+        "source_revision": "3",
+        "source_srcmd5": "947c388539aa64ac45878fe46561fc5b",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64/riscv64/libqb/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on",
+        "source_revision": "3",
+        "source_srcmd5": "947c388539aa64ac45878fe46561fc5b",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/libqb/_log"
+      }
+    ],
+    "expanded_srcmd5": "0da7d94e895a4698c9b58b1b8a8d450c",
+    "source_service": {
+      "code": "succeeded",
+      "lsrcmd5": "947c388539aa64ac45878fe46561fc5b"
+    },
+    "expanded_identity_verified": true
+  },
+  "source_mapping": {
+    "package": "libqb",
+    "source_revision": "3",
+    "raw_srcmd5": "947c388539aa64ac45878fe46561fc5b",
+    "expanded_srcmd5": "0da7d94e895a4698c9b58b1b8a8d450c",
+    "spec_sha256": "7732bc5337437c59e98fbdcb6df5bc74e2ec5bef1a2f17c96052804154c8e25b",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "947c388539aa64ac45878fe46561fc5b"
+    }
+  },
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "0da7d94e895a4698c9b58b1b8a8d450c",
+        "rev": "3",
+        "bcnt": "1",
+        "versrel": "2.0.9-3",
+        "time": "1797422097"
+      },
+      "buildenv": {
+        "srcmd5": "0da7d94e895a4698c9b58b1b8a8d450c",
+        "verifymd5": "b09c3f42fe00502455a9df169dbe8aac",
+        "bcnt": "1",
+        "arch": "riscv64",
+        "versrel": "2.0.9-3"
+      },
+      "statistics": {
+        "srcmd5": "0da7d94e895a4698c9b58b1b8a8d450c",
+        "verifymd5": "b09c3f42fe00502455a9df169dbe8aac",
+        "rev": "3",
+        "jobid": "327e0bbb1100bd163b3c4f23397464ac",
+        "hostarch": "riscv64"
+      }
+    },
+    "mapping": {
+      "package": "libqb",
+      "source_revision": "3",
+      "raw_srcmd5": "947c388539aa64ac45878fe46561fc5b",
+      "expanded_srcmd5": "0da7d94e895a4698c9b58b1b8a8d450c",
+      "spec_sha256": "7732bc5337437c59e98fbdcb6df5bc74e2ec5bef1a2f17c96052804154c8e25b",
+      "expanded_identity_verified": true,
+      "serviceinfo": {
+        "code": "succeeded",
+        "lsrcmd5": "947c388539aa64ac45878fe46561fc5b"
+      }
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/rpms/libqb-2.0.9-3.1.nor.it20261201off.riscv64.rpm",
+      "name": "libqb",
+      "version": "2.0.9",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sourcerpm": "libqb-2.0.9-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libqb.so.100()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/qb-blackbox",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/35",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/35/0ef370303c3d7802d4c1d6de1b68c1cf47d7d9",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e9",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/e9/a6408e07e0d28fc25eb11b5f21f52620d6ac1d",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libqb.so.100",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libqb.so.100.3.2",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/libqb",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/libqb/COPYING",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man8/qb-blackbox.8.gz",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "8e33d514ff5e47d57bd139fab223c0db2c0c0685a7905465a3abb3c376253f6e"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/rpms/libqb-devel-2.0.9-3.1.nor.it20261201off.riscv64.rpm",
+      "name": "libqb-devel",
+      "version": "2.0.9",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sourcerpm": "libqb-2.0.9-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "/usr/bin/pkg-config",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libqb(riscv-64)",
+          "version": "2.0.9-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "pkgconfig",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/include/qb",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/include/qb/qbarray.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbatomic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbconfig.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbdefs.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbhdb.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbipc_common.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbipcc.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbipcs.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qblist.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qblog.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbloop.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbmap.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbrb.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/qb/qbutil.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libqb.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/libqb.pc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/libqb-devel",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/libqb-devel/README.markdown",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_array_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_array_create_2.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_array_elems_per_bin_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_array_free.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_array_grow.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_array_index.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_array_new_bin_cb_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_array_num_bins_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_atomic_init.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_atomic_int_add.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_atomic_int_compare_and_exchange.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_atomic_int_exchange_and_add.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_atomic_int_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_atomic_int_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_atomic_pointer_compare_and_exchange.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_atomic_pointer_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_atomic_pointer_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hashtable_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_base_convert.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_destroy.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_handle_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_handle_destroy.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_handle_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_handle_get_always.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_handle_put.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_handle_refcount_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_iterator_next.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_iterator_reset.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_hdb_nocheck_convert.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_connect.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_context_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_context_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_disconnect.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_event_recv.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_fc_enable_max_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_fd_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_get_buffer_size.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_is_connected.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_recv.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_send.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_sendv.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_sendv_recv.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcc_verify_dgram_max_msg_size.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_connection_auth_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_connection_first_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_connection_get_buffer_size.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_connection_next_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_connection_ref.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_connection_service_context_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_connection_stats_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_connection_stats_get_2.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_connection_unref.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_context_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_context_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_destroy.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_disconnect.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_enforce_buffer_size.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_event_send.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_event_sendv.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_poll_handlers_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_ref.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_request_rate_limit.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_response_send.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_response_sendv.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_run.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_service_context_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_service_context_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_service_id_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_stats_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_ipcs_unref.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_add.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_add_tail.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_del.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_empty.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_init.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_is_last.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_length.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_replace.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_splice.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_list_splice_tail.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_blackbox_print_from_file.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_blackbox_write_to_file.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_callsite_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_callsites_dump.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_callsites_register.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_ctl.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_ctl2.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_custom_close.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_custom_open.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_facility2int.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_facility2str.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_file_close.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_file_open.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_file_reopen.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_filter_ctl.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_filter_ctl2.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_filter_fn_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_fini.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_format_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_from_external_source.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_from_external_source_va.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_init.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_real_.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_real_va_.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_tags_stringify_fn_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_target_format.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_target_user_data_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_target_user_data_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_thread_priority_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_log_thread_start.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_destroy.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_job_add.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_job_del.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_poll_add.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_poll_del.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_poll_low_fds_event_set.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_poll_mod.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_run.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_signal_add.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_signal_del.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_signal_mod.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_stop.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_timer_add.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_timer_del.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_timer_expire_time_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_timer_expire_time_remaining.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_loop_timer_is_running.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_count_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_destroy.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_foreach.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_iter_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_iter_free.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_iter_next.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_notify_add.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_notify_del.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_notify_del_2.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_pref_iter_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_put.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_map_rm.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_chmod.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_chown.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_chunk_alloc.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_chunk_commit.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_chunk_peek.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_chunk_read.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_chunk_reclaim.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_chunk_write.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_chunks_used.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_close.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_create_from_file.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_name_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_open.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_refcount_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_shared_user_data_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_space_free.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_space_used.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_rb_write_to_file.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_skiplist_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_strerror_r.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_thread_lock.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_thread_lock_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_thread_lock_destroy.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_thread_trylock.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_thread_unlock.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_timespec_add_ms.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_trie_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_trie_dump.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_nano_current_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_nano_from_epoch_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_nano_monotonic_hz.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_set_log_function.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_create.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_free.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_sec_elapsed_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_split.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_split_ctl.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_split_last.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_start.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_stop.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_time_split_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_stopwatch_us_elapsed_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qb_util_timespec_from_epoch_get.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbarray.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbatomic.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbdefs.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbhdb.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbipc_common.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbipcc.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbipcs.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qblist.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qblog.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbloop.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbmap.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbrb.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man3/qbutil.h.3.gz",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "ec86bb4a5b687d57f6f266b92a875e43dc0737cf33d47b6f1880a174c0246b99"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/libqb/riscv64/rpms/libqb-doxygen2man-2.0.9-3.1.nor.it20261201off.riscv64.rpm",
+      "name": "libqb-doxygen2man",
+      "version": "2.0.9",
+      "release": "3.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sourcerpm": "libqb-2.0.9-3.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libqb(riscv-64)",
+          "version": "2.0.9-3.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "libqb.so.100()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxml2.so.16()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/doxygen2man",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/52",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/52/9b40fb758c7c64a83481e530b9ea3f533b7600",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/doxygen2man.1.gz",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "e6c366f2e61b367d4f049059705923b1df8cdfb43c89fa2750af6ec985b36e6c"
+    }
+  ],
+  "artifact_scope": "All non-source/non-debug binary RPMs. Original build and complete binary listing preserved."
+}

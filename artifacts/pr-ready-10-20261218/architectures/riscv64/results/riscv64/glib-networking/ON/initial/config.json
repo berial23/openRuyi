@@ -1,0 +1,775 @@
+{
+  "package": "glib-networking",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "glib-networking",
+    "source_revision": "3",
+    "raw_srcmd5": "ecae23f25f9025af62c5475ee5c8bdcc",
+    "expanded_srcmd5": "4c3e344e20b7f4c3e24170a01e402f41",
+    "spec_sha256": "599ebb2eef09150202e824229b5b1519c55872e8c20eaab2e1e305cb4bc4e959",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "ecae23f25f9025af62c5475ee5c8bdcc"
+    }
+  },
+  "source_gate": {
+    "package": "glib-networking",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "35989da30c2ec04755951f4fd799422e8ae87d41",
+    "testedhead": "35989da30c2ec04755951f4fd799422e8ae87d41",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "660b2823b02488fa402f296039f8fd2b8568cac9",
+    "spec_sha256": "599ebb2eef09150202e824229b5b1519c55872e8c20eaab2e1e305cb4bc4e959",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/glib-networking/submission.json",
+    "currenttree": "660b2823b02488fa402f296039f8fd2b8568cac9",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "glib-networking",
+      "version": "2.80.1",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "87accf4f32b0dba4c86a413bd137f49b71609337c67d983d79ab46d2b417fa6b",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/glib-networking/riscv64-tests-on/rpms/glib-networking-2.80.1-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "glib-networking-2.80.1-3.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "baseline_sha256": "54f435f1d0f7a84d4937ab15dcc251c984e6543ac38dcf42a6946a4fab065d97",
+  "test_payload": [
+    "/usr/libexec/installed-tests/glib-networking/certificate-gnutls",
+    "/usr/libexec/installed-tests/glib-networking/connection-gnutls",
+    "/usr/libexec/installed-tests/glib-networking/environment-libproxy",
+    "/usr/libexec/installed-tests/glib-networking/file-database-gnutls",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-alternative.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-ocsp.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-roots-bad.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-roots.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-verisign-sha1.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/ca.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/chain-with-verisign-md2.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/chain.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key-fullchain.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key-password-enckey.p12",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key-password.p12",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key.p12",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client-future.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client-past.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client2-and-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client2-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client2-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/client2.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/create-files.sh",
+    "/usr/libexec/installed-tests/glib-networking/files/garbage.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/non-ca.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/old-ca-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/old-ca.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/root-ca-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-and-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-intermediate-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-intermediate-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-intermediate.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-key-pkcs8.der",
+    "/usr/libexec/installed-tests/glib-networking/files/server-key-pkcs8.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-key.der",
+    "/usr/libexec/installed-tests/glib-networking/files/server-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing-and-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca-and-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server-and-key.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server-oscp-req.der",
+    "/usr/libexec/installed-tests/glib-networking/files/server-self.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server.csr.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/server.der",
+    "/usr/libexec/installed-tests/glib-networking/files/server.pem",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/ca.conf",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/client.conf",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/intermediate-ca.conf",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/old-ca.conf",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/server-intermediate.conf",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/server-muststaple.conf",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/server.conf",
+    "/usr/libexec/installed-tests/glib-networking/files/update-certificate-test.py",
+    "/usr/libexec/installed-tests/glib-networking/files/update-chain-with-new-root.py",
+    "/usr/libexec/installed-tests/glib-networking/files/update-test-database.py",
+    "/usr/libexec/installed-tests/glib-networking/mock-pkcs11.so",
+    "/usr/share/installed-tests/glib-networking/certificate-gnutls.test",
+    "/usr/share/installed-tests/glib-networking/connection-gnutls.test",
+    "/usr/share/installed-tests/glib-networking/environment-libproxy.test",
+    "/usr/share/installed-tests/glib-networking/file-database-gnutls.test"
+  ],
+  "test_owners": {
+    "/usr/libexec/installed-tests/glib-networking/certificate-gnutls": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/connection-gnutls": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/environment-libproxy": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/file-database-gnutls": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-alternative.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-ocsp.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-roots-bad.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-roots.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ca-verisign-sha1.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ca.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/chain-with-verisign-md2.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/chain.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key-fullchain.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key-password-enckey.p12": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key-password.p12": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key.p12": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client-and-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client-future.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client-past.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client2-and-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client2-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client2-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/client2.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/create-files.sh": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/garbage.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/non-ca.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/old-ca-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/old-ca.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/root-ca-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-and-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-intermediate-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-intermediate-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-intermediate.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-key-pkcs8.der": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-key-pkcs8.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-key.der": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing-and-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca-and-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server-and-key.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-oscp-req.der": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server-self.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server.csr.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server.der": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/server.pem": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/ca.conf": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/client.conf": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/intermediate-ca.conf": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/old-ca.conf": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/server-intermediate.conf": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/server-muststaple.conf": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/ssl/server.conf": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/update-certificate-test.py": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/update-chain-with-new-root.py": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/files/update-test-database.py": "glib-networking",
+    "/usr/libexec/installed-tests/glib-networking/mock-pkcs11.so": "glib-networking",
+    "/usr/share/installed-tests/glib-networking/certificate-gnutls.test": "glib-networking",
+    "/usr/share/installed-tests/glib-networking/connection-gnutls.test": "glib-networking",
+    "/usr/share/installed-tests/glib-networking/environment-libproxy.test": "glib-networking",
+    "/usr/share/installed-tests/glib-networking/file-database-gnutls.test": "glib-networking"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/0a/6883e1d942799748089691e13830b2a3624899",
+      "mode": 41471,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib/.build-id/13/7e7eb4057c34531e44da6c07d50d0daa803560",
+      "mode": 41471,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib/.build-id/40/447bcb75fb799e63407ff5e0c08e9b1239c9bb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib/.build-id/67/1c1f340a721d31626f8ad8ddfc6264842a6b63",
+      "mode": 41471,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib/.build-id/78/cf2d0b7d0d756a37546422fc4f5e4026ce5b4b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib/.build-id/a3/305743822bf0f311d6750a3d0d55e55c2d6ff3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib/.build-id/b1/7b6b70ce2125ddfbee5120e31ba2bd18a07e25",
+      "mode": 41471,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib/.build-id/c9/f62bbb170394b89aa965d375b4456ae64151c6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib/systemd/user/glib-pacrunner.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib64/gio/modules/libgiognutls.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/lib64/gio/modules/libgiolibproxy.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/glib-pacrunner",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/certificate-gnutls",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/connection-gnutls",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/environment-libproxy",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/file-database-gnutls",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ca-alternative.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ca-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ca-ocsp.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ca-roots-bad.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ca-roots.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ca-verisign-sha1.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ca.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/chain-with-verisign-md2.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/chain.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key-fullchain.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key-password-enckey.p12",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key-password.p12",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key.p12",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client-and-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client-future.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client-past.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client2-and-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client2-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client2-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/client2.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/create-files.sh",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/garbage.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/intermediate-ca.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/non-ca.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/old-ca-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/old-ca.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/root-ca-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-and-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-intermediate-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-intermediate-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-intermediate.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-key-pkcs8.der",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-key-pkcs8.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-key.der",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing-and-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-missing.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca-and-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-ca.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server-and-key.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-by-server.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-ocsp-required-csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-oscp-req.der",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server-self.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server.csr.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server.der",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/server.pem",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/ca.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/client.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/intermediate-ca.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/old-ca.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/server-intermediate.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/server-muststaple.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/ssl/server.conf",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/update-certificate-test.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/update-chain-with-new-root.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/files/update-test-database.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/glib-networking/mock-pkcs11.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/dbus-1/services/org.gtk.GLib.PACRunner.service",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/doc/glib-networking/NEWS",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/doc/glib-networking/README",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/installed-tests/glib-networking/certificate-gnutls.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/installed-tests/glib-networking/connection-gnutls.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/installed-tests/glib-networking/environment-libproxy.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/installed-tests/glib-networking/file-database-gnutls.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/licenses/glib-networking/COPYING",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/locale/en_CA/LC_MESSAGES/glib-networking.mo",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    },
+    {
+      "path": "/usr/share/locale/en_GB/LC_MESSAGES/glib-networking.mo",
+      "mode": 33188,
+      "directory": false,
+      "owner": "glib-networking"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "smoke_library": "/usr/lib64/gio/modules/libgiognutls.so",
+  "bundle_file_manifest": []
+}

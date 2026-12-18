@@ -1,0 +1,74 @@
+{
+  "files": [
+    {
+      "path": "/usr/bin/h5_api_test",
+      "owner": "hdf5",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1038440,
+      "sha256": "d85f0b330b039d817619a68f4353385f45116b7bf6777bc1f8fd3fd96f189b52",
+      "entries": [
+        "/usr/bin/h5_api_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/testhdf5",
+      "owner": "hdf5",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 2280584,
+      "sha256": "88e121103cdb249f0ed456cddfc5021c8b9f70f87c8025ff6c09b2e4802f6639",
+      "entries": [
+        "/usr/bin/testhdf5"
+      ]
+    },
+    {
+      "path": "/usr/lib64/libhdf5_test.so",
+      "owner": "hdf5-devel",
+      "rpm_mode": 41471,
+      "role": "symlink",
+      "bytes": 96624,
+      "sha256": "adfb8e184d18eb1cccc46c98025f31ffc7ab3368859a27ea408f84f9e5e5b6ae",
+      "target": "libhdf5_test.so.320"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_test.so.320",
+      "owner": "hdf5",
+      "rpm_mode": 41471,
+      "role": "symlink",
+      "bytes": 96624,
+      "sha256": "adfb8e184d18eb1cccc46c98025f31ffc7ab3368859a27ea408f84f9e5e5b6ae",
+      "target": "libhdf5_test.so.320.2.0"
+    },
+    {
+      "path": "/usr/lib64/libhdf5_test.so.320.2.0",
+      "owner": "hdf5",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 96624,
+      "sha256": "adfb8e184d18eb1cccc46c98025f31ffc7ab3368859a27ea408f84f9e5e5b6ae"
+    }
+  ],
+  "entries": [
+    {
+      "name": "/usr/bin/h5_api_test",
+      "path": "/usr/bin/h5_api_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/h5_api_test"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    },
+    {
+      "name": "/usr/bin/testhdf5",
+      "path": "/usr/bin/testhdf5",
+      "kind": "native",
+      "command": [
+        "/usr/bin/testhdf5"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    }
+  ]
+}

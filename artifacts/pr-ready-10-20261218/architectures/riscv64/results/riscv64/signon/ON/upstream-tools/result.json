@@ -1,0 +1,1084 @@
+{
+  "package": "signon",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/signon/riscv64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "signon",
+      "version": "8.61",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "8897ae631b68d867b7011f815584eb95a750d4683a7cdd942415b014d3025e7c",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/signon/riscv64-tests-on/rpms/signon-8.61-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "signon-8.61-3.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "name": "signon-devel",
+      "version": "8.61",
+      "release": "3.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "7c1035b9df197788ddba7405e395bde3af1f4d7c567e9de17bb3ddf4a61f2391",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/signon/riscv64-tests-on/rpms/signon-devel-8.61-3.1.nor.it20261201on.riscv64.rpm",
+      "file": "signon-devel-8.61-3.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/signon-8.61-3.1.nor.it20261201on.riscv64.rpm",
+        "/bundle/rpms/signon-devel-8.61-3.1.nor.it20261201on.riscv64.rpm",
+        "dbus-tools",
+        "gcc-c++",
+        "make",
+        "qt6-qtbase-devel",
+        "pkgconf-pkg-config"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 98.167,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "test-prerequisites-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--whatprovides",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "dbus-tools",
+        "gcc-c++",
+        "make",
+        "qt6-qtbase-devel",
+        "pkgconf-pkg-config"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "test-prerequisites-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "signon",
+        "signon-devel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.67,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib64/signon/libsignon-mock-ac.so",
+        "/usr/lib64/signon/libsignon-qt-tests",
+        "/usr/lib64/signon/signon-passwordplugin-tests",
+        "/usr/lib64/signon/tst_access_control",
+        "/usr/lib64/signon/tst_access_control_manager",
+        "/usr/lib64/signon/tst_access_control_manager_helper",
+        "/usr/lib64/signon/tst_database",
+        "/usr/lib64/signon/tst_pluginproxy",
+        "/usr/lib64/signon/tst_timeouts"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "signon",
+        "signon-devel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL(\"libsignon-qt6.so.1\"); print(\"signon Qt6 library load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib64/signon/libsignon-mock-ac.so",
+        "/usr/lib64/signon/libsignon-qt-tests",
+        "/usr/lib64/signon/libssotest2plugin.so",
+        "/usr/lib64/signon/libssotestplugin.so",
+        "/usr/lib64/signon/signon-passwordplugin-tests",
+        "/usr/lib64/signon/tst_access_control",
+        "/usr/lib64/signon/tst_access_control_manager",
+        "/usr/lib64/signon/tst_access_control_manager_helper",
+        "/usr/lib64/signon/tst_database",
+        "/usr/lib64/signon/tst_pluginproxy",
+        "/usr/lib64/signon/tst_timeouts"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.036,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "signon",
+        "signon-devel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "signon-upstream-helpers",
+      "command": [
+        "python3",
+        "/tmp/signon-source-fixture/prepare-in-container.py",
+        "/tmp/signon-source-fixture",
+        "/evidence/signon-fixture-build"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 19.713,
+      "log": "signon-upstream-helpers.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/libsignon-qt-tests"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 48.213,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/signon-passwordplugin-tests"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.071,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=/tmp/signon-test-fixture/extensions SSO_CONFIG_FILE_DIR=/tmp/signon-test-fixture/config SSO_PLUGINS_DIR=/usr/lib64/signon\ncd /tmp/signon-test-fixture\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_access_control"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 11.439,
+      "log": "entry-00002.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00003",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_access_control_manager"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.071,
+      "log": "entry-00003.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00004",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_access_control_manager_helper"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.071,
+      "log": "entry-00004.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00005",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_database"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 2.024,
+      "log": "entry-00005.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00006",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_pluginproxy"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 4.276,
+      "log": "entry-00006.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00007",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_timeouts"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 13.339,
+      "log": "entry-00007.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/lib64/signon/libsignon-qt-tests",
+      "path": "/usr/lib64/signon/libsignon-qt-tests",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/libsignon-qt-tests"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 48.213,
+      "log": "entry-00000.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/signon-passwordplugin-tests",
+      "path": "/usr/lib64/signon/signon-passwordplugin-tests",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/signon-passwordplugin-tests"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 1.071,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_access_control",
+      "path": "/usr/lib64/signon/tst_access_control",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=/tmp/signon-test-fixture/extensions SSO_CONFIG_FILE_DIR=/tmp/signon-test-fixture/config SSO_PLUGINS_DIR=/usr/lib64/signon\ncd /tmp/signon-test-fixture\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_access_control"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 11.439,
+      "log": "entry-00002.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_access_control_manager",
+      "path": "/usr/lib64/signon/tst_access_control_manager",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_access_control_manager"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 1.071,
+      "log": "entry-00003.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_access_control_manager_helper",
+      "path": "/usr/lib64/signon/tst_access_control_manager_helper",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_access_control_manager_helper"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 1.071,
+      "log": "entry-00004.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_database",
+      "path": "/usr/lib64/signon/tst_database",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_database"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 2.024,
+      "log": "entry-00005.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_pluginproxy",
+      "path": "/usr/lib64/signon/tst_pluginproxy",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_pluginproxy"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 4.276,
+      "log": "entry-00006.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_timeouts",
+      "path": "/usr/lib64/signon/tst_timeouts",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_timeouts"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 13.339,
+      "log": "entry-00007.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    }
+  ],
+  "started_at": "2026-12-17T02:11:27+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "c70305d339ae8fa21040ce476a185c6ccb1343894fe0448942d987300c1fe85f",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/lib64/signon/libsignon-mock-ac.so",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 27936,
+      "sha256": "7e4c285e9ae89c7dc3178ea317370a6d2e0e96d5be5d0796ad7a392f60446634"
+    },
+    {
+      "path": "/usr/lib64/signon/libsignon-qt-tests",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 161200,
+      "sha256": "2e57e62712397bb1e7aa2dd997534d5e4edb33afd4faf29db2cff39c0ee6d0dd",
+      "entries": [
+        "/usr/lib64/signon/libsignon-qt-tests"
+      ]
+    },
+    {
+      "path": "/usr/lib64/signon/libssotest2plugin.so",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 93624,
+      "sha256": "dec5ab251c44e3b6e389e1ae776f3889053993f4744c196448c8b586bd875cc4"
+    },
+    {
+      "path": "/usr/lib64/signon/libssotestplugin.so",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 44320,
+      "sha256": "8291b328c9533f83d70483956d5ee8b6adbb7dcf0bf5fb807f4cd714b13fab3c"
+    },
+    {
+      "path": "/usr/lib64/signon/signon-passwordplugin-tests",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 61296,
+      "sha256": "3b2292391f0874374cd11a11c5a59264f0bd5653d0bdf53a7c84d72a79b493af",
+      "entries": [
+        "/usr/lib64/signon/signon-passwordplugin-tests"
+      ]
+    },
+    {
+      "path": "/usr/lib64/signon/tst_access_control",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 40496,
+      "sha256": "74fb0c0be62533a30f29088d01bdd5c5943834eb79f083b7f84ca24fbd272b92",
+      "entries": [
+        "/usr/lib64/signon/tst_access_control"
+      ]
+    },
+    {
+      "path": "/usr/lib64/signon/tst_access_control_manager",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 19512,
+      "sha256": "dc9b43508aa4895c84a4f782587ff451f469f4494f72ba5df227bd11f8ba7d10",
+      "entries": [
+        "/usr/lib64/signon/tst_access_control_manager"
+      ]
+    },
+    {
+      "path": "/usr/lib64/signon/tst_access_control_manager_helper",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 48528,
+      "sha256": "c2a5a2c76419b086a01df0483e661f50807e5e00bd6054fba991113eced4b765",
+      "entries": [
+        "/usr/lib64/signon/tst_access_control_manager_helper"
+      ]
+    },
+    {
+      "path": "/usr/lib64/signon/tst_database",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 197416,
+      "sha256": "28a74f088155e98752fc5579eee4e353da0e9db9fbbd46cfa860445664351ca8",
+      "entries": [
+        "/usr/lib64/signon/tst_database"
+      ]
+    },
+    {
+      "path": "/usr/lib64/signon/tst_pluginproxy",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 99000,
+      "sha256": "c524075925bd470be82948960f1a2f9bda9bda5b11a9b5e277f42d2b51d09b17",
+      "entries": [
+        "/usr/lib64/signon/tst_pluginproxy"
+      ]
+    },
+    {
+      "path": "/usr/lib64/signon/tst_timeouts",
+      "owner": "signon",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 40488,
+      "sha256": "8986751e81f9a7051960361667417fe625a4f7430615e1481242fd88b5da2346",
+      "entries": [
+        "/usr/lib64/signon/tst_timeouts"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/lib64/signon/libsignon-qt-tests",
+      "path": "/usr/lib64/signon/libsignon-qt-tests",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/libsignon-qt-tests"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 48.213,
+      "log": "entry-00000.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/signon-passwordplugin-tests",
+      "path": "/usr/lib64/signon/signon-passwordplugin-tests",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/signon-passwordplugin-tests"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 1.071,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_access_control",
+      "path": "/usr/lib64/signon/tst_access_control",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=/tmp/signon-test-fixture/extensions SSO_CONFIG_FILE_DIR=/tmp/signon-test-fixture/config SSO_PLUGINS_DIR=/usr/lib64/signon\ncd /tmp/signon-test-fixture\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_access_control"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 11.439,
+      "log": "entry-00002.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_access_control_manager",
+      "path": "/usr/lib64/signon/tst_access_control_manager",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_access_control_manager"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 1.071,
+      "log": "entry-00003.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_access_control_manager_helper",
+      "path": "/usr/lib64/signon/tst_access_control_manager_helper",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_access_control_manager_helper"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 1.071,
+      "log": "entry-00004.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_database",
+      "path": "/usr/lib64/signon/tst_database",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_database"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 2.024,
+      "log": "entry-00005.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_pluginproxy",
+      "path": "/usr/lib64/signon/tst_pluginproxy",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_pluginproxy"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 4.276,
+      "log": "entry-00006.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    },
+    {
+      "name": "/usr/lib64/signon/tst_timeouts",
+      "path": "/usr/lib64/signon/tst_timeouts",
+      "kind": "native",
+      "command": [
+        "dbus-run-session",
+        "--",
+        "sh",
+        "-c",
+        "set -eu\nexport HOME=$(mktemp -d /tmp/signon-acceptance-XXXXXX)\nexport XDG_RUNTIME_DIR=\"$HOME/runtime\" SSO_STORAGE_PATH=\"$HOME\" SSO_LOGGING_LEVEL=2 SSO_LOGGING_OUTPUT=stdout SSO_DAEMON_TIMEOUT=5 SSO_IDENTITY_TIMEOUT=5 SSO_AUTHSESSION_TIMEOUT=5 QT_QPA_PLATFORM=offscreen\numask 077\nmkdir -p \"$XDG_RUNTIME_DIR\" \"$HOME/empty-extensions\"\nchmod 0700 \"$XDG_RUNTIME_DIR\"\nexport SSO_EXTENSIONS_DIR=\"$HOME/empty-extensions\"\nsignond > \"$HOME/daemon.log\" 2>&1 & daemon=$!\ntrap 'kill \"$daemon\" 2>/dev/null || :; cat \"$HOME/daemon.log\"' EXIT\nsleep 1\n\"$@\"\n",
+        "sh",
+        "/usr/lib64/signon/tst_timeouts"
+      ],
+      "status": "PASS",
+      "prerequisites": [
+        "private D-Bus session and signond daemon; upstream SSO timeout/storage environment in a fresh per-entry HOME",
+        "test authentication plugins and identity-tool helpers must also be present for integration assertions; missing installed artifacts are recorded in output"
+      ],
+      "exit_code": 0,
+      "seconds": 13.339,
+      "log": "entry-00007.log",
+      "environment": {},
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2195136512",
+        "pids_peak": "17"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "signon_acl_fixture": {
+    "phases": [
+      {
+        "phase": "qmake-tool-version",
+        "command": [
+          "/usr/lib64/qt6/bin/qmake",
+          "-query",
+          "QT_VERSION"
+        ],
+        "exit_code": 0,
+        "log": "qmake-tool-version.log"
+      },
+      {
+        "phase": "identity-tool-qmake",
+        "command": [
+          "/usr/lib64/qt6/bin/qmake",
+          "-o",
+          "/evidence/signon-fixture-build/identity-tool/Makefile",
+          "/evidence/signon-fixture-build/identity-tool/identity-tool.pro"
+        ],
+        "exit_code": 0,
+        "log": "identity-tool-qmake.log"
+      },
+      {
+        "phase": "identity-tool-make",
+        "command": [
+          "make",
+          "-C",
+          "/evidence/signon-fixture-build/identity-tool",
+          "-j2"
+        ],
+        "exit_code": 0,
+        "log": "identity-tool-make.log"
+      },
+      {
+        "phase": "identity-ac-helper-qmake",
+        "command": [
+          "/usr/lib64/qt6/bin/qmake",
+          "-o",
+          "/evidence/signon-fixture-build/identity-ac-helper/Makefile",
+          "/evidence/signon-fixture-build/identity-ac-helper/identity-ac-helper.pro"
+        ],
+        "exit_code": 0,
+        "log": "identity-ac-helper-qmake.log"
+      },
+      {
+        "phase": "identity-ac-helper-make",
+        "command": [
+          "make",
+          "-C",
+          "/evidence/signon-fixture-build/identity-ac-helper",
+          "-j2"
+        ],
+        "exit_code": 0,
+        "log": "identity-ac-helper-make.log"
+      }
+    ],
+    "fixture_source": "3dd57c25e1bf1583b2cb857f96831e38e73d40264ff66ca43e63bb7233f76828",
+    "installed_test_or_plugin_modified": false,
+    "qmake_executable": "/usr/lib64/qt6/bin/qmake",
+    "qmake_QT_VERSION": "6.12.1",
+    "status": "PASS",
+    "helper_directory": "/tmp/signon-test-fixture",
+    "SSO_CONFIG_FILE_DIR": "/tmp/signon-test-fixture/config",
+    "SSO_EXTENSIONS_DIR": "/tmp/signon-test-fixture/extensions",
+    "SSO_PLUGINS_DIR": "/usr/lib64/signon",
+    "embedded_identity_ac_helper": "/home/abuild/rpmbuild/BUILD/signon-8.61-build/signon-8.61/tests/signond-tests/mock-ac-plugin/identity-ac-helper",
+    "compiled_helpers": [
+      {
+        "path": "/tmp/signon-test-fixture/identity-tool",
+        "sha256": "a97011e74a0f890bf570b68cd5c4bb6e92ad4cd44ce15048930c8f9359959817"
+      },
+      {
+        "path": "/tmp/signon-test-fixture/identity-ac-helper",
+        "sha256": "9f530a895ba774b5d7afaf4cc80c90782ac330af9a76a05149a356d14e1094ea"
+      }
+    ],
+    "plugin_sha256_before": "7e4c285e9ae89c7dc3178ea317370a6d2e0e96d5be5d0796ad7a392f60446634",
+    "plugin_sha256_after": "7e4c285e9ae89c7dc3178ea317370a6d2e0e96d5be5d0796ad7a392f60446634"
+  },
+  "status": "PASS_ALL_AUTOMATABLE",
+  "entry_counts": {
+    "PASS": 8
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-17T02:14:50+0000"
+}

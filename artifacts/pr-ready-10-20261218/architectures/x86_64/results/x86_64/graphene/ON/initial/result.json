@@ -1,0 +1,1984 @@
+{
+  "package": "graphene",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/graphene/x86_64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "graphene",
+      "version": "1.10.8",
+      "release": "4.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "1572bee8125fd2b7c94ba78971c8a4313d03e2b9e7b2ca09d16aef172592e91e",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/graphene/x86_64-tests-on/rpms/graphene-1.10.8-4.1.nor.it20261201on.x86_64.rpm",
+      "file": "graphene-1.10.8-4.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "name": "graphene-devel",
+      "version": "1.10.8",
+      "release": "4.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "1ba168be30f90919dc76c4671223b5abaee919ad791ea2b7a299a977f30ff9db",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/graphene/x86_64-tests-on/rpms/graphene-devel-1.10.8-4.1.nor.it20261201on.x86_64.rpm",
+      "file": "graphene-devel-1.10.8-4.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.08,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.131,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/graphene-1.10.8-4.1.nor.it20261201on.x86_64.rpm",
+        "/bundle/rpms/graphene-devel-1.10.8-4.1.nor.it20261201on.x86_64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 35.909,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "graphene",
+        "graphene-devel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.022,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.492,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.184,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/libexec/installed-tests/graphene-1.0/box",
+        "/usr/libexec/installed-tests/graphene-1.0/euler",
+        "/usr/libexec/installed-tests/graphene-1.0/frustum",
+        "/usr/libexec/installed-tests/graphene-1.0/introspection.py",
+        "/usr/libexec/installed-tests/graphene-1.0/matrix",
+        "/usr/libexec/installed-tests/graphene-1.0/plane",
+        "/usr/libexec/installed-tests/graphene-1.0/point",
+        "/usr/libexec/installed-tests/graphene-1.0/point3d",
+        "/usr/libexec/installed-tests/graphene-1.0/quad",
+        "/usr/libexec/installed-tests/graphene-1.0/quaternion",
+        "/usr/libexec/installed-tests/graphene-1.0/ray",
+        "/usr/libexec/installed-tests/graphene-1.0/rect",
+        "/usr/libexec/installed-tests/graphene-1.0/simd",
+        "/usr/libexec/installed-tests/graphene-1.0/size",
+        "/usr/libexec/installed-tests/graphene-1.0/sphere",
+        "/usr/libexec/installed-tests/graphene-1.0/triangle",
+        "/usr/libexec/installed-tests/graphene-1.0/vec2",
+        "/usr/libexec/installed-tests/graphene-1.0/vec3",
+        "/usr/libexec/installed-tests/graphene-1.0/vec4",
+        "/usr/share/installed-tests/graphene-1.0/box.test",
+        "/usr/share/installed-tests/graphene-1.0/euler.test",
+        "/usr/share/installed-tests/graphene-1.0/frustum.test",
+        "/usr/share/installed-tests/graphene-1.0/introspection.py.test",
+        "/usr/share/installed-tests/graphene-1.0/matrix.test",
+        "/usr/share/installed-tests/graphene-1.0/plane.test",
+        "/usr/share/installed-tests/graphene-1.0/point.test",
+        "/usr/share/installed-tests/graphene-1.0/point3d.test",
+        "/usr/share/installed-tests/graphene-1.0/quad.test",
+        "/usr/share/installed-tests/graphene-1.0/quaternion.test",
+        "/usr/share/installed-tests/graphene-1.0/ray.test",
+        "/usr/share/installed-tests/graphene-1.0/rect.test",
+        "/usr/share/installed-tests/graphene-1.0/simd.test",
+        "/usr/share/installed-tests/graphene-1.0/size.test",
+        "/usr/share/installed-tests/graphene-1.0/sphere.test",
+        "/usr/share/installed-tests/graphene-1.0/triangle.test",
+        "/usr/share/installed-tests/graphene-1.0/vec2.test",
+        "/usr/share/installed-tests/graphene-1.0/vec3.test",
+        "/usr/share/installed-tests/graphene-1.0/vec4.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.046,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "graphene",
+        "graphene-devel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.072,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL('/usr/lib64/libgraphene-1.0.so.0'); print(\"library load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.075,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/libexec/installed-tests/graphene-1.0/box",
+        "/usr/libexec/installed-tests/graphene-1.0/euler",
+        "/usr/libexec/installed-tests/graphene-1.0/frustum",
+        "/usr/libexec/installed-tests/graphene-1.0/introspection.py",
+        "/usr/libexec/installed-tests/graphene-1.0/matrix",
+        "/usr/libexec/installed-tests/graphene-1.0/plane",
+        "/usr/libexec/installed-tests/graphene-1.0/point",
+        "/usr/libexec/installed-tests/graphene-1.0/point3d",
+        "/usr/libexec/installed-tests/graphene-1.0/quad",
+        "/usr/libexec/installed-tests/graphene-1.0/quaternion",
+        "/usr/libexec/installed-tests/graphene-1.0/ray",
+        "/usr/libexec/installed-tests/graphene-1.0/rect",
+        "/usr/libexec/installed-tests/graphene-1.0/simd",
+        "/usr/libexec/installed-tests/graphene-1.0/size",
+        "/usr/libexec/installed-tests/graphene-1.0/sphere",
+        "/usr/libexec/installed-tests/graphene-1.0/triangle",
+        "/usr/libexec/installed-tests/graphene-1.0/vec2",
+        "/usr/libexec/installed-tests/graphene-1.0/vec3",
+        "/usr/libexec/installed-tests/graphene-1.0/vec4",
+        "/usr/share/installed-tests/graphene-1.0/box.test",
+        "/usr/share/installed-tests/graphene-1.0/euler.test",
+        "/usr/share/installed-tests/graphene-1.0/frustum.test",
+        "/usr/share/installed-tests/graphene-1.0/introspection.py.test",
+        "/usr/share/installed-tests/graphene-1.0/matrix.test",
+        "/usr/share/installed-tests/graphene-1.0/plane.test",
+        "/usr/share/installed-tests/graphene-1.0/point.test",
+        "/usr/share/installed-tests/graphene-1.0/point3d.test",
+        "/usr/share/installed-tests/graphene-1.0/quad.test",
+        "/usr/share/installed-tests/graphene-1.0/quaternion.test",
+        "/usr/share/installed-tests/graphene-1.0/ray.test",
+        "/usr/share/installed-tests/graphene-1.0/rect.test",
+        "/usr/share/installed-tests/graphene-1.0/simd.test",
+        "/usr/share/installed-tests/graphene-1.0/size.test",
+        "/usr/share/installed-tests/graphene-1.0/sphere.test",
+        "/usr/share/installed-tests/graphene-1.0/triangle.test",
+        "/usr/share/installed-tests/graphene-1.0/vec2.test",
+        "/usr/share/installed-tests/graphene-1.0/vec3.test",
+        "/usr/share/installed-tests/graphene-1.0/vec4.test"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.039,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "graphene",
+        "graphene-devel"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.072,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/box"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.015,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/euler"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.011,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/frustum"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.013,
+      "log": "entry-00002.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00003",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/introspection.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.381,
+      "log": "entry-00003.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00004",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/matrix"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.015,
+      "log": "entry-00004.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00005",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/plane"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.012,
+      "log": "entry-00005.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00006",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/point"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.017,
+      "log": "entry-00006.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00007",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/point3d"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.014,
+      "log": "entry-00007.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00008",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/quad"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.018,
+      "log": "entry-00008.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00009",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/quaternion"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.016,
+      "log": "entry-00009.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00010",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/ray"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.016,
+      "log": "entry-00010.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00011",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/rect"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.014,
+      "log": "entry-00011.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00012",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/simd"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.013,
+      "log": "entry-00012.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00013",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/size"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.017,
+      "log": "entry-00013.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00014",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/sphere"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.008,
+      "log": "entry-00014.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00015",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/triangle"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.016,
+      "log": "entry-00015.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00016",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/vec2"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.024,
+      "log": "entry-00016.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00017",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/vec3"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.014,
+      "log": "entry-00017.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00018",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/vec4"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.013,
+      "log": "entry-00018.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/box.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/box.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/box"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/box",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/euler.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/euler.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/euler"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/euler",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.011,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/frustum.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/frustum.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/frustum"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/frustum",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/introspection.py.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/introspection.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/introspection.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/introspection.py",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.381,
+      "log": "entry-00003.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/matrix.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/matrix.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/matrix"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/matrix",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00004.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/plane.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/plane.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/plane"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/plane",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.012,
+      "log": "entry-00005.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/point.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/point.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/point"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/point",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.017,
+      "log": "entry-00006.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/point3d.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/point3d.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/point3d"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/point3d",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00007.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/quad.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/quad.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/quad"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/quad",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.018,
+      "log": "entry-00008.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/quaternion.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/quaternion.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/quaternion"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/quaternion",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00009.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/ray.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/ray.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/ray"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/ray",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00010.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/rect.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/rect.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/rect"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/rect",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00011.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/simd.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/simd.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/simd"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/simd",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00012.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/size.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/size.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/size"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/size",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.017,
+      "log": "entry-00013.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/sphere.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/sphere.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/sphere"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/sphere",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.008,
+      "log": "entry-00014.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/triangle.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/triangle.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/triangle"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/triangle",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00015.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/vec2.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/vec2.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/vec2"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/vec2",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00016.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/vec3.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/vec3.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/vec3"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/vec3",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00017.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/vec4.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/vec4.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/vec4"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/vec4",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00018.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    }
+  ],
+  "started_at": "2026-12-16T16:13:12+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "44b5f1fd92b192d1340f0a6f1f3f06e66e883c0b6e7bfb0c3896458c7d33b286",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": "0x15ad",
+      "driver": "vmwgfx",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/box",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 47488,
+      "sha256": "bfbec7124fcca53472aa7954187b0bbacb51e9f479614823344eb21a0e37c80e",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/box.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/euler",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 35200,
+      "sha256": "95b31c532820c2ebb2eeb0d0e2d0ae2406175189db05bed2c897ab6279f3422d",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/euler.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/frustum",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 39304,
+      "sha256": "b3a635b4365927e7c01458e95a2db9c4bade2e68b1faa69ef71b9539d626e629",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/frustum.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/introspection.py",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 2673,
+      "sha256": "b4966222b005d8aa1dd72d3875f1b88b76e78287b1a35c16415dc92abbd12248",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/introspection.py.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/matrix",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 59776,
+      "sha256": "640bf9b9ba68434b6655fa2588c6907de4e6255a3156f94bb6a8537774f27d5e",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/matrix.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/plane",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 35200,
+      "sha256": "95593a3080230d2a04b1e5afebd5db1e171818c9bc2a81ae2f34219b5329fb15",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/plane.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/point",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 39296,
+      "sha256": "78d82661997562ac0cd8dfb027b9ae570d573b0f8e65e08171daad07567c81b6",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/point.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/point3d",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 43400,
+      "sha256": "354d9514d820f92e5442f6f3b1f1f56b826dc91001037c0e028d0b1a2560dbcb",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/point3d.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/quad",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 35200,
+      "sha256": "f1010fdb21b1d4ab266f7aa06e15b3c17a00a330556bc7aaa47be7fe7928bf47",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/quad.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/quaternion",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 43400,
+      "sha256": "3b938f9145d8608dc6dc43e2f3d5284e24b8381311a330c7c8d63eb635ebffe6",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/quaternion.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/ray",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 43392,
+      "sha256": "b3cd95bc9e4b11e758ff3a094704ba639ddcffd0cf535258f0f51d003c790d35",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/ray.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/rect",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 47488,
+      "sha256": "528025bdead3c646c532744581d9fd66a44bee0c451c59e9e68f3ae8321a2ec4",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/rect.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/simd",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 43392,
+      "sha256": "d1078d50eaec342e3457dc407201776a8ec6ee8ab5a0ad6a3a168a75f4659b2d",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/simd.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/size",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 35200,
+      "sha256": "2f3128f8443e4a3dfdd79f08c5cc83093406b1ceff6706ac0424597a18ea209a",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/size.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/sphere",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 39296,
+      "sha256": "5e4161022018dcb5a0bdc6a29e50272eac0f8a94ecb999764f2c0cabcd23bcd3",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/sphere.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/triangle",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 47496,
+      "sha256": "1b17e180eaf51abbdfe5360f10caef872336fa8bbf32db2ab8322e829621a50d",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/triangle.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/vec2",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 43392,
+      "sha256": "09cd519020a33a7f0f72274adc6fdb640929c3c3774b9a498f6c0c887e1ea71f",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/vec2.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/vec3",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 47488,
+      "sha256": "d9c01bdd68591316963a58c5583c5ddbc8120557ac4102d6fc2a551c8350ed54",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/vec3.test"
+      ]
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/vec4",
+      "owner": "graphene-devel",
+      "rpm_mode": 33261,
+      "role": "descriptor-program",
+      "bytes": 47488,
+      "sha256": "e7ee4a79c62e203db7124323421b5fb997b2fbe415de1f4b81daff6fd36e198c",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/vec4.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/box.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 106,
+      "sha256": "a9ba65a281a32ea3839c6ba7755f4e8e10df4e7cae1d65e3431d59af69e88c5d",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/box.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/euler.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 108,
+      "sha256": "23166accfc26dd25a7a92d35f8d1c928c3b1335e372145a9d9948d355af3ae5c",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/euler.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/frustum.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 110,
+      "sha256": "790cd020c62f3caba6c0e1032ed3b7cb879fd971d1dc8b23f5ae1aa780c1b4bb",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/frustum.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/introspection.py.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 119,
+      "sha256": "f825661745d86b94ccd0271abca1934c4e730d3dc4da1d61838ad39d5167712b",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/introspection.py.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/matrix.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 109,
+      "sha256": "d865ad659a003561b5a31e1f625310dc9d6a1d3aefd0f4ba2cb7a9eb2d206e94",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/matrix.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/plane.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 108,
+      "sha256": "b3da02cca823e0b3f0616cab6269aba2b0ffc1d02989c5e4e6fca44781fe097b",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/plane.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/point.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 108,
+      "sha256": "03b7d4a5bc58ef1d8b44d8eda6dca2bd0f6fe1882792d6ca99c6faa2dde27936",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/point.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/point3d.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 110,
+      "sha256": "a3e967ba4a4088c470646821fcd3459080773ebe66121dbbd7d8917e7a13e70f",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/point3d.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/quad.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 107,
+      "sha256": "d19d05ee38862a69134839b3220fb47116ad05fa6b6489396b288e551d14e538",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/quad.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/quaternion.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 113,
+      "sha256": "35c6e7dc9b39868a8e93127b5e434af48a9b60355cf61069745cfae4ab31134f",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/quaternion.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/ray.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 106,
+      "sha256": "964fe30135b9d6cd8aae33c66b0ec313868fa0a92078b1dd81f09bbd4f78e142",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/ray.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/rect.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 107,
+      "sha256": "b08c47a2d7e598e5afa3e0421970505fcacf20326d7a9d76f3910f90921b9f9a",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/rect.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/simd.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 107,
+      "sha256": "db1245bc733e5a8512faf5df2cd2b1af41dc79819d273e5f473c911c57e78dab",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/simd.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/size.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 107,
+      "sha256": "e5268be4a5a346a48339db92a9d912e3a73e3e1c21b76de71653b55040570c67",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/size.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/sphere.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 109,
+      "sha256": "5d1471cd9b267343e848a1f02c4739f3ca92fa6ccf592f41505f8146625fbb03",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/sphere.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/triangle.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 111,
+      "sha256": "a842e961746683a7b309d05fd1fb804a30138659d7b922ef17f63f510f1f5ea4",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/triangle.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/vec2.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 107,
+      "sha256": "26d2ed5b672266ba32fe92c6842d4840cdda86635c16d94836af2460a852f51e",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/vec2.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/vec3.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 107,
+      "sha256": "418b74addfef78dc92cdb4dad5fe165fe1789ad65a8ee7bcaf2ffdd9fa6b934d",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/vec3.test"
+      ]
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/vec4.test",
+      "owner": "graphene-devel",
+      "rpm_mode": 33188,
+      "role": "descriptor",
+      "bytes": 107,
+      "sha256": "66e8f3e41a92172f83cb726a9dbd7e5acd67a796e1f027bfc7f2df8027a35ecf",
+      "entries": [
+        "/usr/share/installed-tests/graphene-1.0/vec4.test"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/box.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/box.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/box"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/box",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00000.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/euler.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/euler.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/euler"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/euler",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.011,
+      "log": "entry-00001.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/frustum.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/frustum.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/frustum"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/frustum",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00002.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/introspection.py.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/introspection.py.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/introspection.py"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/introspection.py",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.381,
+      "log": "entry-00003.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/matrix.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/matrix.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/matrix"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/matrix",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.015,
+      "log": "entry-00004.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/plane.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/plane.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/plane"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/plane",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.012,
+      "log": "entry-00005.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/point.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/point.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/point"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/point",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.017,
+      "log": "entry-00006.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/point3d.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/point3d.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/point3d"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/point3d",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00007.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/quad.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/quad.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/quad"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/quad",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.018,
+      "log": "entry-00008.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/quaternion.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/quaternion.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/quaternion"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/quaternion",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00009.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/ray.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/ray.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/ray"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/ray",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00010.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/rect.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/rect.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/rect"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/rect",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00011.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/simd.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/simd.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/simd"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/simd",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00012.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/size.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/size.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/size"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/size",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.017,
+      "log": "entry-00013.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/sphere.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/sphere.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/sphere"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/sphere",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.008,
+      "log": "entry-00014.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/triangle.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/triangle.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/triangle"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/triangle",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00015.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/vec2.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/vec2.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/vec2"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/vec2",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00016.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/vec3.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/vec3.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/vec3"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/vec3",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.014,
+      "log": "entry-00017.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/share/installed-tests/graphene-1.0/vec4.test",
+      "path": "/usr/share/installed-tests/graphene-1.0/vec4.test",
+      "kind": "installed-test-descriptor",
+      "command": [
+        "/usr/libexec/installed-tests/graphene-1.0/vec4"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "environment": {
+        "MUTEST_OUTPUT": "tap"
+      },
+      "descriptor": {
+        "type": "session",
+        "exec": "/usr/libexec/installed-tests/graphene-1.0/vec4",
+        "testenvironment": "MUTEST_OUTPUT=tap;"
+      },
+      "exit_code": 0,
+      "seconds": 0.013,
+      "log": "entry-00018.log",
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "537784320",
+        "pids_peak": "9"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "status": "PASS_ALL_AUTOMATABLE",
+  "entry_counts": {
+    "PASS": 19
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-16T16:13:50+0000"
+}

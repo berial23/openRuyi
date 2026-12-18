@@ -1,0 +1,710 @@
+{
+  "package": "graphene",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/builds/graphene/x86_64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "graphene",
+    "source_revision": "4",
+    "raw_srcmd5": "a21c0826caaa889289b86c4618eb3e21",
+    "expanded_srcmd5": "3cb2319846157568422774cf3f0da217",
+    "spec_sha256": "e41aa0b5d383c8f9001e17d14dc701a4fefd866a2ff80c4569edbf86ab4f1afd",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "a21c0826caaa889289b86c4618eb3e21"
+    }
+  },
+  "source_gate": {
+    "package": "graphene",
+    "validation_only": false,
+    "currentbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "currenthead": "db1cd778e8f91e3ce8499223e8a3ecc377ea52ec",
+    "testedhead": "db1cd778e8f91e3ce8499223e8a3ecc377ea52ec",
+    "testedbase": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "testedtree": "dada560317df15ee2bc7bb0444da80edbbbb6f7a",
+    "spec_sha256": "e41aa0b5d383c8f9001e17d14dc701a4fefd866a2ff80c4569edbf86ab4f1afd",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/unsubmitted-installed-tests-20261216/ready/graphene/submission.json",
+    "currenttree": "dada560317df15ee2bc7bb0444da80edbbbb6f7a",
+    "gate_status": "fresh-live-refs-input-identical",
+    "rebase_required": false
+  },
+  "rpms": [
+    {
+      "name": "graphene",
+      "version": "1.10.8",
+      "release": "4.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "1572bee8125fd2b7c94ba78971c8a4313d03e2b9e7b2ca09d16aef172592e91e",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/graphene/x86_64-tests-on/rpms/graphene-1.10.8-4.1.nor.it20261201on.x86_64.rpm",
+      "file": "graphene-1.10.8-4.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "name": "graphene-devel",
+      "version": "1.10.8",
+      "release": "4.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "1ba168be30f90919dc76c4671223b5abaee919ad791ea2b7a299a977f30ff9db",
+      "rpm": "build/installed-tests-24-validation-20261217/builds/graphene/x86_64-tests-on/rpms/graphene-devel-1.10.8-4.1.nor.it20261201on.x86_64.rpm",
+      "file": "graphene-devel-1.10.8-4.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "baseline_sha256": "07c12ae1fd2d4968d5c6aed89543fdfe77be7f633a633bcec3f3c2ea9fbc52b3",
+  "test_payload": [
+    "/usr/libexec/installed-tests/graphene-1.0/box",
+    "/usr/libexec/installed-tests/graphene-1.0/euler",
+    "/usr/libexec/installed-tests/graphene-1.0/frustum",
+    "/usr/libexec/installed-tests/graphene-1.0/introspection.py",
+    "/usr/libexec/installed-tests/graphene-1.0/matrix",
+    "/usr/libexec/installed-tests/graphene-1.0/plane",
+    "/usr/libexec/installed-tests/graphene-1.0/point",
+    "/usr/libexec/installed-tests/graphene-1.0/point3d",
+    "/usr/libexec/installed-tests/graphene-1.0/quad",
+    "/usr/libexec/installed-tests/graphene-1.0/quaternion",
+    "/usr/libexec/installed-tests/graphene-1.0/ray",
+    "/usr/libexec/installed-tests/graphene-1.0/rect",
+    "/usr/libexec/installed-tests/graphene-1.0/simd",
+    "/usr/libexec/installed-tests/graphene-1.0/size",
+    "/usr/libexec/installed-tests/graphene-1.0/sphere",
+    "/usr/libexec/installed-tests/graphene-1.0/triangle",
+    "/usr/libexec/installed-tests/graphene-1.0/vec2",
+    "/usr/libexec/installed-tests/graphene-1.0/vec3",
+    "/usr/libexec/installed-tests/graphene-1.0/vec4",
+    "/usr/share/installed-tests/graphene-1.0/box.test",
+    "/usr/share/installed-tests/graphene-1.0/euler.test",
+    "/usr/share/installed-tests/graphene-1.0/frustum.test",
+    "/usr/share/installed-tests/graphene-1.0/introspection.py.test",
+    "/usr/share/installed-tests/graphene-1.0/matrix.test",
+    "/usr/share/installed-tests/graphene-1.0/plane.test",
+    "/usr/share/installed-tests/graphene-1.0/point.test",
+    "/usr/share/installed-tests/graphene-1.0/point3d.test",
+    "/usr/share/installed-tests/graphene-1.0/quad.test",
+    "/usr/share/installed-tests/graphene-1.0/quaternion.test",
+    "/usr/share/installed-tests/graphene-1.0/ray.test",
+    "/usr/share/installed-tests/graphene-1.0/rect.test",
+    "/usr/share/installed-tests/graphene-1.0/simd.test",
+    "/usr/share/installed-tests/graphene-1.0/size.test",
+    "/usr/share/installed-tests/graphene-1.0/sphere.test",
+    "/usr/share/installed-tests/graphene-1.0/triangle.test",
+    "/usr/share/installed-tests/graphene-1.0/vec2.test",
+    "/usr/share/installed-tests/graphene-1.0/vec3.test",
+    "/usr/share/installed-tests/graphene-1.0/vec4.test"
+  ],
+  "test_owners": {
+    "/usr/libexec/installed-tests/graphene-1.0/box": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/euler": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/frustum": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/introspection.py": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/matrix": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/plane": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/point": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/point3d": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/quad": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/quaternion": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/ray": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/rect": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/simd": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/size": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/sphere": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/triangle": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/vec2": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/vec3": "graphene-devel",
+    "/usr/libexec/installed-tests/graphene-1.0/vec4": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/box.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/euler.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/frustum.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/introspection.py.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/matrix.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/plane.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/point.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/point3d.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/quad.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/quaternion.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/ray.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/rect.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/simd.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/size.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/sphere.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/triangle.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/vec2.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/vec3.test": "graphene-devel",
+    "/usr/share/installed-tests/graphene-1.0/vec4.test": "graphene-devel"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/77/b5c939588a91face1dc77fbed4bc7b0b2f813f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene"
+    },
+    {
+      "path": "/usr/lib64/girepository-1.0/Graphene-1.0.typelib",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene"
+    },
+    {
+      "path": "/usr/lib64/libgraphene-1.0.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene"
+    },
+    {
+      "path": "/usr/lib64/libgraphene-1.0.so.0.1000.8",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene"
+    },
+    {
+      "path": "/usr/share/doc/graphene/README.md",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene"
+    },
+    {
+      "path": "/usr/share/licenses/graphene/LICENSE.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-box.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-euler.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-frustum.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-gobject.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-macros.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-matrix.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-plane.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-point.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-point3d.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-quad.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-quaternion.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-ray.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-rect.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-simd4f.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-simd4x4f.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-size.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-sphere.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-triangle.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-types.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-vec2.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-vec3.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-vec4.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-version-macros.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene-version.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/include/graphene-1.0/graphene.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/00/a9577b36e6205f694df56d524a8fbd9790cea7",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/14/03f5e5c800e82bd4af59c53accb7fdc6616436",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/1d/d7ab91100bb7f8c83f817bcc774aca7ec575f6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/1f/279bf7e3bdb80a0a38aeadf115a8c524facddb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/29/a6a694024d7caf7c2f29904617aeee17366c90",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/4b/1472bb7686c2c9f86eb1c775c1cf1fcda6bed6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/66/e4ca82c5a88ed71a27e2a729be28be76d9d37b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/7d/6d5c2916c8c97063f956ea774ecb1b52ece28b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/85/f1fa97f7ec37ab876d2cba21bafc0eb7964069",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/8c/ae5e62efebef3812b951636b1826a3aa314f90",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/96/16346cb481e71969e9fa640cd16b0620a76356",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/a8/631b20b332ec39677711fd35e87fb7ae934ffe",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/aa/99e39a8964f521ecce2b5e9bc1e6c9732261a9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/c3/456b996bff8e77338e2a18300a812da27116e4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/c4/73e005269e43ec72806c386ee4037694435a93",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/c9/43521f8a7de15701d5154def3386e4973256c9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/dd/495727ed82409115e0f3e559606e0b4e191738",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib/.build-id/eb/418feb2e28d4d1dffcb07ad61b6dd77af02454",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib64/graphene-1.0/include/graphene-config.h",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib64/libgraphene-1.0.so",
+      "mode": 41471,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/graphene-1.0.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/lib64/pkgconfig/graphene-gobject-1.0.pc",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/box",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/euler",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/frustum",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/introspection.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/matrix",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/plane",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/point",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/point3d",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/quad",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/quaternion",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/ray",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/rect",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/simd",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/size",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/sphere",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/triangle",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/vec2",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/vec3",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/libexec/installed-tests/graphene-1.0/vec4",
+      "mode": 33261,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/gir-1.0/Graphene-1.0.gir",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/box.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/euler.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/frustum.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/introspection.py.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/matrix.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/plane.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/point.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/point3d.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/quad.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/quaternion.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/ray.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/rect.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/simd.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/size.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/sphere.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/triangle.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/vec2.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/vec3.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/installed-tests/graphene-1.0/vec4.test",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    },
+    {
+      "path": "/usr/share/licenses/graphene-devel/LICENSE.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "graphene-devel"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "smoke_library": "/usr/lib64/libgraphene-1.0.so.0",
+  "bundle_file_manifest": []
+}

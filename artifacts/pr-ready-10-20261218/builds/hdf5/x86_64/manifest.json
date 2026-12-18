@@ -1,0 +1,1539 @@
+{
+  "package": "hdf5",
+  "base_package": "hdf5",
+  "repository": "x86_64",
+  "arch": "x86_64",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "code": "succeeded",
+  "details": null,
+  "observed_at_utc": "2026-12-16T16:06:00.477639+00:00",
+  "extra_flavor": false,
+  "files": [
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64/buildinfo.xml",
+      "bytes": 30254,
+      "sha256": "059eebe8aa1ce7a187f3a1dbe340a3cf6c28c3780c9b6c237c02308243cc2595",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/_buildinfo"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64/buildenv.txt",
+      "bytes": 27203,
+      "sha256": "8c6755a6d3e5de0e809064b9aeeedb2832f406447bb4f97f318f80fff91847aa",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/_buildenv"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64/history.xml",
+      "bytes": 152,
+      "sha256": "64eb4891d23028de8d3a1e4456dc4163a5d6c4f91c8a6a0df2a33bcb27b87c34",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/_history?limit=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64/statistics.xml",
+      "bytes": 821,
+      "sha256": "35d09234845ea0aaea753d39724ee3be22e991c17b464def19f6de27876c53eb",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/_statistics"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64/build.log",
+      "bytes": 3620404,
+      "sha256": "c345a4075370596f91e836615c89373c8b0ef1b6619335ff1612c1b411f7c4a0",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/_log?nostream=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64/rpms/hdf5-2.2.0-5.1.nor.it20261201off.x86_64.rpm",
+      "bytes": 2687454,
+      "sha256": "28472377d10ada7fa90b2b1d98e01fd44ce95833647d309a2d2b52e350dbd190",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/hdf5-2.2.0-5.1.nor.it20261201off.x86_64.rpm"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64/rpms/hdf5-devel-2.2.0-5.1.nor.it20261201off.x86_64.rpm",
+      "bytes": 449554,
+      "sha256": "0c6bc18e748900fffb1a40409749be7b6cc717a0d28c626187d4091567882d38",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/hdf5-devel-2.2.0-5.1.nor.it20261201off.x86_64.rpm"
+    }
+  ],
+  "submission": {
+    "package": "hdf5",
+    "branch": "installed-tests/hdf5",
+    "previous_base": "b030eec1836d4133a5231b66971cfc898f38ce17",
+    "previous_head": "7bf8ea77ff9ad776c29108ae857282de80b8289f",
+    "expected_fork_head": "7bf8ea77ff9ad776c29108ae857282de80b8289f",
+    "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "old_package_tree": "8cbac377b05410ff564c0ab8fc0155410261d868",
+    "clone": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/large_packages/repo",
+    "live_main_and_fork_refs_verified": true,
+    "commit": "70088c81e7f882ca0e82302a00f95b0a8f504655",
+    "package_tree": "8cbac377b05410ff564c0ab8fc0155410261d868",
+    "single_commit": true,
+    "already_upstream": false,
+    "real_native_git_rebase_completed": true,
+    "human_DCO_present": false,
+    "human_DCO_required_before_PR": true,
+    "recipe_bytes_unchanged": true,
+    "upstream_package_changed": false,
+    "spec_sha256": "9f6caab8211d8e16db9a274032e26b93bad002a3e23f9b1989854fbf90064b85",
+    "version": "2.2.0",
+    "files": [
+      {
+        "name": "hdf5.spec",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/hdf5/inputs/hdf5.spec",
+        "sha256": "9f6caab8211d8e16db9a274032e26b93bad002a3e23f9b1989854fbf90064b85",
+        "md5": "fb4fe5d143d7729af68fca8846c8190d",
+        "origin": "Git"
+      },
+      {
+        "name": "_service",
+        "path": "build/unsubmitted-installed-tests-20261216/ready/hdf5/inputs/_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5",
+        "md5": "2ec171a0c02fb8d86db7d66650a05c97",
+        "origin": "established OBS RemoteAsset service"
+      }
+    ],
+    "format_review": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/large_packages/hdf5/format-review.json",
+    "format_changes_required": false,
+    "precommit_passed": true,
+    "precommit_log": "build/unsubmitted-installed-tests-20261216/lanes/large_packages/hdf5/precommit.log",
+    "project": "home:berial:installed-tests-20261126",
+    "matrix": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on"
+      }
+    ],
+    "source_or_SPEC_content_changes": false,
+    "author_and_message_preserved": true,
+    "human_DCO_preserved": false,
+    "status": "reviewed-frozen-awaiting-fork-publication",
+    "clone_path": "/Users/berial/projects/\u9879\u76ee/\u5f00\u6e90\u4e4b\u590f/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/large_packages/repo",
+    "old_fork_head": "7bf8ea77ff9ad776c29108ae857282de80b8289f",
+    "head": "70088c81e7f882ca0e82302a00f95b0a8f504655",
+    "published": true,
+    "push_verified": true,
+    "publication": {
+      "package": "hdf5",
+      "base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+      "native_rebase_head": "70088c81e7f882ca0e82302a00f95b0a8f504655",
+      "head": "70088c81e7f882ca0e82302a00f95b0a8f504655",
+      "expected_old": "7bf8ea77ff9ad776c29108ae857282de80b8289f",
+      "published": true,
+      "method": "Git Data objects + atomic GraphQL beforeOid lease",
+      "entire_tree_identical_to_native_rebase": true,
+      "author_and_message_preserved": true
+    },
+    "validation_only": false,
+    "multibuild_flavors": [],
+    "source_declarations": [
+      "#!RemoteAsset:  sha256:1a1ab8209b35586fbc1aa279ba76d102130b95badcb20ca329587219112d8c16",
+      "Source0:        https://github.com/HDFGroup/hdf5/releases/download/%{version}/hdf5-%{version}.tar.gz"
+    ],
+    "build_results_checked": false,
+    "auto_polling_enabled": false,
+    "continue_only_after_user_wakeup": true,
+    "source_revision": "5",
+    "source_srcmd5": "604f51c8cd65340857134f593790c954",
+    "action": "new-source-commit",
+    "verified_files": [
+      {
+        "name": "hdf5.spec",
+        "sha256": "9f6caab8211d8e16db9a274032e26b93bad002a3e23f9b1989854fbf90064b85"
+      },
+      {
+        "name": "_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5"
+      }
+    ],
+    "complete_raw_source_readback_verified": true,
+    "project_config_sha256": "1ba3fe290aa8992ee5cebc7bac19556fee37adaee5c77393c387e4d50b80242c",
+    "explicit_rebuild_requests": [],
+    "package_url": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/hdf5",
+    "profiles": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64",
+        "source_revision": "5",
+        "source_srcmd5": "604f51c8cd65340857134f593790c954",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/_log"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on",
+        "source_revision": "5",
+        "source_srcmd5": "604f51c8cd65340857134f593790c954",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/hdf5/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64",
+        "source_revision": "5",
+        "source_srcmd5": "604f51c8cd65340857134f593790c954",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64/riscv64/hdf5/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on",
+        "source_revision": "5",
+        "source_srcmd5": "604f51c8cd65340857134f593790c954",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/hdf5/_log"
+      }
+    ],
+    "expanded_identity_verified": false,
+    "source_identity_pending_reason": "HTTP Error 400: service in progress"
+  },
+  "source_mapping": {
+    "package": "hdf5",
+    "source_revision": "5",
+    "raw_srcmd5": "604f51c8cd65340857134f593790c954",
+    "expanded_srcmd5": "3a053a376dc3c66f301e0f7079950600",
+    "spec_sha256": "9f6caab8211d8e16db9a274032e26b93bad002a3e23f9b1989854fbf90064b85",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "604f51c8cd65340857134f593790c954"
+    }
+  },
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "3a053a376dc3c66f301e0f7079950600",
+        "rev": "5",
+        "bcnt": "1",
+        "versrel": "2.2.0-5",
+        "time": "1797422072"
+      },
+      "buildenv": {
+        "srcmd5": "3a053a376dc3c66f301e0f7079950600",
+        "verifymd5": "d75704698f2a096d2a8c647af91c3156",
+        "bcnt": "1",
+        "arch": "x86_64",
+        "versrel": "2.2.0-5"
+      },
+      "statistics": {
+        "srcmd5": "3a053a376dc3c66f301e0f7079950600",
+        "verifymd5": "d75704698f2a096d2a8c647af91c3156",
+        "rev": "5",
+        "jobid": "2a01b5ff216f3beb5ac8c9456b4d6a7b",
+        "hostarch": "x86_64"
+      }
+    },
+    "mapping": {
+      "package": "hdf5",
+      "source_revision": "5",
+      "raw_srcmd5": "604f51c8cd65340857134f593790c954",
+      "expanded_srcmd5": "3a053a376dc3c66f301e0f7079950600",
+      "spec_sha256": "9f6caab8211d8e16db9a274032e26b93bad002a3e23f9b1989854fbf90064b85",
+      "expanded_identity_verified": true,
+      "serviceinfo": {
+        "code": "succeeded",
+        "lsrcmd5": "604f51c8cd65340857134f593790c954"
+      }
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64/rpms/hdf5-2.2.0-5.1.nor.it20261201off.x86_64.rpm",
+      "name": "hdf5",
+      "version": "2.2.0",
+      "release": "5.1.nor.it20261201off",
+      "arch": "x86_64",
+      "sourcerpm": "hdf5-2.2.0-5.1.nor.it20261201off.src.rpm",
+      "license": "BSD-3-Clause",
+      "requires": [
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.14)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.17)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.2.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.28)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3.2)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.8)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgcc_s.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgcc_s.so.1(GCC_3.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgcc_s.so.1(GCC_3.3.1)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libhdf5.so.320()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libhdf5_hl.so.320()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libhdf5_tools.so.320()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.2.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.29)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.15)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.11)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.32)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.9)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libsz.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libz.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libz.so.1(ZLIB_1.2.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/h5clear",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5copy",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5debug",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5delete",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5diff",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5dump",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5format_convert",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5import",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5jam",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5ls",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5mkgrp",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5perf_serial",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5repack",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5repart",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5stat",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5unjam",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5watch",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/00",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/00/4306b99c7f00286af8eb568eadc4cca6e681e3",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/02",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/02/950768706a0579590f5467f501b96882aef87e",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/09",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/09/3a9e711450ddac7aedfcee7672fe7695a94656",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/14",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/14/c88840c2d3d16cb8ede4863156f9aeda8587ad",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/1a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/1a/99d9bb84204f3d3640877191b0a9cc167598d4",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/2c",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/2c/7d4711ec5553dba554d11f063b16115e9708e5",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/2e",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/2e/4bbda05e3dad0e942c2de1bddc75b936864c8d",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/53",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/53/7b7112b93a656698dcea7d3fa7925638ea02d0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/5a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/5a/7428ad79dbdef843491bee2f396489250063c4",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/7f",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/7f/f0c6214075935321a36127670c4473b4462259",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/90",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/90/add944146023a7c21db708396d5e98f7d96bc7",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/93",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/93/f6b0438a237aac728c63d3af4d5fd11e448666",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/a7",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/a7/1b56d57d10102be9dd4093bab7a92ed14ef331",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ae",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ae/e903693f14116fa7d1d773ac7b8be358e902e1",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ba",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ba/d3fdae596e5b78139be56b3221038d01de3633",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/bb",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/bb/78ae12b2be7b7e254dc9ae69bb06c5b9657227",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/c0",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/c0/2b24b52625d1b175dd4e22f8203dbc7dfdb979",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/cc",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/cc/bfce1663386c23c18f8ddb88ab21c7424d66d4",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/d1",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/d1/25f076f474018c77d948d30a6c11b034ad1a78",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/f5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/f5/38e632a5d01757e4eeaf8ca02b43d77cbdedea",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/f9",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/f9/13b0730a8aa0995532220a1d97a3c4755005b1",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/fd",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/fd/e9778a1c542e8b43a42d8c398bf93dba32dcc8",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5.so.320",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5.so.320.2.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_cpp.so.320",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_cpp.so.320.2.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_hl.so.320",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_hl.so.320.0.3",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_hl_cpp.so.320",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_hl_cpp.so.320.0.3",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_tools.so.320",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_tools.so.320.0.3",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/LICENSE",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/HDF5/CHANGELOG.md",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/hdf5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/hdf5/ACKNOWLEDGMENTS",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/hdf5/README.md",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "28472377d10ada7fa90b2b1d98e01fd44ce95833647d309a2d2b52e350dbd190"
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/builds/hdf5/x86_64/rpms/hdf5-devel-2.2.0-5.1.nor.it20261201off.x86_64.rpm",
+      "name": "hdf5-devel",
+      "version": "2.2.0",
+      "release": "5.1.nor.it20261201off",
+      "arch": "x86_64",
+      "sourcerpm": "hdf5-2.2.0-5.1.nor.it20261201off.src.rpm",
+      "license": "BSD-3-Clause",
+      "requires": [
+        {
+          "name": "/bin/sh",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "/usr/bin/pkg-config",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "cmake-filesystem",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "hdf5(x86-64)",
+          "version": "2.2.0-5.1.nor.it20261201off",
+          "flags": 8
+        },
+        {
+          "name": "libaec-devel",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "pkgconfig(hdf5)",
+          "version": "2.2.0",
+          "flags": 16392
+        },
+        {
+          "name": "pkgconfig(hdf5_cpp)",
+          "version": "2.2.0",
+          "flags": 16392
+        },
+        {
+          "name": "pkgconfig(hdf5_hl)",
+          "version": "2.2.0",
+          "flags": 16392
+        },
+        {
+          "name": "pkgconfig(zlib)",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/h5c++",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/h5cc",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5ACpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5AbstractDs.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Alltypes.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Apublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5ArrayType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5AtomType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Attribute.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Classes.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5CommonFG.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5CompType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Cpp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Cpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5DOpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5DSpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5DaccProp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5DataSet.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5DataSpace.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5DataType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5DcreatProp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Dpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5DxferProp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5ESdevelop.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5ESpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5EnumType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Epubgen.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Epublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Exception.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDcore.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDdevelop.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDdirect.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDfamily.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDhdfs.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDioc.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDlog.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDmirror.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDmpi.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDmpio.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDmulti.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDonion.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDros3.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDsec2.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDsplitter.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDstdio.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDsubfiling.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FDwindows.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FaccProp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FcreatProp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5File.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5FloatType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Fpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Gpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Group.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5IMpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5IdComponent.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Idevelop.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Include.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5IntType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Ipublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5LDpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5LTpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5LaccProp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5LcreatProp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Ldevelop.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Library.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Location.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Lpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5MMpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Mpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Object.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5OcreatProp.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Opublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5PLextern.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5PLpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5PTpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5PacketTable.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Ppublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5PredType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5PropList.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Rpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Spublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5StrType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5TBpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5TSdevelop.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Tdevelop.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Tpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5VLconnector.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5VLconnector_passthru.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5VLnative.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5VLpassthru.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5VLpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5VarLenType.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Zdevelop.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5Zpublic.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5api_adpt.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5overflow.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5pubconf.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5public.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/H5version.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/hdf5.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/hdf5_hl.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/hdf5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/cmake/hdf5/Modules",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/cmake/hdf5/Modules/FindZLIBNG.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/hdf5/Modules/Findlibaec.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/hdf5/hdf5-config-version.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/hdf5/hdf5-config.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/hdf5/hdf5-targets-relwithdebinfo.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/cmake/hdf5/hdf5-targets.cmake",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5.settings",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_cpp.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_hl.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_hl_cpp.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libhdf5_tools.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/hdf5.pc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/hdf5_cpp.pc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/hdf5_hl.pc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/hdf5_hl_cpp.pc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/HDF5/USING_HDF5_CMake.md",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "0c6bc18e748900fffb1a40409749be7b6cc717a0d28c626187d4091567882d38"
+    }
+  ],
+  "artifact_scope": "All non-source/non-debug binary RPMs. Original build and complete binary listing preserved."
+}
