@@ -1,0 +1,871 @@
+{
+  "role": "Exact official RISC-V target-build dependency providers; normal DNF installation only",
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python/python-unversioned-command-3.15.2-18.14.or.noarch.rpm",
+      "name": "python-unversioned-command",
+      "version": "3.15.2",
+      "release": "18.14.or",
+      "arch": "noarch",
+      "sourcerpm": "python-3.15.2-18.14.or.src.rpm",
+      "license": "Python-2.0.1",
+      "requires": [
+        {
+          "name": "python3",
+          "version": "3.15.2-18.14.or",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/python",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/python.1.gz",
+          "mode": 41471,
+          "directory": false
+        }
+      ],
+      "provides": [
+        {
+          "name": "python",
+          "version": "3.15.2-18.14.or",
+          "flags": 8
+        },
+        {
+          "name": "python-is-python3",
+          "version": "3.15.2-18.14.or",
+          "flags": 8
+        },
+        {
+          "name": "python-unversioned-command",
+          "version": "3.15.2-18.14.or",
+          "flags": 8
+        }
+      ],
+      "same_source_as_verified_python_core": true,
+      "sha256": "7a28518fde25fde0ee68de7c7a7eaf9bed68eb2f3689eeed5a482f9ff13709f2",
+      "signature_md5": "c0c25694a2f7e88dbdab5cb0731be3f6",
+      "planned_bdep_digest_matches": false
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python-packaging/python-packaging-26.4-7.2.or.noarch.rpm",
+      "name": "python-packaging",
+      "version": "26.4",
+      "release": "7.2.or",
+      "arch": "noarch",
+      "sourcerpm": "python-packaging-26.4-7.2.or.src.rpm",
+      "license": "BSD-2-Clause OR Apache-2.0",
+      "requires": [
+        {
+          "name": "python(abi)",
+          "version": "3.15",
+          "flags": 16392
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging-26.4.dist-info",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging-26.4.dist-info/INSTALLER",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging-26.4.dist-info/METADATA",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging-26.4.dist-info/WHEEL",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging-26.4.dist-info/licenses",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging-26.4.dist-info/licenses/LICENSE",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging-26.4.dist-info/licenses/LICENSE.BSD",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__init__.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/__init__.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/_elffile.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/_manylinux.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/_musllinux.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/_parser.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/_ranges.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/_structures.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/_tokenizer.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/dependency_groups.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/direct_url.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/errors.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/markers.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/metadata.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/pylock.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/ranges.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/requirements.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/specifiers.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/tags.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/utils.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/__pycache__/version.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/_elffile.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/_manylinux.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/_musllinux.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/_parser.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/_ranges.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/_structures.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/_tokenizer.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/dependency_groups.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/direct_url.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/errors.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/licenses",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/licenses/__init__.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/licenses/__pycache__",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/licenses/__pycache__/__init__.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/licenses/__pycache__/_spdx.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/licenses/_spdx.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/markers.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/metadata.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/py.typed",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/pylock.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/ranges.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/requirements.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/specifiers.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/tags.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/utils.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/python3.15/site-packages/packaging/version.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/python-packaging",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/python-packaging/CHANGELOG.rst",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/python-packaging/CONTRIBUTING.rst",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/python-packaging/README.rst",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/python-packaging",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/python-packaging/LICENSE",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/python-packaging/LICENSE.APACHE",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/python-packaging/LICENSE.BSD",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "provides": [
+        {
+          "name": "python-packaging",
+          "version": "26.4-7.2.or",
+          "flags": 8
+        },
+        {
+          "name": "python3-packaging",
+          "version": "26.4-7.2.or",
+          "flags": 8
+        },
+        {
+          "name": "python3.15-packaging",
+          "version": "26.4-7.2.or",
+          "flags": 8
+        },
+        {
+          "name": "python3.15dist(packaging)",
+          "version": "26.4",
+          "flags": 32776
+        },
+        {
+          "name": "python3dist(packaging)",
+          "version": "26.4",
+          "flags": 32776
+        }
+      ],
+      "sha256": "657a6bd8cd92c69110d23b81eb8ca86c37af82f55726a3b50d1368403664211c",
+      "signature_md5": "c39d62ba675afa5ef0c7e9bd58936a58",
+      "planned_bdep_digest_matches": true
+    },
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/at-spi2-core/at-spi2-core-2.58.2-5.14.or.riscv64.rpm",
+      "name": "at-spi2-core",
+      "version": "2.58.2",
+      "release": "5.14.or",
+      "arch": "riscv64",
+      "sourcerpm": "at-spi2-core-2.58.2-5.14.or.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "/bin/sh",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "dbus",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libX11.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libXi.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libXtst.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libatk-1.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libatk-bridge-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libatspi.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdbus-1.so.3()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdbus-1.so.3(LIBDBUS_1_3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgio-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libglib-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgmodule-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgobject-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "python(abi)",
+          "version": "3.15",
+          "flags": 16392
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/etc/xdg/Xwayland-session.d/00-at-spi",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/etc/xdg/autostart/at-spi-dbus-bus.desktop",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/16",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/16/272dc7fdb7f3803a21a8a3c6334c2b8426f678",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/4d",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/4d/fe1cd1b609ed12f149e4152acfef13f5909cc5",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/9c",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/9c/3a739d470a86e8f68af3325b1aced692d090de",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ce",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ce/21121e22f02638d2307f2906f588f04df2f4bc",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e2",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/e2/61b13dfe42ef7be736d849422d4271aea071a6",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ff",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ff/2c5ced84a228a74c39d1ecbe4d975036c4f39c",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/systemd/user/at-spi-dbus-bus.service",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/girepository-1.0/Atk-1.0.typelib",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/girepository-1.0/Atspi-2.0.typelib",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/gnome-settings-daemon-3.0/gtk-modules",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/gnome-settings-daemon-3.0/gtk-modules/at-spi2-atk.desktop",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/gtk-2.0/modules",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib64/gtk-2.0/modules/libatk-bridge.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libatk-1.0.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libatk-1.0.so.0.25811.1",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libatk-bridge-2.0.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libatk-bridge-2.0.so.0.0.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libatspi.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libatspi.so.0.0.1",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/Atspi.py",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/python3.15/site-packages/gi/overrides/__pycache__/Atspi.cpython-315.pyc",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/at-spi-bus-launcher",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/libexec/at-spi2-registryd",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/dbus-1/accessibility-services/org.a11y.atspi.Registry.service",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/dbus-1/services/org.a11y.Bus.service",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/defaults/at-spi2",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/defaults/at-spi2/accessibility.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/at-spi2-core",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/at-spi2-core/NEWS",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/at-spi2-core/README.md",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/licenses/at-spi2-core",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/licenses/at-spi2-core/COPYING",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/en@shaw/LC_MESSAGES/at-spi2-core.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/en_CA/LC_MESSAGES/at-spi2-core.mo",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/locale/en_GB/LC_MESSAGES/at-spi2-core.mo",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "provides": [
+        {
+          "name": "at-spi2-core",
+          "version": "2.58.2-5.14.or",
+          "flags": 8
+        },
+        {
+          "name": "at-spi2-core(riscv-64)",
+          "version": "2.58.2-5.14.or",
+          "flags": 8
+        },
+        {
+          "name": "libatk-1.0.so.0()(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libatk-bridge-2.0.so.0()(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libatk-bridge.so()(64bit)",
+          "version": "",
+          "flags": 32768
+        },
+        {
+          "name": "libatspi.so.0()(64bit)",
+          "version": "",
+          "flags": 32768
+        }
+      ],
+      "sha256": "beb4a6d355475d9ce6d9c1e2d0f38ff7e0bcac05f488420845aedf0e15573151",
+      "signature_md5": "b4bff045fa4937f40ff03d5cc1e9d888",
+      "planned_bdep_digest_matches": true
+    }
+  ],
+  "manifests": [
+    "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python/manifest.json",
+    "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/python-packaging/manifest.json",
+    "build/installed-tests-24-validation-20261217/runtime-support/official-python315-closure/at-spi2-core/manifest.json"
+  ],
+  "source_build_digest_proofs_verified": true
+}
