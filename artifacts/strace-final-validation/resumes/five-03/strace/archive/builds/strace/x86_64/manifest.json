@@ -1,0 +1,434 @@
+{
+  "package": "strace",
+  "base_package": "strace",
+  "repository": "x86_64",
+  "arch": "x86_64",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "code": "succeeded",
+  "details": null,
+  "extra_flavor": false,
+  "files": [
+    {
+      "output": "build/installed-tests-24-validation-20261217/resumes/five-03/strace/archive/builds/strace/x86_64/buildinfo.xml",
+      "bytes": 28684,
+      "sha256": "3fa95e8488c738ca0348a1f602752325a64ad6f11bd95ee2d88e5dbcc4e76126",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/strace/_buildinfo"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/resumes/five-03/strace/archive/builds/strace/x86_64/buildenv.txt",
+      "bytes": 25671,
+      "sha256": "32a8f48b4aa497a7d888e9494b97f0f22ec74df0ad98ac4e96e3de485cb7541b",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/strace/_buildenv"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/resumes/five-03/strace/archive/builds/strace/x86_64/history.xml",
+      "bytes": 151,
+      "sha256": "4ddc2882f099d25c74b9b6027acf4996103a5783275a3e393a2073396fb2fb1c",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/strace/_history?limit=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/resumes/five-03/strace/archive/builds/strace/x86_64/statistics.xml",
+      "bytes": 822,
+      "sha256": "223ef820381525120f9181bb6f4ba62759fbe35bb6e4e97335aa60c9437c5b81",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/strace/_statistics"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/resumes/five-03/strace/archive/builds/strace/x86_64/build.log",
+      "bytes": 3874942,
+      "sha256": "a4b09acb8a5a2c2820160500083c3ca4ca49723617101f0c4bdc478a1998bb8a",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/strace/_log?nostream=1"
+    },
+    {
+      "output": "build/installed-tests-24-validation-20261217/resumes/five-03/strace/archive/builds/strace/x86_64/rpms/strace-6.19-8.1.nor.it20261201off.x86_64.rpm",
+      "bytes": 759244,
+      "sha256": "6a46021d9c280f237c1e10f54fedf705c85bf2ca26fb63d1ac119c7d772077f5",
+      "url": "https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/strace/strace-6.19-8.1.nor.it20261201off.x86_64.rpm"
+    }
+  ],
+  "submission": {
+    "package": "strace",
+    "branch": "installed-tests/strace",
+    "base": "68cefa7f59840545a2415866c66c2ff55e86046d",
+    "old_base": "1adeed772015c2d82090029aa5163dc5a6797a99",
+    "old_fork_head": "00d2df48de8376fb3deff8b7ac0d1eae16a6948e",
+    "head": "e7fa100b539c3e4383519df8d4be5f614e59733c",
+    "commit": "e7fa100b539c3e4383519df8d4be5f614e59733c",
+    "clone_path": "/Users/berial/projects/项目/开源之夏/openruyi2/build/unsubmitted-installed-tests-20261216/lanes/remaining_packages/repo",
+    "package_tree": "69764daec0c58966ba1d8c8c258bc17d7f80fdac",
+    "previous_package_tree": "49b408349978ecbb9f2f7572bcf3282cbe01977e",
+    "spec_sha256": "d43e35fcb4b338e24f0612ee4ec01a4f3661e03ffc496d086a49da4ea2f57b0d",
+    "real_git_rebase_completed": true,
+    "precommit_passed": true,
+    "single_commit": true,
+    "package_input_unchanged": false,
+    "author_message_and_existing_DCO_preserved": true,
+    "DCO_added": false,
+    "published": true,
+    "previous_rebased_head": "ad2756197ee8b15308ee69aefeac115dd2237008",
+    "SPEC_only_repair": true,
+    "upstream_source_or_test_program_modified": false,
+    "repair": "Use source-tree src/config.h, as proven by revision7 configure/install logs; no source/test changes.",
+    "requires_new_four_profile_build": true,
+    "push_verified": true,
+    "previous_head": "00d2df48de8376fb3deff8b7ac0d1eae16a6948e",
+    "publication": {
+      "package": "strace",
+      "base": "68cefa7f59840545a2415866c66c2ff55e86046d",
+      "native_rebase_head": "e7fa100b539c3e4383519df8d4be5f614e59733c",
+      "head": "e7fa100b539c3e4383519df8d4be5f614e59733c",
+      "expected_old": "00d2df48de8376fb3deff8b7ac0d1eae16a6948e",
+      "published": true,
+      "method": "Git Data objects + atomic GraphQL beforeOid lease",
+      "entire_tree_identical_to_native_rebase": true,
+      "author_and_message_preserved": true
+    },
+    "validation_only": false,
+    "version": "6.19",
+    "version_expression": "6.19",
+    "files": [
+      {
+        "name": "strace.spec",
+        "path": "build/installed-tests-24-validation-20261217/repairs/strace-source-directory/ready/strace/inputs/strace.spec",
+        "sha256": "d43e35fcb4b338e24f0612ee4ec01a4f3661e03ffc496d086a49da4ea2f57b0d",
+        "md5": "6fc7836112171a9f8ddcfa5aba4f9d6a",
+        "origin": "Git"
+      },
+      {
+        "name": "_service",
+        "path": "build/installed-tests-24-validation-20261217/repairs/strace-source-directory/ready/strace/inputs/_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5",
+        "md5": "2ec171a0c02fb8d86db7d66650a05c97",
+        "origin": "established OBS RemoteAsset service"
+      }
+    ],
+    "matrix": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on"
+      }
+    ],
+    "multibuild_flavors": [],
+    "source_declarations": [
+      "#!RemoteAsset:  sha256:e076c851eec0972486ec842164fdc54547f9d17abd3d1449de8b120f5d299143",
+      "Source0:        https://strace.io/files/%{version}/strace-%{version}.tar.xz"
+    ],
+    "human_DCO_present": false,
+    "human_DCO_required_before_PR": true,
+    "project": "home:berial:installed-tests-20261126",
+    "build_results_checked": false,
+    "auto_polling_enabled": false,
+    "continue_only_after_user_wakeup": true,
+    "source_revision": "8",
+    "source_srcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09",
+    "action": "new-source-commit",
+    "verified_files": [
+      {
+        "name": "strace.spec",
+        "sha256": "d43e35fcb4b338e24f0612ee4ec01a4f3661e03ffc496d086a49da4ea2f57b0d"
+      },
+      {
+        "name": "_service",
+        "sha256": "fc20bbebc6cb903118726cecb6835fd2f7d22261ebcaa26e81bd24fc34e9b3c5"
+      }
+    ],
+    "complete_raw_source_readback_verified": true,
+    "OBS_auxiliary_input_decisions": [],
+    "project_config_sha256": "1ba3fe290aa8992ee5cebc7bac19556fee37adaee5c77393c387e4d50b80242c",
+    "explicit_rebuild_requests": [],
+    "package_url": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/strace",
+    "profiles": [
+      {
+        "arch": "x86_64",
+        "mode": "OFF",
+        "repository": "x86_64",
+        "source_revision": "8",
+        "source_srcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64/x86_64/strace/_log"
+      },
+      {
+        "arch": "x86_64",
+        "mode": "ON",
+        "repository": "x86_64-tests-on",
+        "source_revision": "8",
+        "source_srcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/strace/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "OFF",
+        "repository": "riscv64",
+        "source_revision": "8",
+        "source_srcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64/riscv64/strace/_log"
+      },
+      {
+        "arch": "riscv64",
+        "mode": "ON",
+        "repository": "riscv64-tests-on",
+        "source_revision": "8",
+        "source_srcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09",
+        "build_log_url": "https://build.openruyi.cn/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/strace/_log"
+      }
+    ],
+    "expanded_srcmd5": "6b9a8804f2e077fc85311ed871f74b59",
+    "source_service": {
+      "code": "succeeded",
+      "lsrcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09"
+    },
+    "expanded_identity_verified": true
+  },
+  "source_mapping": {
+    "package": "strace",
+    "source_revision": "8",
+    "raw_srcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09",
+    "expanded_srcmd5": "6b9a8804f2e077fc85311ed871f74b59",
+    "spec_sha256": "d43e35fcb4b338e24f0612ee4ec01a4f3661e03ffc496d086a49da4ea2f57b0d",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09"
+    }
+  },
+  "performed_build_identity": {
+    "facts": {
+      "history": {
+        "srcmd5": "6b9a8804f2e077fc85311ed871f74b59",
+        "rev": "8",
+        "bcnt": "1",
+        "versrel": "6.19-8",
+        "time": "1797495355"
+      },
+      "buildenv": {
+        "srcmd5": "6b9a8804f2e077fc85311ed871f74b59",
+        "verifymd5": "7b53e4824764e5b8d390fa61df081786",
+        "bcnt": "1",
+        "arch": "x86_64",
+        "versrel": "6.19-8"
+      },
+      "statistics": {
+        "srcmd5": "6b9a8804f2e077fc85311ed871f74b59",
+        "verifymd5": "7b53e4824764e5b8d390fa61df081786",
+        "rev": "8",
+        "jobid": "18c41ac1ae872ea2f924588dbb9e533c",
+        "hostarch": "x86_64"
+      }
+    },
+    "mapping": {
+      "package": "strace",
+      "source_revision": "8",
+      "raw_srcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09",
+      "expanded_srcmd5": "6b9a8804f2e077fc85311ed871f74b59",
+      "spec_sha256": "d43e35fcb4b338e24f0612ee4ec01a4f3661e03ffc496d086a49da4ea2f57b0d",
+      "expanded_identity_verified": true,
+      "serviceinfo": {
+        "code": "succeeded",
+        "lsrcmd5": "8c855d9ae0aa5358a13f7392ed3cbe09"
+      }
+    },
+    "source_match": true,
+    "build_count_match": true,
+    "namespace_match": true,
+    "jobid_recorded": true,
+    "problems": [],
+    "verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/five-03/strace/archive/builds/strace/x86_64/rpms/strace-6.19-8.1.nor.it20261201off.x86_64.rpm",
+      "name": "strace",
+      "version": "6.19",
+      "release": "8.1.nor.it20261201off",
+      "arch": "x86_64",
+      "sourcerpm": "strace-6.19-8.1.nor.it20261201off.src.rpm",
+      "license": "LGPL-2.1-or-later",
+      "requires": [
+        {
+          "name": "/bin/sh",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.14)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.15)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.17)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.2.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.28)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.3.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.8)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libselinux.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libselinux.so.1(LIBSELINUX_1.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rtld(GNU_HASH)",
+          "version": "",
+          "flags": 16384
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/strace",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/strace-log-merge",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b6",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b6/4edf2875b3b638ecda6d20c916f4721be858d0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/strace",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/share/doc/strace/CREDITS",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/strace/NEWS",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/strace/README",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/doc/strace/README-linux-ptrace",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/strace-log-merge.1.gz",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/man/man1/strace.1.gz",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "6a46021d9c280f237c1e10f54fedf705c85bf2ca26fb63d1ac119c7d772077f5"
+    }
+  ],
+  "artifact_scope": "All non-source, non-debug binary RPMs; complete binary list preserved."
+}
