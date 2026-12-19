@@ -1,0 +1,119 @@
+{
+  "package": "python-pyside6",
+  "scope": "Original SPEC/source targeted regression control, not full stock RPM build or installed-RPM acceptance",
+  "phases": [
+    {
+      "label": "install-base-tools",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "install",
+        "rpm-build",
+        "python-rpm-macros",
+        "qt6-macros",
+        "cmake",
+        "gcc",
+        "gcc-c++",
+        "make",
+        "ninja-build",
+        "patch",
+        "tar",
+        "gzip",
+        "python-pytest",
+        "diffutils",
+        "findutils"
+      ],
+      "exit_code": 0,
+      "log": "install-base-tools.log"
+    },
+    {
+      "label": "python-version",
+      "command": [
+        "python3",
+        "--version"
+      ],
+      "exit_code": 0,
+      "log": "python-version.log"
+    },
+    {
+      "label": "environment-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "log": "environment-rpms.log"
+    },
+    {
+      "label": "original-expanded-spec",
+      "command": [
+        "rpmspec",
+        "-P",
+        "--define",
+        "autorelease 1",
+        "--define",
+        "autochangelog %{nil}",
+        "--define",
+        "_topdir /tmp/stock-rpmbuild",
+        "--define",
+        "_sourcedir /bundle/original-inputs/python-pyside6",
+        "/bundle/original-inputs/python-pyside6/python-pyside6.spec"
+      ],
+      "exit_code": 0,
+      "log": "original-expanded-spec.log"
+    },
+    {
+      "label": "original-qtpy2cpp-entry",
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-vv",
+        "-o",
+        "cache_dir=/tmp/pytest-cache",
+        "/bundle/pyside-pristine/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "exit_code": 1,
+      "log": "original-qtpy2cpp-entry.log"
+    },
+    {
+      "label": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "log": "dependency-check.log"
+    }
+  ],
+  "plan": {
+    "baseline_commit": "68cefa7f59840545a2415866c66c2ff55e86046d",
+    "PySide6_pristine_archive_sha256": "099c1a597cf33c1b000e11cf68a0b82d216fb802bf81726efc720394f10c7751",
+    "qtpy2cpp_byte_sources_untouched_by_stock_patches_and_prep": true,
+    "qtpy2cpp_unconditionally_installed_by_stock_SPEC": true,
+    "original_spec_sha256": {
+      "mariadb": "b6c1e442a3b32ceddb1aebff6e509f48b7388d874032e6e5ddb9ab9ff0145a9e",
+      "python-pyside6": "b012071bdb66153f42d15a43191267c72d3bb4933de81266c13b66797de9c64f"
+    },
+    "scope": "Original-recipe targeted regression controls; not a full stock RPM build or a new installed-RPM acceptance matrix."
+  },
+  "test_input_sha256": {
+    "qtpy2cpp.py": "58fba7072824f2c2ef4ff5c32fc29d115e53e6f31d421d21b78faf8f3e010af3",
+    "qtpy2cpp_lib/astdump.py": "32d04741f2128c8cc1cdcb7b9264fcdc87fbf833d1343c25b2ec1a60fcd18b05",
+    "qtpy2cpp_lib/formatter.py": "a1f8ed4696de83cf007d9fae3c88f4fb32e851db26b5b21f09b9cf78d924a043",
+    "qtpy2cpp_lib/nodedump.py": "4b14a75468af3279b6b83d6dc3220937a42f43ff8ae1057c693b1d68f7af5a9c",
+    "qtpy2cpp_lib/qt.py": "071df9c1c83cf12768b4bc2a7840c60b1edd91c15fa9cd9e724e64b4f7fae549",
+    "qtpy2cpp_lib/tokenizer.py": "97363eb1be9eeee7d7aa8a333e281e54ebbd5d4a48bcce928baa6e6c2b7ba592",
+    "qtpy2cpp_lib/visitor.py": "f77a14c7b45386121aff37090fef5fb6ac1f1b29a802a5e4bdadb4bf3de0730e",
+    "qtpy2cpp_lib/tests/test_qtpy2cpp.py": "d4f1ff5d8b397b494d2f88e520bf921a07f51754a519ecd0cef9576163c3449c",
+    "qtpy2cpp_lib/tests/baseline/basic_test.cpp": "81047ca94af883d3f2b9243cd790bac04aad87d922cfa0f30963f5178ed893cc",
+    "qtpy2cpp_lib/tests/baseline/basic_test.py": "2ff61b92fcb49a1aa76a7a562b4ab0872328b0180be256d43a849027b7fb36e8"
+  },
+  "status": "REPRODUCED",
+  "target_exit_code": 1,
+  "same_failure": true,
+  "finished_at": "2026-12-19T05:58:42+0000"
+}

@@ -1,0 +1,73 @@
+{
+  "package": "python-pyside6",
+  "expanded_source": {
+    "name": "python-pyside6",
+    "rev": "14",
+    "vrev": "14",
+    "srcmd5": "4438800677abc0f3d9a7950bf922f64c"
+  },
+  "buildinfo": {
+    "project": "openruyi",
+    "repository": "x86_64",
+    "package": "python-pyside6",
+    "downloadurl": "https://repo.build.openruyi.cn",
+    "srcmd5": "4438800677abc0f3d9a7950bf922f64c",
+    "verifymd5": "5de765639e1e0229e52ca4f3582a76b3",
+    "rev": "14",
+    "specfile": "_service:obs_scm:python-pyside6.spec",
+    "versrel": "6.12.0-14"
+  },
+  "source_digest_matches": true,
+  "providers": [
+    {
+      "name": "openssl",
+      "preinstall": "1",
+      "notmeta": "1",
+      "version": "4.1.0",
+      "release": "22.20.or",
+      "arch": "x86_64",
+      "hdrmd5": "1ec719226f21b5c85136c67aed672512",
+      "project": "openruyi",
+      "repository": "x86_64"
+    },
+    {
+      "name": "python3",
+      "version": "3.15.2",
+      "release": "18.10.or",
+      "arch": "x86_64",
+      "hdrmd5": "da332b65aec35a6568f626511ecb40be",
+      "project": "openruyi",
+      "repository": "x86_64"
+    },
+    {
+      "name": "python3-libs",
+      "version": "3.15.2",
+      "release": "18.10.or",
+      "arch": "x86_64",
+      "hdrmd5": "a40068da5ada4c70c7d4443eba86e8c9",
+      "project": "openruyi",
+      "repository": "x86_64"
+    }
+  ],
+  "job_history": [
+    {
+      "package": "python-pyside6",
+      "rev": "14",
+      "srcmd5": "4438800677abc0f3d9a7950bf922f64c",
+      "versrel": "6.12.0-14",
+      "bcnt": "1",
+      "readytime": "1797649853",
+      "starttime": "1797649854",
+      "endtime": "1797653729",
+      "code": "succeeded",
+      "uri": "http://10.20.40.52:15225",
+      "workerid": "epyc-massive-02-n1l:5",
+      "hostarch": "x86_64",
+      "reason": "source change",
+      "verifymd5": "5de765639e1e0229e52ca4f3582a76b3"
+    }
+  ],
+  "job_source_revision_matches": true,
+  "buildinfo_job_digest_matches": true,
+  "stock_spec_matches_git": true
+}

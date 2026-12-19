@@ -1,0 +1,73 @@
+{
+  "package": "mariadb",
+  "expanded_source": {
+    "name": "mariadb",
+    "rev": "9",
+    "vrev": "9",
+    "srcmd5": "0b1876bb003e8204a8a72314eca51b8a"
+  },
+  "buildinfo": {
+    "project": "openruyi",
+    "repository": "x86_64",
+    "package": "mariadb",
+    "downloadurl": "https://repo.build.openruyi.cn",
+    "srcmd5": "0b1876bb003e8204a8a72314eca51b8a",
+    "verifymd5": "5e9b581b914d9fdf5c4330e604317327",
+    "rev": "9",
+    "specfile": "_service:obs_scm:mariadb.spec",
+    "versrel": "11.8.6-9"
+  },
+  "source_digest_matches": true,
+  "providers": [
+    {
+      "name": "openssl",
+      "preinstall": "1",
+      "notmeta": "1",
+      "version": "4.1.0",
+      "release": "22.20.or",
+      "arch": "x86_64",
+      "hdrmd5": "1ec719226f21b5c85136c67aed672512",
+      "project": "openruyi",
+      "repository": "x86_64"
+    },
+    {
+      "name": "openssl-devel",
+      "version": "4.1.0",
+      "release": "22.20.or",
+      "arch": "x86_64",
+      "hdrmd5": "f1636c6ea0fe537c54685babfc2c5978",
+      "project": "openruyi",
+      "repository": "x86_64"
+    }
+  ],
+  "job_history": [
+    {
+      "package": "mariadb",
+      "rev": "9",
+      "srcmd5": "0b1876bb003e8204a8a72314eca51b8a",
+      "versrel": "11.8.6-9",
+      "bcnt": "26",
+      "readytime": "1797108755",
+      "starttime": "1797109487",
+      "endtime": "1797112085",
+      "code": "failed",
+      "uri": "http://10.20.40.54:15202",
+      "workerid": "epyc-massive-04:2",
+      "hostarch": "x86_64",
+      "reason": "meta change",
+      "verifymd5": "5e9b581b914d9fdf5c4330e604317327"
+    }
+  ],
+  "failed_summary": [
+    "[ 2593s] 98% tests passed, 2 tests failed out of 96",
+    "[ 2593s] The following tests FAILED:",
+    "[ 2593s] \t 25 - aes (Failed)",
+    "[ 2593s] \t 32 - mf_iocache (Failed)",
+    "[ 2593s] error: Bad exit status from /var/tmp/rpm-tmp.YjmWhk (%check)",
+    "[ 2593s]     Bad exit status from /var/tmp/rpm-tmp.YjmWhk (%check)"
+  ],
+  "log_sha256": "bd82cd60bc0a87d72cdf5d9275e0ce2488c38cf7b4b52e3ecafc33a9ae02bcab",
+  "job_source_revision_matches": true,
+  "buildinfo_job_digest_matches": true,
+  "stock_spec_matches_git": true
+}

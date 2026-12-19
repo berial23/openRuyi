@@ -1,0 +1,2440 @@
+{
+  "package": "python-pyside6",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/resumes/two-06/python-pyside6/archive/builds/python-pyside6/x86_64-tests-on/manifest.json",
+  "source_mapping": {
+    "package": "python-pyside6",
+    "source_revision": "11",
+    "raw_srcmd5": "d054c18d86a72995b21b3943a55e7c39",
+    "expanded_srcmd5": "e68aca04e545c3bd638a9c6cf45b59e3",
+    "spec_sha256": "f1b051d15f49bf3183f0cb8020b39912b27b2ae01e058e62717c8efe887740d0",
+    "expanded_identity_verified": true,
+    "serviceinfo": {
+      "code": "succeeded",
+      "lsrcmd5": "d054c18d86a72995b21b3943a55e7c39"
+    }
+  },
+  "source_gate": {
+    "package": "python-pyside6",
+    "validation_only": false,
+    "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
+    "currenthead": "65afb82ea66ba80bd69d0eeb823208b0e3010844",
+    "testedhead": "65afb82ea66ba80bd69d0eeb823208b0e3010844",
+    "testedbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
+    "testedtree": "745a92993bad4677f522bea692b0786a08a2e151",
+    "spec_sha256": "f1b051d15f49bf3183f0cb8020b39912b27b2ae01e058e62717c8efe887740d0",
+    "live_main_unchanged": true,
+    "live_fork_unchanged": true,
+    "input_equivalent": true,
+    "allowed_to_install": true,
+    "source_receipt": "build/installed-tests-24-validation-20261217/repairs/pyside-OBS-schedulable/ready/python-pyside6/submission.json",
+    "currenttree": "745a92993bad4677f522bea692b0786a08a2e151",
+    "gate_status": "revision11-source-and-all-four-attempts-verified-x86-RPMs-ready-riscv-dependency-install-failed",
+    "rebase_required": false,
+    "equivalence_receipt": "build/installed-tests-24-validation-20261217/resumes/six-strace-01/python-pyside6/rebase.json",
+    "previous_tested_spec_sha256": "9c8b9045b3ccc4fcfe412dafdd0a6e9cbd4d9d005f395c2789d3f276bb00ac6a",
+    "new_submission_receipt": "build/installed-tests-24-validation-20261217/repairs/pyside-OBS-schedulable/ready/python-pyside6/submission.json",
+    "pending_source_revision": "11",
+    "pending_srcmd5": "d054c18d86a72995b21b3943a55e7c39",
+    "requires_new_four_profile_build": false,
+    "previous_tested_source_receipt": "build/unsubmitted-installed-tests-20261216/ready/python-pyside6/submission.json"
+  },
+  "rpms": [
+    {
+      "name": "python-pyside6",
+      "version": "6.12.0",
+      "release": "4.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "8468bc496b6933530049c6d8b5e7c8bf7d7c03730c4e298533e2d7cff4cf2123",
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/two-06/python-pyside6/archive/builds/python-pyside6/x86_64-tests-on/rpms/python-pyside6-6.12.0-4.1.nor.it20261201on.x86_64.rpm",
+      "file": "python-pyside6-6.12.0-4.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "name": "python-shiboken6",
+      "version": "6.12.0",
+      "release": "4.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "24dd10cc318031d4025bfbce90f8f1393d6eabe28973033dcc1a068a57904bc8",
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/two-06/python-pyside6/archive/builds/python-pyside6/x86_64-tests-on/rpms/python-shiboken6-6.12.0-4.1.nor.it20261201on.x86_64.rpm",
+      "file": "python-shiboken6-6.12.0-4.1.nor.it20261201on.x86_64.rpm"
+    },
+    {
+      "name": "shiboken6",
+      "version": "6.12.0",
+      "release": "4.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "8c06821f7f8366d24116175e67d79179b599429ca7f8b1aee2520bc5599b6682",
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/two-06/python-pyside6/archive/builds/python-pyside6/x86_64-tests-on/rpms/shiboken6-6.12.0-4.1.nor.it20261201on.x86_64.rpm",
+      "file": "shiboken6-6.12.0-4.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "baseline_sha256": "65d5641147943367124fa157956aad244ea904eb215e95b1aa5e5829b2252893",
+  "test_payload": [
+    "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+    "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py",
+    "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+    "/usr/share/apiextractor/tests/testabstractmetaclass",
+    "/usr/share/apiextractor/tests/testabstractmetatype",
+    "/usr/share/apiextractor/tests/testaddfunction",
+    "/usr/share/apiextractor/tests/testarrayargument",
+    "/usr/share/apiextractor/tests/testclangparser",
+    "/usr/share/apiextractor/tests/testcodeinjection",
+    "/usr/share/apiextractor/tests/testcontainer",
+    "/usr/share/apiextractor/tests/testconversionoperator",
+    "/usr/share/apiextractor/tests/testconversionruletag",
+    "/usr/share/apiextractor/tests/testctorinformation",
+    "/usr/share/apiextractor/tests/testdroptypeentries",
+    "/usr/share/apiextractor/tests/testdtorinformation",
+    "/usr/share/apiextractor/tests/testenum",
+    "/usr/share/apiextractor/tests/testextrainclude",
+    "/usr/share/apiextractor/tests/testfunctiontag",
+    "/usr/share/apiextractor/tests/testimplicitconversions",
+    "/usr/share/apiextractor/tests/testinserttemplate",
+    "/usr/share/apiextractor/tests/testmodifydocumentation",
+    "/usr/share/apiextractor/tests/testmodifyfunction",
+    "/usr/share/apiextractor/tests/testmultipleinheritance",
+    "/usr/share/apiextractor/tests/testnamespace",
+    "/usr/share/apiextractor/tests/testnestedtypes",
+    "/usr/share/apiextractor/tests/testnumericaltypedef",
+    "/usr/share/apiextractor/tests/testprimitivetypetag",
+    "/usr/share/apiextractor/tests/testrefcounttag",
+    "/usr/share/apiextractor/tests/testreferencetopointer",
+    "/usr/share/apiextractor/tests/testremovefield",
+    "/usr/share/apiextractor/tests/testremoveimplconv",
+    "/usr/share/apiextractor/tests/testremoveoperatormethod",
+    "/usr/share/apiextractor/tests/testresolvetype",
+    "/usr/share/apiextractor/tests/testreverseoperators",
+    "/usr/share/apiextractor/tests/testtemplates",
+    "/usr/share/apiextractor/tests/testtoposort",
+    "/usr/share/apiextractor/tests/testtyperevision",
+    "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+    "/usr/share/apiextractor/tests/testvoidarg",
+    "/usr/share/shiboken6/tests/qtxmltosphinxtest"
+  ],
+  "test_owners": {
+    "/usr/share/apiextractor/tests/testabstractmetaclass": "python-pyside6",
+    "/usr/share/apiextractor/tests/testabstractmetatype": "python-pyside6",
+    "/usr/share/apiextractor/tests/testaddfunction": "python-pyside6",
+    "/usr/share/apiextractor/tests/testarrayargument": "python-pyside6",
+    "/usr/share/apiextractor/tests/testclangparser": "python-pyside6",
+    "/usr/share/apiextractor/tests/testcodeinjection": "python-pyside6",
+    "/usr/share/apiextractor/tests/testcontainer": "python-pyside6",
+    "/usr/share/apiextractor/tests/testconversionoperator": "python-pyside6",
+    "/usr/share/apiextractor/tests/testconversionruletag": "python-pyside6",
+    "/usr/share/apiextractor/tests/testctorinformation": "python-pyside6",
+    "/usr/share/apiextractor/tests/testdroptypeentries": "python-pyside6",
+    "/usr/share/apiextractor/tests/testdtorinformation": "python-pyside6",
+    "/usr/share/apiextractor/tests/testenum": "python-pyside6",
+    "/usr/share/apiextractor/tests/testextrainclude": "python-pyside6",
+    "/usr/share/apiextractor/tests/testfunctiontag": "python-pyside6",
+    "/usr/share/apiextractor/tests/testimplicitconversions": "python-pyside6",
+    "/usr/share/apiextractor/tests/testinserttemplate": "python-pyside6",
+    "/usr/share/apiextractor/tests/testmodifydocumentation": "python-pyside6",
+    "/usr/share/apiextractor/tests/testmodifyfunction": "python-pyside6",
+    "/usr/share/apiextractor/tests/testmultipleinheritance": "python-pyside6",
+    "/usr/share/apiextractor/tests/testnamespace": "python-pyside6",
+    "/usr/share/apiextractor/tests/testnestedtypes": "python-pyside6",
+    "/usr/share/apiextractor/tests/testnumericaltypedef": "python-pyside6",
+    "/usr/share/apiextractor/tests/testprimitivetypetag": "python-pyside6",
+    "/usr/share/apiextractor/tests/testrefcounttag": "python-pyside6",
+    "/usr/share/apiextractor/tests/testreferencetopointer": "python-pyside6",
+    "/usr/share/apiextractor/tests/testremovefield": "python-pyside6",
+    "/usr/share/apiextractor/tests/testremoveimplconv": "python-pyside6",
+    "/usr/share/apiextractor/tests/testremoveoperatormethod": "python-pyside6",
+    "/usr/share/apiextractor/tests/testresolvetype": "python-pyside6",
+    "/usr/share/apiextractor/tests/testreverseoperators": "python-pyside6",
+    "/usr/share/apiextractor/tests/testtemplates": "python-pyside6",
+    "/usr/share/apiextractor/tests/testtoposort": "python-pyside6",
+    "/usr/share/apiextractor/tests/testtyperevision": "python-pyside6",
+    "/usr/share/apiextractor/tests/testvaluetypedefaultctortag": "python-pyside6",
+    "/usr/share/apiextractor/tests/testvoidarg": "python-pyside6",
+    "/usr/share/shiboken6/tests/qtxmltosphinxtest": "python-pyside6",
+    "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp": "python-pyside6",
+    "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py": "python-pyside6",
+    "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py": "python-pyside6"
+  },
+  "negative_test_globs": [],
+  "payload_basis": "Same-source native ON/OFF RPM full path difference",
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/00/9ea94b67ac77133edfae6553574ab4f919faa8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/01/0d1c906745c561cf92d314650a003f7f0cb05a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/02/5d1d94296769c7ef56832d9dba9218d80a9546",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/02/bbe73723333f6fbf6369ad53f1aac26f55a637",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/02/d719ea03c97bd2d17748d7ad5a1ef75b7c3901",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/0b/530353194ecb2c27c0b3aa573712a8505816c3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/0c/34a687cebace5c3668b60f0b656262c1c92ea1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/0f/4fb982f2d64acc641b03764fe9ce0ad211f340",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/0f/c2d9dca5d09d2ae4f5d6843296a8b5e634f6dc",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/11/96c98331069d5c21a9667f45888dcc3f0abf80",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/12/c880546717eef2752f909eecb2200eac578490",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/16/2e7fd63c93d40bec9b636729b200a5190f8858",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/16/432f3d23daa6cef5f3564bb4745f157ffc4665",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/17/f213b8d2107017e9edc117ecb6e06e0cd1987a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/19/4c03261abe06a8eb3b87ffeee68651c90ff849",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/1d/b500e0530f7be1fd16db955a11e1cab3e2d745",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/20/64343d4f0e91f06f104d0ce8774bccb94d84d3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/21/2c683afb930ed9ccb3b40135e5cd631af02324",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/22/d6dce34d646d5cafe64e859981337bcd39b5bd",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/24/ad4dc47286053ccbc67b60fc8a58f2a5b3f536",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/25/b42f6e99fab0ea6450fc6bde0f8d2aef70ca2f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/25/cde6eb1bcd257b2b224dd1f165b12330eb25a0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/28/5580a9cfa7e12fe5bc75103646f063d2b487a9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/29/84e03e0ffce1d099276c0a111d007c7fae2a12",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/32/3cd91304b472bf628868e6529b798ede020d27",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/39/49ccb9b6f7b3092378f6ef7c5cc3cca58be3ed",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/3c/dfb329b375e6210170ce0c0ce5bc973ea81281",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/3d/4e766f87b64ebc6b4045768b6fca6442ba0d17",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/3d/70e93d1c7df146df0ad6392dcf497956b3e0d4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/3f/58153dd10815986b9b2c67210f20bacc0cd42b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/43/80f127d9798c45464e8988b484886a170c5e28",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/49/59f3ba34223dfc780de89a9b3dfa224065ee26",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/4a/1dbd8c3d569ea18355b59b282ab454e229807c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/4c/85bf2a1bb78b8b7fb4704855370f11399f0b9a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/4e/64b9c313517f549c7aef0ca55d770e684d80d8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/4f/66d3140634396a198cbecae8cc9655cd799a58",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/51/b9a7103a5222c9ce8e2d529560e44cfbd3a96f",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/54/f746d9a37eb78994ef3837bc3e050ad312f176",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/5a/0809201f2878038f34731a00be405fdf252923",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/5a/3465ca49194d0859a485fc9e23010fa8431a9a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/5c/fd68827ecf5483fff920610fabbc5e978c93b9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/64/d4c01468dbb19e5dab715848dcc66da69bf168",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/66/f760a288a8bf9caee0bfb8fb7e9d827492d8e3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/68/33aa20158105afedfd64f7f9a4f16c5884a02b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/6a/dc60ad7dcd2471efed92d3072a4693bfa6ee3a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/6c/85739def5917eb17496fb16ce2cea7bfe1a3e2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/6d/179926394d58fc5e48b3173dfb703e5fa1e4b6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/6f/caf04a2385fb33428fdd1df77becd18adc2a8d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/70/e8a183e3334dacebb3aaec774a502586f4cbef",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/76/6bab633aa02b8d0c43767a04c4d091371dc11e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/7f/c94a9c78958c264c5d53eef827ec29fa4fb034",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/85/98faa2c618cf4e237c15f9dbe98b9eff71d57a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/8e/4ae5b1751235e4bec788f60d5e74f9c5a1afab",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/91/37097782e39f26d7648711e6e8e50d0ba02d28",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/96/59196d225e3096f129aa7cb8fcf20686721842",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/97/276d416b983813881836d61307440c7e24a596",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/9a/3241ebdc8060b65d222a8ad9fb8da530bd75ab",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/9c/2e3e6b4657494b3577961107a70050863027e0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/9d/ab17f85e64ab1a74d6d57cab06dbd9d4375c5c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/9d/d78c2e8459be965bd7b39fcfe66aafe729fe25",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/a3/1422f5eee7fe5d785540f8aed2c16a58ae31db",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/a6/3dc88d041a994c1c77417ccecf07235e0f909c",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/a6/4cf284ddc6f40019526d84a514eb3d014c4911",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/a6/c9015b80233c8c8ce1a39f6e434ce12a090043",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/ad/13bb2ea4157f9de50cde10a703e4ac0ba9c98b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/af/48946caeb426ed7f490e113cc6bbcb10d13d9d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/b0/3d9583abba50e15199b4e6e074127b4fca7fd8",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/b4/9d4b7cb95f15d8623e551b334af42d3e025f4d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/b5/9af392f2f25ad959bebc554cbe84ca2ff55afc",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/b7/a9df1075094441d218f4b5c7a0d76d491bc379",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/ba/f80b9e9e9a64a339f80bf0c55a411f0f1007f6",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/bc/68ffd2b0e894db145eb55935bc815d3d630020",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/c1/f45aa7890cee3185dd08bde307397bfb8a7704",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/c2/9f2131544960dfb519bf01ed6de790e68e1d22",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/c5/6aee8d90bf9b26167b72ca1283d32393afed8e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/c5/d382d32b0fd6dc7465260f2582b08258b3f411",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/cb/139b08266ac648f9787def47e75ef4ab4d3224",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/ce/cb7bb4216a44eaa61390858982818162a14b02",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/d1/3916d889e22756a12e1a5a5129b0f587b9ac2b",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/d5/11d9f3ab512156d9f52f28e7bff5d472d2254a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/d6/d3522345b06c2448320e49e82d9002c47be85a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/da/a665681d9e8bf9a35a652759cc8c244b891b77",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/dc/55e54592d76664b06fe02489f72698f50c38b3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/dd/39536f83f91f0c76e0034d5acd43e1a8861632",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/de/089a9158b4b84a53f1c2ed4ec06270b154a4f4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/de/7f226fef5581ddeb241bbcecd467b996945e30",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/e1/2445d8b63842a2ce865e7fb566b875ddf987b9",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/e3/bc8150bb9b3c8b7a1848acfa43e05b5aec5af3",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/e5/210b7a97d51960420d222de28f66313f351752",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/e8/aed5528ec6248d7eca913004c597201f508e28",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/ed/7b429adc6fa5773b0b8c2b70197ccaf77f815a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/ed/9868fbaac4525bd4c57e8fce89de3c79ae873a",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/ef/4c21e114bcd9af5e1bddd3afcdf6ecee1d4cbd",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/f0/6403a65eb7fbc420e779d6f051f545c26b4c51",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/f1/27c7f607464b8f8a278a6a8d4c10cf5f3f9a59",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/f3/1bddd32c3ab2cdd56502e48dbeca3f1b0f8d87",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/f6/53e607db0b97c883bb51f4f148acce0d744714",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/f6/f52f4e9300314f996b4b03b4b1f2c83e5b6c09",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/fd/ec9f7b646dc8eebcc6b2c38002e9d4d4cc186d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt/libexec/qmlcachegen",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt/libexec/qmlimportscanner",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt/libexec/qmltyperegistrar",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt/libexec/rcc",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt/libexec/uic",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DAnimation.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DAnimation.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DCore.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DCore.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DExtras.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DExtras.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DInput.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DInput.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DLogic.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DLogic.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DRender.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/Qt3DRender.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtAsyncio/__init__.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtAsyncio/events.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtAsyncio/futures.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtAsyncio/tasks.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtBluetooth.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtBluetooth.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtCanvasPainter.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtCanvasPainter.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtCharts.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtCharts.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtConcurrent.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtConcurrent.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtCore.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtCore.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtDBus.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtDBus.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtDataVisualization.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtDataVisualization.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtDesigner.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtDesigner.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtGraphs.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtGraphs.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtGraphsWidgets.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtGraphsWidgets.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtGui.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtGui.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtHelp.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtHelp.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtHttpServer.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtHttpServer.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtLabsStyleKit.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtLabsStyleKit.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtLocation.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtLocation.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtMultimedia.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtMultimedia.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtMultimediaWidgets.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtMultimediaWidgets.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtNetwork.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtNetwork.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtNetworkAuth.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtNetworkAuth.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtNfc.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtNfc.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtOpenGL.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtOpenGL.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtOpenGLWidgets.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtOpenGLWidgets.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtPdf.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtPdf.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtPdfWidgets.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtPdfWidgets.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtPositioning.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtPositioning.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtPrintSupport.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtPrintSupport.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQml.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQml.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQmlFeatures.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQmlFeatures.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuick.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuick.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuick3D.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuick3D.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuickControls2.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuickControls2.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuickTest.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuickTest.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuickWidgets.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuickWidgets.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtRemoteObjects.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtRemoteObjects.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtScxml.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtScxml.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSensors.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSensors.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSerialBus.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSerialBus.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSerialPort.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSerialPort.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSpatialAudio.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSpatialAudio.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSql.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSql.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtStateMachine.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtStateMachine.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSvg.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSvg.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSvgWidgets.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtSvgWidgets.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtTest.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtTest.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtTextToSpeech.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtTextToSpeech.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtUiTools.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtUiTools.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebChannel.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebChannel.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebEngineCore.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebEngineCore.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebEngineQuick.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebEngineQuick.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebEngineWidgets.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebEngineWidgets.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebSockets.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebSockets.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebView.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWebView.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWidgets.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtWidgets.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtXml.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtXml.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/__init__.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/_config.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/_git_pyside_version.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/assistant",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/balsam",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/balsamui",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/designer",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/linguist",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/lrelease",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/lupdate",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/qmlformat",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/qmllint",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/qmlls",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/qsb",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/android_deploy.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/__init__.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/android/__init__.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/android/android_config.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/android/android_helper.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/android/android_utilities.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/android/buildozer.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/android/recipes/PySide6/__init__.tmpl.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/android/recipes/shiboken6/__init__.tmpl.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/commands.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/config.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/default.spec",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/dependency_util.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/deploy_util.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/nuitka_helper.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/pyproject_toml_deploy.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/pyside_icon.icns",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/pyside_icon.ico",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/pyside_icon.jpg",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/deploy_lib/python_helper.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/metaobjectdump.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/__init__.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/commands.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/design_studio_project.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/newproject.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/project_data.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/pyproject_json.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/pyproject_parse_result.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/pyproject_toml.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/qrc.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/project_lib/utils.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/pyside_tool.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qml.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/astdump.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/formatter.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/nodedump.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/qt.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tokenizer.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/visitor.py",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/requirements-android.txt",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/support/__init__.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/support/auto_property_helper.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/support/deprecated.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/support/generate_pyi.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/support/qml_component_helper.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib64/libpyside6.cpython-315-x86_64-linux-gnu.so.6.12",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib64/libpyside6qml.cpython-315-x86_64-linux-gnu.so.6.12",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib64/libpyside6qml.cpython-315-x86_64-linux-gnu.so.6.12.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/PySide6-6.12.0-py3.15.egg-info/PKG-INFO",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/PySide6-6.12.0-py3.15.egg-info/entry_points.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/PySide6-6.12.0-py3.15.egg-info/top_level.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testabstractmetaclass",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testabstractmetatype",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testaddfunction",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testarrayargument",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testclangparser",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testcodeinjection",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testcontainer",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testconversionoperator",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testconversionruletag",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testctorinformation",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testdroptypeentries",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testdtorinformation",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testenum",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testextrainclude",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testfunctiontag",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testimplicitconversions",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testinserttemplate",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testmodifydocumentation",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testmodifyfunction",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testmultipleinheritance",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testnamespace",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testnestedtypes",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testnumericaltypedef",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testprimitivetypetag",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testrefcounttag",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testreferencetopointer",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testremovefield",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testremoveimplconv",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testremoveoperatormethod",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testresolvetype",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testreverseoperators",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testtemplates",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testtoposort",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testtyperevision",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testvoidarg",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/licenses/python-pyside6/Apache-2.0.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/licenses/python-pyside6/BSD-3-Clause.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/licenses/python-pyside6/GFDL-1.3-no-invariants-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/licenses/python-pyside6/GPL-2.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/licenses/python-pyside6/GPL-3.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/licenses/python-pyside6/LGPL-3.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/licenses/python-pyside6/LicenseRef-Qt-Commercial.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/licenses/python-pyside6/Qt-GPL-exception-1.0.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/share/shiboken6/tests/qtxmltosphinxtest",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-pyside6"
+    },
+    {
+      "path": "/usr/lib/.build-id/85/8f02edf8d2214527f3867e30cb391de18d0222",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib/.build-id/b7/57fe0d56be4937e73e07d2369784cf64da735e",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/shiboken6/Shiboken.cpython-315-x86_64-linux-gnu.so",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/shiboken6/Shiboken.pyi",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/shiboken6/__init__.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/shiboken6/_config.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/shiboken6/_git_shiboken_module_version.py",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/shiboken6/py.typed",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib64/libshiboken6.cpython-315-x86_64-linux-gnu.so.6.12",
+      "mode": 41471,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib64/libshiboken6.cpython-315-x86_64-linux-gnu.so.6.12.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/shiboken6-6.12.0-py3.15.egg-info/PKG-INFO",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib64/python3.15/site-packages/shiboken6-6.12.0-py3.15.egg-info/top_level.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/python-shiboken6/Apache-2.0.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/python-shiboken6/BSD-3-Clause.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/python-shiboken6/GFDL-1.3-no-invariants-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/python-shiboken6/GPL-2.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/python-shiboken6/GPL-3.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/python-shiboken6/LGPL-3.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/python-shiboken6/LicenseRef-Qt-Commercial.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/python-shiboken6/Qt-GPL-exception-1.0.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "python-shiboken6"
+    },
+    {
+      "path": "/usr/lib64/cmake/Shiboken6Tools/Shiboken6ToolsConfig.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/lib64/cmake/Shiboken6Tools/Shiboken6ToolsConfigVersion.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/lib64/cmake/Shiboken6Tools/Shiboken6ToolsMacros.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/lib64/cmake/Shiboken6Tools/Shiboken6ToolsTargets-release.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/lib64/cmake/Shiboken6Tools/Shiboken6ToolsTargets.cmake",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/shiboken6/Apache-2.0.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/shiboken6/BSD-3-Clause.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/shiboken6/GFDL-1.3-no-invariants-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/shiboken6/GPL-2.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/shiboken6/GPL-3.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/shiboken6/LGPL-3.0-only.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/shiboken6/LicenseRef-Qt-Commercial.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    },
+    {
+      "path": "/usr/share/licenses/shiboken6/Qt-GPL-exception-1.0.txt",
+      "mode": 33188,
+      "directory": false,
+      "owner": "shiboken6"
+    }
+  ],
+  "additional_test_roots": [
+    "/share/installed-tests/",
+    "/libexec/installed-tests/",
+    "/libexec/strace/tests/",
+    "/kronosnet/tests/",
+    "/torch/test/",
+    "/dbus/installed-tests/"
+  ],
+  "additional_test_packages": [
+    "clang",
+    "python-pytest",
+    "diffutils"
+  ],
+  "execution_scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "bundle_file_manifest": [],
+  "baseline_image": "5266f6bd135447f69dca05bd5f375c3a50ef36122801456567ad64ba120e422a",
+  "container_base_image": "5266f6bd135447f69dca05bd5f375c3a50ef36122801456567ad64ba120e422a"
+}
