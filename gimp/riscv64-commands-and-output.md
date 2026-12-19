@@ -6,9 +6,8 @@
 
 | Final result | Entries | Recorded process output | Not executed |
 |---|---:|---:|---:|
-| Passed | 2 | 2 | 0 |
-| Manual interaction required | 3 | 0 | 3 |
-| Failed | 2 | 2 | 0 |
+| Passed | 4 | 4 | 0 |
+| Failed | 3 | 3 | 0 |
 
 ## Shared command environment
 
@@ -448,7 +447,7 @@ test_clipboard_copy_callback: data transfer in progress, hit <ctrl>+c when paste
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/gimp/riscv64/manifest.json).
+[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/builds/gimp/riscv64/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -2281,26 +2280,7 @@ INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INF
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/gimp/riscv64-tests-on/manifest.json).
-
-## tests OFF — skipped, prerequisite-limited and failed entries
-
-<details open>
-<summary>/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm — Manual interaction required</summary>
-
-Script-Fu visual sphere demonstration requires choosing the sphere radius, light and background parameters and inspecting the rendered image.
-
-Prerequisites: GIMP graphical display and Script-Fu menu invocation; operator visual oracle for sphere shading, background and lighting.
-
-**Candidate command and known arguments (not executed):**
-
-```sh
-/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm
-```
-
-Exit: not applicable. No process output exists because the entry was not executed.
-
-</details>
+[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/builds/gimp/riscv64-tests-on/manifest.json).
 
 ## tests OFF — passed entries
 
@@ -2361,6 +2341,136 @@ The complete original output is retained in the profile archive linked in the ap
 
 </details>
 
+<details>
+<summary>/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm — Passed (exit 0)</summary>
+
+The three real procedure calls and all exported PNGs passed dimension, pixel-content and visual checks.
+
+Environment:
+
+```json
+{
+  "DISPLAY": ":99"
+}
+```
+
+**Command and arguments:**
+
+```sh
+/usr/sbin/gimp-3.2 --no-splash --new-instance --batch-interpreter=python-fu-eval --batch 'import os;from pathlib import Path
+code=Path('"'"'/bundle/gimp-api-case.py'"'"').read_text()
+for case in ['"'"'sphere-default'"'"','"'"'sphere-horizontal'"'"','"'"'sphere-vertical'"'"']:
+ os.environ['"'"'GIMP_CASE'"'"']=case;os.environ['"'"'GIMP_CASE_RESULT'"'"']='"'"'/tmp/tester/gimp-acceptance-images/'"'"'+case+'"'"'.json'"'"';exec(compile(code,'"'"'/bundle/gimp-api-case.py'"'"','"'"'exec'"'"'))' --quit
+```
+
+Exit: 0.
+
+**Output:**
+
+```text
+
+(gimp:101): GLib-CRITICAL **: 03:42:59.939: g_file_test: assertion 'filename != NULL' failed
+
+(gimp:101): GLib-CRITICAL **: 03:42:59.939: g_file_test: assertion 'filename != NULL' failed
+Could not access portal: Error spawning command line “dbus-launch --autolaunch=ad360bc0ac4d4820bf21bbc6155c3af6 --binary-syntax --close-stderr”: Child process exited with code 1Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+env: ‘gjs’: No such file or directory
+/usr/sbin/gimp-3.2: LibGimpBase-WARNING: gimp: gimp_wire_read(): unexpected EOF
+gui_dbus_name_lost: connection to the bus cannot be established.
+GIMP_ACCEPTANCE_JSON {"case": "sphere-default", "parameters": {"adjustment": 100, "adjustment-2": 45.0, "toggle": true, "option": 0, "background": "white", "sphere-color": "red", "font": "DejaVu Sans Book"}, "images": [{"file": "/tmp/tester/gimp-acceptance-images/sphere-default-0.png", "width": 375, "height": 250, "export_status": "3", "procedure_succeeded": true}], "procedure": "script-fu-test-sphere-v3", "available_font_names": ["Monospace", "Monospace Bold", "Monospace Bold Italic", "Monospace Italic", "Sans-serif", "Sans-serif Bold", "Sans-serif Bold Italic", "Sans-serif Italic", "Serif", "Serif Bold", "Serif Bold Italic", "Serif Italic", "DejaVu Math TeX Gyre Regular", "DejaVu Sans Bold", "DejaVu Sans Bold Oblique", "DejaVu Sans Book", "DejaVu Sans Condensed", "DejaVu Sans Condensed Bold", "DejaVu Sans Condensed Bold Oblique", "DejaVu Sans Condensed Oblique", "DejaVu Sans ExtraLight", "DejaVu Sans Mono Bold", "DejaVu Sans Mono Bold Oblique", "DejaVu Sans Mono Book", "DejaVu Sans Mono Oblique", "DejaVu Sans Oblique", "DejaVu Serif Bold", "DejaVu Serif Bold Italic", "DejaVu Serif Book", "DejaVu Serif Condensed", "DejaVu Serif Condensed Bold", "DejaVu Serif Condensed Bold Italic", "DejaVu Serif Condensed Italic", "DejaVu Serif Italic"], "pdb_status": "3", "expected_dimensions": [375, 250], "status": "PASS"}
+GIMP_ACCEPTANCE_JSON {"case": "sphere-horizontal", "parameters": {"adjustment": 100, "adjustment-2": 0.0, "toggle": false, "option": 0, "background": "white", "sphere-color": "red", "font": "DejaVu Sans Book"}, "images": [{"file": "/tmp/tester/gimp-acceptance-images/sphere-horizontal-0.png", "width": 375, "height": 250, "export_status": "3", "procedure_succeeded": true}], "procedure": "script-fu-test-sphere-v3", "available_font_names": ["Monospace", "Monospace Bold", "Monospace Bold Italic", "Monospace Italic", "Sans-serif", "Sans-serif Bold", "Sans-serif Bold Italic", "Sans-serif Italic", "Serif", "Serif Bold", "Serif Bold Italic", "Serif Italic", "DejaVu Math TeX Gyre Regular", "DejaVu Sans Bold", "DejaVu Sans Bold Oblique", "DejaVu Sans Book", "DejaVu Sans Condensed", "DejaVu Sans Condensed Bold", "DejaVu Sans Condensed Bold Oblique", "DejaVu Sans Condensed Oblique", "DejaVu Sans ExtraLight", "DejaVu Sans Mono Bold", "DejaVu Sans Mono Bold Oblique", "DejaVu Sans Mono Book", "DejaVu Sans Mono Oblique", "DejaVu Sans Oblique", "DejaVu Serif Bold", "DejaVu Serif Bold Italic", "DejaVu Serif Book", "DejaVu Serif Condensed", "DejaVu Serif Condensed Bold", "DejaVu Serif Condensed Bold Italic", "DejaVu Serif Condensed Italic", "DejaVu Serif Italic"], "pdb_status": "3", "expected_dimensions": [375, 250], "status": "PASS"}
+GIMP_ACCEPTANCE_JSON {"case": "sphere-vertical", "parameters": {"adjustment": 100, "adjustment-2": 180.0, "toggle": false, "option": 1, "background": "white", "sphere-color": "red", "font": "DejaVu Sans Book"}, "images": [{"file": "/tmp/tester/gimp-acceptance-images/sphere-vertical-0.png", "width": 250, "height": 375, "export_status": "3", "procedure_succeeded": true}], "procedure": "script-fu-test-sphere-v3", "available_font_names": ["Monospace", "Monospace Bold", "Monospace Bold Italic", "Monospace Italic", "Sans-serif", "Sans-serif Bold", "Sans-serif Bold Italic", "Sans-serif Italic", "Serif", "Serif Bold", "Serif Bold Italic", "Serif Italic", "DejaVu Math TeX Gyre Regular", "DejaVu Sans Bold", "DejaVu Sans Bold Oblique", "DejaVu Sans Book", "DejaVu Sans Condensed", "DejaVu Sans Condensed Bold", "DejaVu Sans Condensed Bold Oblique", "DejaVu Sans Condensed Oblique", "DejaVu Sans ExtraLight", "DejaVu Sans Mono Bold", "DejaVu Sans Mono Bold Oblique", "DejaVu Sans Mono Book", "DejaVu Sans Mono Oblique", "DejaVu Sans Oblique", "DejaVu Serif Bold", "DejaVu Serif Bold Italic", "DejaVu Serif Book", "DejaVu Serif Condensed", "DejaVu Serif Condensed Bold", "DejaVu Serif Condensed Bold Italic", "DejaVu Serif Condensed Italic", "DejaVu Serif Italic"], "pdb_status": "3", "expected_dimensions": [250, 375], "status": "PASS"}
+batch command executed successfully
+/usr/sbin/gimp-3.2: Gimp-Widgets-CRITICAL: gimp_device_info_save_tool: assertion 'GIMP_IS_DEVICE_INFO (info)' failed
+INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"
+(gimp:101): Gimp-Core-WARNING **: 03:43:26.306: gimp_finalize: list of contexts not empty upon exit (4 contexts left)
+
+stale context: (null) (of type GimpStrokeOptions)
+stale context: (null) (of type GimpFillOptions)
+stale context: (null) (of type GimpStrokeOptions)
+stale context: (null) (of type GimpFillOptions)
+```
+
+The complete original output is retained in the profile archive linked in the appendix.
+
+Subcases:
+
+```json
+[
+  {
+    "case": "sphere-default",
+    "status": "PASS",
+    "parameters": {
+      "adjustment": 100,
+      "adjustment-2": 45.0,
+      "toggle": true,
+      "option": 0,
+      "background": "white",
+      "sphere-color": "red",
+      "font": "DejaVu Sans Book"
+    },
+    "pdb_status": "3",
+    "exit_code": 0
+  },
+  {
+    "case": "sphere-horizontal",
+    "status": "PASS",
+    "parameters": {
+      "adjustment": 100,
+      "adjustment-2": 0.0,
+      "toggle": false,
+      "option": 0,
+      "background": "white",
+      "sphere-color": "red",
+      "font": "DejaVu Sans Book"
+    },
+    "pdb_status": "3",
+    "exit_code": 0
+  },
+  {
+    "case": "sphere-vertical",
+    "status": "PASS",
+    "parameters": {
+      "adjustment": 100,
+      "adjustment-2": 180.0,
+      "toggle": false,
+      "option": 1,
+      "background": "white",
+      "sphere-color": "red",
+      "font": "DejaVu Sans Book"
+    },
+    "pdb_status": "3",
+    "exit_code": 0
+  }
+]
+```
+
+[sphere-default PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-default-0.png)
+
+![sphere-default PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-default-0.png)
+
+[sphere-horizontal PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-horizontal-0.png)
+
+![sphere-horizontal PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-horizontal-0.png)
+
+[sphere-vertical PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-vertical-0.png)
+
+![sphere-vertical PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-vertical-0.png)
+
+[PNG validation script](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/OFF/final-installed-tests/image-verification/verify-png.py) · [PNG and visual verification results](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/OFF/final-installed-tests/image-verification/results.json) · [Current commit input equality](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/OFF/final-installed-tests/image-verification/current-input-equality.json).
+
+</details>
+
 ## tests ON — skipped, prerequisite-limited and failed entries
 
 <details open>
@@ -2371,10 +2481,12 @@ Environment:
 ```json
 {
   "DISPLAY": ":99",
-  "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins",
+  "GIMP_CASE": "batch-export",
+  "GIMP_CASE_RESULT": "/tmp/tester/gimp-acceptance-images/batch-export.json",
   "GIMP_TESTS_CONFIG_FILE": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
   "GIMP_TESTS_DATA_FOLDER": "/tmp/tester/gimp-full-data/",
-  "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-full-tests.log"
+  "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-acceptance-images/batch-export-framework.log",
+  "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins"
 }
 ```
 
@@ -2389,26 +2501,14 @@ Exit: 64.
 **Output:**
 
 ```text
-
-(gimp:149): GLib-CRITICAL **: 02:37:36.001: g_file_test: assertion 'filename != NULL' failed
-
-(gimp:149): GLib-CRITICAL **: 02:37:36.001: g_file_test: assertion 'filename != NULL' failed
-
-(test-sphere-v3.scm:169): scriptfu-WARNING **: 02:37:36.776: script_fu_add_resource_arg declared resource name is invalid 2. Hardness 100
-
-(test-sphere-v3.scm:169): scriptfu-WARNING **: 02:37:36.776: script_fu_add_resource_arg declared resource name is invalid Maple Leaves
-
-(test-sphere-v3.scm:169): scriptfu-WARNING **: 02:37:36.776: script_fu_add_resource_arg declared resource name is invalid Deep Sea
-
-(test-sphere-v3.scm:169): scriptfu-WARNING **: 02:37:36.777: script_fu_add_resource_arg declared resource name is invalid Default
 env: ‘gjs’: No such file or directory
 /usr/sbin/gimp-console-3.2: LibGimpBase-WARNING: gimp: gimp_wire_read(): unexpected EOF
 
-(script-fu:352): scriptfu-WARNING **: 02:37:51.927: script_fu_add_resource_arg declared resource name is invalid Default
+(script-fu:28975): scriptfu-WARNING **: 17:40:55.331: script_fu_add_resource_arg declared resource name is invalid Default
 
-(script-fu:352): scriptfu-WARNING **: 02:37:51.936: script_fu_add_resource_arg declared resource name is invalid Incandescent
+(script-fu:28975): scriptfu-WARNING **: 17:40:55.340: script_fu_add_resource_arg declared resource name is invalid Incandescent
 
-(script-fu:352): scriptfu-WARNING **: 02:37:51.944: script_fu_add_resource_arg declared resource name is invalid Coffee
+(script-fu:28975): scriptfu-WARNING **: 17:40:55.347: script_fu_add_resource_arg declared resource name is invalid Coffee
 GIMP-Warning: Welcome to GIMP 3.2.0!
 
 batch command experienced a calling error:
@@ -2437,6 +2537,7 @@ Traceback (most recent call last):
     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 TypeError: object of type `GimpProcedureConfig-file-bmp-export' does not have property `num-drawables'
 
+Stopping at failing batch command [0]: import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py',"exec"))
 
 GIMP file plug-in tests version 0.5
 
@@ -2444,15 +2545,38 @@ GIMP file plug-in tests version 0.5
 --------------------------------
 Running tests for bmp
     1. Using 1bpp indexed BMP...
-Stopping at failing batch command [0]: import sys;sys.path.insert(0,'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins');exec(compile(open('/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py').read(),'/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/batch-export-tests.py',"exec"))
 INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"
-(gimp:149): Gimp-Core-WARNING **: 02:37:55.019: gimp_finalize: list of contexts not empty upon exit (2 contexts left)
+(gimp:28948): Gimp-Core-WARNING **: 17:40:58.389: gimp_finalize: list of contexts not empty upon exit (2 contexts left)
 
 stale context: (null) (of type GimpStrokeOptions)
 stale context: PDB Context (of type GimpPDBContext)
 ```
 
+**Captured generated stdout:**
+
+```json
+{
+  "path": "supplements/supplement09/batch-export-framework.log"
+}
+```
+
+```text
+2026-12-18 17:40:57,887 | root | INFO | 
+GIMP file plug-in tests version 0.5
+
+--- Starting export test run ---
+--------------------------------
+2026-12-18 17:40:57,887 | root | INFO | Running tests for bmp
+2026-12-18 17:40:57,887 | root | INFO |     1. Using 1bpp indexed BMP...
+```
+
 The complete original output is retained in the profile archive linked in the appendix.
+
+Subcases:
+
+```json
+[]
+```
 
 Export checks:
 
@@ -2474,10 +2598,12 @@ Environment:
 ```json
 {
   "DISPLAY": ":99",
-  "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins",
+  "GIMP_CASE": "batch-import",
+  "GIMP_CASE_RESULT": "/tmp/tester/gimp-acceptance-images/batch-import.json",
   "GIMP_TESTS_CONFIG_FILE": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
   "GIMP_TESTS_DATA_FOLDER": "/tmp/tester/gimp-full-data/",
-  "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-full-tests.log"
+  "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-acceptance-images/batch-import-framework.log",
+  "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins"
 }
 ```
 
@@ -2495,13 +2621,15 @@ Exit: 0.
 env: ‘gjs’: No such file or directory
 /usr/sbin/gimp-console-3.2: LibGimpBase-WARNING: gimp: gimp_wire_read(): unexpected EOF
 
-(script-fu:393): scriptfu-WARNING **: 02:37:56.400: script_fu_add_resource_arg declared resource name is invalid Default
+(script-fu:14986): scriptfu-WARNING **: 17:26:34.983: script_fu_add_resource_arg declared resource name is invalid Default
 
-(script-fu:393): scriptfu-WARNING **: 02:37:56.409: script_fu_add_resource_arg declared resource name is invalid Incandescent
+(script-fu:14986): scriptfu-WARNING **: 17:26:34.992: script_fu_add_resource_arg declared resource name is invalid Incandescent
 
-(script-fu:393): scriptfu-WARNING **: 02:37:56.416: script_fu_add_resource_arg declared resource name is invalid Coffee
+(script-fu:14986): scriptfu-WARNING **: 17:26:34.999: script_fu_add_resource_arg declared resource name is invalid Coffee
 GIMP-Warning: Welcome to GIMP 3.2.0!
 
+
+(file-bmp:15512): LibGimp-WARNING **: 17:26:51.914: file-bmp: gimp_flush(): error: Broken pipe
 GIMP-Error: Calling error for procedure 'file-bmp-load':
 '/tmp/tester/gimp-full-data/bmp/bmpsuite/q/rgb24jpeg.bmp' is not a valid BMP file
 
@@ -2514,14 +2642,12 @@ GIMP-Error: Calling error for procedure 'file-bmp-load':
 GIMP-Error: Calling error for procedure 'file-bmp-load':
 '/tmp/tester/gimp-full-data/bmp/bmpsuite/b/badplanes.bmp' is not a valid BMP file
 
-GIMP-Error: Calling error for procedure 'file-bmp-load':
-Unsupported or invalid image width: -127
-… 144 output lines omitted here; the complete original log is linked below …
+… 146 output lines omitted here; the complete original log is linked below …
 Failed to read frame 1. Possibly corrupt animation.
 Error reading compressed data. Error reading from file.
 
 … 19 output lines omitted here; the complete original log is linked below …
-** (file-fli:2216): WARNING **: 02:39:19.382: Failed to read frame 2. Possibly corrupt animation.
+** (file-fli:16809): WARNING **: 17:27:57.071: Failed to read frame 2. Possibly corrupt animation.
 Error reading compressed data. Error reading from file.
 GIF: bogus character 0x00, ignoring.
 … 48 output lines omitted here; the complete original log is linked below …
@@ -2532,7 +2658,7 @@ Error reading compressed image data. Image may be corrupt!
 GIMP-Error: Calling error for procedure 'file-gif-load':
 Error reading screen descriptor. Image may be corrupt!
 
-… 402 output lines omitted here; the complete original log is linked below …
+… 400 output lines omitted here; the complete original log is linked below …
 GIMP-Error: Calling error for procedure 'file-png-load':
 Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xc1n0g08.png'. File corrupted?
 
@@ -2762,7 +2888,7 @@ Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/743b8442c69ef
 GIMP-Error: Calling error for procedure 'file-png-load':
 Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/7ce702ec69b7af26b3218d1278520bce.png'. File corrupted?
 
-… 3 output lines omitted here; the complete original log is linked below …
+… 1 output lines omitted here; the complete original log is linked below …
 GIMP-Error: Calling error for procedure 'file-png-load':
 Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/817f96555e2d683e7b12f778c4e38022.png'. File corrupted?
 
@@ -3456,7 +3582,7 @@ Error loading PNG file: bad adaptive filter value
 GIMP-Error: Calling error for procedure 'file-png-load':
 Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
 
-… 3 output lines omitted here; the complete original log is linked below …
+… 1 output lines omitted here; the complete original log is linked below …
 GIMP-Error: Calling error for procedure 'file-png-load':
 Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
 
@@ -3534,9 +3660,9 @@ Error loading PNG file: bad adaptive filter value
 GIMP-Error: Calling error for procedure 'file-png-load':
 Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
 
-… 53 output lines omitted here; the complete original log is linked below …
+… 41 output lines omitted here; the complete original log is linked below …
 
-(file-psp:11495): LibGimp-CRITICAL **: 02:48:17.273: gimp_palette_set_colormap: assertion 'GIMP_IS_PALETTE (palette)' failed
+(file-psp:26088): LibGimp-CRITICAL **: 17:36:47.856: gimp_palette_set_colormap: assertion 'GIMP_IS_PALETTE (palette)' failed
 Paint Shop Pro image-Warning: Unsupported layer type Group (Group - Raster 1)
 … 28 output lines omitted here; the complete original log is linked below …
 GIMP-Error: Calling error for procedure 'file-psp-load':
@@ -3735,41 +3861,2898 @@ ERROR: --> Plug-in procedure 'file-wmf-load' not found!
 INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"
 ```
 
+**Captured generated stdout:**
+
+```json
+{
+  "path": "supplements/supplement09/batch-import-framework.log"
+}
+```
+
+```text
+2026-12-18 17:26:37,504 | root | INFO | 
+GIMP file plug-in tests version 0.5
+
+--- Starting import test run ---
+--------------------------------
+2026-12-18 17:26:37,517 | root | INFO | 
+Testing avif import using file-heif-av1-load...
+
+2026-12-18 17:26:45,737 | root | INFO | 
+----- Test result totals -----
+Total avif tests: 21
+Tests failed: 0
+Tests todo: 0
+2026-12-18 17:26:45,737 | root | INFO | 
+Finished testing avif
+
+2026-12-18 17:26:45,737 | root | INFO | 
+Testing bmp import using file-bmp-load...
+
+2026-12-18 17:27:07,737 | root | INFO | 
+----- Test result totals -----
+Total bmp tests: 91
+Tests failed: 0
+Tests todo: 0
+… 609 output lines omitted here; the complete original log is linked below …
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6bfb149151f58d124d6fa76eaad75520.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6e3914f26bcc8f9d004ffeac71656c01.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-80e163ebface8b0d2fbf9823bca02936.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-8f2b481b7fd9bd745e620b7c01a18df2.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-9a3e0c7b687b526987e2270541002d47.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-a4842373fc20cc42b8e023a329761915.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-aded9dc1dc9361363ad0b426c2ff1846.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-b977e74d9de1f6689fdd84c4e38830f5.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-bfce28c0e44bc8d1824d48fbec5075e2.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-c5a372c145ce25ce712959cd3b6df35e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-d87a07bdc461bf81e43447ca0620d71d.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-fcac2d6a6a739e8ceb946ac99200d9f1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-0699098e769a2d80e60f33dbb3332b61.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-272ae9468b7883e5cf61873a17271fb4.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-593d4b1a0b5d13b539c6c098dc5797ca.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-66ac49ef3f48ac9482049e1ab57a53e9.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-71915ab0b1cc7350091ef7073a312d16.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-80e163ebface8b0d2fbf9823bca02936.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-94f94e608d647b1b433f4d0ecc21e023.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-b977e74d9de1f6689fdd84c4e38830f5.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-0699098e769a2d80e60f33dbb3332b61.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-272ae9468b7883e5cf61873a17271fb4.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-559dcf17d281e285b7f09f943b9706de.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-593d4b1a0b5d13b539c6c098dc5797ca.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-66ac49ef3f48ac9482049e1ab57a53e9.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-71915ab0b1cc7350091ef7073a312d16.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-80e163ebface8b0d2fbf9823bca02936.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-8f2b481b7fd9bd745e620b7c01a18df2.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-9a3e0c7b687b526987e2270541002d47.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a1f9d85a8243b884d40e74f656c55e75.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-b977e74d9de1f6689fdd84c4e38830f5.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-fcac2d6a6a739e8ceb946ac99200d9f1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m3-593d4b1a0b5d13b539c6c098dc5797ca.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m3-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-593d4b1a0b5d13b539c6c098dc5797ca.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m4-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/psp/gimp-issues/issue-10072-ZDI-CAN-22096.psp
+/tmp/tester/gimp-full-data/psp/gimp-issues/issue-16205-poc.psp
+
+--------------------------------
+```
+
 The complete original output is retained in the profile archive linked in the appendix.
 
+Subcases:
+
+```json
+[
+  "2026-12-18 17:36:52,727 | root | ERROR | --> Plug-in crashed while loading /tmp/tester/gimp-full-data/psp/gimp-issues/issue-16205-poc.psp.",
+  "Tests crashed: 1",
+  "Tests failed: 2 (including crashes)",
+  "Total number of tests executed: 1577",
+  "Total number of regressions: 120",
+  "Total number of crashes: 1",
+  "Total number of todo tests: 7"
+]
+```
+
 </details>
 
 <details open>
-<summary>/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py — Manual interaction required</summary>
+<summary>/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py — Failed</summary>
 
-GUI plug-in entry requires selecting import/export actions from the GIMP development menu. The two batch entry points are accounted separately.
+Both installed import/export procedures were called noninteractively through the public GIMP procedure interface. Process return codes and framework verdicts are recorded separately.
 
-Prerequisites: interactive GIMP display/session; operator development-menu selection and UI observation.
+Environment:
 
-**Candidate command and known arguments (not executed):**
-
-```sh
-python3 /usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py
+```json
+{
+  "DISPLAY": ":99",
+  "GIMP_CASE": "plugin-import",
+  "GIMP_CASE_RESULT": "/tmp/tester/gimp-acceptance-images/plugin-import.json",
+  "GIMP_TESTS_CONFIG_FILE": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
+  "GIMP_TESTS_DATA_FOLDER": "/tmp/tester/gimp-full-data/",
+  "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-acceptance-images/plugin-import-framework.log",
+  "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins"
+}
 ```
 
-Exit: not applicable. No process output exists because the entry was not executed.
-
-</details>
-
-<details open>
-<summary>/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm — Manual interaction required</summary>
-
-Script-Fu visual sphere demonstration requires choosing the sphere radius, light and background parameters and inspecting the rendered image.
-
-Prerequisites: GIMP graphical display and Script-Fu menu invocation; operator visual oracle for sphere shading, background and lighting.
-
-**Candidate command and known arguments (not executed):**
+**Command and arguments:**
 
 ```sh
-/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm
+/usr/sbin/gimp-console-3.2 --no-interface --no-data --no-splash --new-instance --batch-interpreter=python-fu-eval --batch 'exec(compile(open('"'"'/bundle/gimp-api-case.py'"'"').read(),'"'"'/bundle/gimp-api-case.py'"'"','"'"'exec'"'"'))' --quit
+/usr/sbin/gimp-console-3.2 --no-interface --no-data --no-splash --new-instance --batch-interpreter=python-fu-eval --batch 'exec(compile(open('"'"'/bundle/gimp-api-case.py'"'"').read(),'"'"'/bundle/gimp-api-case.py'"'"','"'"'exec'"'"'))' --quit
 ```
 
-Exit: not applicable. No process output exists because the entry was not executed.
+Exit: per invocation; see the records below.
+
+**Output:**
+
+```text
+COMMAND ["/usr/sbin/gimp-console-3.2", "--no-interface", "--no-data", "--no-splash", "--new-instance", "--batch-interpreter=python-fu-eval", "--batch", "exec(compile(open('/bundle/gimp-api-case.py').read(),'/bundle/gimp-api-case.py','exec'))", "--quit"]
+
+(test-sphere-v3.scm:771): scriptfu-WARNING **: 17:12:49.134: script_fu_add_resource_arg declared resource name is invalid 2. Hardness 100
+
+(test-sphere-v3.scm:771): scriptfu-WARNING **: 17:12:49.134: script_fu_add_resource_arg declared resource name is invalid Maple Leaves
+
+(test-sphere-v3.scm:771): scriptfu-WARNING **: 17:12:49.134: script_fu_add_resource_arg declared resource name is invalid Deep Sea
+
+(test-sphere-v3.scm:771): scriptfu-WARNING **: 17:12:49.134: script_fu_add_resource_arg declared resource name is invalid Default
+env: ‘gjs’: No such file or directory
+/usr/sbin/gimp-console-3.2: LibGimpBase-WARNING: gimp: gimp_wire_read(): unexpected EOF
+
+(script-fu:954): scriptfu-WARNING **: 17:13:03.799: script_fu_add_resource_arg declared resource name is invalid Default
+
+(script-fu:954): scriptfu-WARNING **: 17:13:03.808: script_fu_add_resource_arg declared resource name is invalid Incandescent
+
+(script-fu:954): scriptfu-WARNING **: 17:13:03.815: script_fu_add_resource_arg declared resource name is invalid Coffee
+GIMP-Warning: Welcome to GIMP 3.2.0!
+
+Test file import plug-ins-Warning: 
+GIMP file plug-in tests version 0.5
+
+--- Starting import test run ---
+--------------------------------
+… 226 output lines omitted here; the complete original log is linked below …
+Failed to read frame 1. Possibly corrupt animation.
+Error reading compressed data. Error reading from file.
+
+… 19 output lines omitted here; the complete original log is linked below …
+** (file-fli:2778): WARNING **: 17:14:26.301: Failed to read frame 2. Possibly corrupt animation.
+Error reading compressed data. Error reading from file.
+Test file import plug-ins-Warning: 
+… 54 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-gif-load':
+Error reading compressed image data. Image may be corrupt!
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-gif-load':
+Error reading screen descriptor. Image may be corrupt!
+
+… 487 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xc1n0g08.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xc9n2c08.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xcrn0g04.png'. File corrupted?
+
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xcsn0g01.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xd0n2c08.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xd3n2c08.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xd9n2c08.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xdtn0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xhdn0g08.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xlfn0g04.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xs1n0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xs2n0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xs4n0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xs7n0g01.png'. File corrupted?
+
+… 7 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/chunk_crc.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/chunk_length.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/chunk_private_critical.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/chunk_type.png'. File corrupted?
+
+… 8 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_16bit_palette.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_1bit_alpha.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_bit_depth.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_color_type.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_compression_method.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_filter_method.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_image_size.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_interlace_method.png'. File corrupted?
+
+… 12 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/length_ihdr.png'. File corrupted?
+
+… 10 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/missing_idat.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/missing_ihdr.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/missing_plte.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/missing_plte_2.png'. File corrupted?
+
+… 7 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/multiple_ihdr.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/multiple_plte.png'. File corrupted?
+
+… 10 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/plte_after_idat.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/plte_empty.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/plte_length_mod_three.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/private_compression_method.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/private_filter_method.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/private_filter_type.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/private_interlace_method.png'. File corrupted?
+
+… 20 output lines omitted here; the complete original log is linked below …
+libpng warning: tRNS: invalid
+Error loading PNG file: Not enough image data
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/truncate_idat_0.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: Not enough image data
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/truncate_idat_1.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/truncate_zlib.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/truncate_zlib_2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/unknown_filter_type.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/x00n0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/xcrn0g04.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/xlfn0g04.png'. File corrupted?
+
+… 12 output lines omitted here; the complete original log is linked below …
+libpng warning: bKGD: duplicate
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/18288f761922f9b9b00e927eaeb9e707.png'. File corrupted?
+
+… 12 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/463d3570f92a6b6ecba0cc4fd9a7a384.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/4aae896ba900c48c63cffc0cc9f8c4dc.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: bKGD: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/586914b5d01d3889fb7bb5c44fe29771.png'. File corrupted?
+
+… 10 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/71dd006377602359ebd2cbe7b9eaab09.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/743b8442c69efbc457af7376af71b44c.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/7ce702ec69b7af26b3218d1278520bce.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/817f96555e2d683e7b12f778c4e38022.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: sCAL: bad width format
+Error loading PNG file: IHDR: out of place
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/9032e447e32e09aef5b7de2fab42494d.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: sPLT: out of place
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/94e1bdbb03c42581d8407602634636ea.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/a1d1aafb5bca660229f8e9fc65291eab.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/b583e48e218193e4c287f033931a6314.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: cHRM: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/bd927c8547634cdbdd22af0afe818a9b.png'. File corrupted?
+
+… 7 output lines omitted here; the complete original log is linked below …
+libpng warning: gAMA: out of place
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c53911b0385c34a8204c30fdc14ea5cc.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/d3ffec5786387c590721e674d705f16e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/e585afb2ecf50c04eaf0dedb71602cb8.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/ea01d6c175bb25dc75757cf8a5793822.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/f23a99688fa66359f6186678e6b2f14a.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/f427b6bee1acd1fea3ec953bc556a18a.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/f5e7b9db8e8d002a26304f5c81889ee1.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/f85c09bb72db5a572d24b8d3a0d56542.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/fde6410fe7fb87f095bc855279d5beab.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+libpng warning: bKGD: invalid gray level
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-586914b5d01d3889fb7bb5c44fe29771.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-71dd006377602359ebd2cbe7b9eaab09.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-817f96555e2d683e7b12f778c4e38022.png'. File corrupted?
+
+Error loading PNG file: IHDR: out of place
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-9032e447e32e09aef5b7de2fab42494d.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: sPLT: out of place
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-94e1bdbb03c42581d8407602634636ea.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-c53911b0385c34a8204c30fdc14ea5cc.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-d3ffec5786387c590721e674d705f16e.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: bKGD: invalid
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-e585afb2ecf50c04eaf0dedb71602cb8.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-ea01d6c175bb25dc75757cf8a5793822.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-f23a99688fa66359f6186678e6b2f14a.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-04c2707d63235dd5ab2c66ee98a36521.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-0699098e769a2d80e60f33dbb3332b61.png'. File corrupted?
+
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-125cdc39e13ce7c237b7b4a9e1d8f21c.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-19e0d1d0dfe97dca39e9d449c6b8b3d2.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-1b5df699719c4a7cc8314ab9af139405.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: iTXt: CRC error
+Error loading PNG file: IdND: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-1fc0c0de88608a9445d6f98a544b5abc.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: sRGd: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-272ae9468b7883e5cf61873a17271fb4.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-2dc3bdd9274b121b851fa536b0e35b6a.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-49e39033e275de9786d8c41f834c710b.png'. File corrupted?
+
+libpng warning: Ignoring invalid time value
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-4bdd87fd0324f0a3d84d6905d17e1731.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-559dcf17d281e285b7f09f943b9706de.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-585dd0ac594e8226c49ae7986b8f47d3.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-58d30745083f25952342caafb6ee5f37.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-5ae377bebf643e2e53ba7038103e48c4.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-5e149c14dc7b7c16ff6bcedd1625ca31.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: Ignoring invalid time value
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-5efba06832cc674ae5d290ba7ebc2533.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-6593e140dba21ccb8c8724f8fe88fdb6.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-6e3914f26bcc8f9d004ffeac71656c01.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-71915ab0b1cc7350091ef7073a312d16.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-7dc9db3d3e510156c619273f8f913cbe.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 20%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-80e163ebface8b0d2fbf9823bca02936.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-814fcedc62fe4e43923c042ff1d6747f.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: wEND: CRC error
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-8f2b481b7fd9bd745e620b7c01a18df2.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: cHRM: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-94f94e608d647b1b433f4d0ecc21e023.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: iCCP: bad compression method
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-9bec9d0461c0ef0f5faf16d0d4bdcc13.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: tRNS: invalid
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-9eb5b67f01da30f0e16062004c343e4a.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-a1f9d85a8243b884d40e74f656c55e75.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-a4842373fc20cc42b8e023a329761915.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-aded9dc1dc9361363ad0b426c2ff1846.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-b68163a6a8e2ccf3c8ad2c70a26c1150.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: iCCP: profile 'icc': 'CMYK': invalid ICC profile color space
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-b977e74d9de1f6689fdd84c4e38830f5.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: cHRM: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-bfce28c0e44bc8d1824d48fbec5075e2.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: cHRM: CRC error
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-c5a372c145ce25ce712959cd3b6df35e.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-cb265e4ae8967567fca5b0ecd58b90cb.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: sBIT: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-d4b25a2b8b5fcec0a3e284579d539f35.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-d87a07bdc461bf81e43447ca0620d71d.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-e275d32a37943b0d5eeb86ffb04b7cf2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-fcac2d6a6a739e8ceb946ac99200d9f1.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-125cdc39e13ce7c237b7b4a9e1d8f21c.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: mkBT: CRC error
+Error loading PNG file: IDAT: incorrect data check
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-19e0d1d0dfe97dca39e9d449c6b8b3d2.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+libpng warning: iTXt: bad keyword
+Error loading PNG file: IdND: unhandled critical chunk
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-1fc0c0de88608a9445d6f98a544b5abc.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-2dc3bdd9274b121b851fa536b0e35b6a.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: IDAT: incorrect data check
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-49e39033e275de9786d8c41f834c710b.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: Ignoring invalid time value
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-4bdd87fd0324f0a3d84d6905d17e1731.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-559dcf17d281e285b7f09f943b9706de.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: IDAT: invalid distance code
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-585dd0ac594e8226c49ae7986b8f47d3.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-58d30745083f25952342caafb6ee5f37.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-5e149c14dc7b7c16ff6bcedd1625ca31.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6593e140dba21ccb8c8724f8fe88fdb6.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: PLTE: ignored in grayscale PNG
+Error loading PNG file: Not enough image data
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: bKGD: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6e3914f26bcc8f9d004ffeac71656c01.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 20%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-80e163ebface8b0d2fbf9823bca02936.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: wEND: CRC error
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-8f2b481b7fd9bd745e620b7c01a18df2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+libpng warning: hIST: invalid
+Error loading PNG file: IENc: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-a4842373fc20cc42b8e023a329761915.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-aded9dc1dc9361363ad0b426c2ff1846.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: iCCP: profile 'icc': 'CMYK': invalid ICC profile color space
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-b977e74d9de1f6689fdd84c4e38830f5.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-bfce28c0e44bc8d1824d48fbec5075e2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-c5a372c145ce25ce712959cd3b6df35e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-d87a07bdc461bf81e43447ca0620d71d.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: pIST: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-fcac2d6a6a739e8ceb946ac99200d9f1.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: pHYs: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-0699098e769a2d80e60f33dbb3332b61.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-272ae9468b7883e5cf61873a17271fb4.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-2dc3bdd9274b121b851fa536b0e35b6a.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-559dcf17d281e285b7f09f943b9706de.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 15%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: zTXt: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-66ac49ef3f48ac9482049e1ab57a53e9.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: vpAg: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-71915ab0b1cc7350091ef7073a312d16.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 20%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-80e163ebface8b0d2fbf9823bca02936.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-814fcedc62fe4e43923c042ff1d6747f.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-8f2b481b7fd9bd745e620b7c01a18df2.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-94f94e608d647b1b433f4d0ecc21e023.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-a1f9d85a8243b884d40e74f656c55e75.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-a4842373fc20cc42b8e023a329761915.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-b68163a6a8e2ccf3c8ad2c70a26c1150.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+libpng warning: zTXt: CRC error
+Error loading PNG file: IDAT: invalid code -- missing end-of-block
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-b977e74d9de1f6689fdd84c4e38830f5.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-d87a07bdc461bf81e43447ca0620d71d.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-e275d32a37943b0d5eeb86ffb04b7cf2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-fcac2d6a6a739e8ceb946ac99200d9f1.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-0699098e769a2d80e60f33dbb3332b61.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-272ae9468b7883e5cf61873a17271fb4.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-2dc3bdd9274b121b851fa536b0e35b6a.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: tEXt: CRC error
+Error loading PNG file: IDAT: invalid distance too far back
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-559dcf17d281e285b7f09f943b9706de.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 15%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: zTXt: invalid distance too far back
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-66ac49ef3f48ac9482049e1ab57a53e9.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-71915ab0b1cc7350091ef7073a312d16.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 20%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-80e163ebface8b0d2fbf9823bca02936.png'. File corrupted?
+
+… 8 output lines omitted here; the complete original log is linked below …
+libpng warning: tEXt: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-8f2b481b7fd9bd745e620b7c01a18df2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a1f9d85a8243b884d40e74f656c55e75.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 7 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a4842373fc20cc42b8e023a329761915.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: zTXt: invalid distance too far back
+Error loading PNG file: IDAT: invalid code -- missing end-of-block
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-b977e74d9de1f6689fdd84c4e38830f5.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: hIST: out of place
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-fcac2d6a6a739e8ceb946ac99200d9f1.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 15%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-71915ab0b1cc7350091ef7073a312d16.png'. File corrupted?
+
+libpng warning: iCCP: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-b68163a6a8e2ccf3c8ad2c70a26c1150.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 15%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-b68163a6a8e2ccf3c8ad2c70a26c1150.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m5-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m5-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+libpng warning: cHRM: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m6-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m6-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+libpng warning: Ignoring invalid time value
+Error loading PNG file: IDAT: missing LZ dictionary
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m7-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m7-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m8-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m8-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 185 output lines omitted here; the complete original log is linked below …
+
+(file-psp:12057): LibGimp-CRITICAL **: 17:23:18.189: gimp_palette_set_colormap: assertion 'GIMP_IS_PALETTE (palette)' failed
+Paint Shop Pro image-Warning: Unsupported layer type Group (Group - Raster 1)
+… 28 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-psp-load':
+Error: Unsupported palette size
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-psp-load':
+Error reading creator keyword data
+
+… 13093 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+
+… 31 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+
+… 97 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/pngsuite/xcsn0g01.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/private_filter_type.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/truncate_idat_0.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/truncate_idat_1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/truncate_zlib.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/truncate_zlib_2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/unknown_filter_type.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/18288f761922f9b9b00e927eaeb9e707.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/586914b5d01d3889fb7bb5c44fe29771.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/9032e447e32e09aef5b7de2fab42494d.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/94e1bdbb03c42581d8407602634636ea.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/bd927c8547634cdbdd22af0afe818a9b.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c53911b0385c34a8204c30fdc14ea5cc.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-586914b5d01d3889fb7bb5c44fe29771.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-9032e447e32e09aef5b7de2fab42494d.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-94e1bdbb03c42581d8407602634636ea.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-c53911b0385c34a8204c30fdc14ea5cc.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-d3ffec5786387c590721e674d705f16e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-e585afb2ecf50c04eaf0dedb71602cb8.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-04c2707d63235dd5ab2c66ee98a36521.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-125cdc39e13ce7c237b7b4a9e1d8f21c.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-1b5df699719c4a7cc8314ab9af139405.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-1fc0c0de88608a9445d6f98a544b5abc.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-272ae9468b7883e5cf61873a17271fb4.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-4bdd87fd0324f0a3d84d6905d17e1731.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-5ae377bebf643e2e53ba7038103e48c4.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-5e149c14dc7b7c16ff6bcedd1625ca31.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-5efba06832cc674ae5d290ba7ebc2533.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-80e163ebface8b0d2fbf9823bca02936.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-814fcedc62fe4e43923c042ff1d6747f.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-8f2b481b7fd9bd745e620b7c01a18df2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-94f94e608d647b1b433f4d0ecc21e023.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-9bec9d0461c0ef0f5faf16d0d4bdcc13.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-9eb5b67f01da30f0e16062004c343e4a.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-b977e74d9de1f6689fdd84c4e38830f5.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-bfce28c0e44bc8d1824d48fbec5075e2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-c5a372c145ce25ce712959cd3b6df35e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-d4b25a2b8b5fcec0a3e284579d539f35.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-d87a07bdc461bf81e43447ca0620d71d.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-125cdc39e13ce7c237b7b4a9e1d8f21c.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-19e0d1d0dfe97dca39e9d449c6b8b3d2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-1fc0c0de88608a9445d6f98a544b5abc.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-49e39033e275de9786d8c41f834c710b.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-4bdd87fd0324f0a3d84d6905d17e1731.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-559dcf17d281e285b7f09f943b9706de.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-585dd0ac594e8226c49ae7986b8f47d3.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-5e149c14dc7b7c16ff6bcedd1625ca31.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6593e140dba21ccb8c8724f8fe88fdb6.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6bfb149151f58d124d6fa76eaad75520.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6e3914f26bcc8f9d004ffeac71656c01.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-80e163ebface8b0d2fbf9823bca02936.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-8f2b481b7fd9bd745e620b7c01a18df2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-a4842373fc20cc42b8e023a329761915.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-aded9dc1dc9361363ad0b426c2ff1846.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-b977e74d9de1f6689fdd84c4e38830f5.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-bfce28c0e44bc8d1824d48fbec5075e2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-c5a372c145ce25ce712959cd3b6df35e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-d87a07bdc461bf81e43447ca0620d71d.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-fcac2d6a6a739e8ceb946ac99200d9f1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-0699098e769a2d80e60f33dbb3332b61.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-272ae9468b7883e5cf61873a17271fb4.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-593d4b1a0b5d13b539c6c098dc5797ca.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-66ac49ef3f48ac9482049e1ab57a53e9.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-71915ab0b1cc7350091ef7073a312d16.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-80e163ebface8b0d2fbf9823bca02936.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-94f94e608d647b1b433f4d0ecc21e023.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-b977e74d9de1f6689fdd84c4e38830f5.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-0699098e769a2d80e60f33dbb3332b61.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-272ae9468b7883e5cf61873a17271fb4.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-559dcf17d281e285b7f09f943b9706de.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-593d4b1a0b5d13b539c6c098dc5797ca.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-66ac49ef3f48ac9482049e1ab57a53e9.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-71915ab0b1cc7350091ef7073a312d16.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-80e163ebface8b0d2fbf9823bca02936.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-8f2b481b7fd9bd745e620b7c01a18df2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a1f9d85a8243b884d40e74f656c55e75.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-b977e74d9de1f6689fdd84c4e38830f5.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-fcac2d6a6a739e8ceb946ac99200d9f1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m3-593d4b1a0b5d13b539c6c098dc5797ca.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m3-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-593d4b1a0b5d13b539c6c098dc5797ca.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m4-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+
+… 153 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/psp/gimp-issues/issue-10072-ZDI-CAN-22096.psp. Loading unexpectedly failed.
+ERROR: --> Plug-in crashed while loading /tmp/tester/gimp-full-data/psp/gimp-issues/issue-16205-poc.psp.
+
+… 15 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Plug-in procedure 'file-qoi-load' not found!
+ERROR: --> Plug-in procedure 'file-qoi-load' not found!
+
+… 64 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Plug-in procedure 'file-wmf-load' not found!
+
+… 140 output lines omitted here; the complete original log is linked below …
+
+Test file export plug-ins-Warning: 
+GIMP file plug-in tests version 0.5
+
+--- Starting export test run ---
+--------------------------------
+
+Test file export plug-ins-Warning: Running tests for bmp
+
+Traceback (most recent call last):
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py", line 127, in run_export_tests
+    runner.run_tests()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py", line 622, in run_tests
+    test.execute(test_config, self.test_cfg.data_folder)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py", line 578, in execute
+    self.run_test(group_config)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py", line 137, in run_test
+    self.bmp_1bpp_indexed('test1-exp1.bmp',   "    1. Using 1bpp indexed BMP...")
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py", line 89, in bmp_1bpp_indexed
+    self.export_bmp(img, "1bpp-norle-nospace.bmp", 0, 0, 0)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py", line 62, in export_bmp
+    pdb_config.set_property('num-drawables', 1)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: object of type `GimpProcedureConfig-file-bmp-export' does not have property `num-drawables'
+
+(test-file-plug-ins.py:14950): LibGimp-WARNING **: 17:26:33.518: _gimp_procedure_run_array: no return values, shouldn't happen
+/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py:131: Warning: g_error_new: assertion 'domain != 0' failed
+  Gimp.main(PythonTest.__gtype__, sys.argv)
+
+GIMP file plug-in tests version 0.5
+
+--- Starting export test run ---
+--------------------------------
+Running tests for bmp
+    1. Using 1bpp indexed BMP...
+GIMP_ACCEPTANCE_JSON {"case": "plugin-export", "parameters": {}, "images": [], "procedure": "test-export-plug-ins", "pdb_status": "0", "status": "FAIL"}
+batch command executed successfully
+INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"
+(gimp:14917): Gimp-Core-WARNING **: 17:26:33.583: gimp_finalize: list of contexts not empty upon exit (2 contexts left)
+
+stale context: (null) (of type GimpStrokeOptions)
+stale context: PDB Context (of type GimpPDBContext)
+```
+
+The complete original output is retained in the profile archive linked in the appendix.
+
+Subcases:
+
+```json
+[
+  {
+    "case": "plugin-import",
+    "command": [
+      "/usr/sbin/gimp-console-3.2",
+      "--no-interface",
+      "--no-data",
+      "--no-splash",
+      "--new-instance",
+      "--batch-interpreter=python-fu-eval",
+      "--batch",
+      "exec(compile(open('/bundle/gimp-api-case.py').read(),'/bundle/gimp-api-case.py','exec'))",
+      "--quit"
+    ],
+    "environment": {
+      "DISPLAY": ":99",
+      "GIMP_CASE": "plugin-import",
+      "GIMP_CASE_RESULT": "/tmp/tester/gimp-acceptance-images/plugin-import.json",
+      "GIMP_TESTS_CONFIG_FILE": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
+      "GIMP_TESTS_DATA_FOLDER": "/tmp/tester/gimp-full-data/",
+      "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-acceptance-images/plugin-import-framework.log",
+      "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins"
+    },
+    "exit_code": 0,
+    "status": "FAIL",
+    "pdb_status": "3",
+    "framework_summary": [
+      "2026-12-18 17:23:23,061 | root | ERROR | --> Plug-in crashed while loading /tmp/tester/gimp-full-data/psp/gimp-issues/issue-16205-poc.psp.",
+      "Tests crashed: 1",
+      "Tests failed: 2 (including crashes)",
+      "Total number of tests executed: 1577",
+      "Total number of regressions: 120",
+      "Total number of crashes: 1",
+      "Total number of todo tests: 7"
+    ]
+  },
+  {
+    "case": "plugin-export",
+    "command": [
+      "/usr/sbin/gimp-console-3.2",
+      "--no-interface",
+      "--no-data",
+      "--no-splash",
+      "--new-instance",
+      "--batch-interpreter=python-fu-eval",
+      "--batch",
+      "exec(compile(open('/bundle/gimp-api-case.py').read(),'/bundle/gimp-api-case.py','exec'))",
+      "--quit"
+    ],
+    "environment": {
+      "DISPLAY": ":99",
+      "GIMP_CASE": "plugin-export",
+      "GIMP_CASE_RESULT": "/tmp/tester/gimp-acceptance-images/plugin-export.json",
+      "GIMP_TESTS_CONFIG_FILE": "/tmp/tester/gimp-acceptance-config/batch-config.ini",
+      "GIMP_TESTS_DATA_FOLDER": "/tmp/tester/gimp-full-data/",
+      "GIMP_TESTS_LOG_FILE": "/tmp/tester/gimp-acceptance-images/plugin-export-framework.log",
+      "PYTHONPATH": "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins"
+    },
+    "exit_code": 0,
+    "status": "FAIL",
+    "pdb_status": "0",
+    "framework_summary": []
+  }
+]
+```
+
+Registered case:
+
+```sh
+/usr/sbin/gimp-console-3.2 --no-interface --no-data --no-splash --new-instance --batch-interpreter=python-fu-eval --batch 'exec(compile(open('"'"'/bundle/gimp-api-case.py'"'"').read(),'"'"'/bundle/gimp-api-case.py'"'"','"'"'exec'"'"'))' --quit
+```
+
+```text
+
+(test-sphere-v3.scm:771): scriptfu-WARNING **: 17:12:49.134: script_fu_add_resource_arg declared resource name is invalid 2. Hardness 100
+
+(test-sphere-v3.scm:771): scriptfu-WARNING **: 17:12:49.134: script_fu_add_resource_arg declared resource name is invalid Maple Leaves
+
+(test-sphere-v3.scm:771): scriptfu-WARNING **: 17:12:49.134: script_fu_add_resource_arg declared resource name is invalid Deep Sea
+
+(test-sphere-v3.scm:771): scriptfu-WARNING **: 17:12:49.134: script_fu_add_resource_arg declared resource name is invalid Default
+env: ‘gjs’: No such file or directory
+/usr/sbin/gimp-console-3.2: LibGimpBase-WARNING: gimp: gimp_wire_read(): unexpected EOF
+
+(script-fu:954): scriptfu-WARNING **: 17:13:03.799: script_fu_add_resource_arg declared resource name is invalid Default
+
+(script-fu:954): scriptfu-WARNING **: 17:13:03.808: script_fu_add_resource_arg declared resource name is invalid Incandescent
+
+(script-fu:954): scriptfu-WARNING **: 17:13:03.815: script_fu_add_resource_arg declared resource name is invalid Coffee
+GIMP-Warning: Welcome to GIMP 3.2.0!
+
+Test file import plug-ins-Warning: 
+GIMP file plug-in tests version 0.5
+
+--- Starting import test run ---
+--------------------------------
+
+… 225 output lines omitted here; the complete original log is linked below …
+Failed to read frame 1. Possibly corrupt animation.
+Error reading compressed data. Error reading from file.
+
+… 19 output lines omitted here; the complete original log is linked below …
+** (file-fli:2778): WARNING **: 17:14:26.301: Failed to read frame 2. Possibly corrupt animation.
+Error reading compressed data. Error reading from file.
+Test file import plug-ins-Warning: 
+… 54 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-gif-load':
+Error reading compressed image data. Image may be corrupt!
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-gif-load':
+Error reading screen descriptor. Image may be corrupt!
+
+… 487 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xc1n0g08.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xc9n2c08.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xcrn0g04.png'. File corrupted?
+
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xcsn0g01.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xd0n2c08.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xd3n2c08.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xd9n2c08.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xdtn0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xhdn0g08.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xlfn0g04.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xs1n0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xs2n0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xs4n0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/pngsuite/xs7n0g01.png'. File corrupted?
+
+… 7 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/chunk_crc.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/chunk_length.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/chunk_private_critical.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/chunk_type.png'. File corrupted?
+
+… 8 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_16bit_palette.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_1bit_alpha.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_bit_depth.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_color_type.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_compression_method.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_filter_method.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_image_size.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/ihdr_interlace_method.png'. File corrupted?
+
+… 12 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/length_ihdr.png'. File corrupted?
+
+… 10 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/missing_idat.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/missing_ihdr.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/missing_plte.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/missing_plte_2.png'. File corrupted?
+
+… 7 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/multiple_ihdr.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/multiple_plte.png'. File corrupted?
+
+… 10 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/plte_after_idat.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/plte_empty.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/plte_length_mod_three.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/private_compression_method.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/private_filter_method.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/private_filter_type.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/private_interlace_method.png'. File corrupted?
+
+… 20 output lines omitted here; the complete original log is linked below …
+libpng warning: tRNS: invalid
+Error loading PNG file: Not enough image data
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/truncate_idat_0.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: Not enough image data
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/truncate_idat_1.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/truncate_zlib.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/truncate_zlib_2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/unknown_filter_type.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/x00n0g01.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/xcrn0g04.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/brokensuite/xlfn0g04.png'. File corrupted?
+
+… 12 output lines omitted here; the complete original log is linked below …
+libpng warning: bKGD: duplicate
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/18288f761922f9b9b00e927eaeb9e707.png'. File corrupted?
+
+… 12 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/463d3570f92a6b6ecba0cc4fd9a7a384.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/4aae896ba900c48c63cffc0cc9f8c4dc.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: bKGD: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/586914b5d01d3889fb7bb5c44fe29771.png'. File corrupted?
+
+… 10 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/71dd006377602359ebd2cbe7b9eaab09.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/743b8442c69efbc457af7376af71b44c.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/7ce702ec69b7af26b3218d1278520bce.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/817f96555e2d683e7b12f778c4e38022.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: sCAL: bad width format
+Error loading PNG file: IHDR: out of place
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/9032e447e32e09aef5b7de2fab42494d.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: sPLT: out of place
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/94e1bdbb03c42581d8407602634636ea.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/a1d1aafb5bca660229f8e9fc65291eab.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/b583e48e218193e4c287f033931a6314.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: cHRM: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/bd927c8547634cdbdd22af0afe818a9b.png'. File corrupted?
+
+… 7 output lines omitted here; the complete original log is linked below …
+libpng warning: gAMA: out of place
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c53911b0385c34a8204c30fdc14ea5cc.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/d3ffec5786387c590721e674d705f16e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/e585afb2ecf50c04eaf0dedb71602cb8.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/ea01d6c175bb25dc75757cf8a5793822.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/f23a99688fa66359f6186678e6b2f14a.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/f427b6bee1acd1fea3ec953bc556a18a.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/f5e7b9db8e8d002a26304f5c81889ee1.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/f85c09bb72db5a572d24b8d3a0d56542.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/fde6410fe7fb87f095bc855279d5beab.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+libpng warning: bKGD: invalid gray level
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-586914b5d01d3889fb7bb5c44fe29771.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-71dd006377602359ebd2cbe7b9eaab09.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-817f96555e2d683e7b12f778c4e38022.png'. File corrupted?
+
+Error loading PNG file: IHDR: out of place
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-9032e447e32e09aef5b7de2fab42494d.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: sPLT: out of place
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-94e1bdbb03c42581d8407602634636ea.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-c53911b0385c34a8204c30fdc14ea5cc.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-d3ffec5786387c590721e674d705f16e.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: bKGD: invalid
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-e585afb2ecf50c04eaf0dedb71602cb8.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-ea01d6c175bb25dc75757cf8a5793822.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-f23a99688fa66359f6186678e6b2f14a.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-04c2707d63235dd5ab2c66ee98a36521.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-0699098e769a2d80e60f33dbb3332b61.png'. File corrupted?
+
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-125cdc39e13ce7c237b7b4a9e1d8f21c.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-19e0d1d0dfe97dca39e9d449c6b8b3d2.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-1b5df699719c4a7cc8314ab9af139405.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: iTXt: CRC error
+Error loading PNG file: IdND: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-1fc0c0de88608a9445d6f98a544b5abc.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: sRGd: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-272ae9468b7883e5cf61873a17271fb4.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-2dc3bdd9274b121b851fa536b0e35b6a.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-49e39033e275de9786d8c41f834c710b.png'. File corrupted?
+
+libpng warning: Ignoring invalid time value
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-4bdd87fd0324f0a3d84d6905d17e1731.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-559dcf17d281e285b7f09f943b9706de.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-585dd0ac594e8226c49ae7986b8f47d3.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-58d30745083f25952342caafb6ee5f37.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-5ae377bebf643e2e53ba7038103e48c4.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-5e149c14dc7b7c16ff6bcedd1625ca31.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: Ignoring invalid time value
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-5efba06832cc674ae5d290ba7ebc2533.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-6593e140dba21ccb8c8724f8fe88fdb6.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-6e3914f26bcc8f9d004ffeac71656c01.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-71915ab0b1cc7350091ef7073a312d16.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-7dc9db3d3e510156c619273f8f913cbe.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 20%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-80e163ebface8b0d2fbf9823bca02936.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-814fcedc62fe4e43923c042ff1d6747f.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: wEND: CRC error
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-8f2b481b7fd9bd745e620b7c01a18df2.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: cHRM: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-94f94e608d647b1b433f4d0ecc21e023.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: iCCP: bad compression method
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-9bec9d0461c0ef0f5faf16d0d4bdcc13.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: tRNS: invalid
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-9eb5b67f01da30f0e16062004c343e4a.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-a1f9d85a8243b884d40e74f656c55e75.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-a4842373fc20cc42b8e023a329761915.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-aded9dc1dc9361363ad0b426c2ff1846.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-b68163a6a8e2ccf3c8ad2c70a26c1150.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: iCCP: profile 'icc': 'CMYK': invalid ICC profile color space
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-b977e74d9de1f6689fdd84c4e38830f5.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: cHRM: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-bfce28c0e44bc8d1824d48fbec5075e2.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: cHRM: CRC error
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-c5a372c145ce25ce712959cd3b6df35e.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-cb265e4ae8967567fca5b0ecd58b90cb.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: sBIT: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-d4b25a2b8b5fcec0a3e284579d539f35.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-d87a07bdc461bf81e43447ca0620d71d.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-e275d32a37943b0d5eeb86ffb04b7cf2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m1-fcac2d6a6a739e8ceb946ac99200d9f1.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-125cdc39e13ce7c237b7b4a9e1d8f21c.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: mkBT: CRC error
+Error loading PNG file: IDAT: incorrect data check
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-19e0d1d0dfe97dca39e9d449c6b8b3d2.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+libpng warning: iTXt: bad keyword
+Error loading PNG file: IdND: unhandled critical chunk
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-1fc0c0de88608a9445d6f98a544b5abc.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-2dc3bdd9274b121b851fa536b0e35b6a.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: IDAT: incorrect data check
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-49e39033e275de9786d8c41f834c710b.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: Ignoring invalid time value
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-4bdd87fd0324f0a3d84d6905d17e1731.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-559dcf17d281e285b7f09f943b9706de.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: IDAT: invalid distance code
+Error loading PNG file: IDAT: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-585dd0ac594e8226c49ae7986b8f47d3.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-58d30745083f25952342caafb6ee5f37.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-5e149c14dc7b7c16ff6bcedd1625ca31.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6593e140dba21ccb8c8724f8fe88fdb6.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: PLTE: ignored in grayscale PNG
+Error loading PNG file: Not enough image data
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: bKGD: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6e3914f26bcc8f9d004ffeac71656c01.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 20%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-80e163ebface8b0d2fbf9823bca02936.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: wEND: CRC error
+Error loading PNG file: Read Error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-8f2b481b7fd9bd745e620b7c01a18df2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+libpng warning: hIST: invalid
+Error loading PNG file: IENc: CRC error
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-a4842373fc20cc42b8e023a329761915.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-aded9dc1dc9361363ad0b426c2ff1846.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+libpng warning: iCCP: profile 'icc': 'CMYK': invalid ICC profile color space
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-b977e74d9de1f6689fdd84c4e38830f5.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-bfce28c0e44bc8d1824d48fbec5075e2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-c5a372c145ce25ce712959cd3b6df35e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-d87a07bdc461bf81e43447ca0620d71d.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: pIST: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-fcac2d6a6a739e8ceb946ac99200d9f1.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: pHYs: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-0699098e769a2d80e60f33dbb3332b61.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-272ae9468b7883e5cf61873a17271fb4.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-2dc3bdd9274b121b851fa536b0e35b6a.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-3625f98e00148cdc136c53bdcd2d2e1e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-559dcf17d281e285b7f09f943b9706de.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 15%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: zTXt: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-66ac49ef3f48ac9482049e1ab57a53e9.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+libpng warning: vpAg: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-71915ab0b1cc7350091ef7073a312d16.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 20%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-80e163ebface8b0d2fbf9823bca02936.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-814fcedc62fe4e43923c042ff1d6747f.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-8f2b481b7fd9bd745e620b7c01a18df2.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-94f94e608d647b1b433f4d0ecc21e023.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-a1f9d85a8243b884d40e74f656c55e75.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-a4842373fc20cc42b8e023a329761915.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-b68163a6a8e2ccf3c8ad2c70a26c1150.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+libpng warning: zTXt: CRC error
+Error loading PNG file: IDAT: invalid code -- missing end-of-block
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-b977e74d9de1f6689fdd84c4e38830f5.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-d87a07bdc461bf81e43447ca0620d71d.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-e275d32a37943b0d5eeb86ffb04b7cf2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m2-fcac2d6a6a739e8ceb946ac99200d9f1.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-0699098e769a2d80e60f33dbb3332b61.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-272ae9468b7883e5cf61873a17271fb4.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-2dc3bdd9274b121b851fa536b0e35b6a.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+libpng warning: tEXt: CRC error
+Error loading PNG file: IDAT: invalid distance too far back
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-559dcf17d281e285b7f09f943b9706de.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 15%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: zTXt: invalid distance too far back
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-66ac49ef3f48ac9482049e1ab57a53e9.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-71915ab0b1cc7350091ef7073a312d16.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 20%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-80e163ebface8b0d2fbf9823bca02936.png'. File corrupted?
+
+… 8 output lines omitted here; the complete original log is linked below …
+libpng warning: tEXt: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-8f2b481b7fd9bd745e620b7c01a18df2.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a1f9d85a8243b884d40e74f656c55e75.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 7 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a4842373fc20cc42b8e023a329761915.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: zTXt: invalid distance too far back
+Error loading PNG file: IDAT: invalid code -- missing end-of-block
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-b977e74d9de1f6689fdd84c4e38830f5.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+libpng warning: hIST: out of place
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-fcac2d6a6a739e8ceb946ac99200d9f1.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 15%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-71915ab0b1cc7350091ef7073a312d16.png'. File corrupted?
+
+libpng warning: iCCP: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-9a3e0c7b687b526987e2270541002d47.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m3-b68163a6a8e2ccf3c8ad2c70a26c1150.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+gimp_drawable_get_format: failed to create Babl space from profile: Dot Gain 15%: not a display or input-class profile
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-593d4b1a0b5d13b539c6c098dc5797ca.png'. File corrupted?
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-b68163a6a8e2ccf3c8ad2c70a26c1150.png'. File corrupted?
+
+… 2 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-6bfb149151f58d124d6fa76eaad75520.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m4-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-96b70653ba3f8a83b7cfd48749bed8b1.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m5-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m5-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+libpng warning: cHRM: CRC error
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 6 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m6-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 4 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m6-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+libpng warning: Ignoring invalid time value
+Error loading PNG file: IDAT: missing LZ dictionary
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m7-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m7-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m8-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+… 1 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/m8-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 3 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-1f97f040d0b6b26faeb0a1a7f1499590.png'. File corrupted?
+
+Error loading PNG file: bad adaptive filter value
+GIMP-Error: Calling error for procedure 'file-png-load':
+Error while reading '/tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-a46ce91d8975a017917156b8824f936e.png'. File corrupted?
+
+… 185 output lines omitted here; the complete original log is linked below …
+
+(file-psp:12057): LibGimp-CRITICAL **: 17:23:18.189: gimp_palette_set_colormap: assertion 'GIMP_IS_PALETTE (palette)' failed
+Paint Shop Pro image-Warning: Unsupported layer type Group (Group - Raster 1)
+… 28 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-psp-load':
+Error: Unsupported palette size
+
+… 5 output lines omitted here; the complete original log is linked below …
+GIMP-Error: Calling error for procedure 'file-psp-load':
+Error reading creator keyword data
+
+… 13093 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+ERROR: --> Plug-in procedure 'file-fits-load' not found!
+
+… 31 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+ERROR: --> Plug-in procedure 'file-heif-load' not found!
+
+… 97 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/pngsuite/xcsn0g01.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/private_filter_type.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/truncate_idat_0.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/truncate_idat_1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/truncate_zlib.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/truncate_zlib_2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/brokensuite/unknown_filter_type.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/18288f761922f9b9b00e927eaeb9e707.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/586914b5d01d3889fb7bb5c44fe29771.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/9032e447e32e09aef5b7de2fab42494d.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/94e1bdbb03c42581d8407602634636ea.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/bd927c8547634cdbdd22af0afe818a9b.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c53911b0385c34a8204c30fdc14ea5cc.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-586914b5d01d3889fb7bb5c44fe29771.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-9032e447e32e09aef5b7de2fab42494d.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-94e1bdbb03c42581d8407602634636ea.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-c53911b0385c34a8204c30fdc14ea5cc.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-d3ffec5786387c590721e674d705f16e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-e585afb2ecf50c04eaf0dedb71602cb8.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-04c2707d63235dd5ab2c66ee98a36521.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-125cdc39e13ce7c237b7b4a9e1d8f21c.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-1b5df699719c4a7cc8314ab9af139405.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-1fc0c0de88608a9445d6f98a544b5abc.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-272ae9468b7883e5cf61873a17271fb4.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-4bdd87fd0324f0a3d84d6905d17e1731.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-5ae377bebf643e2e53ba7038103e48c4.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-5e149c14dc7b7c16ff6bcedd1625ca31.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-5efba06832cc674ae5d290ba7ebc2533.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-80e163ebface8b0d2fbf9823bca02936.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-814fcedc62fe4e43923c042ff1d6747f.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-8f2b481b7fd9bd745e620b7c01a18df2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-94f94e608d647b1b433f4d0ecc21e023.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-9bec9d0461c0ef0f5faf16d0d4bdcc13.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-9eb5b67f01da30f0e16062004c343e4a.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-b977e74d9de1f6689fdd84c4e38830f5.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-bfce28c0e44bc8d1824d48fbec5075e2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-c5a372c145ce25ce712959cd3b6df35e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-d4b25a2b8b5fcec0a3e284579d539f35.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m1-d87a07bdc461bf81e43447ca0620d71d.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-125cdc39e13ce7c237b7b4a9e1d8f21c.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-19e0d1d0dfe97dca39e9d449c6b8b3d2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-1fc0c0de88608a9445d6f98a544b5abc.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-49e39033e275de9786d8c41f834c710b.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-4bdd87fd0324f0a3d84d6905d17e1731.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-559dcf17d281e285b7f09f943b9706de.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-585dd0ac594e8226c49ae7986b8f47d3.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-5e149c14dc7b7c16ff6bcedd1625ca31.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6593e140dba21ccb8c8724f8fe88fdb6.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6bfb149151f58d124d6fa76eaad75520.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-6e3914f26bcc8f9d004ffeac71656c01.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-80e163ebface8b0d2fbf9823bca02936.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-8f2b481b7fd9bd745e620b7c01a18df2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-a4842373fc20cc42b8e023a329761915.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-aded9dc1dc9361363ad0b426c2ff1846.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-b977e74d9de1f6689fdd84c4e38830f5.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-bfce28c0e44bc8d1824d48fbec5075e2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-c5a372c145ce25ce712959cd3b6df35e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-d87a07bdc461bf81e43447ca0620d71d.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-fcac2d6a6a739e8ceb946ac99200d9f1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-0699098e769a2d80e60f33dbb3332b61.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-272ae9468b7883e5cf61873a17271fb4.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-593d4b1a0b5d13b539c6c098dc5797ca.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-66ac49ef3f48ac9482049e1ab57a53e9.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-71915ab0b1cc7350091ef7073a312d16.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-80e163ebface8b0d2fbf9823bca02936.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-94f94e608d647b1b433f4d0ecc21e023.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m2-b977e74d9de1f6689fdd84c4e38830f5.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-0699098e769a2d80e60f33dbb3332b61.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-272ae9468b7883e5cf61873a17271fb4.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-559dcf17d281e285b7f09f943b9706de.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-593d4b1a0b5d13b539c6c098dc5797ca.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-66ac49ef3f48ac9482049e1ab57a53e9.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-71915ab0b1cc7350091ef7073a312d16.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-80e163ebface8b0d2fbf9823bca02936.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-8f2b481b7fd9bd745e620b7c01a18df2.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-9a3e0c7b687b526987e2270541002d47.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a1f9d85a8243b884d40e74f656c55e75.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-b977e74d9de1f6689fdd84c4e38830f5.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-fcac2d6a6a739e8ceb946ac99200d9f1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m3-593d4b1a0b5d13b539c6c098dc5797ca.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m3-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-593d4b1a0b5d13b539c6c098dc5797ca.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/m4-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-96b70653ba3f8a83b7cfd48749bed8b1.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-a46ce91d8975a017917156b8824f936e.png. Loading unexpectedly failed.
+
+… 153 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Regression loading /tmp/tester/gimp-full-data/psp/gimp-issues/issue-10072-ZDI-CAN-22096.psp. Loading unexpectedly failed.
+ERROR: --> Plug-in crashed while loading /tmp/tester/gimp-full-data/psp/gimp-issues/issue-16205-poc.psp.
+
+… 15 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Plug-in procedure 'file-qoi-load' not found!
+ERROR: --> Plug-in procedure 'file-qoi-load' not found!
+
+… 64 output lines omitted here; the complete original log is linked below …
+
+ERROR: --> Plug-in procedure 'file-wmf-load' not found!
+
+… 82 output lines omitted here; the complete original log is linked below …
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-8f2b481b7fd9bd745e620b7c01a18df2.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-9a3e0c7b687b526987e2270541002d47.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-a4842373fc20cc42b8e023a329761915.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-aded9dc1dc9361363ad0b426c2ff1846.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-b977e74d9de1f6689fdd84c4e38830f5.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-bfce28c0e44bc8d1824d48fbec5075e2.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-c5a372c145ce25ce712959cd3b6df35e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-d87a07bdc461bf81e43447ca0620d71d.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m1-fcac2d6a6a739e8ceb946ac99200d9f1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-0699098e769a2d80e60f33dbb3332b61.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-272ae9468b7883e5cf61873a17271fb4.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-593d4b1a0b5d13b539c6c098dc5797ca.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-66ac49ef3f48ac9482049e1ab57a53e9.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-71915ab0b1cc7350091ef7073a312d16.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-80e163ebface8b0d2fbf9823bca02936.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-94f94e608d647b1b433f4d0ecc21e023.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m2-b977e74d9de1f6689fdd84c4e38830f5.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-0699098e769a2d80e60f33dbb3332b61.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-272ae9468b7883e5cf61873a17271fb4.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-559dcf17d281e285b7f09f943b9706de.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-593d4b1a0b5d13b539c6c098dc5797ca.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-66ac49ef3f48ac9482049e1ab57a53e9.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-71915ab0b1cc7350091ef7073a312d16.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-80e163ebface8b0d2fbf9823bca02936.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-8f2b481b7fd9bd745e620b7c01a18df2.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-9a3e0c7b687b526987e2270541002d47.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a1f9d85a8243b884d40e74f656c55e75.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-b977e74d9de1f6689fdd84c4e38830f5.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m2-fcac2d6a6a739e8ceb946ac99200d9f1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m3-593d4b1a0b5d13b539c6c098dc5797ca.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m3-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m3-593d4b1a0b5d13b539c6c098dc5797ca.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/m4-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m4-96b70653ba3f8a83b7cfd48749bed8b1.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m5-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m6-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m7-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/png/imagetestsuite/c-m8-a46ce91d8975a017917156b8824f936e.png
+/tmp/tester/gimp-full-data/psp/gimp-issues/issue-10072-ZDI-CAN-22096.psp
+/tmp/tester/gimp-full-data/psp/gimp-issues/issue-16205-poc.psp
+
+--------------------------------
+GIMP_ACCEPTANCE_JSON {"case": "plugin-import", "parameters": {}, "images": [], "procedure": "test-import-plug-ins", "pdb_status": "3", "status": "PASS"}
+batch command executed successfully
+INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"
+```
+
+Registered case:
+
+```sh
+/usr/sbin/gimp-console-3.2 --no-interface --no-data --no-splash --new-instance --batch-interpreter=python-fu-eval --batch 'exec(compile(open('"'"'/bundle/gimp-api-case.py'"'"').read(),'"'"'/bundle/gimp-api-case.py'"'"','"'"'exec'"'"'))' --quit
+```
+
+```text
+env: ‘gjs’: No such file or directory
+/usr/sbin/gimp-console-3.2: LibGimpBase-WARNING: gimp: gimp_wire_read(): unexpected EOF
+
+(script-fu:14944): scriptfu-WARNING **: 17:26:30.147: script_fu_add_resource_arg declared resource name is invalid Default
+
+(script-fu:14944): scriptfu-WARNING **: 17:26:30.156: script_fu_add_resource_arg declared resource name is invalid Incandescent
+
+(script-fu:14944): scriptfu-WARNING **: 17:26:30.163: script_fu_add_resource_arg declared resource name is invalid Coffee
+GIMP-Warning: Welcome to GIMP 3.2.0!
+
+Test file export plug-ins-Warning: 
+GIMP file plug-in tests version 0.5
+
+--- Starting export test run ---
+--------------------------------
+
+Test file export plug-ins-Warning: Running tests for bmp
+
+Traceback (most recent call last):
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py", line 127, in run_export_tests
+    runner.run_tests()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py", line 622, in run_tests
+    test.execute(test_config, self.test_cfg.data_folder)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimptestframework.py", line 578, in execute
+    self.run_test(group_config)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py", line 137, in run_test
+    self.bmp_1bpp_indexed('test1-exp1.bmp',   "    1. Using 1bpp indexed BMP...")
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py", line 89, in bmp_1bpp_indexed
+    self.export_bmp(img, "1bpp-norle-nospace.bmp", 0, 0, 0)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/gimpexporttests.py", line 62, in export_bmp
+    pdb_config.set_property('num-drawables', 1)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: object of type `GimpProcedureConfig-file-bmp-export' does not have property `num-drawables'
+
+(test-file-plug-ins.py:14950): LibGimp-WARNING **: 17:26:33.518: _gimp_procedure_run_array: no return values, shouldn't happen
+/usr/lib64/gimp/3.0/plug-ins/test-file-plug-ins/test-file-plug-ins.py:131: Warning: g_error_new: assertion 'domain != 0' failed
+  Gimp.main(PythonTest.__gtype__, sys.argv)
+
+GIMP file plug-in tests version 0.5
+
+--- Starting export test run ---
+--------------------------------
+Running tests for bmp
+    1. Using 1bpp indexed BMP...
+GIMP_ACCEPTANCE_JSON {"case": "plugin-export", "parameters": {}, "images": [], "procedure": "test-export-plug-ins", "pdb_status": "0", "status": "FAIL"}
+batch command executed successfully
+INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"
+(gimp:14917): Gimp-Core-WARNING **: 17:26:33.583: gimp_finalize: list of contexts not empty upon exit (2 contexts left)
+
+stale context: (null) (of type GimpStrokeOptions)
+stale context: PDB Context (of type GimpPDBContext)
+```
 
 </details>
 
@@ -3827,6 +6810,136 @@ test_clipboard_copy_callback: data transfer in progress, hit <ctrl>+c when paste
 ```
 
 The complete original output is retained in the profile archive linked in the appendix.
+
+</details>
+
+<details>
+<summary>/usr/lib64/gimp/3.0/plug-ins/test-sphere-v3/test-sphere-v3.scm — Passed (exit 0)</summary>
+
+The three real procedure calls and all exported PNGs passed dimension, pixel-content and visual checks.
+
+Environment:
+
+```json
+{
+  "DISPLAY": ":99"
+}
+```
+
+**Command and arguments:**
+
+```sh
+/usr/sbin/gimp-3.2 --no-splash --new-instance --batch-interpreter=python-fu-eval --batch 'import os;from pathlib import Path
+code=Path('"'"'/bundle/gimp-api-case.py'"'"').read_text()
+for case in ['"'"'sphere-default'"'"','"'"'sphere-horizontal'"'"','"'"'sphere-vertical'"'"']:
+ os.environ['"'"'GIMP_CASE'"'"']=case;os.environ['"'"'GIMP_CASE_RESULT'"'"']='"'"'/tmp/tester/gimp-acceptance-images/'"'"'+case+'"'"'.json'"'"';exec(compile(code,'"'"'/bundle/gimp-api-case.py'"'"','"'"'exec'"'"'))' --quit
+```
+
+Exit: 0.
+
+**Output:**
+
+```text
+
+(gimp:104): GLib-CRITICAL **: 03:44:25.214: g_file_test: assertion 'filename != NULL' failed
+
+(gimp:104): GLib-CRITICAL **: 03:44:25.214: g_file_test: assertion 'filename != NULL' failed
+Could not access portal: Error spawning command line “dbus-launch --autolaunch=ad360bc0ac4d4820bf21bbc6155c3af6 --binary-syntax --close-stderr”: Child process exited with code 1Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+Warning: Unknown input_id: -1 for input: surfacemap_x
+env: ‘gjs’: No such file or directory
+/usr/sbin/gimp-3.2: LibGimpBase-WARNING: gimp: gimp_wire_read(): unexpected EOF
+gui_dbus_name_lost: connection to the bus cannot be established.
+GIMP_ACCEPTANCE_JSON {"case": "sphere-default", "parameters": {"adjustment": 100, "adjustment-2": 45.0, "toggle": true, "option": 0, "background": "white", "sphere-color": "red", "font": "DejaVu Sans Book"}, "images": [{"file": "/tmp/tester/gimp-acceptance-images/sphere-default-0.png", "width": 375, "height": 250, "export_status": "3", "procedure_succeeded": true}], "procedure": "script-fu-test-sphere-v3", "available_font_names": ["Monospace", "Monospace Bold", "Monospace Bold Italic", "Monospace Italic", "Sans-serif", "Sans-serif Bold", "Sans-serif Bold Italic", "Sans-serif Italic", "Serif", "Serif Bold", "Serif Bold Italic", "Serif Italic", "DejaVu Math TeX Gyre Regular", "DejaVu Sans Bold", "DejaVu Sans Bold Oblique", "DejaVu Sans Book", "DejaVu Sans Condensed", "DejaVu Sans Condensed Bold", "DejaVu Sans Condensed Bold Oblique", "DejaVu Sans Condensed Oblique", "DejaVu Sans ExtraLight", "DejaVu Sans Mono Bold", "DejaVu Sans Mono Bold Oblique", "DejaVu Sans Mono Book", "DejaVu Sans Mono Oblique", "DejaVu Sans Oblique", "DejaVu Serif Bold", "DejaVu Serif Bold Italic", "DejaVu Serif Book", "DejaVu Serif Condensed", "DejaVu Serif Condensed Bold", "DejaVu Serif Condensed Bold Italic", "DejaVu Serif Condensed Italic", "DejaVu Serif Italic"], "pdb_status": "3", "expected_dimensions": [375, 250], "status": "PASS"}
+GIMP_ACCEPTANCE_JSON {"case": "sphere-horizontal", "parameters": {"adjustment": 100, "adjustment-2": 0.0, "toggle": false, "option": 0, "background": "white", "sphere-color": "red", "font": "DejaVu Sans Book"}, "images": [{"file": "/tmp/tester/gimp-acceptance-images/sphere-horizontal-0.png", "width": 375, "height": 250, "export_status": "3", "procedure_succeeded": true}], "procedure": "script-fu-test-sphere-v3", "available_font_names": ["Monospace", "Monospace Bold", "Monospace Bold Italic", "Monospace Italic", "Sans-serif", "Sans-serif Bold", "Sans-serif Bold Italic", "Sans-serif Italic", "Serif", "Serif Bold", "Serif Bold Italic", "Serif Italic", "DejaVu Math TeX Gyre Regular", "DejaVu Sans Bold", "DejaVu Sans Bold Oblique", "DejaVu Sans Book", "DejaVu Sans Condensed", "DejaVu Sans Condensed Bold", "DejaVu Sans Condensed Bold Oblique", "DejaVu Sans Condensed Oblique", "DejaVu Sans ExtraLight", "DejaVu Sans Mono Bold", "DejaVu Sans Mono Bold Oblique", "DejaVu Sans Mono Book", "DejaVu Sans Mono Oblique", "DejaVu Sans Oblique", "DejaVu Serif Bold", "DejaVu Serif Bold Italic", "DejaVu Serif Book", "DejaVu Serif Condensed", "DejaVu Serif Condensed Bold", "DejaVu Serif Condensed Bold Italic", "DejaVu Serif Condensed Italic", "DejaVu Serif Italic"], "pdb_status": "3", "expected_dimensions": [375, 250], "status": "PASS"}
+GIMP_ACCEPTANCE_JSON {"case": "sphere-vertical", "parameters": {"adjustment": 100, "adjustment-2": 180.0, "toggle": false, "option": 1, "background": "white", "sphere-color": "red", "font": "DejaVu Sans Book"}, "images": [{"file": "/tmp/tester/gimp-acceptance-images/sphere-vertical-0.png", "width": 250, "height": 375, "export_status": "3", "procedure_succeeded": true}], "procedure": "script-fu-test-sphere-v3", "available_font_names": ["Monospace", "Monospace Bold", "Monospace Bold Italic", "Monospace Italic", "Sans-serif", "Sans-serif Bold", "Sans-serif Bold Italic", "Sans-serif Italic", "Serif", "Serif Bold", "Serif Bold Italic", "Serif Italic", "DejaVu Math TeX Gyre Regular", "DejaVu Sans Bold", "DejaVu Sans Bold Oblique", "DejaVu Sans Book", "DejaVu Sans Condensed", "DejaVu Sans Condensed Bold", "DejaVu Sans Condensed Bold Oblique", "DejaVu Sans Condensed Oblique", "DejaVu Sans ExtraLight", "DejaVu Sans Mono Bold", "DejaVu Sans Mono Bold Oblique", "DejaVu Sans Mono Book", "DejaVu Sans Mono Oblique", "DejaVu Sans Oblique", "DejaVu Serif Bold", "DejaVu Serif Bold Italic", "DejaVu Serif Book", "DejaVu Serif Condensed", "DejaVu Serif Condensed Bold", "DejaVu Serif Condensed Bold Italic", "DejaVu Serif Condensed Italic", "DejaVu Serif Italic"], "pdb_status": "3", "expected_dimensions": [250, 375], "status": "PASS"}
+batch command executed successfully
+/usr/sbin/gimp-3.2: Gimp-Widgets-CRITICAL: gimp_device_info_save_tool: assertion 'GIMP_IS_DEVICE_INFO (info)' failed
+INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"
+(gimp:104): Gimp-Core-WARNING **: 03:44:51.936: gimp_finalize: list of contexts not empty upon exit (4 contexts left)
+
+stale context: (null) (of type GimpStrokeOptions)
+stale context: (null) (of type GimpFillOptions)
+stale context: (null) (of type GimpStrokeOptions)
+stale context: (null) (of type GimpFillOptions)
+```
+
+The complete original output is retained in the profile archive linked in the appendix.
+
+Subcases:
+
+```json
+[
+  {
+    "case": "sphere-default",
+    "status": "PASS",
+    "parameters": {
+      "adjustment": 100,
+      "adjustment-2": 45.0,
+      "toggle": true,
+      "option": 0,
+      "background": "white",
+      "sphere-color": "red",
+      "font": "DejaVu Sans Book"
+    },
+    "pdb_status": "3",
+    "exit_code": 0
+  },
+  {
+    "case": "sphere-horizontal",
+    "status": "PASS",
+    "parameters": {
+      "adjustment": 100,
+      "adjustment-2": 0.0,
+      "toggle": false,
+      "option": 0,
+      "background": "white",
+      "sphere-color": "red",
+      "font": "DejaVu Sans Book"
+    },
+    "pdb_status": "3",
+    "exit_code": 0
+  },
+  {
+    "case": "sphere-vertical",
+    "status": "PASS",
+    "parameters": {
+      "adjustment": 100,
+      "adjustment-2": 180.0,
+      "toggle": false,
+      "option": 1,
+      "background": "white",
+      "sphere-color": "red",
+      "font": "DejaVu Sans Book"
+    },
+    "pdb_status": "3",
+    "exit_code": 0
+  }
+]
+```
+
+[sphere-default PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-default-0.png)
+
+![sphere-default PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-default-0.png)
+
+[sphere-horizontal PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-horizontal-0.png)
+
+![sphere-horizontal PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-horizontal-0.png)
+
+[sphere-vertical PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-vertical-0.png)
+
+![sphere-vertical PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-vertical-0.png)
+
+[PNG validation script](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/ON/final-installed-tests/image-verification/verify-png.py) · [PNG and visual verification results](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/ON/final-installed-tests/image-verification/results.json) · [Current commit input equality](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/riscv64/results/riscv64/gimp/ON/final-installed-tests/image-verification/current-input-equality.json).
 
 </details>
 

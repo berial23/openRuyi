@@ -1,6 +1,6 @@
 # gimp 3.2.0 — installation validation
 
-Add `%bcond tests 0` to make upstream test installation optional for gimp 3.2.0, disabled by default. The macro controls `-Dfile-plug-ins-test` and the installed-test file lists. Existing package layout and build-time check commands are preserved.
+Add `%bcond tests 0` to make upstream test installation optional for gimp 3.2.0, disabled by default. The macro controls `-Dfile-plug-ins-test` and the installed-test file lists. Existing package layout and build-time checks are preserved.
 
 <a id="results"></a>
 
@@ -8,16 +8,16 @@ Add `%bcond tests 0` to make upstream test installation optional for gimp 3.2.0,
 
 | Architecture | Tests | Build | Install / file check / smoke | Installed test outcome |
 |---|---|---|---|---|
-| x86_64 | OFF | PASS (OBS) | PASS / PASS_ABSENT / PASS | Macro-controlled test payload absent, verified |
-| x86_64 | ON | PASS (OBS) | PASS / PASS / PASS | 1 passed; 2 failed; 2 manual interaction required |
-| riscv64 | OFF | PASS (OBS) | PASS / PASS_ABSENT / PASS | Macro-controlled test payload absent, verified |
-| riscv64 | ON | PASS (OBS) | PASS / PASS / PASS | 1 passed; 2 failed; 2 manual interaction required |
+| x86_64 | OFF | PASS (OBS) | PASS / PASS_ABSENT / PASS | Macro-controlled test payload absent; 2 pre-existing entries passed |
+| x86_64 | ON | PASS (OBS) | PASS / PASS / PASS | 2 passed; 3 failed |
+| riscv64 | OFF | PASS (OBS) | PASS / PASS_ABSENT / PASS | Macro-controlled test payload absent; 2 pre-existing entries passed |
+| riscv64 | ON | PASS (OBS) | PASS / PASS / PASS | 2 passed; 3 failed |
 
 <a id="findings"></a>
 
 ## Findings and limits
 
-The export framework calls the unavailable `num-drawables` property; the image-import corpus reports regressions and a crash. GUI/Script-Fu scenarios require manual interaction. The OFF entries are pre-existing unconditional tools/demos, separate from the macro-controlled payload.
+Sphere rendering passed all three parameter scenarios in both tests states on both architectures; all 12 PNGs passed size, color, text, shading, shadow and rotation checks. The import corpus reports regressions and a crash; export checks fail because the installed helper uses the unavailable `num-drawables` property. The OFF clipboard and Sphere entries are pre-existing unconditional tools/demos, separate from the macro-controlled payload.
 
 <a id="environment"></a>
 
