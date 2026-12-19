@@ -37,9 +37,9 @@ The personal OBS project additionally attempted both RISC-V configurations for d
 
 | File role | x86_64 | riscv64 |
 |---|---:|---:|
-| loadable-library-or-configuration | 2 | Not yet collected |
-| source-or-baseline-fixture | 2 | Not yet collected |
-| test-entry | 38 | Not yet collected |
+| loadable-library-or-configuration | 2 | NOT RUN (build failed) |
+| source-or-baseline-fixture | 2 | NOT RUN (build failed) |
+| test-entry | 38 | NOT RUN (build failed) |
 
 <details>
 <summary>x86_64 — every installed test/support file name and role</summary>
@@ -187,13 +187,13 @@ Exit: 0.
 
 ### riscv64 tests OFF
 
-No installation command was executed for this profile. NOT RUN — Both RISC-V OBS jobs failed before package compilation while installing clang23-static: libclangCodeGen.a could not be unpacked (cpio write failed: No such file or directory). Installation tests could not run..
+No installation command was executed for this profile. NOT RUN — Both RISC-V OBS jobs failed before package compilation while installing clang23-static: libclangCodeGen.a could not be unpacked (cpio write failed: No such file or directory). Installation tests could not run.
 
 <a id="riscv64-on"></a>
 
 ### riscv64 tests ON
 
-No installation command was executed for this profile. NOT RUN — Both RISC-V OBS jobs failed before package compilation while installing clang23-static: libclangCodeGen.a could not be unpacked (cpio write failed: No such file or directory). Installation tests could not run..
+No installation command was executed for this profile. NOT RUN — Both RISC-V OBS jobs failed before package compilation while installing clang23-static: libclangCodeGen.a could not be unpacked (cpio write failed: No such file or directory). Installation tests could not run.
 
 </details>
 

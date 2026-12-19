@@ -4,9 +4,12 @@
 
 ## Result coverage
 
-| Final result | Entries | Recorded process output | Not executed |
-|---|---:|---:|---:|
-| Not yet executed / no current successful build | 0 | 0 | 0 |
+| Configuration | Build | Installation / runtime |
+|---|---|---|
+| OFF | FAILED before compilation | NOT RUN |
+| ON | FAILED before compilation | NOT RUN |
+
+No installed-test entries were enumerated because neither configuration produced RPMs.
 
 ## Build, installation and verification commands
 
@@ -20,6 +23,17 @@
 
 [Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/two-06/python-pyside6/archive/builds/python-pyside6/riscv64/manifest.json).
 
+OBS failed during dependency installation, before any SPEC build or test commands ran. The exact internal RPM invocation was not retained; the recorded runner output is:
+
+```text
+[  592s] [405/465] installing clang23-static-23.1.5-10.1.or
+[  789s] error: unpacking of archive failed on file /usr/lib64/llvm23/lib/libclangCodeGen.a;6b249685: cpio: write failed - No such file or directory
+[  789s] error: clang23-static-23.1.5-10.1.or.riscv64: install failed
+[  789s] exit ...
+```
+
+[Complete original build log](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/two-06/python-pyside6/archive/builds/python-pyside6/riscv64/build.log.gz). No installation or runtime command was executed.
+
 <a id="riscv64-on"></a>
 
 ### tests ON
@@ -29,6 +43,17 @@
 [Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/two-06/python-pyside6/archive/builds/python-pyside6/riscv64-tests-on/diagnosis.json).
 
 [Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/two-06/python-pyside6/archive/builds/python-pyside6/riscv64-tests-on/manifest.json).
+
+OBS failed during dependency installation, before any SPEC build or test commands ran. The exact internal RPM invocation was not retained; the recorded runner output is:
+
+```text
+[  585s] [405/465] installing clang23-static-23.1.5-10.1.or
+[  871s] error: unpacking of archive failed on file /usr/lib64/llvm23/lib/libclangCodeGen.a;6b2496cb: cpio: write failed - No such file or directory
+[  871s] error: clang23-static-23.1.5-10.1.or.riscv64: install failed
+[  871s] exit ...
+```
+
+[Complete original build log](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/two-06/python-pyside6/archive/builds/python-pyside6/riscv64-tests-on/build.log.gz). No installation or runtime command was executed.
 
 ## Official and personal OBS scope
 

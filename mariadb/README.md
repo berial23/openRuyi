@@ -33,8 +33,7 @@ The official full x86_64 build of the unmodified repository SPEC also passes 94/
 
 ## Installed test files
 
-| File role | x86_64 | riscv64 |
-|---|---:|---:|
+No matching RPMs were produced; installed-file checks were not run on either architecture.
 
 <a id="build"></a>
 <a id="installation"></a>
@@ -48,25 +47,25 @@ The official full x86_64 build of the unmodified repository SPEC also passes 94/
 
 ### x86_64 tests OFF
 
-No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0..
+No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
 
 <a id="x86_64-on"></a>
 
 ### x86_64 tests ON
 
-No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0..
+No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
 
 <a id="riscv64-off"></a>
 
 ### riscv64 tests OFF
 
-No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0..
+No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
 
 <a id="riscv64-on"></a>
 
 ### riscv64 tests ON
 
-No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0..
+No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
 
 </details>
 
