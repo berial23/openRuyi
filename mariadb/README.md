@@ -1,6 +1,6 @@
 # mariadb 11.8.6 — installation validation
 
-Add `%bcond tests 0` to make upstream test installation optional for mariadb 11.8.6, disabled by default. The macro controls `-DINSTALL_MYSQLTESTDIR`, conditional test dependencies and the installed-test file lists. Existing package layout and build-time check commands are preserved.
+Add `%bcond tests 0` to make upstream test installation optional for mariadb 11.8.6, disabled by default. The macro controls `-DINSTALL_MYSQLTESTDIR`, conditional test dependencies and the installed-test file lists. Existing package layout and build-time checks are preserved.
 
 <a id="results"></a>
 
@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for mariadb 11.
 
 ## Findings and limits
 
-The original CTest run passes 94/96 checks; `aes` and `mf_iocache` fail AES/encrypted I/O-cache assertions with OpenSSL 4.1.0. No target RPMs were produced.
+The official full x86_64 build of the unmodified repository SPEC also passes 94/96 checks and fails `aes` and `mf_iocache` with OpenSSL 4.1.0. This is an existing issue. The four personal-project builds fail in the same checks; no matching RPMs were available for installation.
 
 <a id="environment"></a>
 
@@ -90,7 +90,7 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 ```json
 {
   "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "77dff76544ae7b863322d312278825c085512baa",
+  "currenthead": "c9bf19465587043c6c251b1404ddef9bdd703203",
   "currenttree": "0dc3102eb0b21d7a7c83c3c71255b70610dd7da1",
   "testedhead": "22ea4bb76f3784e689a143894d75f47f931c98c0",
   "testedtree": "0dc3102eb0b21d7a7c83c3c71255b70610dd7da1",

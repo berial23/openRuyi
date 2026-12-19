@@ -37,7 +37,7 @@
 [11434s] RPM build errors:
 ```
 
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/build-failures/mariadb/riscv64/OFF/diagnosis.json).
+[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/build-failures/mariadb/riscv64/OFF/diagnosis.json).
 
 <a id="riscv64-on"></a>
 
@@ -66,5 +66,6 @@
 [10982s] RPM build errors:
 ```
 
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/build-failures/mariadb/riscv64/ON/diagnosis.json).
+[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/build-failures/mariadb/riscv64/ON/diagnosis.json).
+
 
