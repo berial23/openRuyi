@@ -342,7 +342,7 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 ```json
 {
   "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "46e45985376c343c38861b0d4a7fad277848f9a9",
+  "currenthead": "71216028738d1b11e2fdb9b01bd37569955209fe",
   "currenttree": "1361cd0b9fea184ec9591356a1ca2498fd473e2c",
   "testedhead": "4ec427efa83634cb62a0ef2333d3243857778920",
   "testedtree": "1361cd0b9fea184ec9591356a1ca2498fd473e2c",
