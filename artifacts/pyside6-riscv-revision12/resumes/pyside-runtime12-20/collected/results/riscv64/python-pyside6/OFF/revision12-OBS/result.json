@@ -1,0 +1,447 @@
+{
+  "package": "python-pyside6",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "source_manifest": "build/installed-tests-24-validation-20261217/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64/manifest.json",
+  "rpms": [
+    {
+      "name": "python-pyside6",
+      "version": "6.12.0",
+      "release": "5.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "4ab85ddba13f25b95ca6659c0ebe1b9b4623646c18747ab431ea55b79dadb805",
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64/rpms/python-pyside6-6.12.0-5.1.nor.it20261201off.riscv64.rpm",
+      "file": "python-pyside6-6.12.0-5.1.nor.it20261201off.riscv64.rpm"
+    },
+    {
+      "name": "python-shiboken6",
+      "version": "6.12.0",
+      "release": "5.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "c82364e5fd3ae9c2228da7ab17207a4e43e3941d34916fa21f122fd68c6e85e5",
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64/rpms/python-shiboken6-6.12.0-5.1.nor.it20261201off.riscv64.rpm",
+      "file": "python-shiboken6-6.12.0-5.1.nor.it20261201off.riscv64.rpm"
+    },
+    {
+      "name": "shiboken6",
+      "version": "6.12.0",
+      "release": "5.1.nor.it20261201off",
+      "arch": "riscv64",
+      "sha256": "bb7aaf686e63dde50e11669549a70f9f2f51b4ed43e88c5833417b3e6f3121bc",
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64/rpms/shiboken6-6.12.0-5.1.nor.it20261201off.riscv64.rpm",
+      "file": "shiboken6-6.12.0-5.1.nor.it20261201off.riscv64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/python-pyside6-6.12.0-5.1.nor.it20261201off.riscv64.rpm",
+        "/bundle/rpms/python-shiboken6-6.12.0-5.1.nor.it20261201off.riscv64.rpm",
+        "/bundle/rpms/shiboken6-6.12.0-5.1.nor.it20261201off.riscv64.rpm",
+        "clang",
+        "python-pytest",
+        "diffutils"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 113.4,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "test-prerequisites-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--whatprovides",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "clang",
+        "python-pytest",
+        "diffutils"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "test-prerequisites-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "clang-resource-directory",
+      "command": [
+        "clang",
+        "-print-resource-dir"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "clang-resource-directory.log",
+      "uid": 0
+    },
+    {
+      "phase": "clang-resource-owner",
+      "command": [
+        "rpm",
+        "-qf",
+        "/usr/lib64/llvm23/lib/clang/23/include/stddef.h"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.036,
+      "log": "clang-resource-owner.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "python-pyside6",
+        "python-shiboken6",
+        "shiboken6"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.036,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.97,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.269,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "from PySide6.QtCore import qVersion; print(qVersion())"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.52,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "baseline-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "baseline-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "python-pyside6",
+        "python-shiboken6",
+        "shiboken6"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "baseline-rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib/python3.15/site-packages/PySide6/QtQuickTest.cpython-315-riscv64-linux-gnu.so",
+        "/usr/lib/python3.15/site-packages/PySide6/QtTest.cpython-315-riscv64-linux-gnu.so",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "python-pyside6",
+        "python-shiboken6",
+        "shiboken6"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-vv",
+        "-o",
+        "cache_dir=/tmp/tester/pytest-cache",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "exit_code": 1,
+      "timeout": false,
+      "seconds": 2.273,
+      "log": "entry-00000.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-vv",
+        "-o",
+        "cache_dir=/tmp/tester/pytest-cache",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 2.273,
+      "log": "entry-00000.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2388250624",
+        "pids_peak": "9"
+      },
+      "diagnostic_tail": "  -             h = rect->height();\n  -             p->drawLine(0, 0, w, h);\n  -             p->drawLine(0, h, w, 0);\n  -             p->drawText(rect->center(), what);\n  -         }\n  -     }\n  - \n  -     void sum()\n  -     {\n  -         values = {1, 2, 3};\n  -         result = 0;\n  -         for (v: values) {\n  -             result += v\n  -         }\n  -         return result;\n  -     }\n  - };\n  - \n  - int main(int argc, char *argv[])\n  - {\n  -     QApplication app(sys->argv);\n  -     window = Window();\n  -     auto *sc = new QShortcut((Qt::CTRL | Qt::Key_Q), window);\n  -     sc->activated->connect(window->close);\n  -     window->setWindowTitle(\"Test\");\n  -     window->show();\n  -     sys->exit(app.exec());\n  -     return 0;\n  - }\n============================== 1 failed in 0.28s ==============================="
+    }
+  ],
+  "started_at": "2026-12-20T04:55:01+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "a1498810ea6338b834c3e3c380033def4c8a2cc75574c2abff3d852936fd2f37",
+  "installation": "PASS",
+  "payload_check": "PASS_ABSENT",
+  "production_smoke": "PASS",
+  "status": "FAIL",
+  "macro_controlled_payload_absence": "PASS_ABSENT",
+  "macro_controlled_test_paths": [
+    "/usr/share/apiextractor/tests/testabstractmetaclass",
+    "/usr/share/apiextractor/tests/testabstractmetatype",
+    "/usr/share/apiextractor/tests/testaddfunction",
+    "/usr/share/apiextractor/tests/testarrayargument",
+    "/usr/share/apiextractor/tests/testclangparser",
+    "/usr/share/apiextractor/tests/testcodeinjection",
+    "/usr/share/apiextractor/tests/testcontainer",
+    "/usr/share/apiextractor/tests/testconversionoperator",
+    "/usr/share/apiextractor/tests/testconversionruletag",
+    "/usr/share/apiextractor/tests/testctorinformation",
+    "/usr/share/apiextractor/tests/testdroptypeentries",
+    "/usr/share/apiextractor/tests/testdtorinformation",
+    "/usr/share/apiextractor/tests/testenum",
+    "/usr/share/apiextractor/tests/testextrainclude",
+    "/usr/share/apiextractor/tests/testfunctiontag",
+    "/usr/share/apiextractor/tests/testimplicitconversions",
+    "/usr/share/apiextractor/tests/testinserttemplate",
+    "/usr/share/apiextractor/tests/testmodifydocumentation",
+    "/usr/share/apiextractor/tests/testmodifyfunction",
+    "/usr/share/apiextractor/tests/testmultipleinheritance",
+    "/usr/share/apiextractor/tests/testnamespace",
+    "/usr/share/apiextractor/tests/testnestedtypes",
+    "/usr/share/apiextractor/tests/testnumericaltypedef",
+    "/usr/share/apiextractor/tests/testprimitivetypetag",
+    "/usr/share/apiextractor/tests/testrefcounttag",
+    "/usr/share/apiextractor/tests/testreferencetopointer",
+    "/usr/share/apiextractor/tests/testremovefield",
+    "/usr/share/apiextractor/tests/testremoveimplconv",
+    "/usr/share/apiextractor/tests/testremoveoperatormethod",
+    "/usr/share/apiextractor/tests/testresolvetype",
+    "/usr/share/apiextractor/tests/testreverseoperators",
+    "/usr/share/apiextractor/tests/testtemplates",
+    "/usr/share/apiextractor/tests/testtoposort",
+    "/usr/share/apiextractor/tests/testtyperevision",
+    "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+    "/usr/share/apiextractor/tests/testvoidarg",
+    "/usr/share/shiboken6/tests/qtxmltosphinxtest"
+  ],
+  "baseline_test_scope": "Unconditional pre-existing support/entries, separate from tests-macro absence.",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuickTest.cpython-315-riscv64-linux-gnu.so",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 56592,
+      "sha256": "48679879f6e2922abfa5e08bf27caa288b3044e36b02f16dab52cc0a60ac2815"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtTest.cpython-315-riscv64-linux-gnu.so",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 171560,
+      "sha256": "7fdd970f67c6a599f84db32b5fa564f4ca37b20f79d87353897cc2bbd522d354"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "source-or-baseline-fixture",
+      "bytes": 1417,
+      "sha256": "81047ca94af883d3f2b9243cd790bac04aad87d922cfa0f30963f5178ed893cc",
+      "reason": "Input/reference data consumed by the installed Python converter test, not an independent executable suite."
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "source-or-baseline-fixture",
+      "bytes": 1255,
+      "sha256": "f9394b5a1d7d10dbc558cf1d43127e15545d5a0bb6af4da46b950158aba4626a",
+      "reason": "Input/reference data consumed by the installed Python converter test, not an independent executable suite."
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1973,
+      "sha256": "d4f1ff5d8b397b494d2f88e520bf921a07f51754a519ecd0cef9576163c3449c",
+      "entries": [
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-vv",
+        "-o",
+        "cache_dir=/tmp/tester/pytest-cache",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 2.273,
+      "log": "entry-00000.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "2388250624",
+        "pids_peak": "9"
+      },
+      "diagnostic_tail": "  -             h = rect->height();\n  -             p->drawLine(0, 0, w, h);\n  -             p->drawLine(0, h, w, 0);\n  -             p->drawText(rect->center(), what);\n  -         }\n  -     }\n  - \n  -     void sum()\n  -     {\n  -         values = {1, 2, 3};\n  -         result = 0;\n  -         for (v: values) {\n  -             result += v\n  -         }\n  -         return result;\n  -     }\n  - };\n  - \n  - int main(int argc, char *argv[])\n  - {\n  -     QApplication app(sys->argv);\n  -     window = Window();\n  -     auto *sc = new QShortcut((Qt::CTRL | Qt::Key_Q), window);\n  -     sc->activated->connect(window->close);\n  -     window->setWindowTitle(\"Test\");\n  -     window->show();\n  -     sys->exit(app.exec());\n  -     return 0;\n  - }\n============================== 1 failed in 0.28s ==============================="
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "entry_counts": {
+    "FAIL": 1
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": false,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-20T04:57:00+0000"
+}

@@ -1,0 +1,2997 @@
+{
+  "package": "python-pyside6",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/installed-tests-24-validation-20261217/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "python-pyside6",
+      "version": "6.12.0",
+      "release": "5.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "fa9f897251a039382029be17bdfb73132f3da1473f9927eed1d338d9acfdf0a0",
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64-tests-on/rpms/python-pyside6-6.12.0-5.1.nor.it20261201on.riscv64.rpm",
+      "file": "python-pyside6-6.12.0-5.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "name": "python-shiboken6",
+      "version": "6.12.0",
+      "release": "5.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "2508d32ab67201483dc43e221b4f6a8e7d743ca1c5bbdc80b25a1e940b1d83c6",
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64-tests-on/rpms/python-shiboken6-6.12.0-5.1.nor.it20261201on.riscv64.rpm",
+      "file": "python-shiboken6-6.12.0-5.1.nor.it20261201on.riscv64.rpm"
+    },
+    {
+      "name": "shiboken6",
+      "version": "6.12.0",
+      "release": "5.1.nor.it20261201on",
+      "arch": "riscv64",
+      "sha256": "115ea3b4863f2550cc7f177752b96ed27b44501cab591af17d5b572043e283d1",
+      "rpm": "build/installed-tests-24-validation-20261217/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64-tests-on/rpms/shiboken6-6.12.0-5.1.nor.it20261201on.riscv64.rpm",
+      "file": "shiboken6-6.12.0-5.1.nor.it20261201on.riscv64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/python-pyside6-6.12.0-5.1.nor.it20261201on.riscv64.rpm",
+        "/bundle/rpms/python-shiboken6-6.12.0-5.1.nor.it20261201on.riscv64.rpm",
+        "/bundle/rpms/shiboken6-6.12.0-5.1.nor.it20261201on.riscv64.rpm",
+        "clang",
+        "python-pytest",
+        "diffutils"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 157.951,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "test-prerequisites-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--whatprovides",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "clang",
+        "python-pytest",
+        "diffutils"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "test-prerequisites-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "clang-resource-directory",
+      "command": [
+        "clang",
+        "-print-resource-dir"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "clang-resource-directory.log",
+      "uid": 0
+    },
+    {
+      "phase": "clang-resource-owner",
+      "command": [
+        "rpm",
+        "-qf",
+        "/usr/lib64/llvm23/lib/clang/23/include/stddef.h"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.036,
+      "log": "clang-resource-owner.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "python-pyside6",
+        "python-shiboken6",
+        "shiboken6"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.036,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.97,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.269,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+        "/usr/share/apiextractor/tests/testabstractmetaclass",
+        "/usr/share/apiextractor/tests/testabstractmetatype",
+        "/usr/share/apiextractor/tests/testaddfunction",
+        "/usr/share/apiextractor/tests/testarrayargument",
+        "/usr/share/apiextractor/tests/testclangparser",
+        "/usr/share/apiextractor/tests/testcodeinjection",
+        "/usr/share/apiextractor/tests/testcontainer",
+        "/usr/share/apiextractor/tests/testconversionoperator",
+        "/usr/share/apiextractor/tests/testconversionruletag",
+        "/usr/share/apiextractor/tests/testctorinformation",
+        "/usr/share/apiextractor/tests/testdroptypeentries",
+        "/usr/share/apiextractor/tests/testdtorinformation",
+        "/usr/share/apiextractor/tests/testenum",
+        "/usr/share/apiextractor/tests/testextrainclude",
+        "/usr/share/apiextractor/tests/testfunctiontag",
+        "/usr/share/apiextractor/tests/testimplicitconversions",
+        "/usr/share/apiextractor/tests/testinserttemplate",
+        "/usr/share/apiextractor/tests/testmodifydocumentation",
+        "/usr/share/apiextractor/tests/testmodifyfunction",
+        "/usr/share/apiextractor/tests/testmultipleinheritance",
+        "/usr/share/apiextractor/tests/testnamespace",
+        "/usr/share/apiextractor/tests/testnestedtypes",
+        "/usr/share/apiextractor/tests/testnumericaltypedef",
+        "/usr/share/apiextractor/tests/testprimitivetypetag",
+        "/usr/share/apiextractor/tests/testrefcounttag",
+        "/usr/share/apiextractor/tests/testreferencetopointer",
+        "/usr/share/apiextractor/tests/testremovefield",
+        "/usr/share/apiextractor/tests/testremoveimplconv",
+        "/usr/share/apiextractor/tests/testremoveoperatormethod",
+        "/usr/share/apiextractor/tests/testresolvetype",
+        "/usr/share/apiextractor/tests/testreverseoperators",
+        "/usr/share/apiextractor/tests/testtemplates",
+        "/usr/share/apiextractor/tests/testtoposort",
+        "/usr/share/apiextractor/tests/testtyperevision",
+        "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+        "/usr/share/apiextractor/tests/testvoidarg",
+        "/usr/share/shiboken6/tests/qtxmltosphinxtest"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "python-pyside6",
+        "python-shiboken6",
+        "shiboken6"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "from PySide6.QtCore import qVersion; print(qVersion())"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.519,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/lib/python3.15/site-packages/PySide6/QtQuickTest.cpython-315-riscv64-linux-gnu.so",
+        "/usr/lib/python3.15/site-packages/PySide6/QtTest.cpython-315-riscv64-linux-gnu.so",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+        "/usr/share/apiextractor/tests/testabstractmetaclass",
+        "/usr/share/apiextractor/tests/testabstractmetatype",
+        "/usr/share/apiextractor/tests/testaddfunction",
+        "/usr/share/apiextractor/tests/testarrayargument",
+        "/usr/share/apiextractor/tests/testclangparser",
+        "/usr/share/apiextractor/tests/testcodeinjection",
+        "/usr/share/apiextractor/tests/testcontainer",
+        "/usr/share/apiextractor/tests/testconversionoperator",
+        "/usr/share/apiextractor/tests/testconversionruletag",
+        "/usr/share/apiextractor/tests/testctorinformation",
+        "/usr/share/apiextractor/tests/testdroptypeentries",
+        "/usr/share/apiextractor/tests/testdtorinformation",
+        "/usr/share/apiextractor/tests/testenum",
+        "/usr/share/apiextractor/tests/testextrainclude",
+        "/usr/share/apiextractor/tests/testfunctiontag",
+        "/usr/share/apiextractor/tests/testimplicitconversions",
+        "/usr/share/apiextractor/tests/testinserttemplate",
+        "/usr/share/apiextractor/tests/testmodifydocumentation",
+        "/usr/share/apiextractor/tests/testmodifyfunction",
+        "/usr/share/apiextractor/tests/testmultipleinheritance",
+        "/usr/share/apiextractor/tests/testnamespace",
+        "/usr/share/apiextractor/tests/testnestedtypes",
+        "/usr/share/apiextractor/tests/testnumericaltypedef",
+        "/usr/share/apiextractor/tests/testprimitivetypetag",
+        "/usr/share/apiextractor/tests/testrefcounttag",
+        "/usr/share/apiextractor/tests/testreferencetopointer",
+        "/usr/share/apiextractor/tests/testremovefield",
+        "/usr/share/apiextractor/tests/testremoveimplconv",
+        "/usr/share/apiextractor/tests/testremoveoperatormethod",
+        "/usr/share/apiextractor/tests/testresolvetype",
+        "/usr/share/apiextractor/tests/testreverseoperators",
+        "/usr/share/apiextractor/tests/testtemplates",
+        "/usr/share/apiextractor/tests/testtoposort",
+        "/usr/share/apiextractor/tests/testtyperevision",
+        "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+        "/usr/share/apiextractor/tests/testvoidarg",
+        "/usr/share/shiboken6/tests/qtxmltosphinxtest"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.069,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "python-pyside6",
+        "python-shiboken6",
+        "shiboken6"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00000",
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-vv",
+        "-o",
+        "cache_dir=/tmp/tester/pytest-cache",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "exit_code": 1,
+      "timeout": false,
+      "seconds": 2.473,
+      "log": "entry-00000.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "/usr/share/apiextractor/tests/testabstractmetaclass"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 2.224,
+      "log": "entry-00001.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00002",
+      "command": [
+        "/usr/share/apiextractor/tests/testabstractmetatype"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.57,
+      "log": "entry-00002.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00003",
+      "command": [
+        "/usr/share/apiextractor/tests/testaddfunction"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.122,
+      "log": "entry-00003.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00004",
+      "command": [
+        "/usr/share/apiextractor/tests/testarrayargument"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.37,
+      "log": "entry-00004.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00005",
+      "command": [
+        "/usr/share/apiextractor/tests/testclangparser"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "entry-00005.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00006",
+      "command": [
+        "/usr/share/apiextractor/tests/testcodeinjection"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.37,
+      "log": "entry-00006.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00007",
+      "command": [
+        "/usr/share/apiextractor/tests/testcontainer"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.22,
+      "log": "entry-00007.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00008",
+      "command": [
+        "/usr/share/apiextractor/tests/testconversionoperator"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.42,
+      "log": "entry-00008.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00009",
+      "command": [
+        "/usr/share/apiextractor/tests/testconversionruletag"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.37,
+      "log": "entry-00009.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00010",
+      "command": [
+        "/usr/share/apiextractor/tests/testctorinformation"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "entry-00010.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00011",
+      "command": [
+        "/usr/share/apiextractor/tests/testdroptypeentries"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.37,
+      "log": "entry-00011.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00012",
+      "command": [
+        "/usr/share/apiextractor/tests/testdtorinformation"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.47,
+      "log": "entry-00012.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00013",
+      "command": [
+        "/usr/share/apiextractor/tests/testenum"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.721,
+      "log": "entry-00013.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00014",
+      "command": [
+        "/usr/share/apiextractor/tests/testextrainclude"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.22,
+      "log": "entry-00014.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00015",
+      "command": [
+        "/usr/share/apiextractor/tests/testfunctiontag"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.27,
+      "log": "entry-00015.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00016",
+      "command": [
+        "/usr/share/apiextractor/tests/testimplicitconversions"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.37,
+      "log": "entry-00016.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00017",
+      "command": [
+        "/usr/share/apiextractor/tests/testinserttemplate"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.22,
+      "log": "entry-00017.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00018",
+      "command": [
+        "/usr/share/apiextractor/tests/testmodifydocumentation"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.22,
+      "log": "entry-00018.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00019",
+      "command": [
+        "/usr/share/apiextractor/tests/testmodifyfunction"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.122,
+      "log": "entry-00019.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00020",
+      "command": [
+        "/usr/share/apiextractor/tests/testmultipleinheritance"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "entry-00020.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00021",
+      "command": [
+        "/usr/share/apiextractor/tests/testnamespace"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "entry-00021.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00022",
+      "command": [
+        "/usr/share/apiextractor/tests/testnestedtypes"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "entry-00022.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00023",
+      "command": [
+        "/usr/share/apiextractor/tests/testnumericaltypedef"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "entry-00023.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00024",
+      "command": [
+        "/usr/share/apiextractor/tests/testprimitivetypetag"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "entry-00024.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00025",
+      "command": [
+        "/usr/share/apiextractor/tests/testrefcounttag"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "entry-00025.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00026",
+      "command": [
+        "/usr/share/apiextractor/tests/testreferencetopointer"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "entry-00026.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00027",
+      "command": [
+        "/usr/share/apiextractor/tests/testremovefield"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.22,
+      "log": "entry-00027.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00028",
+      "command": [
+        "/usr/share/apiextractor/tests/testremoveimplconv"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "entry-00028.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00029",
+      "command": [
+        "/usr/share/apiextractor/tests/testremoveoperatormethod"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.169,
+      "log": "entry-00029.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00030",
+      "command": [
+        "/usr/share/apiextractor/tests/testresolvetype"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.971,
+      "log": "entry-00030.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00031",
+      "command": [
+        "/usr/share/apiextractor/tests/testreverseoperators"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.32,
+      "log": "entry-00031.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00032",
+      "command": [
+        "/usr/share/apiextractor/tests/testtemplates"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 1.272,
+      "log": "entry-00032.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00033",
+      "command": [
+        "/usr/share/apiextractor/tests/testtoposort"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "entry-00033.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00034",
+      "command": [
+        "/usr/share/apiextractor/tests/testtyperevision"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.42,
+      "log": "entry-00034.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00035",
+      "command": [
+        "/usr/share/apiextractor/tests/testvaluetypedefaultctortag"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "entry-00035.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00036",
+      "command": [
+        "/usr/share/apiextractor/tests/testvoidarg"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.27,
+      "log": "entry-00036.log",
+      "uid": 2000
+    },
+    {
+      "phase": "entry-00037",
+      "command": [
+        "/usr/share/shiboken6/tests/qtxmltosphinxtest"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "entry-00037.log",
+      "uid": 2000
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-vv",
+        "-o",
+        "cache_dir=/tmp/tester/pytest-cache",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 2.473,
+      "log": "entry-00000.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      },
+      "diagnostic_tail": "  -             h = rect->height();\n  -             p->drawLine(0, 0, w, h);\n  -             p->drawLine(0, h, w, 0);\n  -             p->drawText(rect->center(), what);\n  -         }\n  -     }\n  - \n  -     void sum()\n  -     {\n  -         values = {1, 2, 3};\n  -         result = 0;\n  -         for (v: values) {\n  -             result += v\n  -         }\n  -         return result;\n  -     }\n  - };\n  - \n  - int main(int argc, char *argv[])\n  - {\n  -     QApplication app(sys->argv);\n  -     window = Window();\n  -     auto *sc = new QShortcut((Qt::CTRL | Qt::Key_Q), window);\n  -     sc->activated->connect(window->close);\n  -     window->setWindowTitle(\"Test\");\n  -     window->show();\n  -     sys->exit(app.exec());\n  -     return 0;\n  - }\n============================== 1 failed in 0.28s ==============================="
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testabstractmetaclass",
+      "path": "/usr/share/apiextractor/tests/testabstractmetaclass",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testabstractmetaclass"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 2.224,
+      "log": "entry-00001.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testabstractmetatype",
+      "path": "/usr/share/apiextractor/tests/testabstractmetatype",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testabstractmetatype"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.57,
+      "log": "entry-00002.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testaddfunction",
+      "path": "/usr/share/apiextractor/tests/testaddfunction",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testaddfunction"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.122,
+      "log": "entry-00003.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testarrayargument",
+      "path": "/usr/share/apiextractor/tests/testarrayargument",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testarrayargument"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00004.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testclangparser",
+      "path": "/usr/share/apiextractor/tests/testclangparser",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testclangparser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00005.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testcodeinjection",
+      "path": "/usr/share/apiextractor/tests/testcodeinjection",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testcodeinjection"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00006.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testcontainer",
+      "path": "/usr/share/apiextractor/tests/testcontainer",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testcontainer"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00007.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testconversionoperator",
+      "path": "/usr/share/apiextractor/tests/testconversionoperator",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testconversionoperator"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.42,
+      "log": "entry-00008.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testconversionruletag",
+      "path": "/usr/share/apiextractor/tests/testconversionruletag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testconversionruletag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00009.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testctorinformation",
+      "path": "/usr/share/apiextractor/tests/testctorinformation",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testctorinformation"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00010.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testdroptypeentries",
+      "path": "/usr/share/apiextractor/tests/testdroptypeentries",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testdroptypeentries"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00011.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testdtorinformation",
+      "path": "/usr/share/apiextractor/tests/testdtorinformation",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testdtorinformation"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.47,
+      "log": "entry-00012.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testenum",
+      "path": "/usr/share/apiextractor/tests/testenum",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testenum"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.721,
+      "log": "entry-00013.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testextrainclude",
+      "path": "/usr/share/apiextractor/tests/testextrainclude",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testextrainclude"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00014.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testfunctiontag",
+      "path": "/usr/share/apiextractor/tests/testfunctiontag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testfunctiontag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.27,
+      "log": "entry-00015.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testimplicitconversions",
+      "path": "/usr/share/apiextractor/tests/testimplicitconversions",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testimplicitconversions"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00016.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testinserttemplate",
+      "path": "/usr/share/apiextractor/tests/testinserttemplate",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testinserttemplate"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00017.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testmodifydocumentation",
+      "path": "/usr/share/apiextractor/tests/testmodifydocumentation",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testmodifydocumentation"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00018.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testmodifyfunction",
+      "path": "/usr/share/apiextractor/tests/testmodifyfunction",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testmodifyfunction"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.122,
+      "log": "entry-00019.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testmultipleinheritance",
+      "path": "/usr/share/apiextractor/tests/testmultipleinheritance",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testmultipleinheritance"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.169,
+      "log": "entry-00020.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testnamespace",
+      "path": "/usr/share/apiextractor/tests/testnamespace",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testnamespace"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00021.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testnestedtypes",
+      "path": "/usr/share/apiextractor/tests/testnestedtypes",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testnestedtypes"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00022.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testnumericaltypedef",
+      "path": "/usr/share/apiextractor/tests/testnumericaltypedef",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testnumericaltypedef"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00023.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testprimitivetypetag",
+      "path": "/usr/share/apiextractor/tests/testprimitivetypetag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testprimitivetypetag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00024.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testrefcounttag",
+      "path": "/usr/share/apiextractor/tests/testrefcounttag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testrefcounttag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00025.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testreferencetopointer",
+      "path": "/usr/share/apiextractor/tests/testreferencetopointer",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testreferencetopointer"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00026.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testremovefield",
+      "path": "/usr/share/apiextractor/tests/testremovefield",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testremovefield"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00027.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testremoveimplconv",
+      "path": "/usr/share/apiextractor/tests/testremoveimplconv",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testremoveimplconv"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.169,
+      "log": "entry-00028.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testremoveoperatormethod",
+      "path": "/usr/share/apiextractor/tests/testremoveoperatormethod",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testremoveoperatormethod"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.169,
+      "log": "entry-00029.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testresolvetype",
+      "path": "/usr/share/apiextractor/tests/testresolvetype",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testresolvetype"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.971,
+      "log": "entry-00030.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testreverseoperators",
+      "path": "/usr/share/apiextractor/tests/testreverseoperators",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testreverseoperators"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log": "entry-00031.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testtemplates",
+      "path": "/usr/share/apiextractor/tests/testtemplates",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testtemplates"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.272,
+      "log": "entry-00032.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testtoposort",
+      "path": "/usr/share/apiextractor/tests/testtoposort",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testtoposort"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.021,
+      "log": "entry-00033.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testtyperevision",
+      "path": "/usr/share/apiextractor/tests/testtyperevision",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testtyperevision"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.42,
+      "log": "entry-00034.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+      "path": "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testvaluetypedefaultctortag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00035.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testvoidarg",
+      "path": "/usr/share/apiextractor/tests/testvoidarg",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testvoidarg"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.27,
+      "log": "entry-00036.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/shiboken6/tests/qtxmltosphinxtest",
+      "path": "/usr/share/shiboken6/tests/qtxmltosphinxtest",
+      "kind": "native",
+      "command": [
+        "/usr/share/shiboken6/tests/qtxmltosphinxtest"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.021,
+      "log": "entry-00037.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    }
+  ],
+  "started_at": "2026-12-20T04:57:04+0000",
+  "scope": "Fresh isolated native openRuyi container on recorded host kernel; exact current-source RPMs. All independent installed entries accounted; helper/data roles explicit.",
+  "harness_sha256": "a1498810ea6338b834c3e3c380033def4c8a2cc75574c2abff3d852936fd2f37",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuickTest.cpython-315-riscv64-linux-gnu.so",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 56592,
+      "sha256": "48679879f6e2922abfa5e08bf27caa288b3044e36b02f16dab52cc0a60ac2815"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtTest.cpython-315-riscv64-linux-gnu.so",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 171560,
+      "sha256": "7fdd970f67c6a599f84db32b5fa564f4ca37b20f79d87353897cc2bbd522d354"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "source-or-baseline-fixture",
+      "bytes": 1417,
+      "sha256": "81047ca94af883d3f2b9243cd790bac04aad87d922cfa0f30963f5178ed893cc",
+      "reason": "Input/reference data consumed by the installed Python converter test, not an independent executable suite."
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "source-or-baseline-fixture",
+      "bytes": 1255,
+      "sha256": "f9394b5a1d7d10dbc558cf1d43127e15545d5a0bb6af4da46b950158aba4626a",
+      "reason": "Input/reference data consumed by the installed Python converter test, not an independent executable suite."
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1973,
+      "sha256": "d4f1ff5d8b397b494d2f88e520bf921a07f51754a519ecd0cef9576163c3449c",
+      "entries": [
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testabstractmetaclass",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1236368,
+      "sha256": "eab94087a9838954c4dc7c8118ee38d04142dad72fdaee451b9057fd15ddd05f",
+      "entries": [
+        "/usr/share/apiextractor/tests/testabstractmetaclass"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testabstractmetatype",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1178576,
+      "sha256": "0c3ff197057c1b50c6acd45811d036c5d173de6b8d0dc7471f8b8d152e0520b4",
+      "entries": [
+        "/usr/share/apiextractor/tests/testabstractmetatype"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testaddfunction",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1232376,
+      "sha256": "d567f9c71a958053da95001b1bdc142f373a41cbd2ea740d11d0a8625f37f5a9",
+      "entries": [
+        "/usr/share/apiextractor/tests/testaddfunction"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testarrayargument",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1174472,
+      "sha256": "6d2e4cb8d24107c4326922b9b9a87e82b8be7e89c8fd747971758aa64100fb7a",
+      "entries": [
+        "/usr/share/apiextractor/tests/testarrayargument"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testclangparser",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 351608,
+      "sha256": "dce16dfd0e0685744a51f73560305c2e6baf8d0ee2f4befd982bd7bf207146f9",
+      "entries": [
+        "/usr/share/apiextractor/tests/testclangparser"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testcodeinjection",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1174472,
+      "sha256": "aea539a9ab083e6df1bff160b577aef2257bfbac4791e3b0dc1bf19928f3f6da",
+      "entries": [
+        "/usr/share/apiextractor/tests/testcodeinjection"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testcontainer",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166280,
+      "sha256": "9c1b13c212d1bfc1464478a68f0d13bba4cb649d320c9b53b6dfa31e4abedced",
+      "entries": [
+        "/usr/share/apiextractor/tests/testcontainer"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testconversionoperator",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1174480,
+      "sha256": "8d560b315ddc1c2dde802df524faed36741cd06333684712a8c692f0dc822ce0",
+      "entries": [
+        "/usr/share/apiextractor/tests/testconversionoperator"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testconversionruletag",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1186768,
+      "sha256": "43c026bea89df5006186a2bc0598a6bf3553cc0bde5aea42e6e2be9b6001c2c7",
+      "entries": [
+        "/usr/share/apiextractor/tests/testconversionruletag"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testctorinformation",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1162192,
+      "sha256": "3ca79cfa6eb96989f48b3f17589c115905ef34cd9d8ce1fe5c6831e3e3566b91",
+      "entries": [
+        "/usr/share/apiextractor/tests/testctorinformation"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testdroptypeentries",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1178576,
+      "sha256": "b61807222d0abd762a6d0d95d37227149eeb8a1c0814508bedcd292bcb934d80",
+      "entries": [
+        "/usr/share/apiextractor/tests/testdroptypeentries"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testdtorinformation",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166288,
+      "sha256": "418501203b5476989dc94f26b8f3d56f1a76dd9db4cc326a5fafa1202b422757",
+      "entries": [
+        "/usr/share/apiextractor/tests/testdtorinformation"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testenum",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1219856,
+      "sha256": "2245799958914451f4854d44a18839c6da9e3cc076e6a932a4c5526b14252979",
+      "entries": [
+        "/usr/share/apiextractor/tests/testenum"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testextrainclude",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166280,
+      "sha256": "c790b86f2c981833a7c5698c208e2e66658629cf6e65cb42ed16a949044ed172",
+      "entries": [
+        "/usr/share/apiextractor/tests/testextrainclude"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testfunctiontag",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166280,
+      "sha256": "f89ca2a0c2389ac646ff6e4571bc6acc003133545e403737b63bbf18c4af864d",
+      "entries": [
+        "/usr/share/apiextractor/tests/testfunctiontag"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testimplicitconversions",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1170384,
+      "sha256": "c825f28b2e1200f6b1a8f7d8ee322ca9c857fe0853ad40254e1c8dd7c3d255e7",
+      "entries": [
+        "/usr/share/apiextractor/tests/testimplicitconversions"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testinserttemplate",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166288,
+      "sha256": "13eef4991eb5bb322f30f7adf703799e90cb4e0bd423a0ddc8ef8cb843896e59",
+      "entries": [
+        "/usr/share/apiextractor/tests/testinserttemplate"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testmodifydocumentation",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1260496,
+      "sha256": "22c046dbf8b09af08c37997578dc6e678ccff8e442c47ccad41631f0e7cfc4db",
+      "entries": [
+        "/usr/share/apiextractor/tests/testmodifydocumentation"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testmodifyfunction",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1190976,
+      "sha256": "981ccb73db7c1624827ddc5ad13a0505303f1caaf1c06e6ca33967d3cba22d4e",
+      "entries": [
+        "/usr/share/apiextractor/tests/testmodifyfunction"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testmultipleinheritance",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1162192,
+      "sha256": "aa3e9bb09fd012355afe690054656b7dbe3ac2ddc3d7d4e228c2b5e195b77786",
+      "entries": [
+        "/usr/share/apiextractor/tests/testmultipleinheritance"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testnamespace",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166280,
+      "sha256": "aa7ee4298f9bb0a516dcd8ec236cc9e1a484dd2be1245725f543031828e9d35c",
+      "entries": [
+        "/usr/share/apiextractor/tests/testnamespace"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testnestedtypes",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1187208,
+      "sha256": "de9a14e810ec394d535f19f5796fd58ad5f5f2b71c6ceda80d80560f999c6b4d",
+      "entries": [
+        "/usr/share/apiextractor/tests/testnestedtypes"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testnumericaltypedef",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1170384,
+      "sha256": "1463895b2c021a339455a35e07cfd32713c00e3a2b584cb450ac806393cd1f70",
+      "entries": [
+        "/usr/share/apiextractor/tests/testnumericaltypedef"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testprimitivetypetag",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1162192,
+      "sha256": "612dc9961a61e6b450749bda0174963073c9f9353e0a20c1a44d6379692e4966",
+      "entries": [
+        "/usr/share/apiextractor/tests/testprimitivetypetag"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testrefcounttag",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166280,
+      "sha256": "dcb9788385a126ecd9aaaafc6db36b7716188cfe3900545826882f3875f086ac",
+      "entries": [
+        "/usr/share/apiextractor/tests/testrefcounttag"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testreferencetopointer",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1162192,
+      "sha256": "d9402995a915baa620e29caf22845732b5355ba014b6ae266ed4beb3c9d33a0a",
+      "entries": [
+        "/usr/share/apiextractor/tests/testreferencetopointer"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testremovefield",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166280,
+      "sha256": "b23896c5320cf886ceaa75a078f81fda7c93888ce60728859d157769f7c47e20",
+      "entries": [
+        "/usr/share/apiextractor/tests/testremovefield"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testremoveimplconv",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166288,
+      "sha256": "68387a89f7cb9b03c246430ed5c4fdbf5218e63dcfbc07f85332b1dd200bebc8",
+      "entries": [
+        "/usr/share/apiextractor/tests/testremoveimplconv"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testremoveoperatormethod",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166288,
+      "sha256": "e06461a9858d41018425dca60777dbc597dd23c678460cc311b9d83e59a9179f",
+      "entries": [
+        "/usr/share/apiextractor/tests/testremoveoperatormethod"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testresolvetype",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1178904,
+      "sha256": "2e7ffd046a150bb8dc325d19d2e3ce7a4cdcd808fb3008c97a3971e763ef4658",
+      "entries": [
+        "/usr/share/apiextractor/tests/testresolvetype"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testreverseoperators",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166288,
+      "sha256": "1cdc07e75675a3a31e5b717dfde54f903043c099547228fc8080099d1353ea6b",
+      "entries": [
+        "/usr/share/apiextractor/tests/testreverseoperators"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testtemplates",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1211336,
+      "sha256": "ac0f94ee35575d7400a4df9026ecc64e5fb43d816f2590e46f574697853125b6",
+      "entries": [
+        "/usr/share/apiextractor/tests/testtemplates"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testtoposort",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 43592,
+      "sha256": "85e942490d8bba7480bbab01840c1df66c4f2d054529890888c1e36cebe9d093",
+      "entries": [
+        "/usr/share/apiextractor/tests/testtoposort"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testtyperevision",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166280,
+      "sha256": "b333035e185bb07efd3c0aef862e528b47f661ccb5f13371699bbdd901ca9403",
+      "entries": [
+        "/usr/share/apiextractor/tests/testtyperevision"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1162200,
+      "sha256": "2d401e1b6401d138c3e6e802243d1d415032ef304162ade61e64954d32067ce1",
+      "entries": [
+        "/usr/share/apiextractor/tests/testvaluetypedefaultctortag"
+      ]
+    },
+    {
+      "path": "/usr/share/apiextractor/tests/testvoidarg",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1166280,
+      "sha256": "9b3584094159093593fd06e3f24f0f6a7b8386cbff7b6e44756777cde9371ebc",
+      "entries": [
+        "/usr/share/apiextractor/tests/testvoidarg"
+      ]
+    },
+    {
+      "path": "/usr/share/shiboken6/tests/qtxmltosphinxtest",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 137688,
+      "sha256": "d347dfcdbc900b3e4fc056ff7f1e99265129edc4ab181be0996b6faaf75a01cc",
+      "entries": [
+        "/usr/share/shiboken6/tests/qtxmltosphinxtest"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-vv",
+        "-o",
+        "cache_dir=/tmp/tester/pytest-cache",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "status": "FAIL",
+      "prerequisites": [],
+      "exit_code": 1,
+      "seconds": 2.473,
+      "log": "entry-00000.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      },
+      "diagnostic_tail": "  -             h = rect->height();\n  -             p->drawLine(0, 0, w, h);\n  -             p->drawLine(0, h, w, 0);\n  -             p->drawText(rect->center(), what);\n  -         }\n  -     }\n  - \n  -     void sum()\n  -     {\n  -         values = {1, 2, 3};\n  -         result = 0;\n  -         for (v: values) {\n  -             result += v\n  -         }\n  -         return result;\n  -     }\n  - };\n  - \n  - int main(int argc, char *argv[])\n  - {\n  -     QApplication app(sys->argv);\n  -     window = Window();\n  -     auto *sc = new QShortcut((Qt::CTRL | Qt::Key_Q), window);\n  -     sc->activated->connect(window->close);\n  -     window->setWindowTitle(\"Test\");\n  -     window->show();\n  -     sys->exit(app.exec());\n  -     return 0;\n  - }\n============================== 1 failed in 0.28s ==============================="
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testabstractmetaclass",
+      "path": "/usr/share/apiextractor/tests/testabstractmetaclass",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testabstractmetaclass"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 2.224,
+      "log": "entry-00001.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testabstractmetatype",
+      "path": "/usr/share/apiextractor/tests/testabstractmetatype",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testabstractmetatype"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.57,
+      "log": "entry-00002.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testaddfunction",
+      "path": "/usr/share/apiextractor/tests/testaddfunction",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testaddfunction"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.122,
+      "log": "entry-00003.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testarrayargument",
+      "path": "/usr/share/apiextractor/tests/testarrayargument",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testarrayargument"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00004.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testclangparser",
+      "path": "/usr/share/apiextractor/tests/testclangparser",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testclangparser"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00005.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testcodeinjection",
+      "path": "/usr/share/apiextractor/tests/testcodeinjection",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testcodeinjection"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00006.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testcontainer",
+      "path": "/usr/share/apiextractor/tests/testcontainer",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testcontainer"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00007.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testconversionoperator",
+      "path": "/usr/share/apiextractor/tests/testconversionoperator",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testconversionoperator"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.42,
+      "log": "entry-00008.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testconversionruletag",
+      "path": "/usr/share/apiextractor/tests/testconversionruletag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testconversionruletag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00009.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testctorinformation",
+      "path": "/usr/share/apiextractor/tests/testctorinformation",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testctorinformation"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00010.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testdroptypeentries",
+      "path": "/usr/share/apiextractor/tests/testdroptypeentries",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testdroptypeentries"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00011.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testdtorinformation",
+      "path": "/usr/share/apiextractor/tests/testdtorinformation",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testdtorinformation"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.47,
+      "log": "entry-00012.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testenum",
+      "path": "/usr/share/apiextractor/tests/testenum",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testenum"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.721,
+      "log": "entry-00013.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testextrainclude",
+      "path": "/usr/share/apiextractor/tests/testextrainclude",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testextrainclude"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00014.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testfunctiontag",
+      "path": "/usr/share/apiextractor/tests/testfunctiontag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testfunctiontag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.27,
+      "log": "entry-00015.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testimplicitconversions",
+      "path": "/usr/share/apiextractor/tests/testimplicitconversions",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testimplicitconversions"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.37,
+      "log": "entry-00016.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testinserttemplate",
+      "path": "/usr/share/apiextractor/tests/testinserttemplate",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testinserttemplate"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00017.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testmodifydocumentation",
+      "path": "/usr/share/apiextractor/tests/testmodifydocumentation",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testmodifydocumentation"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00018.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testmodifyfunction",
+      "path": "/usr/share/apiextractor/tests/testmodifyfunction",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testmodifyfunction"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.122,
+      "log": "entry-00019.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testmultipleinheritance",
+      "path": "/usr/share/apiextractor/tests/testmultipleinheritance",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testmultipleinheritance"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.169,
+      "log": "entry-00020.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testnamespace",
+      "path": "/usr/share/apiextractor/tests/testnamespace",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testnamespace"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00021.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testnestedtypes",
+      "path": "/usr/share/apiextractor/tests/testnestedtypes",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testnestedtypes"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00022.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testnumericaltypedef",
+      "path": "/usr/share/apiextractor/tests/testnumericaltypedef",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testnumericaltypedef"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00023.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testprimitivetypetag",
+      "path": "/usr/share/apiextractor/tests/testprimitivetypetag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testprimitivetypetag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00024.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testrefcounttag",
+      "path": "/usr/share/apiextractor/tests/testrefcounttag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testrefcounttag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.219,
+      "log": "entry-00025.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testreferencetopointer",
+      "path": "/usr/share/apiextractor/tests/testreferencetopointer",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testreferencetopointer"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00026.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testremovefield",
+      "path": "/usr/share/apiextractor/tests/testremovefield",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testremovefield"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.22,
+      "log": "entry-00027.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testremoveimplconv",
+      "path": "/usr/share/apiextractor/tests/testremoveimplconv",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testremoveimplconv"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.169,
+      "log": "entry-00028.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testremoveoperatormethod",
+      "path": "/usr/share/apiextractor/tests/testremoveoperatormethod",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testremoveoperatormethod"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.169,
+      "log": "entry-00029.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testresolvetype",
+      "path": "/usr/share/apiextractor/tests/testresolvetype",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testresolvetype"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.971,
+      "log": "entry-00030.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testreverseoperators",
+      "path": "/usr/share/apiextractor/tests/testreverseoperators",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testreverseoperators"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log": "entry-00031.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testtemplates",
+      "path": "/usr/share/apiextractor/tests/testtemplates",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testtemplates"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 1.272,
+      "log": "entry-00032.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testtoposort",
+      "path": "/usr/share/apiextractor/tests/testtoposort",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testtoposort"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.021,
+      "log": "entry-00033.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testtyperevision",
+      "path": "/usr/share/apiextractor/tests/testtyperevision",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testtyperevision"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.42,
+      "log": "entry-00034.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+      "path": "/usr/share/apiextractor/tests/testvaluetypedefaultctortag",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testvaluetypedefaultctortag"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.119,
+      "log": "entry-00035.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/apiextractor/tests/testvoidarg",
+      "path": "/usr/share/apiextractor/tests/testvoidarg",
+      "kind": "native",
+      "command": [
+        "/usr/share/apiextractor/tests/testvoidarg"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.27,
+      "log": "entry-00036.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    },
+    {
+      "name": "/usr/share/shiboken6/tests/qtxmltosphinxtest",
+      "path": "/usr/share/shiboken6/tests/qtxmltosphinxtest",
+      "kind": "native",
+      "command": [
+        "/usr/share/shiboken6/tests/qtxmltosphinxtest"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.021,
+      "log": "entry-00037.log",
+      "environment": {
+        "QT_QPA_PLATFORM": "offscreen"
+      },
+      "uid": 2000,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "3119370240",
+        "pids_peak": "10"
+      }
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "status": "FAIL",
+  "entry_counts": {
+    "FAIL": 1,
+    "PASS": 37
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": false,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-20T05:00:02+0000"
+}

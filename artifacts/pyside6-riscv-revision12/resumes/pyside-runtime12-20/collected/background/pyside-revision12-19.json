@@ -1,0 +1,42 @@
+{
+  "run_id": "pyside-revision12-19",
+  "command": [
+    "python3",
+    "/home/berial/openruyi-24-riscv64-20261217/scripts/7523b71ef4b4/runtime-host-driver.py",
+    "/home/berial/openruyi-24-riscv64-20261217",
+    "bbdc467c3623e34a439ce9bf97e859f1ff8438aea0f461c798e4b5059824442d",
+    "python-pyside6"
+  ],
+  "environment": {
+    "OPENRUYI_RUN_PLAN": "pyside-revision12-19-plan.json",
+    "OPENRUYI_RUN_ID": "pyside-revision12-19",
+    "OPENRUYI_RUNTIME_WORKERS": "1",
+    "OPENRUYI_RUNTIME_CPUS": "2"
+  },
+  "profiles": [
+    {
+      "package": "python-pyside6",
+      "mode": "OFF",
+      "attempt": "revision12-OBS",
+      "memory": "4g",
+      "cpus": 2,
+      "bundle_name": "frozen-riscv64-python-pyside6-OFF-revision12-OBS"
+    },
+    {
+      "package": "python-pyside6",
+      "mode": "ON",
+      "attempt": "revision12-OBS",
+      "memory": "4g",
+      "cpus": 2,
+      "bundle_name": "frozen-riscv64-python-pyside6-ON-revision12-OBS"
+    }
+  ],
+  "driver_sha256": "7523b71ef4b46eda9038ab6e0e27d06686b79bbf43254bf7774d445cf20755ac",
+  "build_status_polling": false,
+  "pid": 2745802,
+  "started_at": "2026-12-20T12:55:00+0800",
+  "stdout_stderr": "/home/berial/openruyi-24-riscv64-20261217/background/pyside-revision12-19.log",
+  "stdin": "/dev/null",
+  "new_session": true,
+  "no_long_SSH_attach": true
+}

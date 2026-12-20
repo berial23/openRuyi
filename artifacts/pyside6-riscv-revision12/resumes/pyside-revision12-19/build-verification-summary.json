@@ -1,0 +1,35 @@
+{
+  "riscv64": {
+    "performed_build_identity_verified": true,
+    "binary_rpms": 6,
+    "installed_tests_options": [
+      "-DBUILD_TESTS=ON",
+      "-DINSTALL_TESTS=OFF"
+    ],
+    "build_check_summaries": [
+      "[24399s] Test project /home/abuild/rpmbuild/BUILD/python-pyside6-6.12.0-build/python-pyside6-6.12.0/riscv64-openruyi-linux/sources/shiboken6_generator/ApiExtractor/tests",
+      "[24405s] 100% tests passed out of 36",
+      "[24405s] Total Test time (real) =   6.18 sec",
+      "[24405s] Test project /home/abuild/rpmbuild/BUILD/python-pyside6-6.12.0-build/python-pyside6-6.12.0/riscv64-openruyi-linux/sources/shiboken6",
+      "[24460s] 100% tests passed out of 156",
+      "[24460s] Total Test time (real) =  55.13 sec"
+    ]
+  },
+  "riscv64-tests-on": {
+    "performed_build_identity_verified": true,
+    "binary_rpms": 6,
+    "installed_tests_options": [
+      "-DBUILD_TESTS=ON",
+      "-DINSTALL_TESTS=ON",
+      "-DTEST_INSTALL_DIR=share/shiboken6/tests"
+    ],
+    "build_check_summaries": [
+      "[29183s] Test project /home/abuild/rpmbuild/BUILD/python-pyside6-6.12.0-build/python-pyside6-6.12.0/riscv64-openruyi-linux/sources/shiboken6_generator/ApiExtractor/tests",
+      "[29189s] 100% tests passed out of 36",
+      "[29189s] Total Test time (real) =   6.38 sec",
+      "[29189s] Test project /home/abuild/rpmbuild/BUILD/python-pyside6-6.12.0-build/python-pyside6-6.12.0/riscv64-openruyi-linux/sources/shiboken6",
+      "[29244s] 100% tests passed out of 156",
+      "[29244s] Total Test time (real) =  54.17 sec"
+    ]
+  }
+}

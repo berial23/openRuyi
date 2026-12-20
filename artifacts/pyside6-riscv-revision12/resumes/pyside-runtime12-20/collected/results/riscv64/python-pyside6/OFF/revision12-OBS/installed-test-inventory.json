@@ -1,0 +1,67 @@
+{
+  "files": [
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtQuickTest.cpython-315-riscv64-linux-gnu.so",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 56592,
+      "sha256": "48679879f6e2922abfa5e08bf27caa288b3044e36b02f16dab52cc0a60ac2815"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/QtTest.cpython-315-riscv64-linux-gnu.so",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "loadable-library-or-configuration",
+      "bytes": 171560,
+      "sha256": "7fdd970f67c6a599f84db32b5fa564f4ca37b20f79d87353897cc2bbd522d354"
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "source-or-baseline-fixture",
+      "bytes": 1417,
+      "sha256": "81047ca94af883d3f2b9243cd790bac04aad87d922cfa0f30963f5178ed893cc",
+      "reason": "Input/reference data consumed by the installed Python converter test, not an independent executable suite."
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.py",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "source-or-baseline-fixture",
+      "bytes": 1255,
+      "sha256": "f9394b5a1d7d10dbc558cf1d43127e15545d5a0bb6af4da46b950158aba4626a",
+      "reason": "Input/reference data consumed by the installed Python converter test, not an independent executable suite."
+    },
+    {
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "owner": "python-pyside6",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 1973,
+      "sha256": "d4f1ff5d8b397b494d2f88e520bf921a07f51754a519ecd0cef9576163c3449c",
+      "entries": [
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "name": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "path": "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py",
+      "kind": "native",
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-vv",
+        "-o",
+        "cache_dir=/tmp/tester/pytest-cache",
+        "/usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py"
+      ],
+      "status": "PENDING",
+      "prerequisites": []
+    }
+  ]
+}
