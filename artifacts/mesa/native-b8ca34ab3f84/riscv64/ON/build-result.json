@@ -1,0 +1,223 @@
+{
+  "package": "mesa",
+  "mode": "ON",
+  "method": "native openRuyi container rpmbuild",
+  "phases": [
+    {
+      "label": "environment-python",
+      "command": [
+        "python3",
+        "--version"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "environment-rpm",
+      "command": [
+        "rpm",
+        "--version"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "buildrequires",
+      "command": [
+        "rpmspec",
+        "-q",
+        "--buildrequires",
+        "--define",
+        "autorelease 1%{?dist}",
+        "--define",
+        "autochangelog %{nil}",
+        "--define",
+        "dist .nor.it20261221on",
+        "--define",
+        "bcond_override_default_tests 1",
+        "--define",
+        "_topdir /tmp/rpmbuild",
+        "--define",
+        "_sourcedir /bundle/mesa",
+        "--define",
+        "_smp_build_ncpus 6",
+        "/bundle/mesa/mesa.spec"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "environment-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "expanded-spec",
+      "command": [
+        "rpmspec",
+        "-P",
+        "--define",
+        "autorelease 1%{?dist}",
+        "--define",
+        "autochangelog %{nil}",
+        "--define",
+        "dist .nor.it20261221on",
+        "--define",
+        "bcond_override_default_tests 1",
+        "--define",
+        "_topdir /tmp/rpmbuild",
+        "--define",
+        "_sourcedir /bundle/mesa",
+        "--define",
+        "_smp_build_ncpus 6",
+        "/bundle/mesa/mesa.spec"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "rpmbuild",
+      "command": [
+        "rpmbuild",
+        "-ba",
+        "--define",
+        "autorelease 1%{?dist}",
+        "--define",
+        "autochangelog %{nil}",
+        "--define",
+        "dist .nor.it20261221on",
+        "--define",
+        "bcond_override_default_tests 1",
+        "--define",
+        "_topdir /tmp/rpmbuild",
+        "--define",
+        "_sourcedir /bundle/mesa",
+        "--define",
+        "_smp_build_ncpus 6",
+        "/bundle/mesa/mesa.spec"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "commit": "b8ca34ab3f849a0e1fa03162609c2d8b2baf893f",
+  "base": "3cc12b94df06bb9d1585f9da4e3a25ea18142398",
+  "old_head": "2545a548efc51ec89d49df9fd85a5f1f8bd09e67",
+  "old_base": "0fb91a5908f92686b2b96b1d0f35a1131f60c58f",
+  "source": {
+    "url": "https://archive.mesa3d.org/mesa-26.3.1.tar.xz",
+    "sha256": "4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961",
+    "bytes": 91661844
+  },
+  "package_tree": "38389c3047a0b2abd847b372656ec2b4aa28ea35",
+  "spec_sha256": "41bf6c13dfcaf876ab639b016716fe3f53600dffa03d1e059bf8646859ecc419",
+  "inputs": {
+    "1000-llvmpipe-fix-fallback-round-test.patch": "694255be04850905b89189b42fdb4866367d6011cc2e3c7d2219c277c1e67841",
+    "mesa-26.3.0-zink-kmsro-for-img-blob.patch": "20fbb8cd7bcbe1968ea5d5d8a8b7be13e21e659f30e63fd1c6a291e9a947e926",
+    "mesa.spec": "41bf6c13dfcaf876ab639b016716fe3f53600dffa03d1e059bf8646859ecc419",
+    "mesa-26.3.0-pvr-conformance.patch": "95e6df6e3d942ec1ef9798fbd9e2d028e24c74a81f56d73e373142f2c6481e5b",
+    "mesa-26.3.1.tar.xz": "4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961"
+  },
+  "upstream_fix": "924b0c27be148c5a140476f8d2ba683cccd3bd00",
+  "build_environment_defines": [
+    "--define",
+    "autorelease 1%{?dist}",
+    "--define",
+    "autochangelog %{nil}",
+    "--define",
+    "dist .nor.it20261221on",
+    "--define",
+    "bcond_override_default_tests 1",
+    "--define",
+    "_topdir /tmp/rpmbuild",
+    "--define",
+    "_sourcedir /bundle/mesa",
+    "--define",
+    "_smp_build_ncpus 6"
+  ],
+  "status": "PASS",
+  "artifacts": [
+    {
+      "filename": "mesa-dril-devel-26.3.1-1.nor.it20261221on.noarch.rpm",
+      "sha256": "e9f50f6905ed7dff96fe1449705731cd89363f80ce493c2872491052eed6564d",
+      "bytes": 28851
+    },
+    {
+      "filename": "mesa-drirc-26.3.1-1.nor.it20261221on.noarch.rpm",
+      "sha256": "93f6e3086b8b4670365ae42bacedbd9764acf9844bc419e90d3a44175bd950a8",
+      "bytes": 23821
+    },
+    {
+      "filename": "mesa-gl-ext-headers-26.3.1-1.nor.it20261221on.noarch.rpm",
+      "sha256": "260ad108fd3e170830af15b9f64c8ba40efe4bbd2ca15a2775ee8c7e480c1856",
+      "bytes": 12021
+    },
+    {
+      "filename": "libgbm-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "sha256": "de06166665a623ae9342affbf4663fcf76edfb82caddfa536620a7633df3a846",
+      "bytes": 14044
+    },
+    {
+      "filename": "libgbm-devel-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "sha256": "d7789fc4f3dbdeb790c6f5361828cf1a8f89a3e8d4abd884256b105a00827821",
+      "bytes": 14676
+    },
+    {
+      "filename": "mesa-debuginfo-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "sha256": "4891c9f11ee7b8902e85cacdcdb4a426e89cef78a93d16bff75a185d96deaa61",
+      "bytes": 444286932
+    },
+    {
+      "filename": "mesa-dril-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "sha256": "64950750ce4db1618acf0c6f43a8a12b6cc127dc6166400d60d13f02ef46d682",
+      "bytes": 32920
+    },
+    {
+      "filename": "mesa-gallium-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "sha256": "4df4cff27d7ae77492af0e42b18eadac342f948832380cbdeb6870e5a783ba6c",
+      "bytes": 13757605
+    },
+    {
+      "filename": "mesa-gl-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "sha256": "0a46d0325e703bea5ab7179b0f18f76d38be4be6375a6dd4754735ff8bf07648",
+      "bytes": 276135
+    },
+    {
+      "filename": "mesa-va-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "sha256": "5a9d1ed43f8b2d178b307613b6b631b6c1f54210308469b4426a578c07f71dcb",
+      "bytes": 7041
+    },
+    {
+      "filename": "mesa-vulkan-drivers-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "sha256": "283a10ba8630aed7892676b060e31cd78ccfedd6e3360520598c8912fed47765",
+      "bytes": 24587572
+    },
+    {
+      "filename": "mesa-vulkan-layers-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "sha256": "cc22e63297968096c37453bba5522f1ac0eae6d42decadfe8ca6d1a803fed296",
+      "bytes": 841696
+    },
+    {
+      "filename": "mesa-26.3.1-1.nor.it20261221on.src.rpm",
+      "sha256": "773504efc99c395550a0ca8c61b2bdc030006e66c586f7dbbdbc8d28719fbc46",
+      "bytes": 91721362
+    }
+  ]
+}

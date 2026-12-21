@@ -1,0 +1,56 @@
+[
+  {
+    "arch": "x86_64",
+    "mode": "OFF",
+    "checks": {
+      "Ok": 20,
+      "Fail": 0
+    },
+    "installation": "PASS",
+    "files": "PASS_ABSENT",
+    "smoke": "PASS",
+    "entries": {}
+  },
+  {
+    "arch": "x86_64",
+    "mode": "ON",
+    "checks": {
+      "Ok": 108,
+      "Fail": 0,
+      "Skipped": 1
+    },
+    "installation": "PASS",
+    "files": "PASS",
+    "smoke": "PASS",
+    "entries": {
+      "BLOCKED_HARDWARE": 9
+    }
+  },
+  {
+    "arch": "riscv64",
+    "mode": "OFF",
+    "checks": {
+      "Ok": 20,
+      "Fail": 0
+    },
+    "installation": "PASS",
+    "files": "PASS_ABSENT",
+    "smoke": "PASS",
+    "entries": {}
+  },
+  {
+    "arch": "riscv64",
+    "mode": "ON",
+    "checks": {
+      "Ok": 106,
+      "Fail": 0,
+      "Skipped": 1
+    },
+    "installation": "PASS",
+    "files": "PASS",
+    "smoke": "PASS",
+    "entries": {
+      "BLOCKED_HARDWARE": 9
+    }
+  }
+]

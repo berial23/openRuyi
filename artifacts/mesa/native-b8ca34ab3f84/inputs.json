@@ -1,0 +1,36 @@
+{
+  "frozen": {
+    "commit": "b8ca34ab3f849a0e1fa03162609c2d8b2baf893f",
+    "base": "3cc12b94df06bb9d1585f9da4e3a25ea18142398",
+    "old_head": "2545a548efc51ec89d49df9fd85a5f1f8bd09e67",
+    "old_base": "0fb91a5908f92686b2b96b1d0f35a1131f60c58f",
+    "source": {
+      "url": "https://archive.mesa3d.org/mesa-26.3.1.tar.xz",
+      "sha256": "4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961",
+      "bytes": 91661844
+    },
+    "package_tree": "38389c3047a0b2abd847b372656ec2b4aa28ea35",
+    "spec_sha256": "41bf6c13dfcaf876ab639b016716fe3f53600dffa03d1e059bf8646859ecc419",
+    "inputs": {
+      "1000-llvmpipe-fix-fallback-round-test.patch": "694255be04850905b89189b42fdb4866367d6011cc2e3c7d2219c277c1e67841",
+      "mesa-26.3.0-zink-kmsro-for-img-blob.patch": "20fbb8cd7bcbe1968ea5d5d8a8b7be13e21e659f30e63fd1c6a291e9a947e926",
+      "mesa.spec": "41bf6c13dfcaf876ab639b016716fe3f53600dffa03d1e059bf8646859ecc419",
+      "mesa-26.3.0-pvr-conformance.patch": "95e6df6e3d942ec1ef9798fbd9e2d028e24c74a81f56d73e373142f2c6481e5b",
+      "mesa-26.3.1.tar.xz": "4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961"
+    },
+    "upstream_fix": "924b0c27be148c5a140476f8d2ba683cccd3bd00"
+  },
+  "images": {
+    "riscv64": "f5555130ad3a3c160c4cdf830760361c69f33771305931926e84f2215807a6c1",
+    "x86_64": "e569589a2e32106e68d1bec476fc8e431fc66be05773924f119579a329573f61"
+  },
+  "remote": "openruyi-mesa-round-20261221",
+  "modes": [
+    "ON",
+    "OFF"
+  ],
+  "scripts": {
+    "driver.py": "85be28abd823c945e02ef896642baa1149b97d669d0b626ac209b083da9611fe",
+    "native-inputs/native-build.py": "ef7444d348959cd171b179515fb8f51eba419ffb3bd954bac659f19448a97ac1"
+  }
+}

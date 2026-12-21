@@ -1,0 +1,715 @@
+{
+  "package": "mesa",
+  "architecture": "riscv64",
+  "mode": "ON",
+  "source_manifest": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/manifest.json",
+  "rpms": [
+    {
+      "name": "libgbm",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221on",
+      "arch": "riscv64",
+      "sha256": "de06166665a623ae9342affbf4663fcf76edfb82caddfa536620a7633df3a846",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/rpms/libgbm-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "file": "libgbm-26.3.1-1.nor.it20261221on.riscv64.rpm"
+    },
+    {
+      "name": "mesa-dril",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221on",
+      "arch": "riscv64",
+      "sha256": "64950750ce4db1618acf0c6f43a8a12b6cc127dc6166400d60d13f02ef46d682",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/rpms/mesa-dril-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "file": "mesa-dril-26.3.1-1.nor.it20261221on.riscv64.rpm"
+    },
+    {
+      "name": "mesa-drirc",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221on",
+      "arch": "noarch",
+      "sha256": "93f6e3086b8b4670365ae42bacedbd9764acf9844bc419e90d3a44175bd950a8",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/rpms/mesa-drirc-26.3.1-1.nor.it20261221on.noarch.rpm",
+      "file": "mesa-drirc-26.3.1-1.nor.it20261221on.noarch.rpm"
+    },
+    {
+      "name": "mesa-gallium",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221on",
+      "arch": "riscv64",
+      "sha256": "4df4cff27d7ae77492af0e42b18eadac342f948832380cbdeb6870e5a783ba6c",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/rpms/mesa-gallium-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "file": "mesa-gallium-26.3.1-1.nor.it20261221on.riscv64.rpm"
+    },
+    {
+      "name": "mesa-gl",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221on",
+      "arch": "riscv64",
+      "sha256": "0a46d0325e703bea5ab7179b0f18f76d38be4be6375a6dd4754735ff8bf07648",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/rpms/mesa-gl-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "file": "mesa-gl-26.3.1-1.nor.it20261221on.riscv64.rpm"
+    },
+    {
+      "name": "mesa-gl-ext-headers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221on",
+      "arch": "noarch",
+      "sha256": "260ad108fd3e170830af15b9f64c8ba40efe4bbd2ca15a2775ee8c7e480c1856",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/rpms/mesa-gl-ext-headers-26.3.1-1.nor.it20261221on.noarch.rpm",
+      "file": "mesa-gl-ext-headers-26.3.1-1.nor.it20261221on.noarch.rpm"
+    },
+    {
+      "name": "mesa-va",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221on",
+      "arch": "riscv64",
+      "sha256": "5a9d1ed43f8b2d178b307613b6b631b6c1f54210308469b4426a578c07f71dcb",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/rpms/mesa-va-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "file": "mesa-va-26.3.1-1.nor.it20261221on.riscv64.rpm"
+    },
+    {
+      "name": "mesa-vulkan-drivers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221on",
+      "arch": "riscv64",
+      "sha256": "283a10ba8630aed7892676b060e31cd78ccfedd6e3360520598c8912fed47765",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/rpms/mesa-vulkan-drivers-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "file": "mesa-vulkan-drivers-26.3.1-1.nor.it20261221on.riscv64.rpm"
+    },
+    {
+      "name": "mesa-vulkan-layers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221on",
+      "arch": "riscv64",
+      "sha256": "cc22e63297968096c37453bba5522f1ac0eae6d42decadfe8ca6d1a803fed296",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/ON/rpms/mesa-vulkan-layers-26.3.1-1.nor.it20261221on.riscv64.rpm",
+      "file": "mesa-vulkan-layers-26.3.1-1.nor.it20261221on.riscv64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/libgbm-26.3.1-1.nor.it20261221on.riscv64.rpm",
+        "/bundle/rpms/mesa-dril-26.3.1-1.nor.it20261221on.riscv64.rpm",
+        "/bundle/rpms/mesa-drirc-26.3.1-1.nor.it20261221on.noarch.rpm",
+        "/bundle/rpms/mesa-gallium-26.3.1-1.nor.it20261221on.riscv64.rpm",
+        "/bundle/rpms/mesa-gl-26.3.1-1.nor.it20261221on.riscv64.rpm",
+        "/bundle/rpms/mesa-gl-ext-headers-26.3.1-1.nor.it20261221on.noarch.rpm",
+        "/bundle/rpms/mesa-va-26.3.1-1.nor.it20261221on.riscv64.rpm",
+        "/bundle/rpms/mesa-vulkan-drivers-26.3.1-1.nor.it20261221on.riscv64.rpm",
+        "/bundle/rpms/mesa-vulkan-layers-26.3.1-1.nor.it20261221on.riscv64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 20.149,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "libgbm",
+        "mesa-dril",
+        "mesa-drirc",
+        "mesa-gallium",
+        "mesa-gl",
+        "mesa-gl-ext-headers",
+        "mesa-va",
+        "mesa-vulkan-drivers",
+        "mesa-vulkan-layers"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.369,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/intel_gfx11_mi_builder_test",
+        "/usr/bin/intel_gfx125_mi_builder_test",
+        "/usr/bin/intel_gfx12_mi_builder_test",
+        "/usr/bin/intel_gfx20_mi_builder_test",
+        "/usr/bin/intel_gfx30_mi_builder_test",
+        "/usr/bin/intel_gfx7_mi_builder_test",
+        "/usr/bin/intel_gfx8_mi_builder_test",
+        "/usr/bin/intel_gfx9_mi_builder_test",
+        "/usr/bin/intel_hsw_mi_builder_test",
+        "/usr/share/licenses/mesa-vulkan-drivers/gtest-all.cc"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "libgbm",
+        "mesa-dril",
+        "mesa-drirc",
+        "mesa-gallium",
+        "mesa-gl",
+        "mesa-gl-ext-headers",
+        "mesa-va",
+        "mesa-vulkan-drivers",
+        "mesa-vulkan-layers"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL(\"libgbm.so.1\"); ctypes.CDLL(\"libEGL_mesa.so.0\"); ctypes.CDLL(\"/usr/lib64/libvulkan_lvp.so\"); print(\"GBM/Mesa EGL/lavapipe load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "mesa-vulkan-license-header",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{LICENSE}\n",
+        "mesa-vulkan-drivers"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "mesa-vulkan-license-header.log",
+      "uid": 0
+    },
+    {
+      "phase": "mesa-vulkan-license-files",
+      "command": [
+        "rpm",
+        "-qL",
+        "mesa-vulkan-drivers"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.038,
+      "log": "mesa-vulkan-license-files.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/intel_gfx11_mi_builder_test",
+        "/usr/bin/intel_gfx125_mi_builder_test",
+        "/usr/bin/intel_gfx12_mi_builder_test",
+        "/usr/bin/intel_gfx20_mi_builder_test",
+        "/usr/bin/intel_gfx30_mi_builder_test",
+        "/usr/bin/intel_gfx7_mi_builder_test",
+        "/usr/bin/intel_gfx8_mi_builder_test",
+        "/usr/bin/intel_gfx9_mi_builder_test",
+        "/usr/bin/intel_hsw_mi_builder_test",
+        "/usr/share/licenses/mesa-vulkan-drivers/gtest-all.cc"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "libgbm",
+        "mesa-dril",
+        "mesa-drirc",
+        "mesa-gallium",
+        "mesa-gl",
+        "mesa-gl-ext-headers",
+        "mesa-va",
+        "mesa-vulkan-drivers",
+        "mesa-vulkan-layers"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.219,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/bin/intel_gfx11_mi_builder_test",
+      "path": "/usr/bin/intel_gfx11_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx11_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx11_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx125_mi_builder_test",
+      "path": "/usr/bin/intel_gfx125_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx125_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx125_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx12_mi_builder_test",
+      "path": "/usr/bin/intel_gfx12_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx12_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx12_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx20_mi_builder_test",
+      "path": "/usr/bin/intel_gfx20_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx20_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx20_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx30_mi_builder_test",
+      "path": "/usr/bin/intel_gfx30_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx30_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx30_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx7_mi_builder_test",
+      "path": "/usr/bin/intel_gfx7_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx7_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx7_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx8_mi_builder_test",
+      "path": "/usr/bin/intel_gfx8_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx8_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx8_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx9_mi_builder_test",
+      "path": "/usr/bin/intel_gfx9_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx9_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx9_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_hsw_mi_builder_test",
+      "path": "/usr/bin/intel_hsw_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_hsw_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_hsw_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    }
+  ],
+  "started_at": "2026-12-21T09:20:01+0000",
+  "scope": "Native isolated openRuyi container; exact current-source RPMs, full installed entry inventory. No host packages modified.",
+  "harness_sha256": "ff1456545ea99e6ea7ad89a9f30e5298abbf505da289a6cd2d20cebd6b2a7fb3",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": null,
+      "driver": "spacemit-dpu-drv",
+      "node": "/dev/dri/card0",
+      "readable": false,
+      "writable": false
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/bin/intel_gfx11_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 899520,
+      "sha256": "38f65a06397c99f784ca82df07b16ae1b56e66cba4c8c22622e5a38f24b8c104",
+      "entries": [
+        "/usr/bin/intel_gfx11_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx125_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 920008,
+      "sha256": "9a74dc2784e07c304f9f42f7720bc6707e5a2b4b26d9344d5aee22752df2e734",
+      "entries": [
+        "/usr/bin/intel_gfx125_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx12_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 899520,
+      "sha256": "ce03931b1a6cce4e5cd4085d1a527410de9084a854173ce00efdb1c53828e289",
+      "entries": [
+        "/usr/bin/intel_gfx12_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx20_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 920000,
+      "sha256": "a304923fbdafda510d1c5ed4374e6804d81d36182611490b698d77f8d9b81716",
+      "entries": [
+        "/usr/bin/intel_gfx20_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx30_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 920000,
+      "sha256": "dc153ced014801f3691c3747c55ca260f110cc8f77ffe53269795412d3c9fefe",
+      "entries": [
+        "/usr/bin/intel_gfx30_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx7_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 825792,
+      "sha256": "7411b4f5e8aa21531821b15beb9ef9cc3c78678aaf1f7b98d0a3d0658881955c",
+      "entries": [
+        "/usr/bin/intel_gfx7_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx8_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 883136,
+      "sha256": "da82043f82a9e55bb1d92ec5854abdb23fc982ff7d74ebc1e63fc17c22a1f088",
+      "entries": [
+        "/usr/bin/intel_gfx8_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx9_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 899520,
+      "sha256": "9ec4cd1d9880b4d64e460b9b5d93224132b3c55430b8eb24646ac296132345e1",
+      "entries": [
+        "/usr/bin/intel_gfx9_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_hsw_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 874944,
+      "sha256": "405edfa3758c0f6e31806e5da1cf3b8d57d0be9a768dbe036ea209fa9d006284",
+      "entries": [
+        "/usr/bin/intel_hsw_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/share/licenses/mesa-vulkan-drivers/gtest-all.cc",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 2201,
+      "sha256": "972d3016860f9aa6452e078cf77406290fb7003b66fd6c0744a030bd1c323606"
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/bin/intel_gfx11_mi_builder_test",
+      "path": "/usr/bin/intel_gfx11_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx11_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx11_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx125_mi_builder_test",
+      "path": "/usr/bin/intel_gfx125_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx125_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx125_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx12_mi_builder_test",
+      "path": "/usr/bin/intel_gfx12_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx12_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx12_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx20_mi_builder_test",
+      "path": "/usr/bin/intel_gfx20_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx20_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx20_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx30_mi_builder_test",
+      "path": "/usr/bin/intel_gfx30_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx30_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx30_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx7_mi_builder_test",
+      "path": "/usr/bin/intel_gfx7_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx7_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx7_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx8_mi_builder_test",
+      "path": "/usr/bin/intel_gfx8_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx8_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx8_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_gfx9_mi_builder_test",
+      "path": "/usr/bin/intel_gfx9_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx9_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx9_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    },
+    {
+      "name": "/usr/bin/intel_hsw_mi_builder_test",
+      "path": "/usr/bin/intel_hsw_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_hsw_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_hsw_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none."
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "status": "COMPLETE_WITH_BLOCKERS",
+  "entry_counts": {
+    "BLOCKED_HARDWARE": 9
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-21T09:20:23+0000"
+}

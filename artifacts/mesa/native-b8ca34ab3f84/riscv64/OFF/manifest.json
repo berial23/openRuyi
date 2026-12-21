@@ -1,0 +1,2092 @@
+{
+  "package": "mesa",
+  "repository": "riscv64",
+  "arch": "riscv64",
+  "mode": "OFF",
+  "code": "succeeded",
+  "method": "native openRuyi container rpmbuild",
+  "source_mapping": {
+    "package": "mesa",
+    "commit": "b8ca34ab3f849a0e1fa03162609c2d8b2baf893f",
+    "spec_sha256": "41bf6c13dfcaf876ab639b016716fe3f53600dffa03d1e059bf8646859ecc419",
+    "inputs": {
+      "1000-llvmpipe-fix-fallback-round-test.patch": "694255be04850905b89189b42fdb4866367d6011cc2e3c7d2219c277c1e67841",
+      "mesa-26.3.0-zink-kmsro-for-img-blob.patch": "20fbb8cd7bcbe1968ea5d5d8a8b7be13e21e659f30e63fd1c6a291e9a947e926",
+      "mesa.spec": "41bf6c13dfcaf876ab639b016716fe3f53600dffa03d1e059bf8646859ecc419",
+      "mesa-26.3.0-pvr-conformance.patch": "95e6df6e3d942ec1ef9798fbd9e2d028e24c74a81f56d73e373142f2c6481e5b",
+      "mesa-26.3.1.tar.xz": "4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961"
+    }
+  },
+  "performed_build_identity": {
+    "verified": true,
+    "method": "native-rpmbuild",
+    "evidence": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/build-result.json",
+    "frozen_recipe_matched": true,
+    "frozen_source_hashes_matched": true,
+    "native_architecture_verified": true,
+    "macro_mode_verified": true,
+    "exit_codes_verified": true,
+    "RPM_hashes_verified": true
+  },
+  "rpms": [
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/libgbm-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "name": "libgbm",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdrm.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libexpat.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b5/1fb7f458b4217fd424befdae6626fb54e9e791",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libgbm.so.1",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libgbm.so.1.0.0",
+          "mode": 33261,
+          "directory": false
+        }
+      ],
+      "sha256": "d5cb3ac3716c7030ee6db69a1a9ed479fe93c40203410bc35797865bc22c96fa"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/libgbm-devel-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "name": "libgbm-devel",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "/usr/bin/pkg-config",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgbm",
+          "version": "26.3.1-1.nor.it20261221off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/include/gbm.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/gbm_backend_abi.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libgbm.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/gbm.pc",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "cb1f058145d2b674d60b1f62cb3d14e51b29305cb218b6773b2d5e3a9f4a7633"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-dril-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "name": "mesa-dril",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgbm.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "mesa-gl",
+          "version": "26.3.1-1.nor.it20261221off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/27",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/27/baf6a4ddbff6e257182a14519ab79247ab5fb8",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/apple_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/armada-drm_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/crocus_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/etnaviv_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/exynos_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/gm12u320_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/hdlcd_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/hx8357d_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/ili9163_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/ili9225_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/ili9341_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/ili9486_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/imx-dcss_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/imx-drm_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/imx-lcdif_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/ingenic-drm_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/iris_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/kirin_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/kms_swrast_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/komeda_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/libdril_dri.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/mali-dp_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/mcde_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/mediatek_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/meson_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/mi0283qt_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/mxsfb-drm_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/nouveau_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/panel-mipi-dbi_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/pl111_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/r300_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/r600_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/radeonsi_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/rcar-du_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/repaper_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/rockchip_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/rzg2l-du_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/ssd130x_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/st7586_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/st7735r_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/sti_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/stm_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/sun4i-drm_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/swrast_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/udl_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/virtio_gpu_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/vkms_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/zink_dri.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/zynqmp-dpsub_dri.so",
+          "mode": 41471,
+          "directory": false
+        }
+      ],
+      "sha256": "62a3c3bf1f6aa1d03bf30e38fc48e46fe18a3fdcfe024aca62911b921c06350d"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-dril-devel-26.3.1-1.nor.it20261221off.noarch.rpm",
+      "name": "mesa-dril-devel",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "noarch",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "/usr/bin/pkg-config",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "mesa-dril",
+          "version": "26.3.1-1.nor.it20261221off",
+          "flags": 8
+        },
+        {
+          "name": "pkgconfig(libdrm)",
+          "version": "2.4.133",
+          "flags": 16396
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/include/GL/internal/dri_interface.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/pkgconfig/dri.pc",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "d749942cc6a01c8d66668b5812e7e580b3d070d262776fdaa2f711595c14db1f"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-drirc-26.3.1-1.nor.it20261221off.noarch.rpm",
+      "name": "mesa-drirc",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "noarch",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/share/drirc.d/00-anv-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-crocus-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-hasvk-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-iris-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-lavapipe-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-mesa-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-nvk-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-pvr-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-r300-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-r600-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-radeonsi-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-radv-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-venus-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-virtio_gpu-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/00-zink-defaults.conf",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/drirc.d/01-radv-performance.conf",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "0cba85731b3e0e4069025456a64ea1674a68002b9dea66a9fb97758dbfc3d79c"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-gallium-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "name": "mesa-gallium",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libLLVM.so.22.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libLLVM.so.22.1(LLVM_22.1)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libSPIRV-Tools.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libX11-xcb.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.28)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.32)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdrm.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdrm_amdgpu.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libelf.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libelf.so.1(ELFUTILS_1.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libelf.so.1(ELFUTILS_1.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libexpat.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libsensors.so.5()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.15)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.8)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.9)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.11)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.14)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.15)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.18)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.20)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.21)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.26)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.28)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.29)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.30)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.9)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libunwind.so.8()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-dri3.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-present.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-randr.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-sync.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-xfixes.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxshmfence.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libz.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libz.so.1(ZLIB_1.2.3.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libzstd.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "mesa-drirc",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/d2",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/d2/b558a0bd2076ad531a9825db7d59b34c830956",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libgallium-26.3.1.so",
+          "mode": 33261,
+          "directory": false
+        }
+      ],
+      "sha256": "9372bc9d976bd44a8e0c2f562ed6a978a10407d45c1cf14e8ae530b63ad794dc"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-gl-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "name": "mesa-gl",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libX11-xcb.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libX11.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libXext.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libXxf86vm.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.28)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdrm.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libexpat.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgallium-26.3.1.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgallium-26.3.1.so(libgallium-26.3.1.so)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgbm.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libwayland-client.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-dri3.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-glx.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-present.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-randr.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-shm.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-xfixes.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "mesa-gallium",
+          "version": "26.3.1-1.nor.it20261221off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/04",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/04/d04e718c08a58c25bd6c518250135eeafbc6b3",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/4e",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/4e/d9f60f267f47e5fb140bd743ed834fa1f87e4c",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/8a",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/8a/b0242d2b5d1459c116e4d934ebbfce280e3442",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/gbm/dri_gbm.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libEGL_mesa.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libEGL_mesa.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libEGL_mesa.so.0.0.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libGLX_mesa.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libGLX_mesa.so.0",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libGLX_mesa.so.0.0.0",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/glvnd/egl_vendor.d/50_mesa.json",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "8bccdd24ea7a16ba7541c9c0af339c357f7d484e753d5f52e3db4245c66dd96c"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-gl-ext-headers-26.3.1-1.nor.it20261221off.noarch.rpm",
+      "name": "mesa-gl-ext-headers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "noarch",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/include/EGL/eglext_angle.h",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/include/EGL/eglmesaext.h",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "b9d32801e43a5035d5ef9b5130455d62fedba15600455c0b98025be265a9fac6"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-va-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "name": "mesa-va",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "mesa-gallium",
+          "version": "26.3.1-1.nor.it20261221off",
+          "flags": 8
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib64/dri/nouveau_drv_video.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/r600_drv_video.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/radeonsi_drv_video.so",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/dri/virtio_gpu_drv_video.so",
+          "mode": 41471,
+          "directory": false
+        }
+      ],
+      "sha256": "2b9b5eb9bbd303eab30fb758bef00335f3eaf70becc4603cf62034667f132376"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-vulkan-drivers-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "name": "mesa-vulkan-drivers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libLLVM.so.22.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libLLVM.so.22.1(LLVM_22.1)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libSPIRV-Tools.so()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libX11-xcb.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.28)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.29)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.30)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.32)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.39)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdisplay-info.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdrm.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdrm_amdgpu.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libelf.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libelf.so.1(ELFUTILS_1.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libelf.so.1(ELFUTILS_1.5)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libexpat.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.15)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.7)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.8)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3.9)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.11)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.14)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.15)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.18)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.19)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.20)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.29)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(GLIBCXX_3.4.30)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libunwind.so.8()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libwayland-client.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-dri3.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-keysyms.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-present.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-randr.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-shm.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-sync.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-xfixes.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxshmfence.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libz.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libz.so.1(ZLIB_1.2.3.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libzstd.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "mesa-drirc",
+          "version": "",
+          "flags": 0
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/0d",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/0d/1f2d128d1ba5e2cbda02a938e4f8b72d701391",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/35",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/35/79292766fa4b873de15b9d2bcd6a4284c6dd48",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/3d",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/3d/7fadab8461cc6201e864dec979f06b077aebab",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/45",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/45/c39827a616999f9d82f68b8cdb96824a0ba043",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/78",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/78/5e991a1da71b614d91273aa1c602277ab9c9d4",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b0",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b0/30cd3d6f038eaed46eaf0e9e4f29d1219e2c22",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/dd",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/dd/931ce397467b0cc8fd575820b37e760d6adf3b",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e9",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/e9/0264a5cd2867e833f5edc32a07d7ebd48ee9c3",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libvulkan_gfxstream.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libvulkan_intel.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libvulkan_intel_hasvk.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libvulkan_lvp.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libvulkan_nouveau.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libvulkan_powervr_mesa.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libvulkan_radeon.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libvulkan_virtio.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/icd.d/gfxstream_vk_icd.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/icd.d/intel_hasvk_icd.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/icd.d/intel_icd.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/icd.d/lvp_icd.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/icd.d/nouveau_icd.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/icd.d/powervr_mesa_icd.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/icd.d/radeon_icd.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/icd.d/virtio_icd.json",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "3defefb1d4df769b97e36a3dff3e84a069dac59399452010c51b35551065e0a4"
+    },
+    {
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-vulkan-layers-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "name": "mesa-vulkan-layers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sourcerpm": "mesa-26.3.1-1.nor.it20261221off.src.rpm",
+      "license": "MIT",
+      "requires": [
+        {
+          "name": "/usr/bin/env",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.28)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.32)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.33)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.38)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libdrm.so.2()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgcc_s.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgcc_s.so.1(GCC_3.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libgcc_s.so.1(GCC_4.2.0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libm.so.6(GLIBC_2.27)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libpng16.so.16()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libpng16.so.16(PNG16_0)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libstdc++.so.6(CXXABI_1.3)(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libunwind.so.8()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libwayland-client.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb-dri3.so.0()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "libxcb.so.1()(64bit)",
+          "version": "",
+          "flags": 16384
+        },
+        {
+          "name": "rpmlib(CompressedFileNames)",
+          "version": "3.0.4-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(FileDigests)",
+          "version": "4.6.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadFilesHavePrefix)",
+          "version": "4.0-1",
+          "flags": 16777226
+        },
+        {
+          "name": "rpmlib(PayloadIsZstd)",
+          "version": "5.4.18-1",
+          "flags": 16777226
+        }
+      ],
+      "files": [
+        {
+          "path": "/usr/bin/mesa-overlay-control.py",
+          "mode": 33133,
+          "directory": false
+        },
+        {
+          "path": "/usr/bin/mesa-screenshot-control.py",
+          "mode": 33133,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/24",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/24/1e6096714c60d388ba4ffc4bf236c09322e7a8",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/b7",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/b7/7c217e9faa740ea6822c15071d24dd95d31650",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/ce",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/ce/e56a47f59478cf5e7881f81911c89e6b5d38e5",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib/.build-id/e5",
+          "mode": 16877,
+          "directory": true
+        },
+        {
+          "path": "/usr/lib/.build-id/e5/7fef96a027f9b2199291c0a0c954b653a26a0d",
+          "mode": 41471,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libVkLayer_MESA_device_select.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libVkLayer_MESA_overlay.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libVkLayer_MESA_screenshot.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/lib64/libVkLayer_MESA_vram_report_limit.so",
+          "mode": 33261,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/explicit_layer.d/VkLayer_MESA_overlay.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/explicit_layer.d/VkLayer_MESA_screenshot.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/explicit_layer.d/VkLayer_MESA_vram_report_limit.json",
+          "mode": 33188,
+          "directory": false
+        },
+        {
+          "path": "/usr/share/vulkan/implicit_layer.d/VkLayer_MESA_device_select.json",
+          "mode": 33188,
+          "directory": false
+        }
+      ],
+      "sha256": "aa5d327d126853f7c7479ac558efb76f0cbced3114aba3b1ce082d4ef2fb6bd3"
+    }
+  ]
+}

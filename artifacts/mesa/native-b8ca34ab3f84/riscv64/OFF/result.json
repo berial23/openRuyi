@@ -1,0 +1,248 @@
+{
+  "package": "mesa",
+  "architecture": "riscv64",
+  "mode": "OFF",
+  "source_manifest": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/manifest.json",
+  "rpms": [
+    {
+      "name": "libgbm",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sha256": "d5cb3ac3716c7030ee6db69a1a9ed479fe93c40203410bc35797865bc22c96fa",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/libgbm-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "file": "libgbm-26.3.1-1.nor.it20261221off.riscv64.rpm"
+    },
+    {
+      "name": "mesa-dril",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sha256": "62a3c3bf1f6aa1d03bf30e38fc48e46fe18a3fdcfe024aca62911b921c06350d",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-dril-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "file": "mesa-dril-26.3.1-1.nor.it20261221off.riscv64.rpm"
+    },
+    {
+      "name": "mesa-drirc",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "noarch",
+      "sha256": "0cba85731b3e0e4069025456a64ea1674a68002b9dea66a9fb97758dbfc3d79c",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-drirc-26.3.1-1.nor.it20261221off.noarch.rpm",
+      "file": "mesa-drirc-26.3.1-1.nor.it20261221off.noarch.rpm"
+    },
+    {
+      "name": "mesa-gallium",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sha256": "9372bc9d976bd44a8e0c2f562ed6a978a10407d45c1cf14e8ae530b63ad794dc",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-gallium-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "file": "mesa-gallium-26.3.1-1.nor.it20261221off.riscv64.rpm"
+    },
+    {
+      "name": "mesa-gl",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sha256": "8bccdd24ea7a16ba7541c9c0af339c357f7d484e753d5f52e3db4245c66dd96c",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-gl-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "file": "mesa-gl-26.3.1-1.nor.it20261221off.riscv64.rpm"
+    },
+    {
+      "name": "mesa-gl-ext-headers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "noarch",
+      "sha256": "b9d32801e43a5035d5ef9b5130455d62fedba15600455c0b98025be265a9fac6",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-gl-ext-headers-26.3.1-1.nor.it20261221off.noarch.rpm",
+      "file": "mesa-gl-ext-headers-26.3.1-1.nor.it20261221off.noarch.rpm"
+    },
+    {
+      "name": "mesa-va",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sha256": "2b9b5eb9bbd303eab30fb758bef00335f3eaf70becc4603cf62034667f132376",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-va-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "file": "mesa-va-26.3.1-1.nor.it20261221off.riscv64.rpm"
+    },
+    {
+      "name": "mesa-vulkan-drivers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sha256": "3defefb1d4df769b97e36a3dff3e84a069dac59399452010c51b35551065e0a4",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-vulkan-drivers-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "file": "mesa-vulkan-drivers-26.3.1-1.nor.it20261221off.riscv64.rpm"
+    },
+    {
+      "name": "mesa-vulkan-layers",
+      "version": "26.3.1",
+      "release": "1.nor.it20261221off",
+      "arch": "riscv64",
+      "sha256": "aa5d327d126853f7c7479ac558efb76f0cbced3114aba3b1ce082d4ef2fb6bd3",
+      "rpm": "build/mesa-rounding-20261221/validation/native-builds/riscv64/mesa/OFF/rpms/mesa-vulkan-layers-26.3.1-1.nor.it20261221off.riscv64.rpm",
+      "file": "mesa-vulkan-layers-26.3.1-1.nor.it20261221off.riscv64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/libgbm-26.3.1-1.nor.it20261221off.riscv64.rpm",
+        "/bundle/rpms/mesa-dril-26.3.1-1.nor.it20261221off.riscv64.rpm",
+        "/bundle/rpms/mesa-drirc-26.3.1-1.nor.it20261221off.noarch.rpm",
+        "/bundle/rpms/mesa-gallium-26.3.1-1.nor.it20261221off.riscv64.rpm",
+        "/bundle/rpms/mesa-gl-26.3.1-1.nor.it20261221off.riscv64.rpm",
+        "/bundle/rpms/mesa-gl-ext-headers-26.3.1-1.nor.it20261221off.noarch.rpm",
+        "/bundle/rpms/mesa-va-26.3.1-1.nor.it20261221off.riscv64.rpm",
+        "/bundle/rpms/mesa-vulkan-drivers-26.3.1-1.nor.it20261221off.riscv64.rpm",
+        "/bundle/rpms/mesa-vulkan-layers-26.3.1-1.nor.it20261221off.riscv64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 21.653,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "libgbm",
+        "mesa-dril",
+        "mesa-drirc",
+        "mesa-gallium",
+        "mesa-gl",
+        "mesa-gl-ext-headers",
+        "mesa-va",
+        "mesa-vulkan-drivers",
+        "mesa-vulkan-layers"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.037,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.369,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL(\"libgbm.so.1\"); ctypes.CDLL(\"libEGL_mesa.so.0\"); ctypes.CDLL(\"/usr/lib64/libvulkan_lvp.so\"); print(\"GBM/Mesa EGL/lavapipe load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.119,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "mesa-vulkan-license-header",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{LICENSE}\n",
+        "mesa-vulkan-drivers"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "mesa-vulkan-license-header.log",
+      "uid": 0
+    },
+    {
+      "phase": "mesa-vulkan-license-files",
+      "command": [
+        "rpm",
+        "-qL",
+        "mesa-vulkan-drivers"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.021,
+      "log": "mesa-vulkan-license-files.log",
+      "uid": 0
+    }
+  ],
+  "tests": [],
+  "started_at": "2026-12-21T09:20:24+0000",
+  "scope": "Native isolated openRuyi container; exact current-source RPMs, full installed entry inventory. No host packages modified.",
+  "harness_sha256": "ff1456545ea99e6ea7ad89a9f30e5298abbf505da289a6cd2d20cebd6b2a7fb3",
+  "installation": "PASS",
+  "payload_check": "PASS_ABSENT",
+  "production_smoke": "PASS",
+  "status": "PASS_NO_TEST_PAYLOAD",
+  "macro_controlled_payload_absence": "PASS_ABSENT",
+  "test_inventory": [],
+  "test_entries": [],
+  "inventory_complete": true,
+  "all_automatable_attempted": true,
+  "finished_at": "2026-12-21T09:20:46+0000"
+}
