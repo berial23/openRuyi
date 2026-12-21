@@ -21,55 +21,55 @@ Every one of the **9 installed entries** is included below. Recorded commands re
 
 Every entry below was **not executed**. Its recorded candidate command (or suite-definition file) and missing prerequisites are retained. **Exit code: not applicable; output: no process output was produced.**
 
-**1 entries — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx11_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
+**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx11_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
 
 | Candidate command and arguments — not executed |
 |---|
 | <code>/usr/bin/intel_gfx11_mi_builder_test</code> |
 
-**1 entries — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx125_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
+**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx125_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
 
 | Candidate command and arguments — not executed |
 |---|
 | <code>/usr/bin/intel_gfx125_mi_builder_test</code> |
 
-**1 entries — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx12_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
+**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx12_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
 
 | Candidate command and arguments — not executed |
 |---|
 | <code>/usr/bin/intel_gfx12_mi_builder_test</code> |
 
-**1 entries — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx20_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
+**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx20_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
 
 | Candidate command and arguments — not executed |
 |---|
 | <code>/usr/bin/intel_gfx20_mi_builder_test</code> |
 
-**1 entries — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx30_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
+**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx30_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
 
 | Candidate command and arguments — not executed |
 |---|
 | <code>/usr/bin/intel_gfx30_mi_builder_test</code> |
 
-**1 entries — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx7_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
+**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx7_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
 
 | Candidate command and arguments — not executed |
 |---|
 | <code>/usr/bin/intel_gfx7_mi_builder_test</code> |
 
-**1 entries — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx8_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
+**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx8_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
 
 | Candidate command and arguments — not executed |
 |---|
 | <code>/usr/bin/intel_gfx8_mi_builder_test</code> |
 
-**1 entries — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx9_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
+**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx9_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
 
 | Candidate command and arguments — not executed |
 |---|
 | <code>/usr/bin/intel_gfx9_mi_builder_test</code> |
 
-**1 entries — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none. Required setup: Intel GPU generation matching intel_hsw_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
+**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_hsw_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
 
 | Candidate command and arguments — not executed |
 |---|
@@ -77,10 +77,10 @@ Every entry below was **not executed**. Its recorded candidate command (or suite
 
 </details>
 
-## Build-time skipped and failed checks
+## Build-time rounding check and skip
 
 <details>
-<summary>tests ON — build-time skipped/failed checks</summary>
+<summary>tests ON — rounding check and skip</summary>
 
 **Recorded build-check invocation:**
 
@@ -88,13 +88,17 @@ Every entry below was **not executed**. Its recorded candidate command (or suite
 /usr/bin/meson test -C x86_64-openruyi-linux -j2 --print-errorlogs
 ```
 
-**Recorded skipped/failed case output:**
+**Recorded Meson output:**
 
 ```text
- 81/109 nouveau - mesa:nvk_rs                                 SKIP             0.02s
+ 81/109 nouveau - mesa:nvk_rs                                 SKIP             0.01s
+ 84/109 llvmpipe - mesa:lp_test_arit                          OK               1.08s
+Ok:                108
+Fail:              0
+Skipped:           1
 ```
 
-These are the preserved build-runner records. A separate per-case command/stdout was not retained for these build-time skips; no per-case invocation or output is reconstructed.
+Meson reported the skip without separate case output.
 
 </details>
 
