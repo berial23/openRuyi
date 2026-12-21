@@ -1,0 +1,29 @@
+{
+  "status": "PASS_CASE_ISOLATION",
+  "entries": [
+    {
+      "entry": "/usr/lib64/python3.15/site-packages/torch/bin/test_lazy",
+      "case_counts": {
+        "PASS": 607,
+        "SKIP_UPSTREAM": 3
+      },
+      "enumerated": 610,
+      "all_output_saved": true
+    },
+    {
+      "entry": "/usr/lib64/python3.15/site-packages/torch/test/inline_container_test",
+      "case_counts": {
+        "PASS": 13
+      },
+      "enumerated": 13,
+      "all_output_saved": true
+    }
+  ],
+  "host_audit": {
+    "host_packages_unchanged": true,
+    "before_sha256": "bdf2d53c98a5270ae13fbda50361b33c03efd3ee81cab47b490a9ab63ed2ecaa",
+    "after_sha256": "bdf2d53c98a5270ae13fbda50361b33c03efd3ee81cab47b490a9ab63ed2ecaa"
+  },
+  "script_matches_executed_sha": true,
+  "original_124_entry_full_run_retained_separately": true
+}

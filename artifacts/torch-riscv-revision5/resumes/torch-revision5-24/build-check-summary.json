@@ -1,0 +1,58 @@
+{
+  "riscv64": {
+    "worker": "sg2044-0317:8",
+    "performed_source_revision": "5",
+    "performed_build_source_matches": true,
+    "BUILD_TEST": [
+      "OFF"
+    ],
+    "INSTALL_TEST": [
+      "OFF"
+    ],
+    "saved_build_check_output": [
+      "[ 4498s] Check import: torchgen.api.autograd",
+      "[ 4498s] Check import: torchgen.packaged.autograd",
+      "[ 4498s] Check import: torchgen.packaged.autograd.context",
+      "[ 4498s] Check import: torchgen.packaged.autograd.gen_annotated_fn_args",
+      "[ 4498s] Check import: torchgen.packaged.autograd.gen_autograd",
+      "[ 4498s] Check import: torchgen.packaged.autograd.gen_autograd_functions",
+      "[ 4498s] Check import: torchgen.packaged.autograd.gen_inplace_or_view_type",
+      "[ 4498s] Check import: torchgen.packaged.autograd.gen_python_functions",
+      "[ 4498s] Check import: torchgen.packaged.autograd.gen_trace_type",
+      "[ 4498s] Check import: torchgen.packaged.autograd.gen_variable_factories",
+      "[ 4498s] Check import: torchgen.packaged.autograd.gen_variable_type",
+      "[ 4498s] Check import: torchgen.packaged.autograd.gen_view_funcs",
+      "[ 4498s] Check import: torchgen.packaged.autograd.load_derivatives",
+      "[ 4512s] functional smoke: PASS"
+    ],
+    "build_log_bytes": 422477
+  },
+  "riscv64-tests-on": {
+    "worker": "sg2044-0316:8",
+    "performed_source_revision": "5",
+    "performed_build_source_matches": true,
+    "BUILD_TEST": [
+      "ON"
+    ],
+    "INSTALL_TEST": [
+      "ON"
+    ],
+    "saved_build_check_output": [
+      "[ 5244s] Check import: torchgen.api.autograd",
+      "[ 5244s] Check import: torchgen.packaged.autograd",
+      "[ 5244s] Check import: torchgen.packaged.autograd.context",
+      "[ 5244s] Check import: torchgen.packaged.autograd.gen_annotated_fn_args",
+      "[ 5244s] Check import: torchgen.packaged.autograd.gen_autograd",
+      "[ 5244s] Check import: torchgen.packaged.autograd.gen_autograd_functions",
+      "[ 5244s] Check import: torchgen.packaged.autograd.gen_inplace_or_view_type",
+      "[ 5244s] Check import: torchgen.packaged.autograd.gen_python_functions",
+      "[ 5244s] Check import: torchgen.packaged.autograd.gen_trace_type",
+      "[ 5244s] Check import: torchgen.packaged.autograd.gen_variable_factories",
+      "[ 5244s] Check import: torchgen.packaged.autograd.gen_variable_type",
+      "[ 5244s] Check import: torchgen.packaged.autograd.gen_view_funcs",
+      "[ 5244s] Check import: torchgen.packaged.autograd.load_derivatives",
+      "[ 5259s] functional smoke: PASS"
+    ],
+    "build_log_bytes": 938833
+  }
+}
