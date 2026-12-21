@@ -1,0 +1,161 @@
+<buildinfo project="home:berial:installed-tests-20261126" repository="riscv64" package="libdrm" downloadurl="https://repo.build.openruyi.cn">
+  <arch>riscv64</arch>
+  <srcmd5>0f44f00c9145c267ff432c3a6459a5a9</srcmd5>
+  <verifymd5>05fe92012deee98dfe4746017d64f43f</verifymd5>
+  <rev>4</rev>
+  <specfile>libdrm.spec</specfile>
+  <file>libdrm.spec</file>
+  <versrel>2.4.134-4</versrel>
+  <bcnt>2</bcnt>
+  <release>%{lua:print(rpm.expand(string.gsub(&quot;&lt;SPEC_REL&gt;&quot;,&quot;%%{?autorelease}?&quot;,&quot;4.2%%{?dist}&quot;))..&quot;\n&quot;)}</release>
+  <debuginfo>0</debuginfo>
+  <subpack>libdrm</subpack>
+  <subpack>libdrm-debuginfo</subpack>
+  <subpack>libdrm-devel</subpack>
+  <bdep name="acl" preinstall="1" notmeta="1" version="2.3.2" release="10.11.or" arch="riscv64" hdrmd5="5f395d564926e3e7d7361e43f1c498c6" project="openruyi" repository="riscv64"/>
+  <bdep name="attr" preinstall="1" notmeta="1" version="2.6.0" release="9.4.or" arch="riscv64" hdrmd5="62844625a8317833876f79b34abc462b" project="openruyi" repository="riscv64"/>
+  <bdep name="audit" preinstall="1" notmeta="1" version="4.2.1" release="9.4.or" arch="riscv64" hdrmd5="1a1a728f677bc9b7dd01b1b094a59aed" project="openruyi" repository="riscv64"/>
+  <bdep name="authselect" preinstall="1" notmeta="1" version="1.6.1" release="13.7.or" arch="riscv64" hdrmd5="aaabea97000851b2dd80dc67a02813f0" project="openruyi" repository="riscv64"/>
+  <bdep name="bash" preinstall="1" notmeta="1" version="5.3.3" release="9.6.or" arch="riscv64" hdrmd5="7a411e7bea4d306abb1856efb4e5e426" project="openruyi" repository="riscv64"/>
+  <bdep name="binutils" preinstall="1" notmeta="1" version="2.47+git20261210.ff656a7c4936" release="16.14.or" arch="riscv64" hdrmd5="8b19126df1701560eede1820917cbac8" project="openruyi" repository="riscv64"/>
+  <bdep name="bzip2" preinstall="1" notmeta="1" version="1.0.8" release="3.44.or" arch="riscv64" hdrmd5="caeb4a522ae4d5d17edabc950e3eb4a1" project="openruyi" repository="riscv64"/>
+  <bdep name="coreutils" preinstall="1" notmeta="1" version="9.11" release="13.12.or" arch="riscv64" hdrmd5="9617176fdf73197c8c3e2ca4cc38f855" project="openruyi" repository="riscv64"/>
+  <bdep name="cpio" preinstall="1" notmeta="1" version="2.15" release="3.19.or" arch="riscv64" hdrmd5="033af009e779f0bc2b1642e93940ca60" project="openruyi" repository="riscv64"/>
+  <bdep name="cpp" preinstall="1" notmeta="1" version="16" release="11.4.or" arch="riscv64" hdrmd5="259ddd9a5da1a8825a1c10df92aa503f" project="openruyi" repository="riscv64"/>
+  <bdep name="cpp16" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="82cbc88f48df2f3097830c729830077a" project="openruyi" repository="riscv64"/>
+  <bdep name="cracklib" preinstall="1" notmeta="1" version="2.10.3" release="5.4.or" arch="riscv64" hdrmd5="c63c8394a7476884bbad6023f66c79da" project="openruyi" repository="riscv64"/>
+  <bdep name="dbus" preinstall="1" notmeta="1" version="1.16.6" release="20.3.or" arch="riscv64" hdrmd5="7494e39202720c887d6c177d4f867093" project="openruyi" repository="riscv64"/>
+  <bdep name="dbus-broker" preinstall="1" notmeta="1" version="37" release="7.3.or" arch="riscv64" hdrmd5="13c6f60f5df173ed35f754ba5904fe58" project="openruyi" repository="riscv64"/>
+  <bdep name="dbus-common" preinstall="1" notmeta="1" version="1.16.6" release="20.3.or" arch="noarch" hdrmd5="0748fe481f76934ef036dbb663fe5e93" project="openruyi" repository="riscv64"/>
+  <bdep name="dbus-tools" preinstall="1" notmeta="1" version="1.16.6" release="20.3.or" arch="riscv64" hdrmd5="aeeef45a9bd337e492cf6639a2b68ac9" project="openruyi" repository="riscv64"/>
+  <bdep name="debugedit" preinstall="1" notmeta="1" version="5.4" release="9.3.or" arch="riscv64" hdrmd5="6c2199d0e458f2225eeb7582e2ab263f" project="openruyi" repository="riscv64"/>
+  <bdep name="diffutils" preinstall="1" notmeta="1" version="3.12" release="4.21.or" arch="riscv64" hdrmd5="19cdff6119e1bcc82548d478b3e7616d" project="openruyi" repository="riscv64"/>
+  <bdep name="dwz" preinstall="1" notmeta="1" version="0.17" release="10.8.or" arch="riscv64" hdrmd5="bdbbd8cac7fd47400fc981beeb206822" project="openruyi" repository="riscv64"/>
+  <bdep name="elfutils" preinstall="1" notmeta="1" version="0.196" release="18.16.or" arch="riscv64" hdrmd5="75dacd947b52cf2219e90919e587a318" project="openruyi" repository="riscv64"/>
+  <bdep name="envsubst" preinstall="1" notmeta="1" version="1.0" release="9.8.or" arch="riscv64" hdrmd5="12c798a2358e837db0152cc12da95df8" project="openruyi" repository="riscv64"/>
+  <bdep name="expat" preinstall="1" notmeta="1" version="2.11.0" release="16.3.or" arch="riscv64" hdrmd5="f93974162f22553f7062f97c452c554a" project="openruyi" repository="riscv64"/>
+  <bdep name="file" preinstall="1" notmeta="1" version="5.47" release="6.15.or" arch="riscv64" hdrmd5="515ad6332b352840709fbb1d33c9a53a" project="openruyi" repository="riscv64"/>
+  <bdep name="filesystem" preinstall="1" notmeta="1" version="3.18" release="16.11.or" arch="riscv64" hdrmd5="5fbfae40d15bab966588d4568b660305" project="openruyi" repository="riscv64"/>
+  <bdep name="findutils" preinstall="1" notmeta="1" version="4.10.0" release="3.31.or" arch="riscv64" hdrmd5="bea2f4a829259c815d3b2998fa312c34" project="openruyi" repository="riscv64"/>
+  <bdep name="gawk" preinstall="1" notmeta="1" version="5.4.0" release="7.11.or" arch="riscv64" hdrmd5="57167a18683507e91298933c873edc0d" project="openruyi" repository="riscv64"/>
+  <bdep name="gcc" preinstall="1" version="16" release="11.4.or" arch="riscv64" hdrmd5="e8b0e8cc5ff21251d6057bc519285038" project="openruyi" repository="riscv64"/>
+  <bdep name="gcc-c++" preinstall="1" notmeta="1" version="16" release="11.4.or" arch="riscv64" hdrmd5="14cfeba29405979f429c57b2a0ed40ff" project="openruyi" repository="riscv64"/>
+  <bdep name="gcc16" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="97883f33e8ab95e486e7abda4bada67b" project="openruyi" repository="riscv64"/>
+  <bdep name="gcc16-c++" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="1decc831daf3db93e38e87bf23040d0c" project="openruyi" repository="riscv64"/>
+  <bdep name="gdbm-libs" preinstall="1" notmeta="1" version="1.26" release="4.32.or" arch="riscv64" hdrmd5="8712742ed516c4dc3574a12638735109" project="openruyi" repository="riscv64"/>
+  <bdep name="gettext-runtime" preinstall="1" notmeta="1" version="1.0" release="9.8.or" arch="riscv64" hdrmd5="22ccbe447361c5f363e228da22dc06f5" project="openruyi" repository="riscv64"/>
+  <bdep name="gettext-tools" preinstall="1" notmeta="1" version="1.0" release="9.8.or" arch="riscv64" hdrmd5="23edceef44add409fd3b84234a6fc0a4" project="openruyi" repository="riscv64"/>
+  <bdep name="glibc" preinstall="1" notmeta="1" version="2.44+git20261107.c5c6fc6f449d" release="26.20.or" arch="riscv64" hdrmd5="e9e11d7ec9178d5eaa1f17db8f6bc890" project="openruyi" repository="riscv64"/>
+  <bdep name="glibc-devel" preinstall="1" notmeta="1" version="2.44+git20261107.c5c6fc6f449d" release="26.20.or" arch="riscv64" hdrmd5="a6aaa613b4ecdaa9d8db28a6df570d29" project="openruyi" repository="riscv64"/>
+  <bdep name="glibc-locale-base" preinstall="1" notmeta="1" version="2.44+git20261107.c5c6fc6f449d" release="26.20.or" arch="riscv64" hdrmd5="7ef6da5641df93dfd89aa6f902c2e2c8" project="openruyi" repository="riscv64"/>
+  <bdep name="gmp" preinstall="1" notmeta="1" version="6.3.0" release="3.41.or" arch="riscv64" hdrmd5="df348461d73a85b2010afae9d869e823" project="openruyi" repository="riscv64"/>
+  <bdep name="gnupg" preinstall="1" notmeta="1" version="2.5.24" release="17.4.or" arch="riscv64" hdrmd5="016623ede05d6f61e8174471177fb084" project="openruyi" repository="riscv64"/>
+  <bdep name="grep" preinstall="1" notmeta="1" version="3.12" release="3.24.or" arch="riscv64" hdrmd5="a4f7cf0ea3ad4de6f3a5249d94e140ed" project="openruyi" repository="riscv64"/>
+  <bdep name="gzip" preinstall="1" notmeta="1" version="1.15" release="6.1.or" arch="riscv64" hdrmd5="a718b1ac41169078a3e6aef96f61bc4b" project="openruyi" repository="riscv64"/>
+  <bdep name="isl" preinstall="1" notmeta="1" version="0.28" release="7.7.or" arch="riscv64" hdrmd5="62d95ea04f3ba981d35f0d758aa157f4" project="openruyi" repository="riscv64"/>
+  <bdep name="jitterentropy" preinstall="1" notmeta="1" version="3.6.3" release="3.33.or" arch="riscv64" hdrmd5="a460dfcb0a3319c16d3adb0d7d4c51e9" project="openruyi" repository="riscv64"/>
+  <bdep name="kbd" preinstall="1" notmeta="1" version="2.9.0" release="8.13.or" arch="riscv64" hdrmd5="ef0c1705e18ddec90dd345eac02c329a" project="openruyi" repository="riscv64"/>
+  <bdep name="libarchive" preinstall="1" notmeta="1" version="3.8.9" release="9.7.or" arch="riscv64" hdrmd5="28a0b3dbdf5004ca4ae5c57f4d4027ad" project="openruyi" repository="riscv64"/>
+  <bdep name="libasan" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="73e775b483c794dfa43e299c465af92c" project="openruyi" repository="riscv64"/>
+  <bdep name="libassuan" preinstall="1" notmeta="1" version="3.0.2" release="6.4.or" arch="riscv64" hdrmd5="af9a630639eed5a1c9f8c2f806c24317" project="openruyi" repository="riscv64"/>
+  <bdep name="libatomic" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="4b3e88ba398f9a9a5131bc69714499bc" project="openruyi" repository="riscv64"/>
+  <bdep name="libblkid" preinstall="1" notmeta="1" version="2.42.4" release="17.10.or" arch="riscv64" hdrmd5="8717c5c3cdc86a5a479f3b5b8b45d56d" project="openruyi" repository="riscv64"/>
+  <bdep name="libcap" preinstall="1" notmeta="1" version="2.78" release="9.14.or" arch="riscv64" hdrmd5="1e4a84b9defbcc5722ee0bcf1046cd2b" project="openruyi" repository="riscv64"/>
+  <bdep name="libcap-ng" preinstall="1" notmeta="1" version="0.8.5" release="4.28.or" arch="riscv64" hdrmd5="8d528a6240e68400d432481972544e04" project="openruyi" repository="riscv64"/>
+  <bdep name="libeconf" preinstall="1" notmeta="1" version="0.7.8" release="4.54.or" arch="riscv64" hdrmd5="38fffb09d99ca33b5cf9777420198089" project="openruyi" repository="riscv64"/>
+  <bdep name="libelf" preinstall="1" notmeta="1" version="0.196" release="18.16.or" arch="riscv64" hdrmd5="8c3d449380ae73e94c591b66a2c31d0d" project="openruyi" repository="riscv64"/>
+  <bdep name="libfdisk" preinstall="1" notmeta="1" version="2.42.4" release="17.10.or" arch="riscv64" hdrmd5="a05976d80f8633045f7eee61b7a6e5d1" project="openruyi" repository="riscv64"/>
+  <bdep name="libgcc-s" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="7abd4f1ca123df275d44d248900ec4ca" project="openruyi" repository="riscv64"/>
+  <bdep name="libgcrypt" preinstall="1" notmeta="1" version="1.12.4" release="5.4.or" arch="riscv64" hdrmd5="1b18b9b055ac4a54d187b2b9aac7adf8" project="openruyi" repository="riscv64"/>
+  <bdep name="libgomp" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="1bc51227abb633c0daa6ff3b4bcb5826" project="openruyi" repository="riscv64"/>
+  <bdep name="libgpg-error" preinstall="1" notmeta="1" version="1.61" release="6.5.or" arch="riscv64" hdrmd5="e173267bf6d25bcb3984f46176b3d27a" project="openruyi" repository="riscv64"/>
+  <bdep name="libitm" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="bbdb9dce14d65044f9795a86bfb7b326" project="openruyi" repository="riscv64"/>
+  <bdep name="libksba" preinstall="1" notmeta="1" version="1.8.1" release="6.4.or" arch="riscv64" hdrmd5="8e461f61f13068d8e66367b8fdc44e0f" project="openruyi" repository="riscv64"/>
+  <bdep name="liblastlog2" preinstall="1" notmeta="1" version="2.42.4" release="17.10.or" arch="riscv64" hdrmd5="42e8c956ed6d19e17a8cfa9851c894d3" project="openruyi" repository="riscv64"/>
+  <bdep name="liblsan" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="bd14ed51a00b9ffbd6c0ee2244a01283" project="openruyi" repository="riscv64"/>
+  <bdep name="libmount" preinstall="1" notmeta="1" version="2.42.4" release="17.10.or" arch="riscv64" hdrmd5="fc4573ade18d12fded8c0aad71cbf0ae" project="openruyi" repository="riscv64"/>
+  <bdep name="libpkgconf8" preinstall="1" notmeta="1" version="3.0.11" release="9.3.or" arch="riscv64" hdrmd5="393684a452cbf2c6cd1f861a795118ad" project="openruyi" repository="riscv64"/>
+  <bdep name="libpwquality" preinstall="1" notmeta="1" version="1.4.5" release="10.12.or" arch="riscv64" hdrmd5="117c466ac244ef18c403e03c54d1075d" project="openruyi" repository="riscv64"/>
+  <bdep name="libselinux" preinstall="1" notmeta="1" version="3.10" release="8.29.or" arch="riscv64" hdrmd5="e3769fc8f85a34d30c1bb1437c87c9cd" project="openruyi" repository="riscv64"/>
+  <bdep name="libsmartcols" preinstall="1" notmeta="1" version="2.42.4" release="17.10.or" arch="riscv64" hdrmd5="df521d2a57e2e350f5e00ec731b2393d" project="openruyi" repository="riscv64"/>
+  <bdep name="libstdc++" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="d18bd3858e7b5bf9bf5bed70cd421263" project="openruyi" repository="riscv64"/>
+  <bdep name="libstdc++-devel-gcc16" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="02e503b3708677d52ec520624de3d487" project="openruyi" repository="riscv64"/>
+  <bdep name="libtsan" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="a97dcfd4adde590e6a52cd1e983d5fe7" project="openruyi" repository="riscv64"/>
+  <bdep name="libubsan" preinstall="1" notmeta="1" version="16.2.0" release="16.19.or" arch="riscv64" hdrmd5="2d6708c21cdf934f0dbff62dcceb491e" project="openruyi" repository="riscv64"/>
+  <bdep name="libunistring" preinstall="1" notmeta="1" version="1.4.2" release="6.11.or" arch="riscv64" hdrmd5="3106ddf9c2b23e355455591c56b7ea2f" project="openruyi" repository="riscv64"/>
+  <bdep name="libuuid" preinstall="1" notmeta="1" version="2.42.4" release="17.10.or" arch="riscv64" hdrmd5="74a54cf6449c1b31ff5cd3c83a46ca78" project="openruyi" repository="riscv64"/>
+  <bdep name="libxcrypt" preinstall="1" notmeta="1" version="4.5.2" release="7.15.or" arch="riscv64" hdrmd5="8c5bd4477e4f87e8327c07983165c6bc" project="openruyi" repository="riscv64"/>
+  <bdep name="libxcrypt-devel" preinstall="1" notmeta="1" version="4.5.2" release="7.15.or" arch="riscv64" hdrmd5="16bf162dd775a60e8d0638daa6e35943" project="openruyi" repository="riscv64"/>
+  <bdep name="libxml2" preinstall="1" notmeta="1" version="2.14.5" release="8.18.or" arch="riscv64" hdrmd5="59f87308a2a24f5a18b30b68d7415f35" project="openruyi" repository="riscv64"/>
+  <bdep name="linux-headers" preinstall="1" version="7.3.5" release="14.3.or" arch="riscv64" hdrmd5="d600bd8bf3411a4a3c4ab5e457903486" project="openruyi" repository="riscv64"/>
+  <bdep name="lua" preinstall="1" notmeta="1" version="5.4.8" release="6.14.or" arch="riscv64" hdrmd5="eb033cc7c6af83cc4be1f7284bb2e8af" project="openruyi" repository="riscv64"/>
+  <bdep name="lz4" preinstall="1" notmeta="1" version="1.11.1" release="10.1.or" arch="riscv64" hdrmd5="530d66d3d2582bad31af2ffc6eb0ad9a" project="openruyi" repository="riscv64"/>
+  <bdep name="make" preinstall="1" notmeta="1" version="4.4.1" release="3.38.or" arch="riscv64" hdrmd5="a92ba5a7aaf463e55db25a87b62b7871" project="openruyi" repository="riscv64"/>
+  <bdep name="mpc" preinstall="1" notmeta="1" version="1.4.1" release="6.15.or" arch="riscv64" hdrmd5="e8d1089329443fcd79188767b009bb2d" project="openruyi" repository="riscv64"/>
+  <bdep name="mpfr" preinstall="1" notmeta="1" version="4.2.2" release="3.27.or" arch="riscv64" hdrmd5="b61e143310c84c4ef5ee615a988a0945" project="openruyi" repository="riscv64"/>
+  <bdep name="ncurses" preinstall="1" notmeta="1" version="6.5" release="9.9.or" arch="riscv64" hdrmd5="379dbe6b214994d42860e5d63a6d7a50" project="openruyi" repository="riscv64"/>
+  <bdep name="npth" preinstall="1" notmeta="1" version="1.8" release="5.3.or" arch="riscv64" hdrmd5="4c2f7596a78623ef4b3709b580231a4c" project="openruyi" repository="riscv64"/>
+  <bdep name="openruyi-authselect-profiles" preinstall="1" notmeta="1" version="1.6.1" release="13.7.or" arch="noarch" hdrmd5="55efd384bb97ffc9aed44bcd1c3bc355" project="openruyi" repository="riscv64"/>
+  <bdep name="openruyi-release" preinstall="1" notmeta="1" version="2" release="11.8.or" arch="riscv64" hdrmd5="b73f7694a2441cd5ad8a5f8637bf8aad" project="openruyi" repository="riscv64"/>
+  <bdep name="openssl" preinstall="1" notmeta="1" version="4.1.0" release="22.15.or" arch="riscv64" hdrmd5="3c7718b55fd0677fade7f03a762226c7" project="openruyi" repository="riscv64"/>
+  <bdep name="pam" preinstall="1" notmeta="1" version="1.7.1" release="11.14.or" arch="riscv64" hdrmd5="de2e643b50bc0be29dbfb5ce91a09c76" project="openruyi" repository="riscv64"/>
+  <bdep name="patch" preinstall="1" notmeta="1" version="2.8.1" release="5.5.or" arch="riscv64" hdrmd5="9acc994c2adf1486356181651f926627" project="openruyi" repository="riscv64"/>
+  <bdep name="pcre2" preinstall="1" notmeta="1" version="10.49" release="15.15.or" arch="riscv64" hdrmd5="d2a700b7fdd887db5306850d598fce0b" project="openruyi" repository="riscv64"/>
+  <bdep name="pinentry" preinstall="1" notmeta="1" version="1.3.2" release="5.12.or" arch="riscv64" hdrmd5="9435d96ecfd8c4fafe2801104bbcb471" project="openruyi" repository="riscv64"/>
+  <bdep name="pkgconf" preinstall="1" notmeta="1" version="3.0.11" release="9.3.or" arch="riscv64" hdrmd5="69906a79f90c278da21ebd5c8657e20b" project="openruyi" repository="riscv64"/>
+  <bdep name="pkgconf-m4" preinstall="1" notmeta="1" version="3.0.11" release="9.3.or" arch="noarch" hdrmd5="d7a9a76699dd74d09dc8367b116342fd" project="openruyi" repository="riscv64"/>
+  <bdep name="pkgconf-pkg-config" preinstall="1" notmeta="1" version="3.0.11" release="9.3.or" arch="riscv64" hdrmd5="7e0b4108d5f32cace0bd4de5198fcb05" project="openruyi" repository="riscv64"/>
+  <bdep name="popt" preinstall="1" notmeta="1" version="1.19" release="5.4.or" arch="riscv64" hdrmd5="46fe95f4e2d5be84074ce41cec36fff6" project="openruyi" repository="riscv64"/>
+  <bdep name="readline" preinstall="1" notmeta="1" version="8.3" release="5.12.or" arch="riscv64" hdrmd5="0815c373725f0432b1e1cf7c9c988961" project="openruyi" repository="riscv64"/>
+  <bdep name="rpm" preinstall="1" notmeta="1" version="6.1.0" release="26.1.or" arch="riscv64" hdrmd5="a033697ddeac2a80019d5e28a3f7fcf8" project="openruyi" repository="riscv64"/>
+  <bdep name="rpm-build" preinstall="1" notmeta="1" version="6.1.0" release="26.1.or" arch="riscv64" hdrmd5="62227e98cc57471d81ae40068eb747e3" project="openruyi" repository="riscv64"/>
+  <bdep name="rpm-config-openruyi" preinstall="1" version="20251216" release="43.1.or" arch="noarch" hdrmd5="367171a593b9f92745d0fb1453979d37" project="openruyi" repository="riscv64"/>
+  <bdep name="sed" preinstall="1" notmeta="1" version="4.9" release="3.29.or" arch="riscv64" hdrmd5="7e728862291d455b3fd54c4338b30dde" project="openruyi" repository="riscv64"/>
+  <bdep name="setup" preinstall="1" notmeta="1" version="2.15" release="11.26.or" arch="noarch" hdrmd5="e330dfb27b35929b689fc1b374b0d650" project="openruyi" repository="riscv64"/>
+  <bdep name="sqlite" preinstall="1" notmeta="1" version="3.54.1" release="11.5.or" arch="riscv64" hdrmd5="1cf54bac00d529cd678207d8608f2427" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd" preinstall="1" notmeta="1" version="262.2" release="29.6.or" arch="riscv64" hdrmd5="428caa07d707560bbc068171fef38b0a" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-libs" preinstall="1" notmeta="1" version="262.2" release="29.6.or" arch="riscv64" hdrmd5="9f0b0d2e66e78f114cdce4b8b08ce004" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-pam" preinstall="1" notmeta="1" version="262.2" release="29.6.or" arch="riscv64" hdrmd5="47d0e26dd7521f3f9ad228a42c0d42c6" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-rpm-macros" preinstall="1" notmeta="1" version="262.2" release="29.6.or" arch="noarch" hdrmd5="9b58fe3856f3187e55711d3a8e122f70" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-shared" preinstall="1" notmeta="1" version="262.2" release="29.6.or" arch="riscv64" hdrmd5="b6d6cf3c19871c6cc80b56099ed1ad0d" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-sysusers" preinstall="1" notmeta="1" version="262.2" release="29.6.or" arch="riscv64" hdrmd5="47ce3e9b077b603390bce43f4a360318" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-udev" preinstall="1" notmeta="1" version="262.2" release="29.6.or" arch="riscv64" hdrmd5="89b4469c517a381f3da5456d613a03fd" project="openruyi" repository="riscv64"/>
+  <bdep name="tar" preinstall="1" notmeta="1" version="1.35" release="4.37.or" arch="riscv64" hdrmd5="94e25469720c057892ae5a9cf58262f2" project="openruyi" repository="riscv64"/>
+  <bdep name="update-alternatives" preinstall="1" notmeta="1" version="1.33" release="12.12.or" arch="riscv64" hdrmd5="a6d3d31bd4acf2c5f03e73756c694ea5" project="openruyi" repository="riscv64"/>
+  <bdep name="util-linux" preinstall="1" notmeta="1" version="2.42.4" release="17.10.or" arch="riscv64" hdrmd5="f4ef38fc7030f08821f4aea004a71508" project="openruyi" repository="riscv64"/>
+  <bdep name="which" preinstall="1" notmeta="1" version="2.23" release="3.24.or" arch="riscv64" hdrmd5="581474afe9c20b4cc5afdd0f42d5df9b" project="openruyi" repository="riscv64"/>
+  <bdep name="xz" preinstall="1" notmeta="1" version="5.8.4" release="7.5.or" arch="riscv64" hdrmd5="7a2da889d7dcd33dc52fe87f3db0693c" project="openruyi" repository="riscv64"/>
+  <bdep name="zlib-ng-compat" preinstall="1" notmeta="1" version="2.3.3" release="12.1.or" arch="riscv64" hdrmd5="9240871c62f4a2bde9f1221a8a425fd4" project="openruyi" repository="riscv64"/>
+  <bdep name="zstd" preinstall="1" notmeta="1" version="1.5.7" release="5.10.or" arch="riscv64" hdrmd5="3b7c4c644325e214358823579fceb904" project="openruyi" repository="riscv64"/>
+  <bdep name="linux-obs-build" vminstall="1" notmeta="1" version="0.0.1" release="3.10.or" arch="riscv64" hdrmd5="3754b4f603db651b3713d71feb7aa8a6" project="openruyi" repository="riscv64"/>
+  <bdep name="perl" vminstall="1" notmeta="1" version="5.42.0" release="7.40.or" arch="riscv64" hdrmd5="f732e65f32602b3cde205a40f9fde65a" project="openruyi" repository="riscv64"/>
+  <bdep name="meson" version="1.12.1" release="9.5.or" arch="noarch" hdrmd5="6dd47c5654fbb7e906939f19aacdb003" project="openruyi" repository="riscv64"/>
+  <bdep name="pixman-devel" version="0.46.4" release="10.4.or" arch="riscv64" hdrmd5="cdde00c7f109c262267a7c18e735610b" project="openruyi" repository="riscv64"/>
+  <bdep name="libatomic_ops-devel" version="7.10.0" release="6.12.or" arch="riscv64" hdrmd5="b93ec79fd256447cbde0052f1be1c95d" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-devel" version="262.2" release="29.6.or" arch="riscv64" hdrmd5="67d70586b89e83ac81ab14282453baa9" project="openruyi" repository="riscv64"/>
+  <bdep name="libpciaccess-devel" version="0.18" release="5.34.or" arch="riscv64" hdrmd5="65951495f6824d2bb608e921e811d7cb" project="openruyi" repository="riscv64"/>
+  <bdep name="python3" version="3.15.2" release="18.14.or" arch="riscv64" hdrmd5="37d8981aa790eef7f60477c34115ea9b" project="openruyi" repository="riscv64"/>
+  <bdep name="pixman" version="0.46.4" release="10.4.or" arch="riscv64" hdrmd5="8cd71c66ba8492266418ea70dd1bf882" project="openruyi" repository="riscv64"/>
+  <bdep name="libidn2-devel" version="2.3.8" release="6.8.or" arch="riscv64" hdrmd5="3240de61ee3447327ac9c1d1494dc9b5" project="openruyi" repository="riscv64"/>
+  <bdep name="kmod-devel" version="34.2" release="5.5.or" arch="riscv64" hdrmd5="43255f06b2579375e54e64ebc0cf1a70" project="openruyi" repository="riscv64"/>
+  <bdep name="libpciaccess" version="0.18" release="5.34.or" arch="riscv64" hdrmd5="6faca700ff04149145207cd343f4a3aa" project="openruyi" repository="riscv64"/>
+  <bdep name="python3-libs" version="3.15.2" release="18.14.or" arch="riscv64" hdrmd5="c66bf1e2fbcd4387b837b2d857ffa463" project="openruyi" repository="riscv64"/>
+  <bdep name="libidn2" version="2.3.8" release="6.8.or" arch="riscv64" hdrmd5="108a8372e5971066bc6d4e57eae2dc97" project="openruyi" repository="riscv64"/>
+  <bdep name="kmod-libs" version="34.2" release="5.5.or" arch="riscv64" hdrmd5="e2de945bc1e5732f2f336407d89f35da" project="openruyi" repository="riscv64"/>
+  <bdep name="hwdata" version="0.407" release="9.12.or" arch="noarch" hdrmd5="b13ce1a3f905b66515c0e644b8ac554f" project="openruyi" repository="riscv64"/>
+  <bdep name="libffi" version="3.8.0" release="8.5.or" arch="riscv64" hdrmd5="7405d0babdeee96c2d898940bb9d28c4" project="openruyi" repository="riscv64"/>
+  <bdep name="tzdata" version="2026f" release="10.4.or" arch="riscv64" hdrmd5="3fbea69e2a015d2762f9332416ede535" project="openruyi" repository="riscv64"/>
+  <bdep name="mpdecimal" version="4.0.1" release="5.4.or" arch="riscv64" hdrmd5="333d0ce9d1cd177acbb806cd238f8bcc" project="openruyi" repository="riscv64"/>
+  <bdep name="python-pip-wheel" version="26.2.2" release="13.3.or" arch="noarch" hdrmd5="bd7640f593149430c01f60d3c993c93d" project="openruyi" repository="riscv64"/>
+  <bdep name="ca-certificates" version="20251015" release="3.36.or" arch="riscv64" hdrmd5="2660e996dfbf5fbd8fb780d06ac50f54" project="openruyi" repository="riscv64"/>
+  <bdep name="p11-kit" version="0.26.5" release="10.10.or" arch="riscv64" hdrmd5="56ccf1d50f59f278a41c797a97f9186f" project="openruyi" repository="riscv64"/>
+  <bdep name="ca-certificates-mozilla" version="2.92" release="6.6.or" arch="riscv64" hdrmd5="6e348f1766a0bee504e43b7cc0b7663a" project="openruyi" repository="riscv64"/>
+  <bdep name="libtasn1" version="4.21.0" release="6.14.or" arch="riscv64" hdrmd5="23568e72988f58ff5a87a3d7e9d33781" project="openruyi" repository="riscv64"/>
+  <bdep name="ninja" version="1.13.2" release="9.16.or" arch="riscv64" hdrmd5="d9a630a781f78dac7d38deac432c723e" project="openruyi" repository="riscv64"/>
+  <bdep name="python-setuptools" version="83.0.0" release="13.2.or" arch="noarch" hdrmd5="f3268c2e1c7188e81edabfa8d733a9f3" project="openruyi" repository="riscv64"/>
+  <bdep name="perl-rpm-packaging" notmeta="1" version="1.2" release="2.25.or" arch="noarch" hdrmd5="f104cec5b28d0d83d8dfbec2c56fb357" project="openruyi" repository="riscv64"/>
+  <bdep name="build-compare" notmeta="1" version="20261202T103439.23dc6c9" release="0" arch="noarch" hdrmd5="968581b67b4a1227df0b2f49a8477f04" project="openruyi" repository="riscv64"/>
+  <bdep name="glibc-gconv-modules-extra" notmeta="1" version="2.44+git20261107.c5c6fc6f449d" release="26.20.or" arch="riscv64" hdrmd5="f5fe598f0a130b2528c2a7354af59638" project="openruyi" repository="riscv64"/>
+  <path project="home:berial:installed-tests-20261126" repository="riscv64" url="https://repo.build.openruyi.cn/home:/berial:/installed-tests-20261126/riscv64/"/>
+  <path project="openruyi" repository="riscv64" url="https://repo.build.openruyi.cn/openruyi/riscv64/"/>
+</buildinfo>

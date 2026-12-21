@@ -1,0 +1,28 @@
+opened device `SpacemiT SoC DRM driver` on driver `spacemit` (version 1.0.0 at 0)
+Connectors:
+id	encoder	status		name		size (mm)	modes	encoders
+41	0	disconnected	DP-1           	0x0		0	40
+  props:
+	1 EDID:
+		flags: immutable blob
+		blobs:
+
+		value:
+	2 DPMS:
+		flags: enum
+		enums: On=0 Standby=1 Suspend=2 Off=3
+		value: 0
+	5 link-status:
+		flags: enum
+		enums: Good=0 Bad=1
+		value: 0
+	7 non-desktop:
+		flags: immutable range
+		values: 0 1
+		value: 0
+	4 TILE:
+		flags: immutable blob
+		blobs:
+
+		value:
+

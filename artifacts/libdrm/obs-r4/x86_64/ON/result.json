@@ -1,0 +1,1108 @@
+{
+  "package": "libdrm",
+  "architecture": "x86_64",
+  "mode": "ON",
+  "source_manifest": "build/libdrm-pr2099-20261221/validation/builds/libdrm/x86_64-tests-on/manifest.json",
+  "rpms": [
+    {
+      "name": "libdrm",
+      "version": "2.4.134",
+      "release": "4.1.nor.it20261201on",
+      "arch": "x86_64",
+      "sha256": "431201f9cfcbd25b3cfe9400e48c9e2893f30aebe0b64c7c7f24f9f9853af26b",
+      "rpm": "build/libdrm-pr2099-20261221/validation/builds/libdrm/x86_64-tests-on/rpms/libdrm-2.4.134-4.1.nor.it20261201on.x86_64.rpm",
+      "file": "libdrm-2.4.134-4.1.nor.it20261201on.x86_64.rpm"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "architecture",
+      "command": [
+        "rpm",
+        "--eval",
+        "%{_arch}"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.048,
+      "log": "architecture.log",
+      "uid": 0
+    },
+    {
+      "phase": "baseline-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.125,
+      "log": "baseline-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "install",
+      "command": [
+        "dnf",
+        "-y",
+        "--setopt=install_weak_deps=False",
+        "--setopt=localpkg_gpgcheck=False",
+        "--setopt=optional_metadata_types=filelists",
+        "--refresh",
+        "install",
+        "/bundle/rpms/libdrm-2.4.134-4.1.nor.it20261201on.x86_64.rpm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 24.42,
+      "log": "install.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-nevra",
+      "command": [
+        "rpm",
+        "-q",
+        "--qf",
+        "%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\n",
+        "libdrm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.042,
+      "log": "installed-nevra.log",
+      "uid": 0
+    },
+    {
+      "phase": "dependency-check",
+      "command": [
+        "dnf",
+        "check"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.325,
+      "log": "dependency-check.log",
+      "uid": 0
+    },
+    {
+      "phase": "installed-rpms",
+      "command": [
+        "rpm",
+        "-qa",
+        "--qf",
+        "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.124,
+      "log": "installed-rpms.log",
+      "uid": 0
+    },
+    {
+      "phase": "owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/amdgpu_stress",
+        "/usr/bin/drmdevice",
+        "/usr/bin/etnaviv_2d_test",
+        "/usr/bin/etnaviv_bo_cache_test",
+        "/usr/bin/etnaviv_cmd_stream_test",
+        "/usr/bin/exynos_fimg2d_event",
+        "/usr/bin/exynos_fimg2d_perf",
+        "/usr/bin/exynos_fimg2d_test",
+        "/usr/bin/modeprint",
+        "/usr/bin/modetest",
+        "/usr/bin/proptest",
+        "/usr/bin/tegra-gr2d-fill",
+        "/usr/bin/tegra-openclose",
+        "/usr/bin/tegra-syncpt-timeout",
+        "/usr/bin/tegra-syncpt-wait",
+        "/usr/bin/tegra-vic-blit",
+        "/usr/bin/tegra-vic-clear",
+        "/usr/bin/tegra-vic-flip",
+        "/usr/bin/vbltest"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.038,
+      "log": "owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "rpm-verify",
+      "command": [
+        "rpm",
+        "-V",
+        "libdrm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.074,
+      "log": "rpm-verify.log",
+      "uid": 0
+    },
+    {
+      "phase": "smoke-0",
+      "command": [
+        "python3",
+        "-c",
+        "import ctypes; ctypes.CDLL(\"libdrm.so.2\"); print(\"libdrm load OK\")"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.073,
+      "log": "smoke-0.log",
+      "uid": 2000
+    },
+    {
+      "phase": "inventory-owners-000",
+      "command": [
+        "rpm",
+        "-qf",
+        "--qf",
+        "%{NAME}\n",
+        "/usr/bin/amdgpu_stress",
+        "/usr/bin/drmdevice",
+        "/usr/bin/etnaviv_2d_test",
+        "/usr/bin/etnaviv_bo_cache_test",
+        "/usr/bin/etnaviv_cmd_stream_test",
+        "/usr/bin/exynos_fimg2d_event",
+        "/usr/bin/exynos_fimg2d_perf",
+        "/usr/bin/exynos_fimg2d_test",
+        "/usr/bin/modeprint",
+        "/usr/bin/modetest",
+        "/usr/bin/proptest",
+        "/usr/bin/tegra-gr2d-fill",
+        "/usr/bin/tegra-openclose",
+        "/usr/bin/tegra-syncpt-timeout",
+        "/usr/bin/tegra-syncpt-wait",
+        "/usr/bin/tegra-vic-blit",
+        "/usr/bin/tegra-vic-clear",
+        "/usr/bin/tegra-vic-flip",
+        "/usr/bin/vbltest"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.039,
+      "log": "inventory-owners-000.log",
+      "uid": 0
+    },
+    {
+      "phase": "inventory-rpm-integrity",
+      "command": [
+        "rpm",
+        "-V",
+        "libdrm"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.074,
+      "log": "inventory-rpm-integrity.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00001",
+      "command": [
+        "/usr/bin/drmdevice"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.039,
+      "log": "entry-00001.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00008",
+      "command": [
+        "/usr/bin/modeprint",
+        "vmwgfx"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.024,
+      "log": "entry-00008.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00009",
+      "command": [
+        "/usr/bin/modetest",
+        "-M",
+        "vmwgfx",
+        "-c"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "seconds": 0.016,
+      "log": "entry-00009.log",
+      "uid": 0
+    },
+    {
+      "phase": "entry-00018",
+      "command": [
+        "/usr/bin/vbltest"
+      ],
+      "exit_code": 255,
+      "timeout": false,
+      "seconds": 0.009,
+      "log": "entry-00018.log",
+      "uid": 0
+    }
+  ],
+  "tests": [
+    {
+      "name": "/usr/bin/amdgpu_stress",
+      "path": "/usr/bin/amdgpu_stress",
+      "kind": "native",
+      "command": [
+        "/usr/bin/amdgpu_stress"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "AMD AMDGPU DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible AMD AMDGPU device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/drmdevice",
+      "path": "/usr/bin/drmdevice",
+      "kind": "native",
+      "command": [
+        "/usr/bin/drmdevice"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.039,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "210669568",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/bin/etnaviv_2d_test",
+      "path": "/usr/bin/etnaviv_2d_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/etnaviv_2d_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Vivante etnaviv DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/etnaviv_bo_cache_test",
+      "path": "/usr/bin/etnaviv_bo_cache_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/etnaviv_bo_cache_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Vivante etnaviv DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/etnaviv_cmd_stream_test",
+      "path": "/usr/bin/etnaviv_cmd_stream_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/etnaviv_cmd_stream_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Vivante etnaviv DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/exynos_fimg2d_event",
+      "path": "/usr/bin/exynos_fimg2d_event",
+      "kind": "native",
+      "command": [
+        "/usr/bin/exynos_fimg2d_event"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Samsung Exynos FIMD/G2D DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/exynos_fimg2d_perf",
+      "path": "/usr/bin/exynos_fimg2d_perf",
+      "kind": "native",
+      "command": [
+        "/usr/bin/exynos_fimg2d_perf"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Samsung Exynos FIMD/G2D DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/exynos_fimg2d_test",
+      "path": "/usr/bin/exynos_fimg2d_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/exynos_fimg2d_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Samsung Exynos FIMD/G2D DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/modeprint",
+      "path": "/usr/bin/modeprint",
+      "kind": "native",
+      "command": [
+        "/usr/bin/modeprint",
+        "vmwgfx"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00008.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "210669568",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/bin/modetest",
+      "path": "/usr/bin/modetest",
+      "kind": "native",
+      "command": [
+        "/usr/bin/modetest",
+        "-M",
+        "vmwgfx",
+        "-c"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00009.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "210669568",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/bin/proptest",
+      "path": "/usr/bin/proptest",
+      "kind": "native",
+      "command": [
+        "/usr/bin/proptest"
+      ],
+      "status": "BLOCKED_MANUAL",
+      "prerequisites": [
+        "DRM object ID, property ID and valid property value for the selected connector/CRTC",
+        "exclusive display access and observation of the requested change"
+      ],
+      "reason": "Property mutation test needs an operator-selected DRM object/property/value and an exclusive disposable display configuration."
+    },
+    {
+      "name": "/usr/bin/tegra-gr2d-fill",
+      "path": "/usr/bin/tegra-gr2d-fill",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-gr2d-fill"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-openclose",
+      "path": "/usr/bin/tegra-openclose",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-openclose"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-syncpt-timeout",
+      "path": "/usr/bin/tegra-syncpt-timeout",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-syncpt-timeout"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-syncpt-wait",
+      "path": "/usr/bin/tegra-syncpt-wait",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-syncpt-wait"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-vic-blit",
+      "path": "/usr/bin/tegra-vic-blit",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-vic-blit"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-vic-clear",
+      "path": "/usr/bin/tegra-vic-clear",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-vic-clear"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-vic-flip",
+      "path": "/usr/bin/tegra-vic-flip",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-vic-flip"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/vbltest",
+      "path": "/usr/bin/vbltest",
+      "kind": "native",
+      "command": [
+        "/usr/bin/vbltest"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "active CRTC/display with working VBlank interrupts",
+        "DRM driver/card supporting drmWaitVBlank; actual failed ioctl output retained"
+      ],
+      "exit_code": 255,
+      "seconds": 0.009,
+      "log": "entry-00018.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "210669568",
+        "pids_peak": "9"
+      },
+      "diagnostic_tail": "trying to open device '/dev/dri/card0'... done\nopened device `Linux drm driver for VMware graphics devices` on driver `vmwgfx` (version 2.21.0 at 0)\ndrmWaitVBlank (relative) failed ret: -1",
+      "reason": "The accessible vmwgfx card fails the actual drmWaitVBlank ioctl; opening/enumerating the node does not provide a working VBlank test target."
+    }
+  ],
+  "started_at": "2026-12-21T08:23:47+0000",
+  "scope": "Native isolated openRuyi container; exact current-source RPMs, full installed entry inventory. No host packages modified.",
+  "harness_sha256": "ff1456545ea99e6ea7ad89a9f30e5298abbf505da289a6cd2d20cebd6b2a7fb3",
+  "installation": "PASS",
+  "payload_check": "PASS",
+  "production_smoke": "PASS",
+  "drm_environment": [
+    {
+      "card": "card0",
+      "vendor": "0x15ad",
+      "driver": "vmwgfx",
+      "node": "/dev/dri/card0",
+      "readable": true,
+      "writable": true,
+      "drm_driver_name": "vmwgfx"
+    }
+  ],
+  "test_inventory": [
+    {
+      "path": "/usr/bin/amdgpu_stress",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14424,
+      "sha256": "fc99199e1cf42ca95087e302192fd0fb438c9e15332554d0cb7179737cdde9c1",
+      "entries": [
+        "/usr/bin/amdgpu_stress"
+      ]
+    },
+    {
+      "path": "/usr/bin/drmdevice",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14416,
+      "sha256": "2adace0c7c9692bdd6589e1ca94b14a7dcd5b3617fb4cbc51368411d7617a2de",
+      "entries": [
+        "/usr/bin/drmdevice"
+      ]
+    },
+    {
+      "path": "/usr/bin/etnaviv_2d_test",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14424,
+      "sha256": "8e29e5d6ee0fb92a9c641ea6398631cd221ae8dc0bb6a7c935b64b6a2b7b7e67",
+      "entries": [
+        "/usr/bin/etnaviv_2d_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/etnaviv_bo_cache_test",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14432,
+      "sha256": "018c4d9cea8c1c35f5b6941562cb2ec6b966a877acfd43a9f8e32743a21b5b59",
+      "entries": [
+        "/usr/bin/etnaviv_bo_cache_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/etnaviv_cmd_stream_test",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14432,
+      "sha256": "b577559aa5786d750c4d77174aff5b5831ccae185733cf1eebbc6bed51629826",
+      "entries": [
+        "/usr/bin/etnaviv_cmd_stream_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/exynos_fimg2d_event",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14432,
+      "sha256": "0fd727b962f883fbfcf0f42aa9cedf3351065d0620b65fc393c45f4281323ae1",
+      "entries": [
+        "/usr/bin/exynos_fimg2d_event"
+      ]
+    },
+    {
+      "path": "/usr/bin/exynos_fimg2d_perf",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14432,
+      "sha256": "01eef60095a4f26f0957c3dd3550528f8993587a78315238b08fea94434de44f",
+      "entries": [
+        "/usr/bin/exynos_fimg2d_perf"
+      ]
+    },
+    {
+      "path": "/usr/bin/exynos_fimg2d_test",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 22624,
+      "sha256": "7cd5bee6a177982fd13daeaec91abdafd859d22302fa2d928f7213d68614694c",
+      "entries": [
+        "/usr/bin/exynos_fimg2d_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/modeprint",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 18592,
+      "sha256": "af8761ac4720348c6125eecacdcc9c71b39a2ea196bf0164921b0bfc62eabb1f",
+      "entries": [
+        "/usr/bin/modeprint"
+      ]
+    },
+    {
+      "path": "/usr/bin/modetest",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 92352,
+      "sha256": "aabe8cffc61ca794d2cdaf7fe7cf7b8bc4cdadf256d67a95141c16eb9190c908",
+      "entries": [
+        "/usr/bin/modetest"
+      ]
+    },
+    {
+      "path": "/usr/bin/proptest",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14416,
+      "sha256": "6c5dcc5eae6a2dd9eed81c23a1a78ef09d620b2f4a7104dffba00f39460cf2a7",
+      "entries": [
+        "/usr/bin/proptest"
+      ]
+    },
+    {
+      "path": "/usr/bin/tegra-gr2d-fill",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 18520,
+      "sha256": "1578dc8115d135c123a8aedeb5fa498e1a1afae8354eca3a443d682430383508",
+      "entries": [
+        "/usr/bin/tegra-gr2d-fill"
+      ]
+    },
+    {
+      "path": "/usr/bin/tegra-openclose",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14424,
+      "sha256": "321cae33ce0abacc2b117e73daa7f57aec34670cf4c927547a3d80e5e2cdc052",
+      "entries": [
+        "/usr/bin/tegra-openclose"
+      ]
+    },
+    {
+      "path": "/usr/bin/tegra-syncpt-timeout",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14504,
+      "sha256": "5ef2ef01fb77852e278ddf4c1646dc65b8281e99cc53eba9140e7a645877b9fb",
+      "entries": [
+        "/usr/bin/tegra-syncpt-timeout"
+      ]
+    },
+    {
+      "path": "/usr/bin/tegra-syncpt-wait",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14504,
+      "sha256": "c4bbb069ea2bb6de63645413516dc7514ac2717ad85f1ac3dd11b7a83707dc2c",
+      "entries": [
+        "/usr/bin/tegra-syncpt-wait"
+      ]
+    },
+    {
+      "path": "/usr/bin/tegra-vic-blit",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 34984,
+      "sha256": "c132d4acbccb90f07d5eda1a9f6503b4536c1dc38277c0ca6b862fb7cf0c3e02",
+      "entries": [
+        "/usr/bin/tegra-vic-blit"
+      ]
+    },
+    {
+      "path": "/usr/bin/tegra-vic-clear",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 30888,
+      "sha256": "9371fedaefa6f63082c0287484bfe8244ea3f49cc0b20cf27c59a5f149cd29b6",
+      "entries": [
+        "/usr/bin/tegra-vic-clear"
+      ]
+    },
+    {
+      "path": "/usr/bin/tegra-vic-flip",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 34984,
+      "sha256": "bd02d6f73b785624744d3cc3d70c5013c3d822e86da18df777bc691d2e3bb38d",
+      "entries": [
+        "/usr/bin/tegra-vic-flip"
+      ]
+    },
+    {
+      "path": "/usr/bin/vbltest",
+      "owner": "libdrm",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 14424,
+      "sha256": "53703e98562b9a42914cc50393c448f7c535758aa302a5dadecd8cea70097dd3",
+      "entries": [
+        "/usr/bin/vbltest"
+      ]
+    }
+  ],
+  "test_entries": [
+    {
+      "name": "/usr/bin/amdgpu_stress",
+      "path": "/usr/bin/amdgpu_stress",
+      "kind": "native",
+      "command": [
+        "/usr/bin/amdgpu_stress"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "AMD AMDGPU DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible AMD AMDGPU device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/drmdevice",
+      "path": "/usr/bin/drmdevice",
+      "kind": "native",
+      "command": [
+        "/usr/bin/drmdevice"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.039,
+      "log": "entry-00001.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "210669568",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/bin/etnaviv_2d_test",
+      "path": "/usr/bin/etnaviv_2d_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/etnaviv_2d_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Vivante etnaviv DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/etnaviv_bo_cache_test",
+      "path": "/usr/bin/etnaviv_bo_cache_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/etnaviv_bo_cache_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Vivante etnaviv DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/etnaviv_cmd_stream_test",
+      "path": "/usr/bin/etnaviv_cmd_stream_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/etnaviv_cmd_stream_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Vivante etnaviv DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/exynos_fimg2d_event",
+      "path": "/usr/bin/exynos_fimg2d_event",
+      "kind": "native",
+      "command": [
+        "/usr/bin/exynos_fimg2d_event"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Samsung Exynos FIMD/G2D DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/exynos_fimg2d_perf",
+      "path": "/usr/bin/exynos_fimg2d_perf",
+      "kind": "native",
+      "command": [
+        "/usr/bin/exynos_fimg2d_perf"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Samsung Exynos FIMD/G2D DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/exynos_fimg2d_test",
+      "path": "/usr/bin/exynos_fimg2d_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/exynos_fimg2d_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Samsung Exynos FIMD/G2D DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/modeprint",
+      "path": "/usr/bin/modeprint",
+      "kind": "native",
+      "command": [
+        "/usr/bin/modeprint",
+        "vmwgfx"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.024,
+      "log": "entry-00008.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "210669568",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/bin/modetest",
+      "path": "/usr/bin/modetest",
+      "kind": "native",
+      "command": [
+        "/usr/bin/modetest",
+        "-M",
+        "vmwgfx",
+        "-c"
+      ],
+      "status": "PASS",
+      "prerequisites": [],
+      "exit_code": 0,
+      "seconds": 0.016,
+      "log": "entry-00009.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "210669568",
+        "pids_peak": "9"
+      }
+    },
+    {
+      "name": "/usr/bin/proptest",
+      "path": "/usr/bin/proptest",
+      "kind": "native",
+      "command": [
+        "/usr/bin/proptest"
+      ],
+      "status": "BLOCKED_MANUAL",
+      "prerequisites": [
+        "DRM object ID, property ID and valid property value for the selected connector/CRTC",
+        "exclusive display access and observation of the requested change"
+      ],
+      "reason": "Property mutation test needs an operator-selected DRM object/property/value and an exclusive disposable display configuration."
+    },
+    {
+      "name": "/usr/bin/tegra-gr2d-fill",
+      "path": "/usr/bin/tegra-gr2d-fill",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-gr2d-fill"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-openclose",
+      "path": "/usr/bin/tegra-openclose",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-openclose"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-syncpt-timeout",
+      "path": "/usr/bin/tegra-syncpt-timeout",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-syncpt-timeout"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-syncpt-wait",
+      "path": "/usr/bin/tegra-syncpt-wait",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-syncpt-wait"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-vic-blit",
+      "path": "/usr/bin/tegra-vic-blit",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-vic-blit"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-vic-clear",
+      "path": "/usr/bin/tegra-vic-clear",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-vic-clear"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/tegra-vic-flip",
+      "path": "/usr/bin/tegra-vic-flip",
+      "kind": "native",
+      "command": [
+        "/usr/bin/tegra-vic-flip"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "NVIDIA Tegra DRM/VIC DRM device and matching kernel driver",
+        "read/write access to /dev/dri card/render nodes; KMS/flip tests require an exclusive display/CRTC"
+      ],
+      "reason": "No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment."
+    },
+    {
+      "name": "/usr/bin/vbltest",
+      "path": "/usr/bin/vbltest",
+      "kind": "native",
+      "command": [
+        "/usr/bin/vbltest"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "active CRTC/display with working VBlank interrupts",
+        "DRM driver/card supporting drmWaitVBlank; actual failed ioctl output retained"
+      ],
+      "exit_code": 255,
+      "seconds": 0.009,
+      "log": "entry-00018.log",
+      "environment": {},
+      "uid": 0,
+      "resource_observation": {
+        "memory_events_before": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_events_after": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+        "memory_peak": "210669568",
+        "pids_peak": "9"
+      },
+      "diagnostic_tail": "trying to open device '/dev/dri/card0'... done\nopened device `Linux drm driver for VMware graphics devices` on driver `vmwgfx` (version 2.21.0 at 0)\ndrmWaitVBlank (relative) failed ret: -1",
+      "reason": "The accessible vmwgfx card fails the actual drmWaitVBlank ioctl; opening/enumerating the node does not provide a working VBlank test target."
+    }
+  ],
+  "inventory_complete": true,
+  "inventory_policy": "All RPM-controlled test files and installed-test metadata; helper/data roles explicit. Each independent entry has a command or concrete prerequisite. No representative test selection.",
+  "status": "COMPLETE_WITH_BLOCKERS",
+  "entry_counts": {
+    "BLOCKED_HARDWARE": 15,
+    "PASS": 3,
+    "BLOCKED_MANUAL": 1
+  },
+  "all_automatable_attempted": true,
+  "all_automatable_passed": true,
+  "test_coverage": "RPM-complete entry enumeration; every entry executed or has explicit prerequisites and reason",
+  "finished_at": "2026-12-21T08:24:13+0000"
+}

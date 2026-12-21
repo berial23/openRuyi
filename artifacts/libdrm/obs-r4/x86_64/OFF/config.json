@@ -1,0 +1,240 @@
+{
+  "package": "libdrm",
+  "architecture": "x86_64",
+  "mode": "OFF",
+  "source_manifest": "build/libdrm-pr2099-20261221/validation/builds/libdrm/x86_64/manifest.json",
+  "source_mapping": {
+    "package": "libdrm",
+    "source_revision": "4",
+    "raw_srcmd5": "705918ff902f2522e26d9e3b73a49c9f",
+    "expanded_srcmd5": "0f44f00c9145c267ff432c3a6459a5a9",
+    "spec_sha256": "41a61fe88533dca4c4c0b7d13b5616d13ddb39ce5daecfde00dd0f770d29934f"
+  },
+  "baseline_sha256": "07c12ae1fd2d4968d5c6aed89543fdfe77be7f633a633bcec3f3c2ea9fbc52b3",
+  "rpms": [
+    {
+      "name": "libdrm",
+      "version": "2.4.134",
+      "release": "4.1.nor.it20261201off",
+      "arch": "x86_64",
+      "sha256": "c8a0b7d5b31995949232891046149b1ae647f55a9e137c9723ccf6b5e6a39132",
+      "rpm": "build/libdrm-pr2099-20261221/validation/builds/libdrm/x86_64/rpms/libdrm-2.4.134-4.1.nor.it20261201off.x86_64.rpm",
+      "file": "libdrm-2.4.134-4.1.nor.it20261201off.x86_64.rpm"
+    }
+  ],
+  "test_payload": [
+    "/usr/bin/amdgpu_stress",
+    "/usr/bin/drmdevice",
+    "/usr/bin/etnaviv_2d_test",
+    "/usr/bin/etnaviv_bo_cache_test",
+    "/usr/bin/etnaviv_cmd_stream_test",
+    "/usr/bin/exynos_fimg2d_event",
+    "/usr/bin/exynos_fimg2d_perf",
+    "/usr/bin/exynos_fimg2d_test",
+    "/usr/bin/modeprint",
+    "/usr/bin/modetest",
+    "/usr/bin/proptest",
+    "/usr/bin/tegra-gr2d-fill",
+    "/usr/bin/tegra-openclose",
+    "/usr/bin/tegra-syncpt-timeout",
+    "/usr/bin/tegra-syncpt-wait",
+    "/usr/bin/tegra-vic-blit",
+    "/usr/bin/tegra-vic-clear",
+    "/usr/bin/tegra-vic-flip",
+    "/usr/bin/vbltest"
+  ],
+  "test_owners": {},
+  "rpm_file_inventory": [
+    {
+      "path": "/usr/lib/.build-id/14/3303aff6f87dc0e41abf01bca73fdfcce47054",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib/.build-id/6c/9ec73848d13ba5ef12fd0f7e396b020ea3757d",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib/.build-id/73/5e976f8c18478fb02d3b30c3a7826b167665ba",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib/.build-id/84/164c74a57bc7040f49be8db02cc770e5cbde57",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib/.build-id/b3/e425f1036b416ade50f10edcfcc578a41afa76",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib/.build-id/b5/1bfbb4bc351c193bef33c3c4824f8c38b92648",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib/.build-id/bf/18081327086479e0cb100a39b6cd059a61b4b1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib/.build-id/d5/aabf35cd4dcdfa166f1f68aacab907ac92ab62",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib/.build-id/f3/c82cd0c91ee613913d0e51fb4a5ee9bb06b9a4",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib/.build-id/fa/d42acb0d869f839c8c9d856d1f92ba3e006bd2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm.so.2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm.so.2.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_amdgpu.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_amdgpu.so.1.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_etnaviv.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_etnaviv.so.1.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_exynos.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_exynos.so.1.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_freedreno.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_freedreno.so.1.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_intel.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_intel.so.1.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_nouveau.so.2",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_nouveau.so.2.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_omap.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_omap.so.1.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_radeon.so.1",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_radeon.so.1.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_tegra.so.0",
+      "mode": 41471,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/lib64/libdrm_tegra.so.0.134.0",
+      "mode": 33261,
+      "directory": false,
+      "owner": "libdrm"
+    },
+    {
+      "path": "/usr/share/libdrm/amdgpu.ids",
+      "mode": 33188,
+      "directory": false,
+      "owner": "libdrm"
+    }
+  ],
+  "additional_test_roots": [
+    "/usr/bin/"
+  ],
+  "additional_test_packages": [],
+  "execution_scope": "Native isolated openRuyi container; exact current-source RPMs, full installed entry inventory. No host packages modified."
+}

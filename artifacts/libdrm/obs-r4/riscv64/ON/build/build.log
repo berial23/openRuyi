@@ -1,0 +1,975 @@
+[    0s] Memory limit set to 21873732KB
+[    0s] Using BUILD_ROOT=/srv/obsworker/root_real
+[    0s] Using BUILD_ARCH=riscv64
+[    0s] 
+[    0s] 
+[    0s] obsworker-pico-itx-box01-0 started "build libdrm.spec" at Mon Dec 21 07:39:31 UTC 2026.
+[    0s] 
+[    0s] Building libdrm for project 'home:berial:installed-tests-20261126' repository 'riscv64-tests-on' arch 'riscv64' srcmd5 '0f44f00c9145c267ff432c3a6459a5a9'
+[    0s] 
+[    0s] processing recipe /srv/obsworker/root_real/.build-srcdir/libdrm.spec ...
+[    1s] running changelog2spec --target rpm --file /srv/obsworker/root_real/.build-srcdir/libdrm.spec
+[    1s] init_buildsystem --configdir /srv/obsworker/state/build/configs --cachedir /var/cache/build --clean --rpmlist /srv/obsworker/root_real/.build.rpmlist /srv/obsworker/root_real/.build-srcdir/libdrm.spec build ...
+[    2s] cycle: rpm-config-openruyi -> rpm
+[    2s]   breaking dependency rpm-config-openruyi -> rpm
+[    2s] cycle: dbus-common -> dbus
+[    2s]   breaking dependency dbus-common -> dbus
+[    2s] cycle: dbus-common -> systemd -> dbus
+[    2s]   breaking dependency dbus -> dbus-common
+[    2s] cycle: dbus -> dbus-tools
+[    2s]   breaking dependency dbus-tools -> dbus
+[    2s] cycle: pam -> openruyi-authselect-profiles -> libpwquality
+[    2s]   breaking dependency pam -> openruyi-authselect-profiles
+[    2s] [1/115] preinstalling linux-headers...
+[    2s] [2/115] preinstalling openruyi-release...
+[    2s] [3/115] preinstalling pkgconf-m4...
+[    2s] [4/115] preinstalling systemd-rpm-macros...
+[    2s] [5/115] preinstalling setup...
+[    2s] [6/115] preinstalling filesystem...
+[    3s] [7/115] preinstalling glibc...
+[    3s] [8/115] preinstalling attr...
+[    3s] [9/115] preinstalling cpio...
+[    3s] [10/115] preinstalling diffutils...
+[    3s] [11/115] preinstalling envsubst...
+[    3s] [12/115] preinstalling expat...
+[    3s] [13/115] preinstalling gdbm-libs...
+[    3s] [14/115] preinstalling glibc-locale-base...
+[    3s] [15/115] preinstalling jitterentropy...
+[    3s] [16/115] preinstalling libatomic...
+[    3s] [17/115] preinstalling libcap...
+[    3s] [18/115] preinstalling libcap-ng...
+[    3s] [19/115] preinstalling libeconf...
+[    3s] [20/115] preinstalling libgcc-s...
+[    3s] [21/115] preinstalling libgomp...
+[    3s] [22/115] preinstalling libgpg-error...
+[    3s] [23/115] preinstalling libitm...
+[    4s] [24/115] preinstalling libpkgconf8...
+[    4s] [25/115] preinstalling libsmartcols...
+[    4s] [26/115] preinstalling libunistring...
+[    4s] [27/115] preinstalling libuuid...
+[    4s] [28/115] preinstalling libxcrypt...
+[    4s] [29/115] preinstalling lz4...
+[    4s] [30/115] preinstalling make...
+[    4s] [31/115] preinstalling npth...
+[    4s] [32/115] preinstalling patch...
+[    4s] [33/115] preinstalling popt...
+[    4s] [34/115] preinstalling systemd-libs...
+[    4s] [35/115] preinstalling systemd-pam...
+[    4s] [36/115] preinstalling systemd-shared...
+[    4s] [37/115] preinstalling update-alternatives...
+[    4s] [38/115] preinstalling which...
+[    4s] [39/115] preinstalling zlib-ng-compat...
+[    5s] [40/115] preinstalling acl...
+[    5s] [41/115] preinstalling file...
+[    5s] [42/115] preinstalling libassuan...
+[    5s] [43/115] preinstalling libgcrypt...
+[    5s] [44/115] preinstalling libksba...
+[    5s] [45/115] preinstalling libstdc++...
+[    5s] [46/115] preinstalling pkgconf...
+[    5s] [47/115] preinstalling systemd-sysusers...
+[    5s] [48/115] preinstalling libblkid...
+[    5s] [49/115] preinstalling openssl...
+[    5s] [50/115] preinstalling tar...
+[    5s] [51/115] preinstalling gmp...
+[    5s] [52/115] preinstalling libasan...
+[    5s] [53/115] preinstalling liblsan...
+[    6s] [54/115] preinstalling libtsan...
+[    6s] [55/115] preinstalling libubsan...
+[    6s] [56/115] preinstalling ncurses...
+[    6s] [57/115] preinstalling libfdisk...
+[    6s] [58/115] preinstalling isl...
+[    6s] [59/115] preinstalling mpfr...
+[    6s] [60/115] preinstalling readline...
+[    6s] [61/115] preinstalling bash...
+[    6s] [62/115] preinstalling coreutils...
+[    7s] [63/115] preinstalling bzip2...
+[    7s] [64/115] preinstalling gzip...
+[    7s] [65/115] preinstalling lua...
+[    7s] [66/115] preinstalling xz...
+[    7s] [67/115] preinstalling zstd...
+[    7s] [68/115] preinstalling libxml2...
+[    7s] [69/115] preinstalling mpc...
+[    7s] [70/115] preinstalling pkgconf-pkg-config...
+[    7s] [71/115] preinstalling sqlite...
+[    7s] [72/115] preinstalling gawk...
+[    7s] [73/115] preinstalling gettext-runtime...
+[    7s] [74/115] preinstalling pinentry...
+[    7s] [75/115] preinstalling libxcrypt-devel...
+[    7s] [76/115] preinstalling libelf...
+[    7s] [77/115] preinstalling audit...
+[    7s] [78/115] preinstalling cracklib...
+[    8s] [79/115] preinstalling pcre2...
+[    8s] [80/115] preinstalling binutils...
+[    8s] [81/115] preinstalling cpp16...
+[    9s] [82/115] preinstalling gettext-tools...
+[    9s] [83/115] preinstalling libarchive...
+[    9s] [84/115] preinstalling gnupg...
+[    9s] [85/115] preinstalling cpp...
+[    9s] [86/115] preinstalling dwz...
+[    9s] [87/115] preinstalling libselinux...
+[    9s] [88/115] preinstalling glibc-devel...
+[   10s] [89/115] preinstalling grep...
+[   10s] [90/115] preinstalling elfutils...
+[   10s] [91/115] preinstalling findutils...
+[   10s] [92/115] preinstalling libstdc++-devel-gcc16...
+[   13s] [93/115] preinstalling sed...
+[   13s] [94/115] preinstalling dbus-broker...
+[   13s] [95/115] preinstalling libmount...
+[   13s] [96/115] preinstalling gcc16...
+[   18s] [97/115] preinstalling gcc...
+[   18s] [98/115] preinstalling authselect...
+[   18s] [99/115] preinstalling gcc16-c++...
+[   19s] [100/115] preinstalling debugedit...
+[   19s] [101/115] preinstalling gcc-c++...
+[   19s] [102/115] preinstalling rpm-config-openruyi...
+[   20s] [103/115] preinstalling dbus-tools...
+[   20s] [104/115] preinstalling pam...
+[   20s] [105/115] preinstalling kbd...
+[   20s] [106/115] preinstalling libpwquality...
+[   20s] [107/115] preinstalling liblastlog2...
+[   20s] [108/115] preinstalling dbus...
+[   20s] [109/115] preinstalling rpm...
+[   20s] [110/115] preinstalling openruyi-authselect-profiles...
+[   20s] [111/115] preinstalling systemd...
+[   20s] [112/115] preinstalling dbus-common...
+[   20s] [113/115] preinstalling systemd-udev...
+[   21s] [114/115] preinstalling util-linux...
+[   21s] [115/115] preinstalling rpm-build...
+[   21s] initializing rpm db...
+[   22s] reordering...cycle: ca-certificates -> ca-certificates-mozilla
+[   22s]   breaking dependency ca-certificates-mozilla -> ca-certificates
+[   22s] cycle: rpm-config-openruyi -> rpm
+[   22s]   breaking dependency rpm-config-openruyi -> rpm
+[   22s] cycle: dbus-common -> dbus
+[   22s]   breaking dependency dbus-common -> dbus
+[   22s] cycle: dbus-common -> systemd -> dbus
+[   22s]   breaking dependency dbus -> dbus-common
+[   22s] cycle: dbus -> dbus-tools
+[   22s]   breaking dependency dbus-tools -> dbus
+[   22s] cycle: pam -> openruyi-authselect-profiles -> libpwquality
+[   22s]   breaking dependency pam -> openruyi-authselect-profiles
+[   22s] done
+[   22s] querying package ids...
+[   23s] [1/144] installing linux-headers-7.3.5-14.3.or
+[   39s] [2/144] installing linux-obs-build-0.0.1-3.10.or
+[   45s] [3/144] installing openruyi-release-2-11.8.or
+[   45s] [4/144] installing pkgconf-m4-3.0.11-9.3.or
+[   45s] [5/144] installing systemd-rpm-macros-262.2-29.6.or
+[   45s] [6/144] installing setup-2.15-11.26.or
+[   45s] [7/144] installing filesystem-3.18-16.11.or
+[   46s] [8/144] installing glibc-2.44+git20261107.c5c6fc6f449d-26.20.or
+[   46s] [9/144] installing attr-2.6.0-9.4.or
+[   46s] [10/144] installing cpio-2.15-3.19.or
+[   46s] [11/144] installing diffutils-3.12-4.21.or
+[   47s] [12/144] installing envsubst-1.0-9.8.or
+[   47s] [13/144] installing expat-2.11.0-16.3.or
+[   47s] [14/144] installing gdbm-libs-1.26-4.32.or
+[   48s] [15/144] installing glibc-gconv-modules-extra-2.44+git20261107.c5c6fc6f449d-26.20.or
+[   48s] [16/144] installing glibc-locale-base-2.44+git20261107.c5c6fc6f449d-26.20.or
+[   48s] [17/144] installing jitterentropy-3.6.3-3.33.or
+[   48s] [18/144] installing libatomic-16.2.0-16.19.or
+[   49s] [19/144] installing libcap-2.78-9.14.or
+[   49s] [20/144] installing libcap-ng-0.8.5-4.28.or
+[   49s] [21/144] installing libeconf-0.7.8-4.54.or
+[   49s] [22/144] installing libffi-3.8.0-8.5.or
+[   49s] [23/144] installing libgcc-s-16.2.0-16.19.or
+[   49s] [24/144] installing libgomp-16.2.0-16.19.or
+[   49s] [25/144] installing libgpg-error-1.61-6.5.or
+[   49s] [26/144] installing libitm-16.2.0-16.19.or
+[   49s] [27/144] installing libpkgconf8-3.0.11-9.3.or
+[   49s] [28/144] installing libsmartcols-2.42.4-17.10.or
+[   50s] [29/144] installing libtasn1-4.21.0-6.14.or
+[   50s] [30/144] installing libunistring-1.4.2-6.11.or
+[   50s] [31/144] installing libuuid-2.42.4-17.10.or
+[   50s] [32/144] installing libxcrypt-4.5.2-7.15.or
+[   50s] [33/144] installing lz4-1.11.1-10.1.or
+[   50s] [34/144] installing make-4.4.1-3.38.or
+[   50s] [35/144] installing mpdecimal-4.0.1-5.4.or
+[   50s] [36/144] installing npth-1.8-5.3.or
+[   50s] [37/144] installing patch-2.8.1-5.5.or
+[   51s] [38/144] installing pixman-0.46.4-10.4.or
+[   51s] [39/144] installing popt-1.19-5.4.or
+[   51s] [40/144] installing systemd-libs-262.2-29.6.or
+[   51s] [41/144] installing systemd-pam-262.2-29.6.or
+[   51s] [42/144] installing systemd-shared-262.2-29.6.or
+[   51s] [43/144] installing update-alternatives-1.33-12.12.or
+[   52s] [44/144] installing which-2.23-3.24.or
+[   52s] [45/144] installing zlib-ng-compat-2.3.3-12.1.or
+[   52s] [46/144] installing acl-2.3.2-10.11.or
+[   52s] [47/144] installing file-5.47-6.15.or
+[   53s] [48/144] installing libassuan-3.0.2-6.4.or
+[   53s] [49/144] installing libgcrypt-1.12.4-5.4.or
+[   54s] [50/144] installing libidn2-2.3.8-6.8.or
+[   54s] [51/144] installing libksba-1.8.1-6.4.or
+[   54s] [52/144] installing libstdc++-16.2.0-16.19.or
+[   54s] [53/144] installing pkgconf-3.0.11-9.3.or
+[   54s] [54/144] installing systemd-sysusers-262.2-29.6.or
+[   54s] [55/144] installing libblkid-2.42.4-17.10.or
+[   54s] [56/144] installing openssl-4.1.0-22.15.or
+[   55s] [57/144] installing tar-1.35-4.37.or
+[   55s] [58/144] installing gmp-6.3.0-3.41.or
+[   55s] [59/144] installing libasan-16.2.0-16.19.or
+[   55s] [60/144] installing liblsan-16.2.0-16.19.or
+[   55s] [61/144] installing libtsan-16.2.0-16.19.or
+[   56s] [62/144] installing libubsan-16.2.0-16.19.or
+[   56s] [63/144] installing ncurses-6.5-9.9.or
+[   56s] [64/144] installing libfdisk-2.42.4-17.10.or
+[   57s] [65/144] installing isl-0.28-7.7.or
+[   57s] [66/144] installing mpfr-4.2.2-3.27.or
+[   57s] [67/144] installing readline-8.3-5.12.or
+[   57s] [68/144] installing bash-5.3.3-9.6.or
+[   57s] [69/144] installing coreutils-9.11-13.12.or
+[   58s] [70/144] installing build-compare-20261202T103439.23dc6c9-0
+[   58s] [71/144] installing bzip2-1.0.8-3.44.or
+[   58s] [72/144] installing gzip-1.15-6.1.or
+[   58s] [73/144] installing lua-5.4.8-6.14.or
+[   58s] [74/144] installing tzdata-2026f-10.4.or
+[   59s] [75/144] installing xz-5.8.4-7.5.or
+[   59s] [76/144] installing zstd-1.5.7-5.10.or
+[   59s] [77/144] installing libxml2-2.14.5-8.18.or
+[   59s] [78/144] installing mpc-1.4.1-6.15.or
+[   59s] [79/144] installing pkgconf-pkg-config-3.0.11-9.3.or
+[   59s] [80/144] installing sqlite-3.54.1-11.5.or
+[   60s] [81/144] installing gawk-5.4.0-7.11.or
+[   60s] [82/144] installing p11-kit-0.26.5-10.10.or
+[   60s] [83/144] installing gettext-runtime-1.0-9.8.or
+[   60s] [84/144] installing ninja-1.13.2-9.16.or
+[   61s] [85/144] installing pinentry-1.3.2-5.12.or
+[   61s] [86/144] installing hwdata-0.407-9.12.or
+[   61s] [87/144] installing libatomic_ops-devel-7.10.0-6.12.or
+[   61s] [88/144] installing libidn2-devel-2.3.8-6.8.or
+[   61s] [89/144] installing libxcrypt-devel-4.5.2-7.15.or
+[   61s] [90/144] installing pixman-devel-0.46.4-10.4.or
+[   62s] [91/144] installing libelf-0.196-18.16.or
+[   62s] [92/144] installing perl-5.42.0-7.40.or
+[   65s] [93/144] installing audit-4.2.1-9.4.or
+[   66s] [94/144] installing cracklib-2.10.3-5.4.or
+[   66s] [95/144] installing pcre2-10.49-15.15.or
+[   66s] [96/144] installing binutils-2.47+git20261210.ff656a7c4936-16.14.or
+[   67s] [97/144] installing kmod-libs-34.2-5.5.or
+[   67s] [98/144] installing cpp16-16.2.0-16.19.or
+[   69s] [99/144] installing gettext-tools-1.0-9.8.or
+[   72s] [100/144] installing libarchive-3.8.9-9.7.or
+[   72s] [101/144] installing gnupg-2.5.24-17.4.or
+[   72s] [102/144] installing perl-rpm-packaging-1.2-2.25.or
+[   72s] [103/144] installing cpp-16-11.4.or
+[   72s] [104/144] installing dwz-0.17-10.8.or
+[   73s] [105/144] installing kmod-devel-34.2-5.5.or
+[   73s] [106/144] installing libselinux-3.10-8.29.or
+[   73s] [107/144] installing glibc-devel-2.44+git20261107.c5c6fc6f449d-26.20.or
+[   73s] [108/144] installing grep-3.12-3.24.or
+[   73s] [109/144] installing libpciaccess-0.18-5.34.or
+[   74s] [110/144] installing elfutils-0.196-18.16.or
+[   74s] [111/144] installing findutils-4.10.0-3.31.or
+[   74s] [112/144] installing libpciaccess-devel-0.18-5.34.or
+[   74s] [113/144] installing libstdc++-devel-gcc16-16.2.0-16.19.or
+[   83s] [114/144] installing sed-4.9-3.29.or
+[   83s] [115/144] installing systemd-devel-262.2-29.6.or
+[   83s] [116/144] installing dbus-broker-37-7.3.or
+[   84s] [117/144] installing libmount-2.42.4-17.10.or
+[   84s] [118/144] installing gcc16-16.2.0-16.19.or
+[  103s] [119/144] installing gcc-16-11.4.or
+[  103s] [120/144] installing authselect-1.6.1-13.7.or
+[  103s] [121/144] installing gcc16-c++-16.2.0-16.19.or
+[  105s] [122/144] installing debugedit-5.4-9.3.or
+[  106s] [123/144] installing gcc-c++-16-11.4.or
+[  106s] [124/144] installing ca-certificates-mozilla-2.92-6.6.or
+[  106s] /var/tmp/rpm-tmp.bBtriL: line 1: update-ca-trust: command not found
+[  106s] /var/tmp/rpm-tmp.Kcqh9y: line 1: update-ca-trust: command not found
+[  106s] [125/144] installing rpm-config-openruyi-20251216-43.1.or
+[  106s] [126/144] installing dbus-tools-1.16.6-20.3.or
+[  106s] [127/144] installing pam-1.7.1-11.14.or
+[  106s] [128/144] installing kbd-2.9.0-8.13.or
+[  107s] [129/144] installing libpwquality-1.4.5-10.12.or
+[  107s] [130/144] installing liblastlog2-2.42.4-17.10.or
+[  107s] [131/144] installing ca-certificates-20251015-3.36.or
+[  111s] [132/144] installing dbus-1.16.6-20.3.or
+[  111s] [133/144] installing rpm-6.1.0-26.1.or
+[  112s] [134/144] installing python-pip-wheel-26.2.2-13.3.or
+[  112s] [135/144] installing openruyi-authselect-profiles-1.6.1-13.7.or
+[  112s] [136/144] installing systemd-262.2-29.6.or
+[  113s] Creating group 'empower' with GID 999.
+[  113s] Creating group 'clock' with GID 998.
+[  113s] Creating group 'systemd-journal' with GID 997.
+[  113s] Creating group 'systemd-coredump' with GID 996.
+[  113s] Creating user 'systemd-coredump' (systemd Core Dumper) with UID 996 and GID 996.
+[  113s] Creating group 'systemd-imds' with GID 995.
+[  113s] Creating user 'systemd-imds' (systemd Instance Metadata) with UID 995 and GID 995.
+[  113s] Creating group 'systemd-oom' with GID 994.
+[  113s] Creating user 'systemd-oom' (systemd Userspace OOM Killer) with UID 994 and GID 994.
+[  113s] [137/144] installing dbus-common-1.16.6-20.3.or
+[  114s] [138/144] installing systemd-udev-262.2-29.6.or
+[  119s] Failed to preset unit: Unit system-systemdx2dcryptsetup.slice does not exist
+[  119s] Failed to preset unit: Unit system-systemdx2dveritysetup.slice does not exist
+[  119s] Failed to preset unit: Unit systemd-bsod.service does not exist
+[  119s] Failed to preset unit: Unit systemd-homed-activate.service does not exist
+[  119s] Failed to preset unit: Unit systemd-homed-firstboot.service does not exist
+[  119s] Failed to preset unit: Unit systemd-homed.service does not exist
+[  119s] Failed to preset unit: Unit systemd-network-generator.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrextend.socket does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrextend@.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrfs-root.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrfs@.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrlock-file-system.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrlock-firmware-code.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrlock-firmware-config.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrlock-machine-id.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrlock-make-policy.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrlock-secureboot-authority.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrlock-secureboot-policy.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrlock.socket does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrlock@.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrmachine.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrphase-initrd.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrphase-sysinit.service does not exist
+[  119s] Failed to preset unit: Unit systemd-pcrphase.service does not exist
+[  119s] [139/144] installing python3-libs-3.15.2-18.14.or
+[  123s] [140/144] installing python3-3.15.2-18.14.or
+[  123s] [141/144] installing util-linux-2.42.4-17.10.or
+[  123s] [142/144] installing python-setuptools-83.0.0-13.2.or
+[  124s] [143/144] installing rpm-build-6.1.0-26.1.or
+[  124s] [144/144] installing meson-1.12.1-9.5.or
+[  125s] now finalizing build dir...
+[  126s] Running build time source services...
+[  127s] -----------------------------------------------------------------
+[  127s] I have the following modifications for libdrm.spec:
+[  127s] 14c14
+[  127s] < Release:        %autorelease
+[  127s] ---
+[  127s] > Release:        %{lua:print(rpm.expand(string.gsub("%autorelease","%%{?autorelease}?","4.1%%{?dist}")).."\n")}
+[  128s] -----------------------------------------------------------------
+[  128s] ----- building libdrm.spec (user abuild)
+[  128s] -----------------------------------------------------------------
+[  128s] -----------------------------------------------------------------
+[  128s] + exec rpmbuild -ba --define '_srcdefattr (-,root,root)' --nosignature --define 'disturl obs://private/home:berial:installed-tests-20261126/riscv64-tests-on/0f44f00c9145c267ff432c3a6459a5a9-libdrm' /home/abuild/rpmbuild/SOURCES/libdrm.spec
+[  128s] Reading /var/tmp/rpm-tmp.iW64x2
+[  128s] Executing(mkbuilddir): /usr/bin/bash -e /var/tmp/rpm-tmp.KB3Hez
+[  128s] Creating(rpmbuild.env): /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/rpmbuild.env
+[  128s]   RPM_SOURCE_DIR="/home/abuild/rpmbuild/SOURCES"
+[  128s]   RPM_BUILD_DIR="/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build"
+[  128s]   RPM_OPT_FLAGS="-O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo"
+[  128s]   RPM_LD_FLAGS="-Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed"
+[  128s]   RPM_ARCH="riscv64"
+[  128s]   RPM_OS="linux"
+[  128s]   RPM_BUILD_NCPUS="4"
+[  128s]   RPM_SPECPARTS_DIR="/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/SPECPARTS"
+[  128s]   export RPM_SOURCE_DIR RPM_BUILD_DIR RPM_OPT_FLAGS RPM_ARCH RPM_OS RPM_BUILD_NCPUS RPM_SPECPARTS_DIR RPM_LD_FLAGS
+[  128s]   RPM_DOC_DIR="/usr/share/doc"
+[  128s]   export RPM_DOC_DIR
+[  128s]   RPM_PACKAGE_NAME="libdrm"
+[  128s]   RPM_PACKAGE_VERSION="2.4.134"
+[  128s]   RPM_PACKAGE_RELEASE="4.1.nor.it20261201on"
+[  128s]   export RPM_PACKAGE_NAME RPM_PACKAGE_VERSION RPM_PACKAGE_RELEASE
+[  128s]   LANG=C.UTF-8
+[  128s]   export LANG
+[  128s]   unset CDPATH DISPLAY ||:
+[  128s]   unset DEBUGINFOD_URLS ||:
+[  128s]   unset RPM_CONFIG_DIR ||:
+[  128s]   RPM_BUILD_ROOT="/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT"
+[  128s]   export RPM_BUILD_ROOT
+[  128s]   
+[  128s]   PKG_CONFIG_PATH="${PKG_CONFIG_PATH}:/usr/lib64/pkgconfig:/usr/share/pkgconfig"
+[  128s]   export PKG_CONFIG_PATH
+[  128s] Executing(%prep): /usr/bin/bash -e /var/tmp/rpm-tmp.3qZmOk
+[  128s] + umask 022
+[  128s] + cd /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  128s] + cd /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  128s] + rm -rf libdrm-2.4.134
+[  128s] + /usr/bin/rpmuncompress -x -C libdrm-2.4.134 /home/abuild/rpmbuild/SOURCES/libdrm-2.4.134.tar.xz
+[  128s] + STATUS=0
+[  128s] + '[' 0 -ne 0 ']'
+[  128s] + cd libdrm-2.4.134
+[  128s] + /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
+[  128s] + RPM_EC=0
+[  128s] ++ jobs -p
+[  128s] + exit 0
+[  128s] Executing(%generate_buildrequires): /usr/bin/bash -e /var/tmp/rpm-tmp.WTBauX
+[  128s] + umask 022
+[  128s] + cd /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  128s] + cd libdrm-2.4.134
+[  128s] + RPM_EC=0
+[  128s] ++ jobs -p
+[  128s] + exit 0
+[  128s] Executing(%conf): /usr/bin/bash -e /var/tmp/rpm-tmp.YwnDhn
+[  128s] + umask 022
+[  128s] + cd /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  128s] + cd libdrm-2.4.134
+[  128s] + ref=/usr/lib/rpm
+[  128s] + mints=0
+[  128s] + case $(uname -m) in
+[  128s] ++ uname -m
+[  128s] + mints=20160911
+[  128s] + for s in guess sub
+[  128s] ++ find -maxdepth 8 -name config.guess
+[  128s] + for s in guess sub
+[  128s] ++ find -maxdepth 8 -name config.sub
+[  128s] + CONFIG_SHELL=/usr/bin/bash
+[  128s] + export CONFIG_SHELL
+[  128s] + CFLAGS='-O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo'
+[  128s] + export CFLAGS
+[  128s] + CXXFLAGS='-O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -D_GLIBCXX_ASSERTIONS'
+[  128s] + export CXXFLAGS
+[  128s] + FFLAGS='-O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '
+[  128s] + export FFLAGS
+[  128s] + FCFLAGS='-O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '
+[  128s] + export FCFLAGS
+[  128s] + LDFLAGS='-Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed'
+[  128s] + export LDFLAGS
+[  128s] + CC=gcc
+[  128s] + export CC
+[  128s] + CXX=g++
+[  128s] + export CXX
+[  128s] + /usr/bin/meson setup --buildtype=plain --prefix=/usr --libdir=/usr/lib64 --libexecdir=/usr/libexec --bindir=/usr/bin --sbindir=/usr/bin --includedir=/usr/include --datadir=/usr/share --mandir=/usr/share/man --infodir=/usr/share/info --localedir=/usr/share/locale --sysconfdir=/etc --localstatedir=/var --sharedstatedir=/var/lib --wrap-mode=nodownload --auto-features=enabled . riscv64-openruyi-linux -Dudev=true -Dvalgrind=disabled -Dman-pages=disabled -Dtests=true -Dcairo-tests=disabled -Dinstall-test-programs=true
+[  144s] The Meson build system
+[  144s] Version: 1.12.1
+[  144s] Source dir: /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134
+[  144s] Build dir: /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux
+[  144s] Build type: native build
+[  144s] Project name: libdrm
+[  144s] Project version: 2.4.134
+[  144s] C compiler for the host machine: gcc (gcc 16.2.0 "gcc (openRuyi) 16.2.0")
+[  144s] C linker for the host machine: gcc ld.bfd 2.47.0.20261210
+[  144s] Host machine cpu family: riscv64
+[  144s] Host machine cpu: riscv64
+[  144s] Run-time dependency threads found: YES
+[  144s] Checking for function "secure_getenv" : YES 
+[  144s] Program symbols-check.py found: YES (/usr/bin/python3 /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/symbols-check.py)
+[  144s] Program nm found: YES (/bin/nm)
+[  144s] Program python3 found: YES (/usr/bin/python3)
+[  144s] Found pkg-config: YES (/bin/pkg-config) 3.0.11
+[  144s] Run-time dependency atomic_ops found: YES 7.10.0
+[  144s] Checking if "Intel Atomics" links: YES 
+[  144s] Run-time dependency pciaccess found: YES 0.18
+[  144s] Checking for function "dlsym" : YES 
+[  144s] Checking for function "clock_gettime" : YES 
+[  144s] Check usable header "sys/select.h" : YES 
+[  144s] Check usable header "alloca.h" : YES 
+[  144s] Header "sys/sysmacros.h" has symbol "major" : YES 
+[  144s] Header "sys/sysmacros.h" has symbol "minor" : YES 
+[  144s] Header "sys/sysmacros.h" has symbol "makedev" : YES 
+[  144s] Header "sys/mkdev.h" has symbol "major" : NO 
+[  144s] Checking for function "open_memstream" : YES 
+[  144s] Compiler for C supports arguments -Wsign-compare: YES 
+[  144s] Compiler for C supports arguments -Werror=undef: YES 
+[  144s] Compiler for C supports arguments -Werror=implicit-function-declaration: YES 
+[  144s] Compiler for C supports arguments -Wpointer-arith: YES 
+[  144s] Compiler for C supports arguments -Wwrite-strings: YES 
+[  144s] Compiler for C supports arguments -Wstrict-prototypes: YES 
+[  144s] Compiler for C supports arguments -Wmissing-prototypes: YES 
+[  144s] Compiler for C supports arguments -Wmissing-declarations: YES 
+[  144s] Compiler for C supports arguments -Wnested-externs: YES 
+[  144s] Compiler for C supports arguments -Wpacked: YES 
+[  144s] Compiler for C supports arguments -Wswitch-enum: YES 
+[  144s] Compiler for C supports arguments -Wmissing-format-attribute: YES 
+[  144s] Compiler for C supports arguments -Wstrict-aliasing=2: YES 
+[  144s] Compiler for C supports arguments -Winit-self: YES 
+[  144s] Compiler for C supports arguments -Winline: YES 
+[  144s] Compiler for C supports arguments -Wshadow: YES 
+[  144s] Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+[  144s] Compiler for C supports arguments -Wold-style-definition: YES 
+[  144s] Compiler for C supports arguments -Wno-unused-parameter: YES 
+[  144s] Compiler for C supports arguments -Wno-attributes: YES 
+[  144s] Compiler for C supports arguments -Wno-long-long: YES 
+[  144s] Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+[  144s] Dependency cairo for host machine skipped: feature cairo-tests disabled
+[  144s] Dependency valgrind for host machine skipped: feature valgrind disabled
+[  144s] Program rst2man rst2man.py skipped: feature man-pages disabled
+[  144s] Compiler for C supports function attribute visibility:hidden: YES 
+[  144s] Configuring config.h using configuration
+[  144s] Found pkg-config: YES (/bin/pkg-config) 3.0.11
+[  144s] Program tests/gen4-3d.batch.sh found: YES (/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/intel/tests/gen4-3d.batch.sh)
+[  144s] Program tests/gm45-3d.batch.sh found: YES (/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/intel/tests/gm45-3d.batch.sh)
+[  144s] Program tests/gen5-3d.batch.sh found: YES (/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/intel/tests/gen5-3d.batch.sh)
+[  144s] Program tests/gen6-3d.batch.sh found: YES (/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/intel/tests/gen6-3d.batch.sh)
+[  144s] Program tests/gen7-3d.batch.sh found: YES (/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/intel/tests/gen7-3d.batch.sh)
+[  144s] Program tests/gen7-2d-copy.batch.sh found: YES (/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/intel/tests/gen7-2d-copy.batch.sh)
+[  144s] Build targets in project: 38
+[  144s] 
+[  144s] libdrm 2.4.134
+[  144s] 
+[  144s]     Intel                : true
+[  144s]     Radeon               : true
+[  144s]     AMDGPU               : true
+[  144s]     Nouveau              : true
+[  144s]     vmwgfx               : true
+[  144s]     OMAP                 : true
+[  144s]     Freedreno            : true
+[  144s]     Freedreon-kgsl       : false
+[  144s]     Tegra                : true
+[  144s]     Etnaviv              : true
+[  144s]     EXYNOS               : true
+[  144s]     VC4                  : true
+[  144s] 
+[  144s]   User defined options
+[  144s]     auto_features        : enabled
+[  144s]     bindir               : /usr/bin
+[  144s]     buildtype            : plain
+[  144s]     cairo-tests          : disabled
+[  144s]     datadir              : /usr/share
+[  144s]     includedir           : /usr/include
+[  144s]     infodir              : /usr/share/info
+[  144s]     install-test-programs: true
+[  144s]     libdir               : /usr/lib64
+[  144s]     libexecdir           : /usr/libexec
+[  144s]     localedir            : /usr/share/locale
+[  144s]     localstatedir        : /var
+[  144s]     man-pages            : disabled
+[  144s]     mandir               : /usr/share/man
+[  144s]     prefix               : /usr
+[  144s]     sbindir              : /usr/bin
+[  144s]     sharedstatedir       : /var/lib
+[  144s]     sysconfdir           : /etc
+[  144s]     tests                : true
+[  144s]     udev                 : true
+[  144s]     valgrind             : disabled
+[  144s]     wrap_mode            : nodownload
+[  144s] 
+[  144s] Found ninja-1.13.2 at /bin/ninja
+[  144s] + RPM_EC=0
+[  144s] ++ jobs -p
+[  144s] + exit 0
+[  144s] Executing(%build): /usr/bin/bash -e /var/tmp/rpm-tmp.5aLegt
+[  144s] + umask 022
+[  144s] + cd /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  144s] + cd libdrm-2.4.134
+[  144s] + /usr/bin/meson compile -C riscv64-openruyi-linux -j4 --verbose
+[  145s] ninja: Entering directory `/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux'
+[  145s] [1/136] /usr/bin/python3 ../gen_table_fourcc.py ../include/drm/drm_fourcc.h generated_static_table_fourcc.h
+[  145s] [2/136] gcc -Iintel/libdrm_intel.so.1.134.0.p -Iintel -I../intel -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ intel/libdrm_intel.so.1.134.0.p/intel_bufmgr.c.o -MF intel/libdrm_intel.so.1.134.0.p/intel_bufmgr.c.o.d -o intel/libdrm_intel.so.1.134.0.p/intel_bufmgr.c.o -c ../intel/intel_bufmgr.c
+[  145s] In file included from ../intel/intel_bufmgr.c:34:
+[  145s] ../include/drm/i915_drm.h:2233:1: warning: packed attribute is unnecessary for ‘i915_context_engines_load_balance’ [-Wpacked]
+[  145s]  2233 | } __attribute__((packed));
+[  145s]       | ^
+[  145s] ../include/drm/i915_drm.h:2271:1: warning: packed attribute is unnecessary for ‘i915_context_engines_bond’ [-Wpacked]
+[  145s]  2271 | } __attribute__((packed));
+[  145s]       | ^
+[  145s] ../include/drm/i915_drm.h:2399:1: warning: packed attribute is unnecessary for ‘i915_context_engines_parallel_submit’ [-Wpacked]
+[  145s]  2399 | } __attribute__((packed));
+[  145s]       | ^
+[  145s] ../include/drm/i915_drm.h:2473:1: warning: packed attribute is unnecessary for ‘i915_context_param_engines’ [-Wpacked]
+[  145s]  2473 | } __attribute__((packed));
+[  145s]       | ^
+[  145s] [3/136] gcc -Ilibdrm.so.2.134.0.p -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ libdrm.so.2.134.0.p/xf86drmHash.c.o -MF libdrm.so.2.134.0.p/xf86drmHash.c.o.d -o libdrm.so.2.134.0.p/xf86drmHash.c.o -c ../xf86drmHash.c
+[  146s] [4/136] gcc -Ilibdrm.so.2.134.0.p -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ libdrm.so.2.134.0.p/xf86drmRandom.c.o -MF libdrm.so.2.134.0.p/xf86drmRandom.c.o.d -o libdrm.so.2.134.0.p/xf86drmRandom.c.o -c ../xf86drmRandom.c
+[  146s] [5/136] gcc -Iintel/libdrm_intel.so.1.134.0.p -Iintel -I../intel -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_fake.c.o -MF intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_fake.c.o.d -o intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_fake.c.o -c ../intel/intel_bufmgr_fake.c
+[  146s] In file included from ../intel/intel_bufmgr_fake.c:47:
+[  146s] ../include/drm/i915_drm.h:2233:1: warning: packed attribute is unnecessary for ‘i915_context_engines_load_balance’ [-Wpacked]
+[  146s]  2233 | } __attribute__((packed));
+[  146s]       | ^
+[  146s] ../include/drm/i915_drm.h:2271:1: warning: packed attribute is unnecessary for ‘i915_context_engines_bond’ [-Wpacked]
+[  146s]  2271 | } __attribute__((packed));
+[  146s]       | ^
+[  146s] ../include/drm/i915_drm.h:2399:1: warning: packed attribute is unnecessary for ‘i915_context_engines_parallel_submit’ [-Wpacked]
+[  146s]  2399 | } __attribute__((packed));
+[  146s]       | ^
+[  146s] ../include/drm/i915_drm.h:2473:1: warning: packed attribute is unnecessary for ‘i915_context_param_engines’ [-Wpacked]
+[  146s]  2473 | } __attribute__((packed));
+[  146s]       | ^
+[  146s] [6/136] gcc -Ilibdrm.so.2.134.0.p -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ libdrm.so.2.134.0.p/xf86drmSL.c.o -MF libdrm.so.2.134.0.p/xf86drmSL.c.o.d -o libdrm.so.2.134.0.p/xf86drmSL.c.o -c ../xf86drmSL.c
+[  148s] [7/136] gcc -Ilibdrm.so.2.134.0.p -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ libdrm.so.2.134.0.p/xf86drmMode.c.o -MF libdrm.so.2.134.0.p/xf86drmMode.c.o.d -o libdrm.so.2.134.0.p/xf86drmMode.c.o -c ../xf86drmMode.c
+[  149s] [8/136] gcc -Iintel/libdrm_intel.so.1.134.0.p -Iintel -I../intel -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ intel/libdrm_intel.so.1.134.0.p/mm.c.o -MF intel/libdrm_intel.so.1.134.0.p/mm.c.o.d -o intel/libdrm_intel.so.1.134.0.p/mm.c.o -c ../intel/mm.c
+[  149s] [9/136] gcc -Ilibdrm.so.2.134.0.p -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ libdrm.so.2.134.0.p/xf86drm.c.o -MF libdrm.so.2.134.0.p/xf86drm.c.o.d -o libdrm.so.2.134.0.p/xf86drm.c.o -c ../xf86drm.c
+[  149s] ../xf86drm.c: In function ‘drmOpenDevice’:
+[  149s] ../xf86drm.c:849:21: warning: variable ‘devmode’ set but not used [-Wunused-but-set-variable=]
+[  149s]   849 |     mode_t          devmode = DRM_DEV_MODE, serv_mode;
+[  149s]       |                     ^~~~~~~
+[  150s] [10/136] gcc -Inouveau/libdrm_nouveau.so.2.134.0.p -Inouveau -I../nouveau -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ nouveau/libdrm_nouveau.so.2.134.0.p/nouveau.c.o -MF nouveau/libdrm_nouveau.so.2.134.0.p/nouveau.c.o.d -o nouveau/libdrm_nouveau.so.2.134.0.p/nouveau.c.o -c ../nouveau/nouveau.c
+[  150s] [11/136] gcc -Iintel/libdrm_intel.so.1.134.0.p -Iintel -I../intel -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_gem.c.o -MF intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_gem.c.o.d -o intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_gem.c.o -c ../intel/intel_bufmgr_gem.c
+[  150s] In file included from ../intel/intel_bufmgr_gem.c:62:
+[  150s] ../include/drm/i915_drm.h:2233:1: warning: packed attribute is unnecessary for ‘i915_context_engines_load_balance’ [-Wpacked]
+[  150s]  2233 | } __attribute__((packed));
+[  150s]       | ^
+[  150s] ../include/drm/i915_drm.h:2271:1: warning: packed attribute is unnecessary for ‘i915_context_engines_bond’ [-Wpacked]
+[  150s]  2271 | } __attribute__((packed));
+[  150s]       | ^
+[  150s] ../include/drm/i915_drm.h:2399:1: warning: packed attribute is unnecessary for ‘i915_context_engines_parallel_submit’ [-Wpacked]
+[  150s]  2399 | } __attribute__((packed));
+[  150s]       | ^
+[  150s] ../include/drm/i915_drm.h:2473:1: warning: packed attribute is unnecessary for ‘i915_context_param_engines’ [-Wpacked]
+[  150s]  2473 | } __attribute__((packed));
+[  150s]       | ^
+[  150s] [12/136] gcc -Inouveau/libdrm_nouveau.so.2.134.0.p -Inouveau -I../nouveau -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ nouveau/libdrm_nouveau.so.2.134.0.p/bufctx.c.o -MF nouveau/libdrm_nouveau.so.2.134.0.p/bufctx.c.o.d -o nouveau/libdrm_nouveau.so.2.134.0.p/bufctx.c.o -c ../nouveau/bufctx.c
+[  151s] [13/136] gcc -Inouveau/libdrm_nouveau.so.2.134.0.p -Inouveau -I../nouveau -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ nouveau/libdrm_nouveau.so.2.134.0.p/pushbuf.c.o -MF nouveau/libdrm_nouveau.so.2.134.0.p/pushbuf.c.o.d -o nouveau/libdrm_nouveau.so.2.134.0.p/pushbuf.c.o -c ../nouveau/pushbuf.c
+[  151s] [14/136] gcc -Inouveau/libdrm_nouveau.so.2.134.0.p -Inouveau -I../nouveau -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ nouveau/libdrm_nouveau.so.2.134.0.p/abi16.c.o -MF nouveau/libdrm_nouveau.so.2.134.0.p/abi16.c.o.d -o nouveau/libdrm_nouveau.so.2.134.0.p/abi16.c.o -c ../nouveau/abi16.c
+[  152s] [15/136] gcc -Iamdgpu/libdrm_amdgpu.so.1.134.0.p -Iamdgpu -I../amdgpu -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers '-DAMDGPU_ASIC_ID_TABLE="/usr/share/libdrm/amdgpu.ids"' -MD -MQ amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_asic_id.c.o -MF amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_asic_id.c.o.d -o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_asic_id.c.o -c ../amdgpu/amdgpu_asic_id.c
+[  152s] [16/136] gcc -Iamdgpu/libdrm_amdgpu.so.1.134.0.p -Iamdgpu -I../amdgpu -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers '-DAMDGPU_ASIC_ID_TABLE="/usr/share/libdrm/amdgpu.ids"' -MD -MQ amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_bo.c.o -MF amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_bo.c.o.d -o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_bo.c.o -c ../amdgpu/amdgpu_bo.c
+[  152s] [17/136] gcc -Iamdgpu/libdrm_amdgpu.so.1.134.0.p -Iamdgpu -I../amdgpu -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers '-DAMDGPU_ASIC_ID_TABLE="/usr/share/libdrm/amdgpu.ids"' -MD -MQ amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_device.c.o -MF amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_device.c.o.d -o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_device.c.o -c ../amdgpu/amdgpu_device.c
+[  153s] [18/136] gcc -Iamdgpu/libdrm_amdgpu.so.1.134.0.p -Iamdgpu -I../amdgpu -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers '-DAMDGPU_ASIC_ID_TABLE="/usr/share/libdrm/amdgpu.ids"' -MD -MQ amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_cs.c.o -MF amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_cs.c.o.d -o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_cs.c.o -c ../amdgpu/amdgpu_cs.c
+[  153s] [19/136] gcc -Iamdgpu/libdrm_amdgpu.so.1.134.0.p -Iamdgpu -I../amdgpu -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers '-DAMDGPU_ASIC_ID_TABLE="/usr/share/libdrm/amdgpu.ids"' -MD -MQ amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_gpu_info.c.o -MF amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_gpu_info.c.o.d -o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_gpu_info.c.o -c ../amdgpu/amdgpu_gpu_info.c
+[  153s] [20/136] gcc -Iamdgpu/libdrm_amdgpu.so.1.134.0.p -Iamdgpu -I../amdgpu -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers '-DAMDGPU_ASIC_ID_TABLE="/usr/share/libdrm/amdgpu.ids"' -MD -MQ amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vm.c.o -MF amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vm.c.o.d -o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vm.c.o -c ../amdgpu/amdgpu_vm.c
+[  153s] [21/136] gcc -Iamdgpu/libdrm_amdgpu.so.1.134.0.p -Iamdgpu -I../amdgpu -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers '-DAMDGPU_ASIC_ID_TABLE="/usr/share/libdrm/amdgpu.ids"' -MD -MQ amdgpu/libdrm_amdgpu.so.1.134.0.p/handle_table.c.o -MF amdgpu/libdrm_amdgpu.so.1.134.0.p/handle_table.c.o.d -o amdgpu/libdrm_amdgpu.so.1.134.0.p/handle_table.c.o -c ../amdgpu/handle_table.c
+[  153s] [22/136] gcc -Iamdgpu/libdrm_amdgpu.so.1.134.0.p -Iamdgpu -I../amdgpu -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers '-DAMDGPU_ASIC_ID_TABLE="/usr/share/libdrm/amdgpu.ids"' -MD -MQ amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vamgr.c.o -MF amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vamgr.c.o.d -o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vamgr.c.o -c ../amdgpu/amdgpu_vamgr.c
+[  154s] [23/136] gcc -Iamdgpu/libdrm_amdgpu.so.1.134.0.p -Iamdgpu -I../amdgpu -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers '-DAMDGPU_ASIC_ID_TABLE="/usr/share/libdrm/amdgpu.ids"' -MD -MQ amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_userq.c.o -MF amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_userq.c.o.d -o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_userq.c.o -c ../amdgpu/amdgpu_userq.c
+[  154s] [24/136] gcc -Iexynos/libdrm_exynos.so.1.134.0.p -Iexynos -I../exynos -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ exynos/libdrm_exynos.so.1.134.0.p/exynos_drm.c.o -MF exynos/libdrm_exynos.so.1.134.0.p/exynos_drm.c.o.d -o exynos/libdrm_exynos.so.1.134.0.p/exynos_drm.c.o -c ../exynos/exynos_drm.c
+[  154s] [25/136] gcc -Itegra/libdrm_tegra.so.0.134.0.p -Itegra -I../tegra -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tegra/libdrm_tegra.so.0.134.0.p/channel.c.o -MF tegra/libdrm_tegra.so.0.134.0.p/channel.c.o.d -o tegra/libdrm_tegra.so.0.134.0.p/channel.c.o -c ../tegra/channel.c
+[  155s] [26/136] gcc -Itegra/libdrm_tegra.so.0.134.0.p -Itegra -I../tegra -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tegra/libdrm_tegra.so.0.134.0.p/job.c.o -MF tegra/libdrm_tegra.so.0.134.0.p/job.c.o.d -o tegra/libdrm_tegra.so.0.134.0.p/job.c.o -c ../tegra/job.c
+[  155s] [27/136] gcc -Itegra/libdrm_tegra.so.0.134.0.p -Itegra -I../tegra -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tegra/libdrm_tegra.so.0.134.0.p/pushbuf.c.o -MF tegra/libdrm_tegra.so.0.134.0.p/pushbuf.c.o.d -o tegra/libdrm_tegra.so.0.134.0.p/pushbuf.c.o -c ../tegra/pushbuf.c
+[  155s] [28/136] gcc -Iexynos/libdrm_exynos.so.1.134.0.p -Iexynos -I../exynos -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ exynos/libdrm_exynos.so.1.134.0.p/exynos_fimg2d.c.o -MF exynos/libdrm_exynos.so.1.134.0.p/exynos_fimg2d.c.o.d -o exynos/libdrm_exynos.so.1.134.0.p/exynos_fimg2d.c.o -c ../exynos/exynos_fimg2d.c
+[  155s] [29/136] gcc -Iintel/libdrm_intel.so.1.134.0.p -Iintel -I../intel -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ intel/libdrm_intel.so.1.134.0.p/intel_decode.c.o -MF intel/libdrm_intel.so.1.134.0.p/intel_decode.c.o.d -o intel/libdrm_intel.so.1.134.0.p/intel_decode.c.o -c ../intel/intel_decode.c
+[  155s] [30/136] gcc -Itegra/libdrm_tegra.so.0.134.0.p -Itegra -I../tegra -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tegra/libdrm_tegra.so.0.134.0.p/syncpt.c.o -MF tegra/libdrm_tegra.so.0.134.0.p/syncpt.c.o.d -o tegra/libdrm_tegra.so.0.134.0.p/syncpt.c.o -c ../tegra/syncpt.c
+[  156s] [31/136] gcc -Ietnaviv/libdrm_etnaviv.so.1.134.0.p -Ietnaviv -I../etnaviv -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_device.c.o -MF etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_device.c.o.d -o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_device.c.o -c ../etnaviv/etnaviv_device.c
+[  156s] [32/136] gcc -Ietnaviv/libdrm_etnaviv.so.1.134.0.p -Ietnaviv -I../etnaviv -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_gpu.c.o -MF etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_gpu.c.o.d -o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_gpu.c.o -c ../etnaviv/etnaviv_gpu.c
+[  156s] [33/136] gcc -Itegra/libdrm_tegra.so.0.134.0.p -Itegra -I../tegra -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tegra/libdrm_tegra.so.0.134.0.p/tegra.c.o -MF tegra/libdrm_tegra.so.0.134.0.p/tegra.c.o.d -o tegra/libdrm_tegra.so.0.134.0.p/tegra.c.o -c ../tegra/tegra.c
+[  156s] [34/136] gcc -Ietnaviv/libdrm_etnaviv.so.1.134.0.p -Ietnaviv -I../etnaviv -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_bo.c.o -MF etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_bo.c.o.d -o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_bo.c.o -c ../etnaviv/etnaviv_bo.c
+[  156s] ../etnaviv/etnaviv_bo.c: In function ‘lookup_bo’:
+[  156s] ../etnaviv/etnaviv_bo.c:63:50: warning: dereferencing type-punned pointer might break strict-aliasing rules [-Wstrict-aliasing]
+[  156s]    63 |         if (!drmHashLookup(tbl, handle, (void **)&bo)) {
+[  156s]       |                                                  ^~~
+[  156s] [35/136] gcc -Ietnaviv/libdrm_etnaviv.so.1.134.0.p -Ietnaviv -I../etnaviv -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_perfmon.c.o -MF etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_perfmon.c.o.d -o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_perfmon.c.o -c ../etnaviv/etnaviv_perfmon.c
+[  156s] [36/136] gcc -Ietnaviv/libdrm_etnaviv.so.1.134.0.p -Ietnaviv -I../etnaviv -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_bo_cache.c.o -MF etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_bo_cache.c.o.d -o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_bo_cache.c.o -c ../etnaviv/etnaviv_bo_cache.c
+[  156s] [37/136] gcc -Itests/util/libutil.a.p -Itests/util -I../tests/util -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/util/libutil.a.p/format.c.o -MF tests/util/libutil.a.p/format.c.o.d -o tests/util/libutil.a.p/format.c.o -c ../tests/util/format.c
+[  156s] [38/136] gcc -Ietnaviv/libdrm_etnaviv.so.1.134.0.p -Ietnaviv -I../etnaviv -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_pipe.c.o -MF etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_pipe.c.o.d -o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_pipe.c.o -c ../etnaviv/etnaviv_pipe.c
+[  157s] [39/136] gcc -Ietnaviv/libdrm_etnaviv.so.1.134.0.p -Ietnaviv -I../etnaviv -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_cmd_stream.c.o -MF etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_cmd_stream.c.o.d -o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_cmd_stream.c.o -c ../etnaviv/etnaviv_cmd_stream.c
+[  157s] [40/136] gcc -Itests/util/libutil.a.p -Itests/util -I../tests/util -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/util/libutil.a.p/kms.c.o -MF tests/util/libutil.a.p/kms.c.o.d -o tests/util/libutil.a.p/kms.c.o -c ../tests/util/kms.c
+[  157s] [41/136] gcc -Itests/tegra/libdrm-test-tegra.a.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/tegra/libdrm-test-tegra.a.p/drm-test-tegra.c.o -MF tests/tegra/libdrm-test-tegra.a.p/drm-test-tegra.c.o.d -o tests/tegra/libdrm-test-tegra.a.p/drm-test-tegra.c.o -c ../tests/tegra/drm-test-tegra.c
+[  157s] [42/136] gcc  -o libdrm.so.2.134.0 libdrm.so.2.134.0.p/xf86drm.c.o libdrm.so.2.134.0.p/xf86drmHash.c.o libdrm.so.2.134.0.p/xf86drmRandom.c.o libdrm.so.2.134.0.p/xf86drmSL.c.o libdrm.so.2.134.0.p/xf86drmMode.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm.so.2 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo
+[  157s] [43/136] gcc -Itests/tegra/libdrm-test.a.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/tegra/libdrm-test.a.p/drm-test.c.o -MF tests/tegra/libdrm-test.a.p/drm-test.c.o.d -o tests/tegra/libdrm-test.a.p/drm-test.c.o -c ../tests/tegra/drm-test.c
+[  157s] [44/136] gcc -Itests/tegra/libdrm-test-tegra.a.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/tegra/libdrm-test-tegra.a.p/vic.c.o -MF tests/tegra/libdrm-test-tegra.a.p/vic.c.o.d -o tests/tegra/libdrm-test-tegra.a.p/vic.c.o -c ../tests/tegra/vic.c
+[  157s] [45/136] /usr/bin/meson --internal symbolextractor /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux libdrm.so.2.134.0 libdrm.so.2.134.0 libdrm.so.2.134.0.p/libdrm.so.2.134.0.symbols 
+[  158s] [46/136] gcc -Itests/tegra/libdrm-test-tegra.a.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/tegra/libdrm-test-tegra.a.p/vic30.c.o -MF tests/tegra/libdrm-test-tegra.a.p/vic30.c.o.d -o tests/tegra/libdrm-test-tegra.a.p/vic30.c.o -c ../tests/tegra/vic30.c
+[  158s] [47/136] gcc -Itests/tegra/libdrm-test-tegra.a.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/tegra/libdrm-test-tegra.a.p/vic40.c.o -MF tests/tegra/libdrm-test-tegra.a.p/vic40.c.o.d -o tests/tegra/libdrm-test-tegra.a.p/vic40.c.o -c ../tests/tegra/vic40.c
+[  163s] [48/136] gcc  -o nouveau/libdrm_nouveau.so.2.134.0 nouveau/libdrm_nouveau.so.2.134.0.p/nouveau.c.o nouveau/libdrm_nouveau.so.2.134.0.p/pushbuf.c.o nouveau/libdrm_nouveau.so.2.134.0.p/bufctx.c.o nouveau/libdrm_nouveau.so.2.134.0.p/abi16.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm_nouveau.so.2 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0 -pthread
+[  164s] [49/136] gcc  -o amdgpu/libdrm_amdgpu.so.1.134.0 amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_asic_id.c.o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_bo.c.o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_cs.c.o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_device.c.o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_gpu_info.c.o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vamgr.c.o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_vm.c.o amdgpu/libdrm_amdgpu.so.1.134.0.p/handle_table.c.o amdgpu/libdrm_amdgpu.so.1.134.0.p/amdgpu_userq.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm_amdgpu.so.1 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0 -pthread
+[  164s] [50/136] gcc -Itests/util/libutil.a.p -Itests/util -I../tests/util -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/util/libutil.a.p/pattern.c.o -MF tests/util/libutil.a.p/pattern.c.o.d -o tests/util/libutil.a.p/pattern.c.o -c ../tests/util/pattern.c
+[  167s] [51/136] gcc  -o exynos/libdrm_exynos.so.1.134.0 exynos/libdrm_exynos.so.1.134.0.p/exynos_drm.c.o exynos/libdrm_exynos.so.1.134.0.p/exynos_fimg2d.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm_exynos.so.1 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0 -pthread
+[  167s] [52/136] gcc  -o tegra/libdrm_tegra.so.0.134.0 tegra/libdrm_tegra.so.0.134.0.p/channel.c.o tegra/libdrm_tegra.so.0.134.0.p/job.c.o tegra/libdrm_tegra.so.0.134.0.p/pushbuf.c.o tegra/libdrm_tegra.so.0.134.0.p/syncpt.c.o tegra/libdrm_tegra.so.0.134.0.p/tegra.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm_tegra.so.0 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0 -pthread
+[  167s] [53/136] gcc  -o etnaviv/libdrm_etnaviv.so.1.134.0 etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_device.c.o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_gpu.c.o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_bo.c.o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_bo_cache.c.o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_perfmon.c.o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_pipe.c.o etnaviv/libdrm_etnaviv.so.1.134.0.p/etnaviv_cmd_stream.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm_etnaviv.so.1 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0 -pthread
+[  168s] [54/136] gcc -Iintel/test_decode.p -Iintel -I../intel -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ intel/test_decode.p/test_decode.c.o -MF intel/test_decode.p/test_decode.c.o.d -o intel/test_decode.p/test_decode.c.o -c ../intel/test_decode.c
+[  168s] [55/136] /usr/bin/meson --internal symbolextractor /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux nouveau/libdrm_nouveau.so.2.134.0 nouveau/libdrm_nouveau.so.2.134.0 nouveau/libdrm_nouveau.so.2.134.0.p/libdrm_nouveau.so.2.134.0.symbols 
+[  168s] [56/136] gcc -Itests/tegra/libdrm-test-tegra.a.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/tegra/libdrm-test-tegra.a.p/vic41.c.o -MF tests/tegra/libdrm-test-tegra.a.p/vic41.c.o.d -o tests/tegra/libdrm-test-tegra.a.p/vic41.c.o -c ../tests/tegra/vic41.c
+[  168s] [57/136] gcc -Iradeon/libdrm_radeon.so.1.134.0.p -Iradeon -I../radeon -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ radeon/libdrm_radeon.so.1.134.0.p/radeon_bo_gem.c.o -MF radeon/libdrm_radeon.so.1.134.0.p/radeon_bo_gem.c.o.d -o radeon/libdrm_radeon.so.1.134.0.p/radeon_bo_gem.c.o -c ../radeon/radeon_bo_gem.c
+[  168s] [58/136] gcc -Itests/tegra/libdrm-test-tegra.a.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -MD -MQ tests/tegra/libdrm-test-tegra.a.p/vic42.c.o -MF tests/tegra/libdrm-test-tegra.a.p/vic42.c.o.d -o tests/tegra/libdrm-test-tegra.a.p/vic42.c.o -c ../tests/tegra/vic42.c
+[  168s] [59/136] gcc  -o intel/libdrm_intel.so.1.134.0 intel/libdrm_intel.so.1.134.0.p/intel_bufmgr.c.o intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_fake.c.o intel/libdrm_intel.so.1.134.0.p/intel_bufmgr_gem.c.o intel/libdrm_intel.so.1.134.0.p/intel_decode.c.o intel/libdrm_intel.so.1.134.0.p/mm.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm_intel.so.1 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' -Wl,--start-group libdrm.so.2.134.0 /usr/lib64/libpciaccess.so -Wl,--end-group -pthread
+[  169s] [60/136] gcc -Iradeon/libdrm_radeon.so.1.134.0.p -Iradeon -I../radeon -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ radeon/libdrm_radeon.so.1.134.0.p/radeon_bo.c.o -MF radeon/libdrm_radeon.so.1.134.0.p/radeon_bo.c.o.d -o radeon/libdrm_radeon.so.1.134.0.p/radeon_bo.c.o -c ../radeon/radeon_bo.c
+[  169s] [61/136] gcc -Iradeon/libdrm_radeon.so.1.134.0.p -Iradeon -I../radeon -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_gem.c.o -MF radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_gem.c.o.d -o radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_gem.c.o -c ../radeon/radeon_cs_gem.c
+[  169s] [62/136] /usr/bin/meson --internal symbolextractor /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux intel/libdrm_intel.so.1.134.0 intel/libdrm_intel.so.1.134.0 intel/libdrm_intel.so.1.134.0.p/libdrm_intel.so.1.134.0.symbols 
+[  169s] [63/136] gcc -Iradeon/libdrm_radeon.so.1.134.0.p -Iradeon -I../radeon -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ radeon/libdrm_radeon.so.1.134.0.p/radeon_cs.c.o -MF radeon/libdrm_radeon.so.1.134.0.p/radeon_cs.c.o.d -o radeon/libdrm_radeon.so.1.134.0.p/radeon_cs.c.o -c ../radeon/radeon_cs.c
+[  169s] [64/136] gcc -Iradeon/libdrm_radeon.so.1.134.0.p -Iradeon -I../radeon -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_space.c.o -MF radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_space.c.o.d -o radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_space.c.o -c ../radeon/radeon_cs_space.c
+[  169s] [65/136] /usr/bin/meson --internal symbolextractor /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux amdgpu/libdrm_amdgpu.so.1.134.0 amdgpu/libdrm_amdgpu.so.1.134.0 amdgpu/libdrm_amdgpu.so.1.134.0.p/libdrm_amdgpu.so.1.134.0.symbols 
+[  169s] [66/136] /usr/bin/meson --internal symbolextractor /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux exynos/libdrm_exynos.so.1.134.0 exynos/libdrm_exynos.so.1.134.0 exynos/libdrm_exynos.so.1.134.0.p/libdrm_exynos.so.1.134.0.symbols 
+[  169s] [67/136] gcc -Iomap/libdrm_omap.so.1.134.0.p -Iomap -I../omap -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ omap/libdrm_omap.so.1.134.0.p/omap_drm.c.o -MF omap/libdrm_omap.so.1.134.0.p/omap_drm.c.o.d -o omap/libdrm_omap.so.1.134.0.p/omap_drm.c.o -c ../omap/omap_drm.c
+[  169s] ../omap/omap_drm.c: In function ‘omap_device_new’:
+[  169s] ../omap/omap_drm.c:94:51: warning: dereferencing type-punned pointer might break strict-aliasing rules [-Wstrict-aliasing]
+[  169s]    94 |         if (drmHashLookup(dev_table, fd, (void **)&dev)) {
+[  169s]       |                                                   ^~~~
+[  169s] ../omap/omap_drm.c: In function ‘lookup_bo’:
+[  169s] ../omap/omap_drm.c:158:64: warning: dereferencing type-punned pointer might break strict-aliasing rules [-Wstrict-aliasing]
+[  169s]   158 |         if (!drmHashLookup(dev->handle_table, handle, (void **)&bo)) {
+[  169s]       |                                                                ^~~
+[  169s] [68/136] gcc -Ifreedreno/libdrm_freedreno.so.1.134.0.p -Ifreedreno -I../freedreno -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_device.c.o -MF freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_device.c.o.d -o freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_device.c.o -c ../freedreno/freedreno_device.c
+[  169s] [69/136] gcc -Ifreedreno/libdrm_freedreno.so.1.134.0.p -Ifreedreno -I../freedreno -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_pipe.c.o -MF freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_pipe.c.o.d -o freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_pipe.c.o -c ../freedreno/freedreno_pipe.c
+[  170s] [70/136] gcc -Ifreedreno/libdrm_freedreno.so.1.134.0.p -Ifreedreno -I../freedreno -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_ringbuffer.c.o -MF freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_ringbuffer.c.o.d -o freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_ringbuffer.c.o -c ../freedreno/freedreno_ringbuffer.c
+[  170s] [71/136] gcc -Ifreedreno/libdrm_freedreno.so.1.134.0.p -Ifreedreno -I../freedreno -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_bo.c.o -MF freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_bo.c.o.d -o freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_bo.c.o -c ../freedreno/freedreno_bo.c
+[  170s] ../freedreno/freedreno_bo.c: In function ‘lookup_bo’:
+[  170s] ../freedreno/freedreno_bo.c:47:47: warning: dereferencing type-punned pointer might break strict-aliasing rules [-Wstrict-aliasing]
+[  170s]    47 |         if (!drmHashLookup(tbl, key, (void **)&bo)) {
+[  170s]       |                                               ^~~
+[  170s] [72/136] gcc -Ifreedreno/libdrm_freedreno.so.1.134.0.p -Ifreedreno -I../freedreno -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_bo_cache.c.o -MF freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_bo_cache.c.o.d -o freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_bo_cache.c.o -c ../freedreno/freedreno_bo_cache.c
+[  170s] [73/136] gcc -Ifreedreno/libdrm_freedreno.so.1.134.0.p -Ifreedreno -I../freedreno -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_bo.c.o -MF freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_bo.c.o.d -o freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_bo.c.o -c ../freedreno/msm/msm_bo.c
+[  170s] [74/136] gcc -Ifreedreno/libdrm_freedreno.so.1.134.0.p -Ifreedreno -I../freedreno -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_device.c.o -MF freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_device.c.o.d -o freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_device.c.o -c ../freedreno/msm/msm_device.c
+[  170s] [75/136] gcc -Ifreedreno/libdrm_freedreno.so.1.134.0.p -Ifreedreno -I../freedreno -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_pipe.c.o -MF freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_pipe.c.o.d -o freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_pipe.c.o -c ../freedreno/msm/msm_pipe.c
+[  171s] [76/136] /usr/bin/meson --internal symbolextractor /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux tegra/libdrm_tegra.so.0.134.0 tegra/libdrm_tegra.so.0.134.0 tegra/libdrm_tegra.so.0.134.0.p/libdrm_tegra.so.0.134.0.symbols 
+[  171s] [77/136] rm -f tests/util/libutil.a && gcc-ar csrDT tests/util/libutil.a tests/util/libutil.a.p/format.c.o tests/util/libutil.a.p/kms.c.o tests/util/libutil.a.p/pattern.c.o
+[  171s] [78/136] /usr/bin/meson --internal symbolextractor /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux etnaviv/libdrm_etnaviv.so.1.134.0 etnaviv/libdrm_etnaviv.so.1.134.0 etnaviv/libdrm_etnaviv.so.1.134.0.p/libdrm_etnaviv.so.1.134.0.symbols 
+[  171s] [79/136] gcc -Ifreedreno/libdrm_freedreno.so.1.134.0.p -Ifreedreno -I../freedreno -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_ringbuffer.c.o -MF freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_ringbuffer.c.o.d -o freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_ringbuffer.c.o -c ../freedreno/msm/msm_ringbuffer.c
+[  171s] In file included from ../freedreno/msm/msm_priv.h:32,
+[  171s]                  from ../freedreno/msm/msm_ringbuffer.c:34:
+[  171s] ../freedreno/msm/msm_ringbuffer.c: In function ‘dump_submit’:
+[  171s] ../freedreno/freedreno_priv.h:193:29: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 7 has type ‘__u64’ {aka ‘long long unsigned int’} [-Wformat=]
+[  171s]   193 |                 do { drmMsg("[E] " fmt " (%s:%d)\n", \
+[  171s]       |                             ^~~~~~
+[  171s] ../freedreno/msm/msm_ringbuffer.c:410:25: note: in expansion of macro ‘ERROR_MSG’
+[  171s]   410 |                         ERROR_MSG("    reloc[%d]: submit_offset=%u, or=%08x, shift=%d, reloc_idx=%u"
+[  171s]       |                         ^~~~~~~~~
+[  171s] [80/136] gcc -Itests/proptest/proptest.p -Itests/proptest -I../tests/proptest -I. -I.. -Itests -I../tests -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/proptest/proptest.p/proptest.c.o -MF tests/proptest/proptest.p/proptest.c.o.d -o tests/proptest/proptest.p/proptest.c.o -c ../tests/proptest/proptest.c
+[  171s] [81/136] gcc -Itests/modeprint/modeprint.p -Itests/modeprint -I../tests/modeprint -I. -I.. -Itests -I../tests -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/modeprint/modeprint.p/modeprint.c.o -MF tests/modeprint/modeprint.p/modeprint.c.o.d -o tests/modeprint/modeprint.p/modeprint.c.o -c ../tests/modeprint/modeprint.c
+[  172s] [82/136] gcc -Itests/modetest/modetest.p -Itests/modetest -I../tests/modetest -I. -I.. -Itests -I../tests -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -Wno-pointer-arith -MD -MQ tests/modetest/modetest.p/cursor.c.o -MF tests/modetest/modetest.p/cursor.c.o.d -o tests/modetest/modetest.p/cursor.c.o -c ../tests/modetest/cursor.c
+[  172s] [83/136] gcc -Iradeon/libdrm_radeon.so.1.134.0.p -Iradeon -I../radeon -I. -I.. -I../include/drm -fvisibility=hidden -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -fPIC -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ radeon/libdrm_radeon.so.1.134.0.p/radeon_surface.c.o -MF radeon/libdrm_radeon.so.1.134.0.p/radeon_surface.c.o.d -o radeon/libdrm_radeon.so.1.134.0.p/radeon_surface.c.o -c ../radeon/radeon_surface.c
+[  172s] [84/136] gcc -Itests/modetest/modetest.p -Itests/modetest -I../tests/modetest -I. -I.. -Itests -I../tests -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -Wno-pointer-arith -MD -MQ tests/modetest/modetest.p/buffers.c.o -MF tests/modetest/modetest.p/buffers.c.o.d -o tests/modetest/modetest.p/buffers.c.o -c ../tests/modetest/buffers.c
+[  172s] [85/136] gcc -Itests/radeon/radeon_ttm.p -Itests/radeon -I../tests/radeon -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/radeon/radeon_ttm.p/radeon_ttm.c.o -MF tests/radeon/radeon_ttm.p/radeon_ttm.c.o.d -o tests/radeon/radeon_ttm.p/radeon_ttm.c.o -c ../tests/radeon/radeon_ttm.c
+[  172s] [86/136] gcc -Itests/vbltest/vbltest.p -Itests/vbltest -I../tests/vbltest -I. -I.. -Itests -I../tests -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/vbltest/vbltest.p/vbltest.c.o -MF tests/vbltest/vbltest.p/vbltest.c.o.d -o tests/vbltest/vbltest.p/vbltest.c.o -c ../tests/vbltest/vbltest.c
+[  172s] [87/136] gcc -Itests/radeon/radeon_ttm.p -Itests/radeon -I../tests/radeon -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/radeon/radeon_ttm.p/rbo.c.o -MF tests/radeon/radeon_ttm.p/rbo.c.o.d -o tests/radeon/radeon_ttm.p/rbo.c.o -c ../tests/radeon/rbo.c
+[  172s] [88/136] gcc -Itests/exynos/exynos_fimg2d_perf.p -Itests/exynos -I../tests/exynos -I. -I.. -I../include/drm -Iexynos -I../exynos -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/exynos/exynos_fimg2d_perf.p/exynos_fimg2d_perf.c.o -MF tests/exynos/exynos_fimg2d_perf.p/exynos_fimg2d_perf.c.o.d -o tests/exynos/exynos_fimg2d_perf.p/exynos_fimg2d_perf.c.o -c ../tests/exynos/exynos_fimg2d_perf.c
+[  172s] [89/136] gcc -Itests/amdgpu/amdgpu_stress.p -Itests/amdgpu -I../tests/amdgpu -I. -I.. -I../include/drm -Iamdgpu -I../amdgpu -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -pthread -MD -MQ tests/amdgpu/amdgpu_stress.p/amdgpu_stress.c.o -MF tests/amdgpu/amdgpu_stress.p/amdgpu_stress.c.o.d -o tests/amdgpu/amdgpu_stress.p/amdgpu_stress.c.o -c ../tests/amdgpu/amdgpu_stress.c
+[  172s] [90/136] rm -f tests/tegra/libdrm-test.a && gcc-ar csrDT tests/tegra/libdrm-test.a tests/tegra/libdrm-test.a.p/drm-test.c.o
+[  173s] [91/136] rm -f tests/tegra/libdrm-test-tegra.a && gcc-ar csrDT tests/tegra/libdrm-test-tegra.a tests/tegra/libdrm-test-tegra.a.p/drm-test-tegra.c.o tests/tegra/libdrm-test-tegra.a.p/vic.c.o tests/tegra/libdrm-test-tegra.a.p/vic30.c.o tests/tegra/libdrm-test-tegra.a.p/vic40.c.o tests/tegra/libdrm-test-tegra.a.p/vic41.c.o tests/tegra/libdrm-test-tegra.a.p/vic42.c.o
+[  173s] [92/136] gcc -Itests/tegra/tegra-openclose.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/tegra/tegra-openclose.p/openclose.c.o -MF tests/tegra/tegra-openclose.p/openclose.c.o.d -o tests/tegra/tegra-openclose.p/openclose.c.o -c ../tests/tegra/openclose.c
+[  173s] [93/136] gcc -Itests/exynos/exynos_fimg2d_test.p -Itests/exynos -I../tests/exynos -I. -I.. -I../include/drm -Iexynos -I../exynos -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/exynos/exynos_fimg2d_test.p/exynos_fimg2d_test.c.o -MF tests/exynos/exynos_fimg2d_test.p/exynos_fimg2d_test.c.o.d -o tests/exynos/exynos_fimg2d_test.p/exynos_fimg2d_test.c.o -c ../tests/exynos/exynos_fimg2d_test.c
+[  173s] [94/136] gcc -Itests/exynos/exynos_fimg2d_event.p -Itests/exynos -I../tests/exynos -I. -I.. -I../include/drm -Iexynos -I../exynos -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/exynos/exynos_fimg2d_event.p/exynos_fimg2d_event.c.o -MF tests/exynos/exynos_fimg2d_event.p/exynos_fimg2d_event.c.o.d -o tests/exynos/exynos_fimg2d_event.p/exynos_fimg2d_event.c.o -c ../tests/exynos/exynos_fimg2d_event.c
+[  173s] [95/136] gcc -Itests/tegra/tegra-gr2d-fill.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/tegra/tegra-gr2d-fill.p/gr2d-fill.c.o -MF tests/tegra/tegra-gr2d-fill.p/gr2d-fill.c.o.d -o tests/tegra/tegra-gr2d-fill.p/gr2d-fill.c.o -c ../tests/tegra/gr2d-fill.c
+[  173s] [96/136] gcc -Itests/tegra/tegra-syncpt-wait.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/tegra/tegra-syncpt-wait.p/syncpt-wait.c.o -MF tests/tegra/tegra-syncpt-wait.p/syncpt-wait.c.o.d -o tests/tegra/tegra-syncpt-wait.p/syncpt-wait.c.o -c ../tests/tegra/syncpt-wait.c
+[  173s] [97/136] gcc -Itests/tegra/tegra-syncpt-timeout.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/tegra/tegra-syncpt-timeout.p/syncpt-timeout.c.o -MF tests/tegra/tegra-syncpt-timeout.p/syncpt-timeout.c.o.d -o tests/tegra/tegra-syncpt-timeout.p/syncpt-timeout.c.o -c ../tests/tegra/syncpt-timeout.c
+[  173s] [98/136] gcc -Itests/tegra/tegra-vic-clear.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/tegra/tegra-vic-clear.p/vic-clear.c.o -MF tests/tegra/tegra-vic-clear.p/vic-clear.c.o.d -o tests/tegra/tegra-vic-clear.p/vic-clear.c.o -c ../tests/tegra/vic-clear.c
+[  174s] [99/136] gcc -Itests/tegra/tegra-vic-blit.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/tegra/tegra-vic-blit.p/vic-blit.c.o -MF tests/tegra/tegra-vic-blit.p/vic-blit.c.o.d -o tests/tegra/tegra-vic-blit.p/vic-blit.c.o -c ../tests/tegra/vic-blit.c
+[  174s] [100/136] gcc -Itests/tegra/tegra-vic-flip.p -Itests/tegra -I../tests/tegra -I. -I.. -I../include/drm -Itegra -I../tegra -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/tegra/tegra-vic-flip.p/vic-flip.c.o -MF tests/tegra/tegra-vic-flip.p/vic-flip.c.o.d -o tests/tegra/tegra-vic-flip.p/vic-flip.c.o -c ../tests/tegra/vic-flip.c
+[  174s] [101/136] gcc -Itests/etnaviv/etnaviv_2d_test.p -Itests/etnaviv -I../tests/etnaviv -I. -I.. -I../include/drm -Ietnaviv -I../etnaviv -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -MD -MQ tests/etnaviv/etnaviv_2d_test.p/write_bmp.c.o -MF tests/etnaviv/etnaviv_2d_test.p/write_bmp.c.o.d -o tests/etnaviv/etnaviv_2d_test.p/write_bmp.c.o -c ../tests/etnaviv/write_bmp.c
+[  174s] ../tests/etnaviv/write_bmp.c: In function ‘bmp_dump32’:
+[  174s] ../tests/etnaviv/write_bmp.c:116:9: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+[  174s]   116 |         write(fd, buffer, width * height * 4);
+[  174s]       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[  174s] ../tests/etnaviv/write_bmp.c: In function ‘bmp_header_write’:
+[  174s] ../tests/etnaviv/write_bmp.c:99:9: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+[  174s]    99 |         write(fd, &bmp_header, sizeof(struct bmp_header));
+[  174s]       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[  174s] ../tests/etnaviv/write_bmp.c:100:9: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+[  174s]   100 |         write(fd, &dib_header, sizeof(struct dib_header));
+[  174s]       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[  174s] ../tests/etnaviv/write_bmp.c: In function ‘bmp_dump32_noflip’:
+[  174s] ../tests/etnaviv/write_bmp.c:132:9: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+[  174s]   132 |         write(fd, buffer, width * height * 4);
+[  174s]       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[  174s] ../tests/etnaviv/write_bmp.c: In function ‘bmp_dump32_ex’:
+[  174s] ../tests/etnaviv/write_bmp.c:148:9: warning: ignoring return value of ‘write’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+[  174s]   148 |         write(fd, buffer, width * height * 4);
+[  174s]       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[  174s] [102/136] gcc -Itests/etnaviv/etnaviv_2d_test.p -Itests/etnaviv -I../tests/etnaviv -I. -I.. -I../include/drm -Ietnaviv -I../etnaviv -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -MD -MQ tests/etnaviv/etnaviv_2d_test.p/etnaviv_2d_test.c.o -MF tests/etnaviv/etnaviv_2d_test.p/etnaviv_2d_test.c.o.d -o tests/etnaviv/etnaviv_2d_test.p/etnaviv_2d_test.c.o -c ../tests/etnaviv/etnaviv_2d_test.c
+[  174s] [103/136] gcc -Itests/etnaviv/etnaviv_cmd_stream_test.p -Itests/etnaviv -I../tests/etnaviv -I. -I.. -I../include/drm -Ietnaviv -I../etnaviv -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -MD -MQ tests/etnaviv/etnaviv_cmd_stream_test.p/etnaviv_cmd_stream_test.c.o -MF tests/etnaviv/etnaviv_cmd_stream_test.p/etnaviv_cmd_stream_test.c.o.d -o tests/etnaviv/etnaviv_cmd_stream_test.p/etnaviv_cmd_stream_test.c.o -c ../tests/etnaviv/etnaviv_cmd_stream_test.c
+[  174s] [104/136] gcc -Itests/etnaviv/etnaviv_bo_cache_test.p -Itests/etnaviv -I../tests/etnaviv -I. -I.. -I../include/drm -Ietnaviv -I../etnaviv -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -MD -MQ tests/etnaviv/etnaviv_bo_cache_test.p/etnaviv_bo_cache_test.c.o -MF tests/etnaviv/etnaviv_bo_cache_test.p/etnaviv_bo_cache_test.c.o.d -o tests/etnaviv/etnaviv_bo_cache_test.p/etnaviv_bo_cache_test.c.o -c ../tests/etnaviv/etnaviv_bo_cache_test.c
+[  174s] [105/136] gcc -Itests/nouveau/threaded.p -Itests/nouveau -I../tests/nouveau -I. -I.. -I../include/drm -Inouveau -I../nouveau -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/nouveau/threaded.p/threaded.c.o -MF tests/nouveau/threaded.p/threaded.c.o.d -o tests/nouveau/threaded.p/threaded.c.o -c ../tests/nouveau/threaded.c
+[  174s] [106/136] gcc -Itests/drmsl.p -Itests -I../tests -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/drmsl.p/drmsl.c.o -MF tests/drmsl.p/drmsl.c.o.d -o tests/drmsl.p/drmsl.c.o -c ../tests/drmsl.c
+[  175s] [107/136] gcc -Itests/hash.p -Itests -I../tests -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/hash.p/hash.c.o -MF tests/hash.p/hash.c.o.d -o tests/hash.p/hash.c.o -c ../tests/hash.c
+[  175s] [108/136] gcc -Itests/drmdevice.p -Itests -I../tests -I. -I.. -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -MD -MQ tests/drmdevice.p/drmdevice.c.o -MF tests/drmdevice.p/drmdevice.c.o.d -o tests/drmdevice.p/drmdevice.c.o -c ../tests/drmdevice.c
+[  175s] [109/136] gcc -Itests/modetest/modetest.p -Itests/modetest -I../tests/modetest -I. -I.. -Itests -I../tests -I../include/drm -fdiagnostics-color=always -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c11 -include /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/config.h -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo -pthread -Wsign-compare -Werror=undef -Werror=implicit-function-declaration -Wpointer-arith -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wmissing-declarations -Wnested-externs -Wpacked -Wswitch-enum -Wmissing-format-attribute -Wstrict-aliasing=2 -Winit-self -Winline -Wshadow -Wdeclaration-after-statement -Wold-style-definition -Wno-unused-parameter -Wno-attributes -Wno-long-long -Wno-missing-field-initializers -Wno-pointer-arith -MD -MQ tests/modetest/modetest.p/modetest.c.o -MF tests/modetest/modetest.p/modetest.c.o.d -o tests/modetest/modetest.p/modetest.c.o -c ../tests/modetest/modetest.c
+[  176s] [110/136] gcc  -o intel/test_decode intel/test_decode.p/test_decode.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..:$ORIGIN/' -Wl,--start-group libdrm.so.2.134.0 intel/libdrm_intel.so.1.134.0 -Wl,--end-group
+[  177s] [111/136] gcc  -o omap/libdrm_omap.so.1.134.0 omap/libdrm_omap.so.1.134.0.p/omap_drm.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm_omap.so.1 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0 -pthread
+[  178s] [112/136] gcc  -o tests/modeprint/modeprint tests/modeprint/modeprint.p/modeprint.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..' -Wl,--start-group libdrm.so.2.134.0 tests/util/libutil.a -Wl,--end-group -pthread
+[  179s] [113/136] gcc  -o tests/proptest/proptest tests/proptest/proptest.p/proptest.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..' -Wl,--start-group libdrm.so.2.134.0 tests/util/libutil.a -Wl,--end-group
+[  179s] [114/136] gcc  -o freedreno/libdrm_freedreno.so.1.134.0 freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_device.c.o freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_pipe.c.o freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_ringbuffer.c.o freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_bo.c.o freedreno/libdrm_freedreno.so.1.134.0.p/freedreno_bo_cache.c.o freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_bo.c.o freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_device.c.o freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_pipe.c.o freedreno/libdrm_freedreno.so.1.134.0.p/msm_msm_ringbuffer.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm_freedreno.so.1 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0 -pthread
+[  180s] [115/136] gcc  -o radeon/libdrm_radeon.so.1.134.0 radeon/libdrm_radeon.so.1.134.0.p/radeon_bo_gem.c.o radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_gem.c.o radeon/libdrm_radeon.so.1.134.0.p/radeon_cs_space.c.o radeon/libdrm_radeon.so.1.134.0.p/radeon_bo.c.o radeon/libdrm_radeon.so.1.134.0.p/radeon_cs.c.o radeon/libdrm_radeon.so.1.134.0.p/radeon_surface.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libdrm_radeon.so.1 -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0 -pthread
+[  180s] [116/136] gcc  -o tests/vbltest/vbltest tests/vbltest/vbltest.p/vbltest.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..' -Wl,--start-group libdrm.so.2.134.0 tests/util/libutil.a -Wl,--end-group
+[  181s] [117/136] gcc  -o tests/radeon/radeon_ttm tests/radeon/radeon_ttm.p/rbo.c.o tests/radeon/radeon_ttm.p/radeon_ttm.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..' libdrm.so.2.134.0
+[  182s] [118/136] gcc  -o tests/amdgpu/amdgpu_stress tests/amdgpu/amdgpu_stress.p/amdgpu_stress.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../amdgpu' -Wl,--start-group libdrm.so.2.134.0 amdgpu/libdrm_amdgpu.so.1.134.0 -Wl,--end-group -pthread
+[  183s] [119/136] gcc  -o tests/exynos/exynos_fimg2d_perf tests/exynos/exynos_fimg2d_perf.p/exynos_fimg2d_perf.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../exynos' -Wl,--start-group libdrm.so.2.134.0 exynos/libdrm_exynos.so.1.134.0 -Wl,--end-group -pthread
+[  183s] [120/136] gcc  -o tests/exynos/exynos_fimg2d_test tests/exynos/exynos_fimg2d_test.p/exynos_fimg2d_test.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../exynos' -Wl,--start-group libdrm.so.2.134.0 exynos/libdrm_exynos.so.1.134.0 -Wl,--end-group -pthread
+[  184s] [121/136] gcc  -o tests/exynos/exynos_fimg2d_event tests/exynos/exynos_fimg2d_event.p/exynos_fimg2d_event.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../exynos' -Wl,--start-group libdrm.so.2.134.0 exynos/libdrm_exynos.so.1.134.0 -Wl,--end-group -pthread
+[  184s] [122/136] gcc  -o tests/tegra/tegra-openclose tests/tegra/tegra-openclose.p/openclose.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../tegra' -Wl,--start-group libdrm.so.2.134.0 tegra/libdrm_tegra.so.0.134.0 -Wl,--end-group
+[  185s] [123/136] gcc  -o tests/tegra/tegra-gr2d-fill tests/tegra/tegra-gr2d-fill.p/gr2d-fill.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../tegra' -Wl,--start-group libdrm.so.2.134.0 tegra/libdrm_tegra.so.0.134.0 tests/tegra/libdrm-test.a tests/tegra/libdrm-test-tegra.a -Wl,--end-group
+[  185s] [124/136] gcc  -o tests/tegra/tegra-syncpt-wait tests/tegra/tegra-syncpt-wait.p/syncpt-wait.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../tegra' -Wl,--start-group libdrm.so.2.134.0 tegra/libdrm_tegra.so.0.134.0 tests/tegra/libdrm-test.a tests/tegra/libdrm-test-tegra.a -Wl,--end-group
+[  186s] [125/136] gcc  -o tests/tegra/tegra-syncpt-timeout tests/tegra/tegra-syncpt-timeout.p/syncpt-timeout.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../tegra' -Wl,--start-group libdrm.so.2.134.0 tegra/libdrm_tegra.so.0.134.0 tests/tegra/libdrm-test.a tests/tegra/libdrm-test-tegra.a -Wl,--end-group
+[  190s] [126/136] gcc  -o tests/modetest/modetest tests/modetest/modetest.p/buffers.c.o tests/modetest/modetest.p/cursor.c.o tests/modetest/modetest.p/modetest.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..' -Wl,--start-group libdrm.so.2.134.0 tests/util/libutil.a -lm -Wl,--end-group -pthread
+[  190s] [127/136] gcc  -o tests/tegra/tegra-vic-clear tests/tegra/tegra-vic-clear.p/vic-clear.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../tegra' -Wl,--start-group libdrm.so.2.134.0 tegra/libdrm_tegra.so.0.134.0 tests/tegra/libdrm-test.a tests/tegra/libdrm-test-tegra.a -Wl,--end-group
+[  191s] [128/136] gcc  -o tests/tegra/tegra-vic-blit tests/tegra/tegra-vic-blit.p/vic-blit.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../tegra' -Wl,--start-group libdrm.so.2.134.0 tegra/libdrm_tegra.so.0.134.0 tests/tegra/libdrm-test.a tests/tegra/libdrm-test-tegra.a -Wl,--end-group
+[  191s] [129/136] gcc  -o tests/etnaviv/etnaviv_2d_test tests/etnaviv/etnaviv_2d_test.p/etnaviv_2d_test.c.o tests/etnaviv/etnaviv_2d_test.p/write_bmp.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../etnaviv' -Wl,--start-group libdrm.so.2.134.0 etnaviv/libdrm_etnaviv.so.1.134.0 -Wl,--end-group
+[  192s] [130/136] gcc  -o tests/tegra/tegra-vic-flip tests/tegra/tegra-vic-flip.p/vic-flip.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../tegra' -Wl,--start-group libdrm.so.2.134.0 tegra/libdrm_tegra.so.0.134.0 tests/tegra/libdrm-test.a tests/tegra/libdrm-test-tegra.a -Wl,--end-group
+[  192s] [131/136] gcc  -o tests/etnaviv/etnaviv_cmd_stream_test tests/etnaviv/etnaviv_cmd_stream_test.p/etnaviv_cmd_stream_test.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../etnaviv' -Wl,--start-group libdrm.so.2.134.0 etnaviv/libdrm_etnaviv.so.1.134.0 -Wl,--end-group
+[  193s] [132/136] gcc  -o tests/etnaviv/etnaviv_bo_cache_test tests/etnaviv/etnaviv_bo_cache_test.p/etnaviv_bo_cache_test.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../etnaviv' -Wl,--start-group libdrm.so.2.134.0 etnaviv/libdrm_etnaviv.so.1.134.0 -Wl,--end-group
+[  193s] [133/136] gcc  -o tests/nouveau/threaded tests/nouveau/threaded.p/threaded.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/../..:$ORIGIN/../../nouveau' -Wl,--start-group libdrm.so.2.134.0 nouveau/libdrm_nouveau.so.2.134.0 -Wl,--end-group -pthread
+[  194s] [134/136] gcc  -o tests/drmsl tests/drmsl.p/drmsl.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0
+[  194s] [135/136] gcc  -o tests/hash tests/hash.p/hash.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0
+[  194s] [136/136] gcc  -o tests/drmdevice tests/drmdevice.p/drmdevice.c.o -Wl,--as-needed -Wl,--no-undefined -Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed -O2 -g -fno-omit-frame-pointer -pipe -flto=auto -ffat-lto-objects -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security -march=rva23u64 -mtune=generic-ooo '-Wl,-rpath,$ORIGIN/..' libdrm.so.2.134.0
+[  194s] INFO: autodetecting backend as ninja
+[  194s] INFO: calculating backend command to run: /bin/ninja -C /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux -j 4 -v
+[  195s] + RPM_EC=0
+[  195s] ++ jobs -p
+[  195s] + exit 0
+[  195s] Executing(%install): /usr/bin/bash -e /var/tmp/rpm-tmp.enBE8K
+[  195s] + umask 022
+[  195s] + cd /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  195s] + /usr/bin/rm -rf /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT
+[  195s] + /usr/bin/mkdir -p /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  195s] + /usr/bin/mkdir /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT
+[  195s] + cd libdrm-2.4.134
+[  195s] + DESTDIR=/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT
+[  195s] + /usr/bin/meson install -C riscv64-openruyi-linux --no-rebuild
+[  196s] Installing libdrm.so.2.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing intel/libdrm_intel.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing nouveau/libdrm_nouveau.so.2.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing radeon/libdrm_radeon.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing amdgpu/libdrm_amdgpu.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing omap/libdrm_omap.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing exynos/libdrm_exynos.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing freedreno/libdrm_freedreno.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing tegra/libdrm_tegra.so.0.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing etnaviv/libdrm_etnaviv.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64
+[  196s] Installing tests/modeprint/modeprint to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/proptest/proptest to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/modetest/modetest to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/vbltest/vbltest to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/amdgpu/amdgpu_stress to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/exynos/exynos_fimg2d_test to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/exynos/exynos_fimg2d_perf to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/exynos/exynos_fimg2d_event to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/tegra/tegra-openclose to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/tegra/tegra-gr2d-fill to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/tegra/tegra-syncpt-wait to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/tegra/tegra-syncpt-timeout to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/tegra/tegra-vic-clear to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/tegra/tegra-vic-blit to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/tegra/tegra-vic-flip to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/etnaviv/etnaviv_2d_test to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/etnaviv/etnaviv_cmd_stream_test to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/etnaviv/etnaviv_bo_cache_test to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing tests/drmdevice to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/bin
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/libsync.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/xf86drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/xf86drmMode.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/drm_fourcc.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/drm_mode.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/drm_sarea.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/i915_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/mach64_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/mga_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/msm_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/nouveau_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/qxl_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/r128_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/radeon_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/amdgpu_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/savage_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/sis_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/tegra_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/vc4_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/via_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/virtgpu_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/include/drm/vmwgfx_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/intel/intel_bufmgr.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/intel/intel_aub.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/intel/intel_debug.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/nouveau/nouveau.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm/nouveau
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/nouveau/nvif/class.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm/nouveau/nvif
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/nouveau/nvif/cl0080.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm/nouveau/nvif
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/nouveau/nvif/cl9097.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm/nouveau/nvif
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/nouveau/nvif/if0002.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm/nouveau/nvif
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/nouveau/nvif/if0003.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm/nouveau/nvif
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/nouveau/nvif/ioctl.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm/nouveau/nvif
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/nouveau/nvif/unpack.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm/nouveau/nvif
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/radeon/radeon_bo.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/radeon/radeon_cs.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/radeon/radeon_surface.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/radeon/radeon_bo_gem.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/radeon/radeon_cs_gem.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/radeon/radeon_bo_int.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/radeon/radeon_cs_int.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/radeon/r600_pci_ids.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/amdgpu/amdgpu.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/omap/omap_drmif.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/omap/omap_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/omap
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/exynos/exynos_drmif.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/exynos/exynos_drm.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/exynos
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/exynos/exynos_fimg2d.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/exynos
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/freedreno/freedreno_drmif.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/freedreno
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/freedreno/freedreno_ringbuffer.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/freedreno
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/tegra/tegra.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/vc4/vc4_packet.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/vc4/vc4_qpu_defines.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/etnaviv/etnaviv_drmif.h to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/include/libdrm
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_intel.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_nouveau.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_radeon.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_amdgpu.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_omap.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_exynos.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_freedreno.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_tegra.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_vc4.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-private/libdrm_etnaviv.pc to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/pkgconfig
+[  196s] Installing /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/data/amdgpu.ids to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/share/libdrm
+[  196s] Installing symlink pointing to libdrm.so.2.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm.so.2
+[  196s] Installing symlink pointing to libdrm.so.2 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm.so
+[  196s] Installing symlink pointing to libdrm_intel.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_intel.so.1
+[  196s] Installing symlink pointing to libdrm_intel.so.1 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_intel.so
+[  196s] Installing symlink pointing to libdrm_nouveau.so.2.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_nouveau.so.2
+[  196s] Installing symlink pointing to libdrm_nouveau.so.2 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_nouveau.so
+[  196s] Installing symlink pointing to libdrm_radeon.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_radeon.so.1
+[  196s] Installing symlink pointing to libdrm_radeon.so.1 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_radeon.so
+[  196s] Installing symlink pointing to libdrm_amdgpu.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_amdgpu.so.1
+[  196s] Installing symlink pointing to libdrm_amdgpu.so.1 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_amdgpu.so
+[  196s] Installing symlink pointing to libdrm_omap.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_omap.so.1
+[  196s] Installing symlink pointing to libdrm_omap.so.1 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_omap.so
+[  196s] Installing symlink pointing to libdrm_exynos.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_exynos.so.1
+[  196s] Installing symlink pointing to libdrm_exynos.so.1 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_exynos.so
+[  196s] Installing symlink pointing to libdrm_freedreno.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_freedreno.so.1
+[  196s] Installing symlink pointing to libdrm_freedreno.so.1 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_freedreno.so
+[  196s] Installing symlink pointing to libdrm_tegra.so.0.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_tegra.so.0
+[  196s] Installing symlink pointing to libdrm_tegra.so.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_tegra.so
+[  196s] Installing symlink pointing to libdrm_etnaviv.so.1.134.0 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_etnaviv.so.1
+[  196s] Installing symlink pointing to libdrm_etnaviv.so.1 to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT/usr/lib64/libdrm_etnaviv.so
+[  196s] + /usr/lib/rpm/find-debuginfo -j4 --build-id-seed 2.4.134-4.1.nor.it20261201on --unique-debug-suffix -2.4.134-4.1.nor.it20261201on.riscv64 --unique-debug-src-base libdrm-2.4.134-4.1.nor.it20261201on.riscv64 /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134
+[  196s] find-debuginfo: starting
+[  196s] Extracting debug info from 29 files
+[  196s] Creating .debug symlinks for symlinks to ELF files
+[  196s] Copying sources found by 'debugedit -l' to /usr/src/debug/libdrm-2.4.134-4.1.nor.it20261201on.riscv64
+[  196s] find-debuginfo: done
+[  196s] + /usr/lib/rpm/brp-compress
+[  196s] + /usr/lib/rpm/brp-remove-la-files
+[  196s] + /usr/lib/rpm/brp-openruyi
+[  196s] Reading /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/SPECPARTS/rpm-debuginfo.specpart
+[  196s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.i0rCNZ
+[  196s] + umask 022
+[  196s] + cd /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  196s] + cd libdrm-2.4.134
+[  196s] + /usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+[  197s] ninja: Entering directory `/home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux'
+[  197s] ninja: no work to do.
+[  197s]  1/20 libdrm:gen4-3d.batch           OK              0.03s
+[  197s]  2/20 libdrm:gen45-3d.batch          OK              0.03s
+[  197s]  3/20 libdrm:gen5-3d.batch           OK              0.04s
+[  197s]  4/20 libdrm:gen6-3d.batch           OK              0.04s
+[  197s]  5/20 libdrm:gen7-3d.batch           OK              0.04s
+[  197s]  6/20 libdrm:gen7-2d-copy.batch      OK              0.04s
+[  197s]  7/20 libdrm:core-symbols-check      OK              0.19s
+[  198s]  8/20 libdrm:intel-symbols-check     OK              0.20s
+[  198s]  9/20 libdrm:nouveau-symbols-check   OK              0.20s
+[  198s] 10/20 libdrm:radeon-symbols-check    OK              0.20s
+[  198s] 11/20 libdrm:amdgpu-symbols-check    OK              0.19s
+[  198s] 12/20 libdrm:omap-symbols-check      OK              0.18s
+[  198s] 13/20 libdrm:exynos-symbols-check    OK              0.19s
+[  198s] 14/20 libdrm:freedreno-symbols-check OK              0.19s
+[  198s] 15/20 libdrm:hash                    OK              0.02s
+[  198s] 16/20 libdrm:tegra-symbols-check     OK              0.18s
+[  198s] 17/20 libdrm:drmdevice               SKIP            0.01s   exit status 77
+[  198s] 18/20 libdrm:etnaviv-symbols-check   OK              0.17s
+[  198s] 19/20 libdrm:threaded                SKIP            0.28s   exit status 77
+[  198s] 20/20 libdrm:drmsl                   OK              0.69s
+[  199s] 
+[  199s] Ok:                18  
+[  199s] Fail:              0   
+[  199s] Skipped:           2   
+[  199s] 
+[  199s] Full log written to /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/libdrm-2.4.134/riscv64-openruyi-linux/meson-logs/testlog.txt
+[  199s] + RPM_EC=0
+[  199s] ++ jobs -p
+[  199s] + exit 0
+[  199s] Processing files: libdrm-2.4.134-4.1.nor.it20261201on.riscv64
+[  199s] Provides: libdrm = 2.4.134-4.1.nor.it20261201on libdrm(riscv-64) = 2.4.134-4.1.nor.it20261201on libdrm.so.2()(64bit) libdrm_amdgpu.so.1()(64bit) libdrm_etnaviv.so.1()(64bit) libdrm_exynos.so.1()(64bit) libdrm_freedreno.so.1()(64bit) libdrm_intel.so.1()(64bit) libdrm_nouveau.so.2()(64bit) libdrm_omap.so.1()(64bit) libdrm_radeon.so.1()(64bit) libdrm_tegra.so.0()(64bit)
+[  199s] Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+[  199s] Requires: ld-linux-riscv64-lp64d.so.1()(64bit) ld-linux-riscv64-lp64d.so.1(GLIBC_2.27)(64bit) libc.so.6()(64bit) libc.so.6(GLIBC_2.27)(64bit) libc.so.6(GLIBC_2.28)(64bit) libc.so.6(GLIBC_2.33)(64bit) libc.so.6(GLIBC_2.34)(64bit) libc.so.6(GLIBC_2.38)(64bit) libdrm.so.2()(64bit) libdrm_amdgpu.so.1()(64bit) libdrm_etnaviv.so.1()(64bit) libdrm_exynos.so.1()(64bit) libdrm_tegra.so.0()(64bit) libpciaccess.so.0()(64bit) rtld(GNU_HASH)
+[  199s] Processing files: libdrm-devel-2.4.134-4.1.nor.it20261201on.riscv64
+[  199s] Provides: libdrm-devel = 2.4.134-4.1.nor.it20261201on libdrm-devel(riscv-64) = 2.4.134-4.1.nor.it20261201on pkgconfig(libdrm) = 2.4.134 pkgconfig(libdrm_amdgpu) = 2.4.134 pkgconfig(libdrm_etnaviv) = 2.4.134 pkgconfig(libdrm_exynos) = 0.7 pkgconfig(libdrm_freedreno) = 2.4.134 pkgconfig(libdrm_intel) = 2.4.134 pkgconfig(libdrm_nouveau) = 2.4.134 pkgconfig(libdrm_omap) = 0.6 pkgconfig(libdrm_radeon) = 2.4.134 pkgconfig(libdrm_tegra) = 2.4.134 pkgconfig(libdrm_vc4) = 2.4.134
+[  199s] Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+[  199s] Requires: /usr/bin/pkg-config pkgconfig(libdrm) pkgconfig(pciaccess) >= 0.10
+[  199s] Processing files: libdrm-debuginfo-2.4.134-4.1.nor.it20261201on.riscv64
+[  199s] Provides: debuginfo(build-id) = 0a9c5c501a0227e15eaab041f9c62ba1879b7488 debuginfo(build-id) = 212e62b4065ed318cebead18884b4d1bcf004320 debuginfo(build-id) = 21b7b092ec32ad4ba498b8c6b386c90299d48b72 debuginfo(build-id) = 2664fe56872473b49c6592eb6dbf9a9172037b6e debuginfo(build-id) = 2bc95d76ae6267c3fd4870d26f03c26e69741ad0 debuginfo(build-id) = 38cffffe759b631b5ef05ee3e32e6aa08e349bb4 debuginfo(build-id) = 41a43f0763aebfbc4d8fb7dbf4a9712d0174cc16 debuginfo(build-id) = 47d619bb3d3a782c4e5a3ae0ec56ffe82e18dbe9 debuginfo(build-id) = 4e2cb373f352ea63ca452076dca85b57cb0dff71 debuginfo(build-id) = 6191a438f0c6ede3fec94d881f5f1b8af3a26d96 debuginfo(build-id) = 6f034662e4069a7eae0b81f72b6f75f1774214b5 debuginfo(build-id) = 73b2804962d37158b20c9d84c806f14a058e7953 debuginfo(build-id) = 767bb728658064fb929b64398042266790f9f24b debuginfo(build-id) = 7a88cb9c31c3c850734106fff93d441db3ca53f3 debuginfo(build-id) = 83dcfef7e5bef81f567136b18707e8efe8a74aa1 debuginfo(build-id) = 846fd26960d9da2a70efa1d70d05d0d62a618f83 debuginfo(build-id) = 85c83c4585afecac29f2a04143393e274c6670f5 debuginfo(build-id) = 8fea00cb7c8c3dfc474cca373d14ffc678c848b6 debuginfo(build-id) = 983a7f77472b15bfe84cdfb121e649de0278dfbe debuginfo(build-id) = 99966600cc58ed5af900b870d907df588bdf6dc7 debuginfo(build-id) = b0f57e832407691dbb4f25e5e7e89e3539f3e064 debuginfo(build-id) = b4923553c20ad2353babe056bb4d69435c49495c debuginfo(build-id) = bc623d9853f498e28d035b6ffbc6f00014111ea8 debuginfo(build-id) = d4b7559191cb9cfb9bc4ed8b01ce1e24b032e487 debuginfo(build-id) = dd7bc7096837cf9c86659e523f0c18dd67529806 debuginfo(build-id) = e43459a7dae558b215bd10c7da9e3be4fead732f debuginfo(build-id) = e8654b308315ab077a788a7ae833f507a168a481 debuginfo(build-id) = f0b105c4e4cd607b514ca09c84523c88b9d44bdd debuginfo(build-id) = f788f2be22fc17e513a9106c383b56750e6de77d libdrm-debuginfo = 2.4.134-4.1.nor.it20261201on libdrm-debuginfo(riscv-64) = 2.4.134-4.1.nor.it20261201on
+[  199s] Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+[  199s] Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build/BUILDROOT
+[  199s] Wrote: /home/abuild/rpmbuild/SRPMS/libdrm-2.4.134-4.1.nor.it20261201on.src.rpm
+[  199s] Wrote: /home/abuild/rpmbuild/RPMS/riscv64/libdrm-devel-2.4.134-4.1.nor.it20261201on.riscv64.rpm
+[  199s] Wrote: /home/abuild/rpmbuild/RPMS/riscv64/libdrm-2.4.134-4.1.nor.it20261201on.riscv64.rpm
+[  199s] Wrote: /home/abuild/rpmbuild/RPMS/riscv64/libdrm-debuginfo-2.4.134-4.1.nor.it20261201on.riscv64.rpm
+[  199s] Executing(rmbuild): /usr/bin/bash -e /var/tmp/rpm-tmp.tDyQeG
+[  199s] + umask 022
+[  199s] + cd /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  199s] + test -d /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  199s] + /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  199s] + rm -rf /home/abuild/rpmbuild/BUILD/libdrm-2.4.134-build
+[  199s] + RPM_EC=0
+[  199s] ++ jobs -p
+[  199s] + exit 0
+[  200s] ... checking for files with abuild user/group
+[  200s] Warning: mkbaselibs missing in build root, skipping baselibs
+[  200s] ... comparing built packages with the former built
+[  200s] /usr/lib/build/pkg-diff.sh
+[  200s] different number of subpackages
+[  200s] warning: /.build.oldpackages/libdrm-devel-2.4.134-3.1.nor.it20261201on.riscv64.rpm: Header OpenPGP V3 RSA/SHA256 signature, key ID a5db29cb03654aff: NOKEY
+[  200s] --- /tmp/tmp.VQbntTK3TH	2026-12-21 07:42:51.429036990 +0000
+[  200s] +++ /tmp/tmp.Vf9q6qnV8D	2026-12-21 07:42:51.449035834 +0000
+[  200s] @@ -1,3 +1,4 @@
+[  200s]  libdrm
+[  200s]  libdrm
+[  200s] +libdrm-debuginfo
+[  200s]  libdrm-devel
+[  200s] 
+[  200s] obsworker-pico-itx-box01-0 finished "build libdrm.spec" at Mon Dec 21 07:42:51 UTC 2026.
+[  200s] 

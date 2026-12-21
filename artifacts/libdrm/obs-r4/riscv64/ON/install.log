@@ -1,0 +1,39 @@
+Updating and loading repositories:
+ openruyi Base                          100% |  15.6 MiB/s |  23.8 MiB |  00m02s
+Repositories loaded.
+Package             Arch    Version                        Repository        Size
+Installing:
+ libdrm             riscv64 0:2.4.134-4.1.nor.it20261201on @commandline 772.8 KiB
+Installing dependencies:
+ hwdata             noarch  0:0.407-9.12.or                Base           9.9 MiB
+ libpciaccess       riscv64 0:0.18-5.34.or                 Base          38.5 KiB
+ libpkgconf8        riscv64 0:3.0.11-9.3.or                Base         102.3 KiB
+ pkgconf            riscv64 0:3.0.11-9.3.or                Base         202.8 KiB
+ pkgconf-m4         noarch  0:3.0.11-9.3.or                Base          14.3 KiB
+ pkgconf-pkg-config riscv64 0:3.0.11-9.3.or                Base           1.3 KiB
+
+Transaction Summary:
+ Installing:         7 packages
+
+Total size of inbound packages is 3 MiB. Need to download 2 MiB.
+After this operation, 11 MiB extra will be used (install 11 MiB, remove 0 B).
+[1/6] libpciaccess-0:0.18-5.34.or.riscv 100% |   1.2 MiB/s |  26.8 KiB |  00m00s
+[2/6] pkgconf-pkg-config-0:3.0.11-9.3.o 100% | 456.2 KiB/s |   9.1 KiB |  00m00s
+[3/6] pkgconf-m4-0:3.0.11-9.3.or.noarch 100% |   1.1 MiB/s |  14.2 KiB |  00m00s
+[4/6] pkgconf-0:3.0.11-9.3.or.riscv64   100% |   2.6 MiB/s | 104.4 KiB |  00m00s
+[5/6] libpkgconf8-0:3.0.11-9.3.or.riscv 100% |   2.7 MiB/s |  58.1 KiB |  00m00s
+[6/6] hwdata-0:0.407-9.12.or.noarch     100% |  10.5 MiB/s |   2.2 MiB |  00m00s
+--------------------------------------------------------------------------------
+[6/6] Total                             100% |   9.7 MiB/s |   2.4 MiB |  00m00s
+Running transaction
+[1/9] Verify package files              100% | 437.0   B/s |   7.0   B |  00m00s
+[2/9] Prepare transaction               100% | 137.0   B/s |   7.0   B |  00m00s
+[3/9] Installing libpkgconf8-0:3.0.11-9 100% |   6.7 MiB/s | 103.5 KiB |  00m00s
+[4/9] Installing pkgconf-0:3.0.11-9.3.o 100% |   9.2 MiB/s | 207.2 KiB |  00m00s
+[5/9] Installing pkgconf-m4-0:3.0.11-9. 100% |   1.1 MiB/s |  15.1 KiB |  00m00s
+[6/9] Installing pkgconf-pkg-config-0:3 100% | 169.2 KiB/s |   2.2 KiB |  00m00s
+[7/9] Installing hwdata-0:0.407-9.12.or 100% | 128.7 MiB/s |   9.9 MiB |  00m00s
+[8/9] Installing libpciaccess-0:0.18-5. 100% |   2.0 MiB/s |  39.9 KiB |  00m00s
+[9/9] Installing libdrm-0:2.4.134-4.1.n 100% |   1.2 MiB/s | 787.3 KiB |  00m01s
+Warning: skipped OpenPGP checks for 1 package from repository: @commandline
+Complete!
