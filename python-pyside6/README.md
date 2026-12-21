@@ -334,15 +334,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "65afb82ea66ba80bd69d0eeb823208b0e3010844",
-  "currenttree": "745a92993bad4677f522bea692b0786a08a2e151",
-  "testedhead": "65afb82ea66ba80bd69d0eeb823208b0e3010844",
-  "testedtree": "745a92993bad4677f522bea692b0786a08a2e151",
-  "spec_sha256": "f1b051d15f49bf3183f0cb8020b39912b27b2ae01e058e62717c8efe887740d0",
-  "input_equivalent": true
-}
-```
-
+[PR #2184](https://github.com/openRuyi-Project/openRuyi/pull/2184) · [Package source](https://github.com/berial23/openRuyi/tree/78e5d114a265cc39dc3116e2028ebd9f70338f72/SPECS/python-pyside6) · [Source identity](../artifacts/python-pyside6/source.json)

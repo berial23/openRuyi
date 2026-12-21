@@ -266,4 +266,4 @@ The [optional script and log appendix](appendix.md) provides the actual saved fi
 
 ## Source binding
 
-- Existing PR: [2101](https://github.com/openRuyi-Project/openRuyi/pull/2101).
+[PR #2101](https://github.com/openRuyi-Project/openRuyi/pull/2101) · [Package source](https://github.com/berial23/openRuyi/tree/b9c1785805d4fbdcf828088584d350690d6f94a4/SPECS/rtkit) · [Source identity](../artifacts/rtkit/source.json)

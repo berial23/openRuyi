@@ -521,7 +521,7 @@ ________________________________ test_examples _________________________________
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/two-06/python-pyside6/archive/builds/python-pyside6/x86_64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-pyside6/x86_64/OFF/manifest.json).
 
 <a id="x86_64-on"></a>
 
@@ -2569,7 +2569,7 @@ Totals: 16 passed, 0 failed, 0 skipped, 0 blacklisted, 9ms
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/two-06/python-pyside6/archive/builds/python-pyside6/x86_64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-pyside6/x86_64/ON/manifest.json).
 
 ## tests OFF — skipped, prerequisite-limited and failed entries
 
@@ -4905,5 +4905,5 @@ E                 + // module 'ast' has no attribute 'NameConstant'
 ============================== 1 failed in 0.18s ===============================
 ```
 
-[Actual control runner](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/original-spec-controls-13/collected/stock-controls-13/results/python-pyside6/executed-control.py) · [Complete pytest output](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/original-spec-controls-13/collected/stock-controls-13/results/python-pyside6/original-qtpy2cpp-entry.log.gz) · [Control configuration/results and hashes](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/original-spec-controls-13/collected/stock-controls-13/results/python-pyside6/result.json) · [Pristine converter and test files](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/mariadb-pyside-pr-14/pristine-pyside-converter.tar.gz)
+[Actual control runner](../artifacts/python-pyside6/control/executed-control.py) · [Complete pytest output](../artifacts/python-pyside6/control/original-qtpy2cpp-entry.log.gz) · [Control configuration/results and hashes](../artifacts/python-pyside6/control/result.json) · [Pristine converter and test files](../artifacts/python-pyside6/control/pristine-pyside-converter.tar.gz)
 

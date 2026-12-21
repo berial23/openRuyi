@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for hdf5 2.2.0,
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -260,15 +260,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "3e0f1885f82dcb906b443abf07457f39e5192e01",
-  "currenttree": "8cbac377b05410ff564c0ab8fc0155410261d868",
-  "testedhead": "70088c81e7f882ca0e82302a00f95b0a8f504655",
-  "testedtree": "8cbac377b05410ff564c0ab8fc0155410261d868",
-  "spec_sha256": "9f6caab8211d8e16db9a274032e26b93bad002a3e23f9b1989854fbf90064b85",
-  "input_equivalent": true
-}
-```
-
+[PR #2164](https://github.com/openRuyi-Project/openRuyi/pull/2164) · [Package source](https://github.com/berial23/openRuyi/tree/a6d19b4a6632f7181022f78cb7e37a166caeac0d/SPECS/hdf5) · [Source identity](../artifacts/hdf5/source.json)

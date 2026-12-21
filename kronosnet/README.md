@@ -406,15 +406,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "73298129bd412cba22ccdaf20b68777f45537749",
-  "currenttree": "bd0cee8bbb8ece7b09012be0f7cd1e7e1e823180",
-  "testedhead": "ae6e1deac76ed812f3098c1304a5eeec216c3274",
-  "testedtree": "bd0cee8bbb8ece7b09012be0f7cd1e7e1e823180",
-  "spec_sha256": "ff04f54bbdfb6eeb440b9b6a08d4acaa1f73271a19ca47b67c3bbcddf2e09574",
-  "input_equivalent": true
-}
-```
-
+[PR #2176](https://github.com/openRuyi-Project/openRuyi/pull/2176) · [Package source](https://github.com/berial23/openRuyi/tree/acc4754cc28e87643e29276b5cfaa1720f2d18fd/SPECS/kronosnet) · [Source identity](../artifacts/kronosnet/source.json)

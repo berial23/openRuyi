@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for gcab 1.6, d
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -276,15 +276,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "896983cc58a0a71df7b3bf86388671bc8998f8e8",
-  "currenttree": "16b2486cebe1b8f26bb2c3d3b5aaf324cc7391c1",
-  "testedhead": "6524a9271b25dd1fb78329d609532c698b2d846c",
-  "testedtree": "16b2486cebe1b8f26bb2c3d3b5aaf324cc7391c1",
-  "spec_sha256": "50ba0cad65f5bb28b9a0e73b5a8bc6c423a6af90798638553cbda11c4e71e89b",
-  "input_equivalent": true
-}
-```
-
+[PR #2161](https://github.com/openRuyi-Project/openRuyi/pull/2161) · [Package source](https://github.com/berial23/openRuyi/tree/04433c11ac6938bc5d26ace2c7fb9064ebf261b7/SPECS/gcab) · [Source identity](../artifacts/gcab/source.json)

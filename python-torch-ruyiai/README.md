@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for python-torc
 
 ## Findings and limits
 
-On RISC-V, `test_lazy` and `inline_container_test` use one process per registered case: 620 cases pass and 3 are skipped by upstream. The original single-process failures are retained in the linked RISC-V log.
+On RISC-V, `test_lazy` and `inline_container_test` use one process per registered case: 620 cases pass and 3 are skipped by upstream. Both entries fail in single-process mode.
 
 On x86_64, `test_lazy` throws `std::bad_alloc` and terminates with SIGSEGV; `inline_container_test` times out in the multithreaded allocator case.
 
@@ -564,15 +564,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "c9298a5a7aa6af4ae2ddee2b4b46dd96bab22c25",
-  "currenthead": "34f9e6125c1a66e8ef33d73cc95f8deff09e7d0c",
-  "currenttree": "a478af8847ffd7a8a5f81ac602660a2a7357bc61",
-  "testedhead": "bd7eca0906bc80c20bf9e406ef59226fde7a4819",
-  "testedtree": "a478af8847ffd7a8a5f81ac602660a2a7357bc61",
-  "spec_sha256": "7d782caee6511c4d23ee5586bcd592b844a394e338a94dbdef539aeef67b478b",
-  "input_equivalent": true
-}
-```
-
+[PR #2186](https://github.com/openRuyi-Project/openRuyi/pull/2186) · [Package source](https://github.com/berial23/openRuyi/tree/4a25ebd74291444e85470776fccdb114455150bb/SPECS/python-torch-ruyiai) · [Source identity](../artifacts/python-torch-ruyiai/source.json)

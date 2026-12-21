@@ -6099,15 +6099,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "e7fa100b539c3e4383519df8d4be5f614e59733c",
-  "currenttree": "69764daec0c58966ba1d8c8c258bc17d7f80fdac",
-  "testedhead": "e7fa100b539c3e4383519df8d4be5f614e59733c",
-  "testedtree": "69764daec0c58966ba1d8c8c258bc17d7f80fdac",
-  "spec_sha256": "d43e35fcb4b338e24f0612ee4ec01a4f3661e03ffc496d086a49da4ea2f57b0d",
-  "input_equivalent": true
-}
-```
-
+[PR #2182](https://github.com/openRuyi-Project/openRuyi/pull/2182) · [Package source](https://github.com/berial23/openRuyi/tree/b296182ac72f19473d7ab8a069461e465152baf8/SPECS/strace) · [Source identity](../artifacts/strace/source.json)

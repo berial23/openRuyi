@@ -346,7 +346,7 @@ tensor([[ 7., 10.],
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/python-torch-ruyiai/x86_64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-torch-ruyiai/x86_64/OFF/manifest.json).
 
 <a id="x86_64-on"></a>
 
@@ -6133,7 +6133,7 @@ Running main() from /home/abuild/rpmbuild/BUILD/python-torch-ruyiai-2.15.0_a0+gi
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/python-torch-ruyiai/x86_64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-torch-ruyiai/x86_64/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 

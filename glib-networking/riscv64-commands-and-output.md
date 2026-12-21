@@ -294,7 +294,7 @@ library load OK
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/builds/glib-networking/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/glib-networking/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -951,7 +951,7 @@ ok 12 /tls/gnutls/file-database/test-handle-invalid
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/builds/glib-networking/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/glib-networking/riscv64/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 

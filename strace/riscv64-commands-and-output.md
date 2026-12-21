@@ -291,7 +291,7 @@ Optional features enabled: secontext
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/3d6b9343ef0d193493e99693e7e5a9bcb430e029/artifacts/strace-final-validation/resumes/five-03/strace/archive/builds/strace/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/strace/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -30381,7 +30381,7 @@ Exit: 0.
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/3d6b9343ef0d193493e99693e7e5a9bcb430e029/artifacts/strace-final-validation/resumes/five-03/strace/archive/builds/strace/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/strace/riscv64/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 

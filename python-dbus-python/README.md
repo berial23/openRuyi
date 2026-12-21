@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for python-dbus
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -326,15 +326,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "4c9082fffa129a2dcb032c9eb18d6ab6037ae27f",
-  "currenttree": "0bb00627a0253334885fe68526bb352a31411f62",
-  "testedhead": "1a6880fbf597c0f8dcb21ebc148f917c9f1c063a",
-  "testedtree": "0bb00627a0253334885fe68526bb352a31411f62",
-  "spec_sha256": "966e20f58967b796189d1eb87e74d18b471e4b41d0d8d2d4d681765b4643c595",
-  "input_equivalent": true
-}
-```
-
+[PR #2169](https://github.com/openRuyi-Project/openRuyi/pull/2169) · [Package source](https://github.com/berial23/openRuyi/tree/cdf805556fc31eee4aa704a67b8eb6755d1ab628/SPECS/python-dbus-python) · [Source identity](../artifacts/python-dbus-python/source.json)

@@ -17,6 +17,8 @@ Add `%bcond tests 0` to make upstream test installation optional for llama-cpp 0
 
 ## Findings and limits
 
+The riscv64 CPU builds used native rpmbuild. For the additional ROCm flavor, both x86_64 builds and installations passed with the same entry counts as the CPU flavor. On riscv64, unavailable Python 3.14 dependencies for libomp blocked both ROCm builds.
+
 The architecture-model generator loads no dynamic backends; `test-tokenizer-1-bpe` fails token round-trip checks. Three data-dependent entries lack a trusted fusion baseline or models that the generator did not produce.
 
 <a id="environment"></a>
@@ -328,15 +330,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "3c3ca91ccc82647c0ad365b10157a8f535a9db5f",
-  "currenttree": "064030c49c8ae0f3759d8129bdbeeadf9242ece8",
-  "testedhead": "1ae7e1d3d0dc3884f6ebd2681e1b120bf2466cb6",
-  "testedtree": "064030c49c8ae0f3759d8129bdbeeadf9242ece8",
-  "spec_sha256": "b28c581e852ae69186c7f8102677ed4a1aec825d547311d3f32f3efb016ef073",
-  "input_equivalent": true
-}
-```
-
+[PR #2179](https://github.com/openRuyi-Project/openRuyi/pull/2179) · [Package source](https://github.com/berial23/openRuyi/tree/292f48777d2849efa40d63e45f610b8ce3fd9a4e/SPECS/llama-cpp) · [Source identity](../artifacts/llama-cpp/source.json)

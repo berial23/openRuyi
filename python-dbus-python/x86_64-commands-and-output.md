@@ -340,7 +340,7 @@ Exit: 0.
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/repairs/python-dbus-python/validation/builds/python-dbus-python/x86_64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-dbus-python/x86_64/OFF/manifest.json).
 
 <a id="x86_64-on"></a>
 
@@ -1263,34 +1263,7 @@ ok 1 - <unittest.runner.TextTestResult run=1 errors=0 failures=0> (tap module no
 
 </details>
 
-**Recorded OBS failed:** Version 1.5.1 installs test helpers beneath Python sitearch/dbus/installed-tests/test, while the conditional %files list still requires /usr/libexec/installed-tests/dbus-python. Both ON builds fail RPM file-list processing.
-
-```text
-[   20s] ++ jobs -p
-[   20s] + exit 0
-[   20s] Processing files: python-dbus-python-1.5.1-1.1.nor.it20261201on.x86_64
-[   20s] error: Directory not found: /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/libexec/installed-tests
-[   20s] error: Directory not found: /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/libexec/installed-tests/dbus-python
-[   20s] Executing(%doc): /usr/bin/bash -e /var/tmp/rpm-tmp.4GTzB1
-[   20s] + umask 022
-[   20s] + cd /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build
-[   20s] + cd python-dbus-python-1.5.1
-[   20s] + DOCDIR=/home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/share/doc/python-dbus-python
-[   20s] + exit 0
-[   20s] Processing files: python-dbus-python-1.5.1-1.1.nor.it20261201on.x86_64
-[   20s] error: Directory not found: /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/libexec/installed-tests
-[   20s] error: Directory not found: /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/libexec/installed-tests/dbus-python
-[   20s] Executing(%doc): /usr/bin/bash -e /var/tmp/rpm-tmp.4GTzB1
-[   20s] + umask 022
-[   20s] + cd /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build
-[   20s] + cd python-dbus-python-1.5.1
-[   20s] + DOCDIR=/home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/share/doc/python-dbus-python
-[   20s] + export LC_ALL=C.UTF-8
-```
-
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/build-failures/python-dbus-python/x86_64/ON/diagnosis.json).
-
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/repairs/python-dbus-python/validation/builds/python-dbus-python/x86_64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-dbus-python/x86_64/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 

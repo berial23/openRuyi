@@ -521,11 +521,7 @@ ________________________________ test_examples _________________________________
 
 </details>
 
-**Recorded OBS failed:** Both RISC-V OBS jobs failed before package compilation while installing clang23-static: libclangCodeGen.a could not be unpacked (cpio write failed: No such file or directory). Installation tests could not run.
-
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/two-06/python-pyside6/archive/builds/python-pyside6/riscv64/diagnosis.json).
-
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/9bd3e855bf3e2ec415bd0e9ad8fab6d13133ec57/artifacts/pyside6-riscv-revision12/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-pyside6/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -2569,11 +2565,7 @@ Totals: 16 passed, 0 failed, 0 skipped, 0 blacklisted, 4ms
 
 </details>
 
-**Recorded OBS failed:** Both RISC-V OBS jobs failed before package compilation while installing clang23-static: libclangCodeGen.a could not be unpacked (cpio write failed: No such file or directory). Installation tests could not run.
-
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/two-06/python-pyside6/archive/builds/python-pyside6/riscv64-tests-on/diagnosis.json).
-
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/9bd3e855bf3e2ec415bd0e9ad8fab6d13133ec57/artifacts/pyside6-riscv-revision12/resumes/pyside-revision12-19/archive/builds/python-pyside6/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-pyside6/riscv64/ON/manifest.json).
 
 ## tests OFF — skipped, prerequisite-limited and failed entries
 
@@ -4891,5 +4883,5 @@ The complete original output is retained in the profile archive linked in the ap
 
 The OBS builds use the official riscv64 worker constraint excluding SPACEMIT_K3. BUILD_TESTS remains enabled in both modes; the original ApiExtractor 36/36 and Shiboken 156/156 build-time checks pass.
 
-[Verified build options and checks](https://github.com/berial23/openRuyi/blob/9bd3e855bf3e2ec415bd0e9ad8fab6d13133ec57/artifacts/pyside6-riscv-revision12/resumes/pyside-revision12-19/build-verification-summary.json) · [Official worker constraint](https://github.com/berial23/openRuyi/blob/9bd3e855bf3e2ec415bd0e9ad8fab6d13133ec57/artifacts/pyside6-riscv-revision12/resumes/pyside-riscv-check-17/evidence/official-constraints.xml)
+[Verified build options and checks](../artifacts/python-pyside6/riscv64/build-verification-summary.json) · [Official worker constraint](../artifacts/python-pyside6/riscv64/official-constraints.xml)
 

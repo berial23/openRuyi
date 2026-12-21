@@ -539,4 +539,4 @@ The [optional script and log appendix](appendix.md) provides the actual saved fi
 
 ## Source binding
 
-- Existing PR: [2002](https://github.com/openRuyi-Project/openRuyi/pull/2002).
+[PR #2002](https://github.com/openRuyi-Project/openRuyi/pull/2002) · [Package source](https://github.com/berial23/openRuyi/tree/773e40a2ce5cfe6d54b14248ad3289f1d224825e/SPECS/dbus) · [Source identity](../artifacts/dbus/source.json)

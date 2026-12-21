@@ -284,7 +284,7 @@ libqb load OK
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/builds/libqb/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/libqb/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -1060,7 +1060,7 @@ check_util.c:143:P:check_normal:test_check_normal:0: Passed
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/builds/libqb/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/libqb/riscv64/ON/manifest.json).
 
 ## tests ON — passed entries
 

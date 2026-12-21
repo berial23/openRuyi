@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for graphene 1.
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -325,15 +325,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "190ee3f3c684099034e57cb31cf9fe5069f12091",
-  "currenttree": "dada560317df15ee2bc7bb0444da80edbbbb6f7a",
-  "testedhead": "db1cd778e8f91e3ce8499223e8a3ecc377ea52ec",
-  "testedtree": "dada560317df15ee2bc7bb0444da80edbbbb6f7a",
-  "spec_sha256": "e41aa0b5d383c8f9001e17d14dc701a4fefd866a2ff80c4569edbf86ab4f1afd",
-  "input_equivalent": true
-}
-```
-
+[PR #2171](https://github.com/openRuyi-Project/openRuyi/pull/2171) · [Package source](https://github.com/berial23/openRuyi/tree/55dcc99018b6b9e06a3b45d7d2ce91d845e4bf4f/SPECS/graphene) · [Source identity](../artifacts/graphene/source.json)

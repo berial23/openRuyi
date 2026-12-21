@@ -37,7 +37,7 @@
 [ 3492s] RPM build errors:
 ```
 
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/build-failures/mariadb/x86_64/OFF/diagnosis.json).
+[Current build metadata and diagnosis](../artifacts/mariadb/x86_64/OFF/diagnosis.json).
 
 <a id="x86_64-on"></a>
 
@@ -66,7 +66,7 @@
 [ 3522s] RPM build errors:
 ```
 
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/build-failures/mariadb/x86_64/ON/diagnosis.json).
+[Current build metadata and diagnosis](../artifacts/mariadb/x86_64/ON/diagnosis.json).
 
 ## Original SPEC build comparison
 
@@ -121,5 +121,5 @@ xplain_filename .................   Passed    0.01 sec
 [ 2593s]     Bad exit status from /var/tmp/rpm-tmp.YjmWhk (%check)
 ```
 
-[Original SPEC](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/original-spec-controls-13/official-stock/mariadb/expanded-stock.spec) · [Performed source/job identity](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/original-spec-controls-13/official-stock/mariadb/performed-build-control.json) · [Complete original build stdout/stderr](https://github.com/berial23/openRuyi/blob/5b20157b6c7c1c10057587fa58de015986274bf7/artifacts/mariadb-pyside6-validation/resumes/original-spec-controls-13/official-stock/mariadb/build.log.gz)
+[Original SPEC](../artifacts/mariadb/control/expanded-stock.spec) · [Performed source/job identity](../artifacts/mariadb/control/performed-build-control.json) · [Complete original build stdout/stderr](../artifacts/mariadb/control/build.log.gz)
 

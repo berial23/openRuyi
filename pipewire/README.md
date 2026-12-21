@@ -372,4 +372,4 @@ The [optional script and log appendix](appendix.md) provides the actual saved fi
 
 ## Source binding
 
-- Existing PR: [2102](https://github.com/openRuyi-Project/openRuyi/pull/2102).
+[PR #2102](https://github.com/openRuyi-Project/openRuyi/pull/2102) · [Package source](https://github.com/berial23/openRuyi/tree/f7f02d924bb16cba6dcaebc03f9fd7c24c670314/SPECS/pipewire) · [Source identity](../artifacts/pipewire/source.json)

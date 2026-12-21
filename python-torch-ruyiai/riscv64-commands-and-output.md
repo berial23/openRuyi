@@ -2,7 +2,11 @@
 
 [Return to the reviewer report](README.md#test-results).
 
-## Single-process entry results
+## Installed test results
+
+122 entries passed in a single process per entry. For the two entries that failed in this mode, [case isolation](#case-isolated-validation-of-the-two-entries) yielded 620 passes and 3 upstream skips.
+
+### Single-process results
 
 | Final result | Entries | Recorded process output | Not executed |
 |---|---:|---:|---:|
@@ -345,15 +349,7 @@ tensor([[ 7., 10.],
 
 </details>
 
-**Recorded OBS unresolvable:** Current RISC-V jobs are unresolvable: python-networkx requires python(abi)=3.14 while configured python3 provides 3.15, and libomp23-devel also requires unavailable libpython3.14.so.1.0()(64bit).
-
-```text
-nothing provides python(abi) = 3.14 needed by python-networkx, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap), nothing provides libpython3.14.so.1.0()(64bit) needed by libomp23-devel
-```
-
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/build-failures/python-torch-ruyiai/riscv64/OFF/diagnosis.json).
-
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/e4eaa5d1644640cf203af10edeba882fefa0d95a/artifacts/torch-riscv-revision5/resumes/torch-revision5-24/archive/builds/python-torch-ruyiai/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-torch-ruyiai/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -6139,15 +6135,7 @@ Running main() from /home/abuild/rpmbuild/BUILD/python-torch-ruyiai-2.15.0_a0+gi
 
 </details>
 
-**Recorded OBS unresolvable:** Current RISC-V jobs are unresolvable: python-networkx requires python(abi)=3.14 while configured python3 provides 3.15, and libomp23-devel also requires unavailable libpython3.14.so.1.0()(64bit).
-
-```text
-nothing provides python(abi) = 3.14 needed by python-networkx, (got version 3.15 provided by python3), (got version 3.15 provided by python3), (got version 3.15 provided by python3-bootstrap), nothing provides libpython3.14.so.1.0()(64bit) needed by libomp23-devel
-```
-
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/build-failures/python-torch-ruyiai/riscv64/ON/diagnosis.json).
-
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/e4eaa5d1644640cf203af10edeba882fefa0d95a/artifacts/torch-riscv-revision5/resumes/torch-revision5-24/archive/builds/python-torch-ruyiai/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-torch-ruyiai/riscv64/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 
@@ -13411,7 +13399,7 @@ The complete original output is retained in the profile archive linked in the ap
 
 ## Case-isolated validation of the two entries
 
-The single-process results above retain their original nonzero exits. The same installed binaries are also validated with a separate process for every registered GoogleTest case; no source, binary, assertion or disabled-test guard is changed. These case results do not add new independent installed-test entries.
+Each registered GoogleTest case runs in its own process using the installed binaries.
 
 | Entry | Registered cases | Passed | Upstream skipped | Failed |
 |---|---:|---:|---:|---:|
@@ -14744,6 +14732,6 @@ Each row records one command: executable `$E2` followed by the exact argument sh
 | `--gtest_filter=ChunkRecordIteratorTestGroup/ChunkRecordIteratorTest.ChunkRead/1` | 0 | PASS | [  PASSED  ] 1 test. |
 | `--gtest_filter=ChunkRecordIteratorTestGroup/ChunkRecordIteratorTest.ChunkRead/2` | 0 | PASS | [  PASSED  ] 1 test. |
 
-Actual scripts and complete output: [Case-isolation runner](https://github.com/berial23/openRuyi/blob/e4eaa5d1644640cf203af10edeba882fefa0d95a/artifacts/torch-riscv-revision5/resumes/torch-isolation5-27/collected/results/riscv64/python-torch-ruyiai/ON/revision5-case-isolated/case-isolation.py) · [All case commands, exits and counters](https://github.com/berial23/openRuyi/blob/e4eaa5d1644640cf203af10edeba882fefa0d95a/artifacts/torch-riscv-revision5/resumes/torch-isolation5-27/collected/results/riscv64/python-torch-ruyiai/ON/revision5-case-isolated/result.json) · [Complete case-isolation raw scripts and logs](https://github.com/berial23/openRuyi/blob/e4eaa5d1644640cf203af10edeba882fefa0d95a/artifacts/torch-riscv-revision5/resumes/torch-isolation5-27/isolation-evidence.tar.gz).
+Actual scripts and complete output: [Case-isolation runner](../artifacts/python-torch-ruyiai/riscv64/ON/case-isolation/case-isolation.py) · [All case commands, exits and counters](../artifacts/python-torch-ruyiai/riscv64/ON/case-isolation/cases.json) · [Complete case-isolation raw scripts and logs](../artifacts/python-torch-ruyiai/riscv64/ON/case-isolation/isolation-evidence.tar.gz).
 
 

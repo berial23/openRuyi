@@ -280,4 +280,4 @@ The [optional script and log appendix](appendix.md) provides the actual saved fi
 
 ## Source binding
 
-- Existing PR: [2099](https://github.com/openRuyi-Project/openRuyi/pull/2099).
+[PR #2099](https://github.com/openRuyi-Project/openRuyi/pull/2099) · [Package source](https://github.com/berial23/openRuyi/tree/fc22ac1a4561443d22af57972facd005439bad05/SPECS/libdrm) · [Source identity](../artifacts/libdrm/source.json)

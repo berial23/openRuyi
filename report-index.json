@@ -1,887 +1,1249 @@
 {
   "packages": [
     {
-      "package": "systemd",
-      "main_report_bytes": 199494,
-      "unique_test_entries": 810,
-      "architecture_test_entries": 1620,
-      "installed_paths_documented": 4878,
+      "package": "dbus",
+      "version": "1.16.6",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2002",
+      "report": "dbus/README.md",
+      "source": "artifacts/dbus/source.json",
       "profiles": [
         {
-          "package": "systemd",
           "architecture": "x86_64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 3,
-          "build": "PASS"
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
         },
         {
-          "package": "systemd",
           "architecture": "x86_64",
           "mode": "ON",
-          "installation_and_smoke_commands": 3,
-          "build": "PASS"
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "14 passed with upstream skips; 6 skipped by upstream; 44 passed; 1 manual interaction required"
         },
         {
-          "package": "systemd",
           "architecture": "riscv64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 3,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
         },
         {
-          "package": "systemd",
           "architecture": "riscv64",
           "mode": "ON",
-          "installation_and_smoke_commands": 3,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "14 passed with upstream skips; 6 skipped by upstream; 43 passed; 1 manual interaction required; 1 failed"
         }
       ],
-      "same_page_command_tables": false,
-      "same_page_full_file_names": true,
-      "main_readme_contains_test_entry_details": false,
+      "appendix": "dbus/appendix.md",
       "command_output_documents": [
-        "x86_64-commands-and-output.md",
-        "riscv64-commands-and-output.md"
+        "dbus/x86_64-commands-and-output.md",
+        "dbus/riscv64-commands-and-output.md"
       ]
     },
     {
-      "package": "dbus",
-      "main_report_bytes": 25849,
-      "unique_test_entries": 65,
-      "architecture_test_entries": 130,
-      "installed_paths_documented": 476,
+      "package": "gcab",
+      "version": "1.6",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2161",
+      "report": "gcab/README.md",
+      "source": "artifacts/gcab/source.json",
       "profiles": [
         {
-          "package": "dbus",
           "architecture": "x86_64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
         },
         {
-          "package": "dbus",
           "architecture": "x86_64",
           "mode": "ON",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 passed"
         },
         {
-          "package": "dbus",
           "architecture": "riscv64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
         },
         {
-          "package": "dbus",
           "architecture": "riscv64",
           "mode": "ON",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 passed"
         }
       ],
-      "same_page_command_tables": false,
-      "same_page_full_file_names": true,
-      "main_readme_contains_test_entry_details": false,
+      "appendix": "gcab/appendix.md",
       "command_output_documents": [
-        "x86_64-commands-and-output.md",
-        "riscv64-commands-and-output.md"
+        "gcab/x86_64-commands-and-output.md",
+        "gcab/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "gdk-pixbuf",
+      "version": "2.44.8",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2160",
+      "report": "gdk-pixbuf/README.md",
+      "source": "artifacts/gdk-pixbuf/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "21 passed; 2 passed with upstream skips"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "21 passed; 2 passed with upstream skips"
+        }
+      ],
+      "appendix": "gdk-pixbuf/appendix.md",
+      "command_output_documents": [
+        "gdk-pixbuf/x86_64-commands-and-output.md",
+        "gdk-pixbuf/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "gimp",
+      "version": "3.2.0",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2181",
+      "report": "gimp/README.md",
+      "source": "artifacts/gimp/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent; 2 pre-existing entries passed"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "2 passed; 3 failed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent; 2 pre-existing entries passed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "2 passed; 3 failed"
+        }
+      ],
+      "appendix": "gimp/appendix.md",
+      "command_output_documents": [
+        "gimp/x86_64-commands-and-output.md",
+        "gimp/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "glib-networking",
+      "version": "2.80.1",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2162",
+      "report": "glib-networking/README.md",
+      "source": "artifacts/glib-networking/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "3 passed; 1 passed with upstream skips"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "3 passed; 1 passed with upstream skips"
+        }
+      ],
+      "appendix": "glib-networking/appendix.md",
+      "command_output_documents": [
+        "glib-networking/x86_64-commands-and-output.md",
+        "glib-networking/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "graphene",
+      "version": "1.10.8",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2171",
+      "report": "graphene/README.md",
+      "source": "artifacts/graphene/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "19 passed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "19 passed"
+        }
+      ],
+      "appendix": "graphene/appendix.md",
+      "command_output_documents": [
+        "graphene/x86_64-commands-and-output.md",
+        "graphene/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "hdf5",
+      "version": "2.2.0",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2164",
+      "report": "hdf5/README.md",
+      "source": "artifacts/hdf5/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "2 passed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "2 passed"
+        }
+      ],
+      "appendix": "hdf5/appendix.md",
+      "command_output_documents": [
+        "hdf5/x86_64-commands-and-output.md",
+        "hdf5/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "ibus",
+      "version": "1.5.35",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2175",
+      "report": "ibus/README.md",
+      "source": "artifacts/ibus/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "13 passed; 1 skipped by upstream; 1 manual interaction required; 1 passed with upstream skips"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "12 passed; 2 passed with upstream skips; 1 skipped by upstream; 1 manual interaction required"
+        }
+      ],
+      "appendix": "ibus/appendix.md",
+      "command_output_documents": [
+        "ibus/x86_64-commands-and-output.md",
+        "ibus/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "json-glib",
+      "version": "1.10.8",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2165",
+      "report": "json-glib/README.md",
+      "source": "artifacts/json-glib/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "14 passed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "14 passed"
+        }
+      ],
+      "appendix": "json-glib/appendix.md",
+      "command_output_documents": [
+        "json-glib/x86_64-commands-and-output.md",
+        "json-glib/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "kpipewire",
+      "version": "6.8.2",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2177",
+      "report": "kpipewire/README.md",
+      "source": "artifacts/kpipewire/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "3 environment prerequisites missing"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "3 environment prerequisites missing"
+        }
+      ],
+      "appendix": "kpipewire/appendix.md",
+      "command_output_documents": [
+        "kpipewire/x86_64-commands-and-output.md",
+        "kpipewire/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "kronosnet",
+      "version": "1.33",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2176",
+      "report": "kronosnet/README.md",
+      "source": "artifacts/kronosnet/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "78 passed; 1 blocked resource"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "79 passed"
+        }
+      ],
+      "appendix": "kronosnet/appendix.md",
+      "command_output_documents": [
+        "kronosnet/x86_64-commands-and-output.md",
+        "kronosnet/riscv64-commands-and-output.md"
       ]
     },
     {
       "package": "libdrm",
-      "main_report_bytes": 7243,
-      "unique_test_entries": 19,
-      "architecture_test_entries": 38,
-      "installed_paths_documented": 38,
+      "version": "2.4.134",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2099",
+      "report": "libdrm/README.md",
+      "source": "artifacts/libdrm/source.json",
       "profiles": [
         {
-          "package": "libdrm",
           "architecture": "x86_64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
         },
         {
-          "package": "libdrm",
           "architecture": "x86_64",
           "mode": "ON",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "15 hardware prerequisites missing; 3 passed; 1 manual interaction required"
         },
         {
-          "package": "libdrm",
           "architecture": "riscv64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
         },
         {
-          "package": "libdrm",
           "architecture": "riscv64",
           "mode": "ON",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "15 hardware prerequisites missing; 3 passed; 1 manual interaction required"
         }
       ],
-      "same_page_command_tables": false,
-      "same_page_full_file_names": true,
-      "main_readme_contains_test_entry_details": false,
+      "appendix": "libdrm/appendix.md",
       "command_output_documents": [
-        "x86_64-commands-and-output.md",
-        "riscv64-commands-and-output.md"
+        "libdrm/x86_64-commands-and-output.md",
+        "libdrm/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "libqb",
+      "version": "2.0.9",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2166",
+      "report": "libqb/README.md",
+      "source": "artifacts/libqb/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "10 passed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "10 passed"
+        }
+      ],
+      "appendix": "libqb/appendix.md",
+      "command_output_documents": [
+        "libqb/x86_64-commands-and-output.md",
+        "libqb/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "libsoup",
+      "version": "3.7.1",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2167",
+      "report": "libsoup/README.md",
+      "source": "artifacts/libsoup/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "34 passed; 2 passed with upstream skips"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "34 passed; 2 passed with upstream skips"
+        }
+      ],
+      "appendix": "libsoup/appendix.md",
+      "command_output_documents": [
+        "libsoup/x86_64-commands-and-output.md",
+        "libsoup/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "llama-cpp",
+      "version": "0.4.1",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2179",
+      "report": "llama-cpp/README.md",
+      "source": "artifacts/llama-cpp/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "35 passed; 3 blocked data; 2 failed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (native)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (native)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "35 passed; 3 blocked data; 2 failed"
+        }
+      ],
+      "appendix": "llama-cpp/appendix.md",
+      "command_output_documents": [
+        "llama-cpp/x86_64-commands-and-output.md",
+        "llama-cpp/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "mariadb",
+      "version": "11.8.6",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2183",
+      "report": "mariadb/README.md",
+      "source": "artifacts/mariadb/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "FAILED",
+          "installation_file_check_smoke": "NOT RUN",
+          "outcome": "NOT RUN"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "FAILED",
+          "installation_file_check_smoke": "NOT RUN",
+          "outcome": "NOT RUN"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "FAILED",
+          "installation_file_check_smoke": "NOT RUN",
+          "outcome": "NOT RUN"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "FAILED",
+          "installation_file_check_smoke": "NOT RUN",
+          "outcome": "NOT RUN"
+        }
+      ],
+      "appendix": "mariadb/appendix.md",
+      "command_output_documents": [
+        "mariadb/x86_64-commands-and-output.md",
+        "mariadb/riscv64-commands-and-output.md"
       ]
     },
     {
       "package": "mesa",
-      "main_report_bytes": 10050,
-      "unique_test_entries": 9,
-      "architecture_test_entries": 9,
-      "installed_paths_documented": 10,
+      "version": "26.3.1",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2100",
+      "report": "mesa/README.md",
+      "source": "artifacts/mesa/source.json",
       "profiles": [
         {
-          "package": "mesa",
           "architecture": "x86_64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
         },
         {
-          "package": "mesa",
           "architecture": "x86_64",
           "mode": "ON",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "9 hardware prerequisites missing"
         },
         {
-          "package": "mesa",
           "architecture": "riscv64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
         },
         {
-          "package": "mesa",
           "architecture": "riscv64",
           "mode": "ON",
-          "installation_and_smoke_commands": 0,
-          "build": "FAIL"
+          "build": "FAIL (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "NOT RUN / NOT RUN / NOT RUN",
+          "outcome": "NOT RUN: build failed"
         }
       ],
-      "same_page_command_tables": false,
-      "same_page_full_file_names": true,
-      "main_readme_contains_test_entry_details": false,
+      "appendix": "mesa/appendix.md",
       "command_output_documents": [
-        "x86_64-commands-and-output.md",
-        "riscv64-commands-and-output.md"
+        "mesa/x86_64-commands-and-output.md",
+        "mesa/riscv64-commands-and-output.md"
       ]
     },
     {
-      "package": "rtkit",
-      "main_report_bytes": 6243,
-      "unique_test_entries": 1,
-      "architecture_test_entries": 2,
-      "installed_paths_documented": 2,
+      "package": "opencv",
+      "version": "5.1.0",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2178",
+      "report": "opencv/README.md",
+      "source": "artifacts/opencv/source.json",
       "profiles": [
         {
-          "package": "rtkit",
           "architecture": "x86_64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
         },
         {
-          "package": "rtkit",
           "architecture": "x86_64",
           "mode": "ON",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "14 passed; 2 failed"
         },
         {
-          "package": "rtkit",
           "architecture": "riscv64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
         },
         {
-          "package": "rtkit",
           "architecture": "riscv64",
           "mode": "ON",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "11 passed; 5 failed"
         }
       ],
-      "same_page_command_tables": false,
-      "same_page_full_file_names": true,
-      "main_readme_contains_test_entry_details": false,
+      "appendix": "opencv/appendix.md",
       "command_output_documents": [
-        "x86_64-commands-and-output.md",
-        "riscv64-commands-and-output.md"
+        "opencv/x86_64-commands-and-output.md",
+        "opencv/riscv64-commands-and-output.md"
       ]
     },
     {
       "package": "pipewire",
-      "main_report_bytes": 13280,
-      "unique_test_entries": 59,
-      "architecture_test_entries": 118,
-      "installed_paths_documented": 170,
+      "version": "1.5.84",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2102",
+      "report": "pipewire/README.md",
+      "source": "artifacts/pipewire/source.json",
       "profiles": [
         {
-          "package": "pipewire",
           "architecture": "x86_64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
         },
         {
-          "package": "pipewire",
           "architecture": "x86_64",
           "mode": "ON",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "22 passed; 36 environment prerequisites missing; 1 failed"
         },
         {
-          "package": "pipewire",
           "architecture": "riscv64",
           "mode": "OFF",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
         },
         {
-          "package": "pipewire",
           "architecture": "riscv64",
           "mode": "ON",
-          "installation_and_smoke_commands": 2,
-          "build": "PASS"
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "22 passed; 36 environment prerequisites missing; 1 failed"
         }
       ],
-      "same_page_command_tables": false,
-      "same_page_full_file_names": true,
-      "main_readme_contains_test_entry_details": false,
+      "appendix": "pipewire/appendix.md",
       "command_output_documents": [
-        "x86_64-commands-and-output.md",
-        "riscv64-commands-and-output.md"
+        "pipewire/x86_64-commands-and-output.md",
+        "pipewire/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "python-dbus-python",
+      "version": "1.5.1",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2169",
+      "report": "python-dbus-python/README.md",
+      "source": "artifacts/python-dbus-python/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "7 passed; 1 passed with upstream skips"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "7 passed; 1 passed with upstream skips"
+        }
+      ],
+      "appendix": "python-dbus-python/appendix.md",
+      "command_output_documents": [
+        "python-dbus-python/x86_64-commands-and-output.md",
+        "python-dbus-python/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "python-pyside6",
+      "version": "6.12.0",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2184",
+      "report": "python-pyside6/README.md",
+      "source": "artifacts/python-pyside6/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent; pre-existing qtpy2cpp entry failed"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 failed; 37 passed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent; pre-existing qtpy2cpp entry failed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 failed; 37 passed"
+        }
+      ],
+      "appendix": "python-pyside6/appendix.md",
+      "command_output_documents": [
+        "python-pyside6/x86_64-commands-and-output.md",
+        "python-pyside6/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "python-torch-ruyiai",
+      "version": "2.15.0~a0+git20260921.6d667e1",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2186",
+      "report": "python-torch-ruyiai/README.md",
+      "source": "artifacts/python-torch-ruyiai/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "120 passed; 2 passed with upstream skips; 1 failed; 1 timed out"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "122 entries passed; other 2 entries: 620 case passes, 3 upstream skips (case isolation)"
+        }
+      ],
+      "appendix": "python-torch-ruyiai/appendix.md",
+      "command_output_documents": [
+        "python-torch-ruyiai/x86_64-commands-and-output.md",
+        "python-torch-ruyiai/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "rtkit",
+      "version": "0.14",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2101",
+      "report": "rtkit/README.md",
+      "source": "artifacts/rtkit/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 passed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 passed"
+        }
+      ],
+      "appendix": "rtkit/appendix.md",
+      "command_output_documents": [
+        "rtkit/x86_64-commands-and-output.md",
+        "rtkit/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "signon",
+      "version": "8.61",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2170",
+      "report": "signon/README.md",
+      "source": "artifacts/signon/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "8 passed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "8 passed"
+        }
+      ],
+      "appendix": "signon/appendix.md",
+      "command_output_documents": [
+        "signon/x86_64-commands-and-output.md",
+        "signon/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "strace",
+      "version": "6.19",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2182",
+      "report": "strace/README.md",
+      "source": "artifacts/strace/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "199 skipped by upstream; 1260 passed; 8 failed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "250 skipped by upstream; 1211 passed; 6 failed"
+        }
+      ],
+      "appendix": "strace/appendix.md",
+      "command_output_documents": [
+        "strace/x86_64-commands-and-output.md",
+        "strace/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "systemd",
+      "version": "262.2",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2003",
+      "report": "systemd/README.md",
+      "source": "artifacts/systemd/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (native openRuyi container rpmbuild)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "399 environment prerequisites missing; 16 manual interaction required; 356 passed; 1 hardware prerequisites missing; 19 skipped by upstream; 19 passed with upstream skips"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Optional test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "399 environment prerequisites missing; 16 manual interaction required; 356 passed; 1 hardware prerequisites missing; 19 skipped by upstream; 19 passed with upstream skips"
+        }
+      ],
+      "appendix": "systemd/appendix.md",
+      "command_output_documents": [
+        "systemd/x86_64-commands-and-output.md",
+        "systemd/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "upower",
+      "version": "1.91.5",
+      "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2174",
+      "report": "upower/README.md",
+      "source": "artifacts/upower/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 passed"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 passed"
+        }
+      ],
+      "appendix": "upower/appendix.md",
+      "command_output_documents": [
+        "upower/x86_64-commands-and-output.md",
+        "upower/riscv64-commands-and-output.md"
+      ]
+    },
+    {
+      "package": "colord",
+      "version": "1.4.8",
+      "pull_request": null,
+      "report": "colord/README.md",
+      "source": "artifacts/colord/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (native)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 passed; 1 passed with upstream skips"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (native)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "1 passed; 1 passed with upstream skips"
+        }
+      ]
+    },
+    {
+      "package": "glib",
+      "version": "2.90.2",
+      "pull_request": null,
+      "report": "glib/README.md",
+      "source": "artifacts/glib/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "310 passed; 32 passed with upstream skips; 1 skipped by upstream"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "311 passed; 31 passed with upstream skips; 1 skipped by upstream"
+        }
+      ]
+    },
+    {
+      "package": "gtk3",
+      "version": "3.24.52",
+      "pull_request": null,
+      "report": "gtk3/README.md",
+      "source": "artifacts/gtk3/source.json",
+      "profiles": [
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "64 passed; 4 failed; 1 passed with upstream skips"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
+          "outcome": "Macro-controlled test payload absent, verified"
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "build": "PASS (OBS)",
+          "installation_file_check_smoke": "PASS / PASS / PASS",
+          "outcome": "64 passed; 4 failed; 1 passed with upstream skips"
+        }
       ]
     }
-  ],
-  "package_files_changed": false,
-  "tests_rerun": false,
-  "test_results_changed": false,
-  "individual_command_documents": [
-    {
-      "package": "systemd",
-      "architecture": "x86_64",
-      "entries_with_recorded_process_output": 394,
-      "not_executed_with_explicit_no_output": 416,
-      "file": "systemd/x86_64-commands-and-output.md"
-    },
-    {
-      "package": "systemd",
-      "architecture": "riscv64",
-      "entries_with_recorded_process_output": 394,
-      "not_executed_with_explicit_no_output": 416,
-      "file": "systemd/riscv64-commands-and-output.md"
-    },
-    {
-      "package": "dbus",
-      "architecture": "x86_64",
-      "entries_with_recorded_process_output": 64,
-      "not_executed_with_explicit_no_output": 1,
-      "file": "dbus/x86_64-commands-and-output.md"
-    },
-    {
-      "package": "dbus",
-      "architecture": "riscv64",
-      "entries_with_recorded_process_output": 64,
-      "not_executed_with_explicit_no_output": 1,
-      "file": "dbus/riscv64-commands-and-output.md"
-    },
-    {
-      "package": "libdrm",
-      "architecture": "x86_64",
-      "entries_with_recorded_process_output": 4,
-      "not_executed_with_explicit_no_output": 15,
-      "file": "libdrm/x86_64-commands-and-output.md"
-    },
-    {
-      "package": "libdrm",
-      "architecture": "riscv64",
-      "entries_with_recorded_process_output": 4,
-      "not_executed_with_explicit_no_output": 15,
-      "file": "libdrm/riscv64-commands-and-output.md"
-    },
-    {
-      "package": "mesa",
-      "architecture": "x86_64",
-      "entries_with_recorded_process_output": 0,
-      "not_executed_with_explicit_no_output": 9,
-      "file": "mesa/x86_64-commands-and-output.md"
-    },
-    {
-      "package": "mesa",
-      "architecture": "riscv64",
-      "entries_with_recorded_process_output": 0,
-      "not_executed_with_explicit_no_output": 0,
-      "file": "mesa/riscv64-commands-and-output.md"
-    },
-    {
-      "package": "rtkit",
-      "architecture": "x86_64",
-      "entries_with_recorded_process_output": 1,
-      "not_executed_with_explicit_no_output": 0,
-      "file": "rtkit/x86_64-commands-and-output.md"
-    },
-    {
-      "package": "rtkit",
-      "architecture": "riscv64",
-      "entries_with_recorded_process_output": 1,
-      "not_executed_with_explicit_no_output": 0,
-      "file": "rtkit/riscv64-commands-and-output.md"
-    },
-    {
-      "package": "pipewire",
-      "architecture": "x86_64",
-      "entries_with_recorded_process_output": 23,
-      "not_executed_with_explicit_no_output": 36,
-      "file": "pipewire/x86_64-commands-and-output.md"
-    },
-    {
-      "package": "pipewire",
-      "architecture": "riscv64",
-      "entries_with_recorded_process_output": 23,
-      "not_executed_with_explicit_no_output": 36,
-      "file": "pipewire/riscv64-commands-and-output.md"
-    }
-  ],
-  "architecture_log_exception_coverage": [
-    {
-      "package": "systemd",
-      "architecture": "x86_64",
-      "entries": 810,
-      "executed_original_records": 394,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 416,
-      "exception_counts": {
-        "BLOCKED_ENVIRONMENT": 399,
-        "BLOCKED_MANUAL": 16,
-        "BLOCKED_HARDWARE": 1,
-        "SKIP_UPSTREAM": 19,
-        "PASS_WITH_UPSTREAM_SKIPS": 19
-      },
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "systemd/x86_64-commands-and-output.md",
-      "bytes": 395658
-    },
-    {
-      "package": "systemd",
-      "architecture": "riscv64",
-      "entries": 810,
-      "executed_original_records": 394,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 416,
-      "exception_counts": {
-        "BLOCKED_ENVIRONMENT": 399,
-        "BLOCKED_MANUAL": 16,
-        "BLOCKED_HARDWARE": 1,
-        "SKIP_UPSTREAM": 19,
-        "PASS_WITH_UPSTREAM_SKIPS": 19
-      },
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "systemd/riscv64-commands-and-output.md",
-      "bytes": 397834
-    },
-    {
-      "package": "dbus",
-      "architecture": "x86_64",
-      "entries": 65,
-      "executed_original_records": 64,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 1,
-      "exception_counts": {
-        "PASS_WITH_UPSTREAM_SKIPS": 14,
-        "SKIP_UPSTREAM": 6,
-        "BLOCKED_MANUAL": 1
-      },
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "dbus/x86_64-commands-and-output.md",
-      "bytes": 93737
-    },
-    {
-      "package": "dbus",
-      "architecture": "riscv64",
-      "entries": 65,
-      "executed_original_records": 64,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 1,
-      "exception_counts": {
-        "PASS_WITH_UPSTREAM_SKIPS": 14,
-        "SKIP_UPSTREAM": 6,
-        "BLOCKED_MANUAL": 1,
-        "FAIL": 1
-      },
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "dbus/riscv64-commands-and-output.md",
-      "bytes": 94546
-    },
-    {
-      "package": "libdrm",
-      "architecture": "x86_64",
-      "entries": 19,
-      "executed_original_records": 3,
-      "attempted_hardware_probes": 1,
-      "not_executed_with_reason": 15,
-      "exception_counts": {
-        "BLOCKED_HARDWARE": 15,
-        "BLOCKED_MANUAL": 1
-      },
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "libdrm/x86_64-commands-and-output.md",
-      "bytes": 8315
-    },
-    {
-      "package": "libdrm",
-      "architecture": "riscv64",
-      "entries": 19,
-      "executed_original_records": 3,
-      "attempted_hardware_probes": 1,
-      "not_executed_with_reason": 15,
-      "exception_counts": {
-        "BLOCKED_HARDWARE": 15,
-        "BLOCKED_MANUAL": 1
-      },
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "libdrm/riscv64-commands-and-output.md",
-      "bytes": 8058
-    },
-    {
-      "package": "mesa",
-      "architecture": "x86_64",
-      "entries": 9,
-      "executed_original_records": 0,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 9,
-      "exception_counts": {
-        "BLOCKED_HARDWARE": 9
-      },
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "mesa/x86_64-commands-and-output.md",
-      "bytes": 5293
-    },
-    {
-      "package": "mesa",
-      "architecture": "riscv64",
-      "entries": 0,
-      "executed_original_records": 0,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 0,
-      "exception_counts": {},
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "mesa/riscv64-commands-and-output.md",
-      "bytes": 7414
-    },
-    {
-      "package": "rtkit",
-      "architecture": "x86_64",
-      "entries": 1,
-      "executed_original_records": 1,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 0,
-      "exception_counts": {},
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "rtkit/x86_64-commands-and-output.md",
-      "bytes": 1381
-    },
-    {
-      "package": "rtkit",
-      "architecture": "riscv64",
-      "entries": 1,
-      "executed_original_records": 1,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 0,
-      "exception_counts": {},
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "rtkit/riscv64-commands-and-output.md",
-      "bytes": 1382
-    },
-    {
-      "package": "pipewire",
-      "architecture": "x86_64",
-      "entries": 59,
-      "executed_original_records": 23,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 36,
-      "exception_counts": {
-        "BLOCKED_ENVIRONMENT": 36,
-        "FAIL": 1
-      },
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "pipewire/x86_64-commands-and-output.md",
-      "bytes": 46546
-    },
-    {
-      "package": "pipewire",
-      "architecture": "riscv64",
-      "entries": 59,
-      "executed_original_records": 23,
-      "attempted_hardware_probes": 0,
-      "not_executed_with_reason": 36,
-      "exception_counts": {
-        "BLOCKED_ENVIRONMENT": 36,
-        "FAIL": 1
-      },
-      "all_exception_commands_and_available_output_in_architecture_log": true,
-      "document": "pipewire/riscv64-commands-and-output.md",
-      "bytes": 46094
-    }
-  ],
-  "readme_style": "User-edited systemd README; per-entry tests reside in the architecture command/output documents.",
-  "final_state_coverage": [
-    {
-      "package": "systemd",
-      "architecture": "x86_64",
-      "entries": 810,
-      "counts": {
-        "BLOCKED_ENVIRONMENT": 399,
-        "BLOCKED_MANUAL": 16,
-        "PASS": 356,
-        "BLOCKED_HARDWARE": 1,
-        "SKIP_UPSTREAM": 19,
-        "PASS_WITH_UPSTREAM_SKIPS": 19
-      },
-      "recorded_process_outputs": 394,
-      "not_executed": 416,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "systemd",
-      "architecture": "riscv64",
-      "entries": 810,
-      "counts": {
-        "BLOCKED_ENVIRONMENT": 399,
-        "BLOCKED_MANUAL": 16,
-        "PASS": 356,
-        "BLOCKED_HARDWARE": 1,
-        "SKIP_UPSTREAM": 19,
-        "PASS_WITH_UPSTREAM_SKIPS": 19
-      },
-      "recorded_process_outputs": 394,
-      "not_executed": 416,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "dbus",
-      "architecture": "x86_64",
-      "entries": 65,
-      "counts": {
-        "PASS_WITH_UPSTREAM_SKIPS": 14,
-        "SKIP_UPSTREAM": 6,
-        "PASS": 44,
-        "BLOCKED_MANUAL": 1
-      },
-      "recorded_process_outputs": 64,
-      "not_executed": 1,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "dbus",
-      "architecture": "riscv64",
-      "entries": 65,
-      "counts": {
-        "PASS_WITH_UPSTREAM_SKIPS": 14,
-        "SKIP_UPSTREAM": 6,
-        "PASS": 43,
-        "BLOCKED_MANUAL": 1,
-        "FAIL": 1
-      },
-      "recorded_process_outputs": 64,
-      "not_executed": 1,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "libdrm",
-      "architecture": "x86_64",
-      "entries": 19,
-      "counts": {
-        "BLOCKED_HARDWARE": 15,
-        "PASS": 3,
-        "BLOCKED_MANUAL": 1
-      },
-      "recorded_process_outputs": 4,
-      "not_executed": 15,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "libdrm",
-      "architecture": "riscv64",
-      "entries": 19,
-      "counts": {
-        "BLOCKED_HARDWARE": 15,
-        "PASS": 3,
-        "BLOCKED_MANUAL": 1
-      },
-      "recorded_process_outputs": 4,
-      "not_executed": 15,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "mesa",
-      "architecture": "x86_64",
-      "entries": 9,
-      "counts": {
-        "BLOCKED_HARDWARE": 9
-      },
-      "recorded_process_outputs": 0,
-      "not_executed": 9,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "mesa",
-      "architecture": "riscv64",
-      "entries": 0,
-      "counts": {},
-      "recorded_process_outputs": 0,
-      "not_executed": 0,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "rtkit",
-      "architecture": "x86_64",
-      "entries": 1,
-      "counts": {
-        "PASS": 1
-      },
-      "recorded_process_outputs": 1,
-      "not_executed": 0,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "rtkit",
-      "architecture": "riscv64",
-      "entries": 1,
-      "counts": {
-        "PASS": 1
-      },
-      "recorded_process_outputs": 1,
-      "not_executed": 0,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "pipewire",
-      "architecture": "x86_64",
-      "entries": 59,
-      "counts": {
-        "PASS": 22,
-        "BLOCKED_ENVIRONMENT": 36,
-        "FAIL": 1
-      },
-      "recorded_process_outputs": 23,
-      "not_executed": 36,
-      "original_complete_log_preserved": true
-    },
-    {
-      "package": "pipewire",
-      "architecture": "riscv64",
-      "entries": 59,
-      "counts": {
-        "PASS": 22,
-        "BLOCKED_ENVIRONMENT": 36,
-        "FAIL": 1
-      },
-      "recorded_process_outputs": 23,
-      "not_executed": 36,
-      "original_complete_log_preserved": true
-    }
-  ],
-  "architecture_document_context": [
-    {
-      "package": "systemd",
-      "architecture": "x86_64",
-      "recorded_test_machine": {
-        "Architecture": "x86_64",
-        "Test container": "openRuyi Creek",
-        "Host": "Fedora Linux 44 (Workstation Edition)",
-        "Platform": "VMware20,1",
-        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
-        "Podman": "5.8.9",
-        "Firmware": "VMW201.00V.21805430.B64.2305221830"
-      },
-      "execution_UID_counts": {
-        "0": 393,
-        "2000": 1
-      }
-    },
-    {
-      "package": "systemd",
-      "architecture": "riscv64",
-      "recorded_test_machine": {
-        "Architecture": "riscv64",
-        "Test container": "openRuyi Creek",
-        "Host": "openRuyi Creek",
-        "Platform": "SpacemiT K3 Pico-ITX",
-        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
-        "Podman": "5.8.2",
-        "Firmware": "2022.10-g1f3cd97b"
-      },
-      "execution_UID_counts": {
-        "0": 393,
-        "2000": 1
-      }
-    },
-    {
-      "package": "dbus",
-      "architecture": "x86_64",
-      "recorded_test_machine": {
-        "Architecture": "x86_64",
-        "Test container": "openRuyi Creek",
-        "Host": "Fedora Linux 44 (Workstation Edition)",
-        "Platform": "VMware20,1",
-        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
-        "Podman": "5.8.9",
-        "Firmware": "VMW201.00V.21805430.B64.2305221830"
-      },
-      "execution_UID_counts": {
-        "2000": 62,
-        "0": 2
-      }
-    },
-    {
-      "package": "dbus",
-      "architecture": "riscv64",
-      "recorded_test_machine": {
-        "Architecture": "riscv64",
-        "Test container": "openRuyi Creek",
-        "Host": "openRuyi Creek",
-        "Platform": "SpacemiT K3 Pico-ITX",
-        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
-        "Podman": "5.8.2",
-        "Firmware": "2022.10-g1f3cd97b"
-      },
-      "execution_UID_counts": {
-        "2000": 62,
-        "0": 2
-      }
-    },
-    {
-      "package": "libdrm",
-      "architecture": "x86_64",
-      "recorded_test_machine": {
-        "Architecture": "x86_64",
-        "Test container": "openRuyi Creek",
-        "Host": "Fedora Linux 44 (Workstation Edition)",
-        "Platform": "VMware20,1",
-        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
-        "Podman": "5.8.9",
-        "Firmware": "VMW201.00V.21805430.B64.2305221830"
-      },
-      "execution_UID_counts": {
-        "0": 4
-      }
-    },
-    {
-      "package": "libdrm",
-      "architecture": "riscv64",
-      "recorded_test_machine": {
-        "Architecture": "riscv64",
-        "Test container": "openRuyi Creek",
-        "Host": "openRuyi Creek",
-        "Platform": "SpacemiT K3 Pico-ITX",
-        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
-        "Podman": "5.8.2",
-        "Firmware": "2022.10-g1f3cd97b"
-      },
-      "execution_UID_counts": {
-        "0": 4
-      }
-    },
-    {
-      "package": "mesa",
-      "architecture": "x86_64",
-      "recorded_test_machine": {
-        "Architecture": "x86_64",
-        "Test container": "openRuyi Creek",
-        "Host": "Fedora Linux 44 (Workstation Edition)",
-        "Platform": "VMware20,1",
-        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
-        "Podman": "5.8.9",
-        "Firmware": "VMW201.00V.21805430.B64.2305221830"
-      },
-      "execution_UID_counts": {}
-    },
-    {
-      "package": "mesa",
-      "architecture": "riscv64",
-      "recorded_test_machine": {
-        "Architecture": "riscv64",
-        "Test container": "openRuyi Creek",
-        "Host": "openRuyi Creek",
-        "Platform": "SpacemiT K3 Pico-ITX",
-        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
-        "Podman": "5.8.2",
-        "Firmware": "2022.10-g1f3cd97b"
-      },
-      "execution_UID_counts": {}
-    },
-    {
-      "package": "rtkit",
-      "architecture": "x86_64",
-      "recorded_test_machine": {
-        "Architecture": "x86_64",
-        "Test container": "openRuyi Creek",
-        "Host": "Fedora Linux 44 (Workstation Edition)",
-        "Platform": "VMware20,1",
-        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
-        "Podman": "5.8.9",
-        "Firmware": "VMW201.00V.21805430.B64.2305221830"
-      },
-      "execution_UID_counts": {}
-    },
-    {
-      "package": "rtkit",
-      "architecture": "riscv64",
-      "recorded_test_machine": {
-        "Architecture": "riscv64",
-        "Test container": "openRuyi Creek",
-        "Host": "openRuyi Creek",
-        "Platform": "SpacemiT K3 Pico-ITX",
-        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
-        "Podman": "5.8.2",
-        "Firmware": "2022.10-g1f3cd97b"
-      },
-      "execution_UID_counts": {}
-    },
-    {
-      "package": "pipewire",
-      "architecture": "x86_64",
-      "recorded_test_machine": {
-        "Architecture": "x86_64",
-        "Test container": "openRuyi Creek",
-        "Host": "Fedora Linux 44 (Workstation Edition)",
-        "Platform": "VMware20,1",
-        "Kernel": "Linux fedora 7.3.6-200.fc44.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 20:01:19 UTC 2026 x86_64 GNU/Linux",
-        "Podman": "5.8.9",
-        "Firmware": "VMW201.00V.21805430.B64.2305221830"
-      },
-      "execution_UID_counts": {
-        "2000": 23
-      }
-    },
-    {
-      "package": "pipewire",
-      "architecture": "riscv64",
-      "recorded_test_machine": {
-        "Architecture": "riscv64",
-        "Test container": "openRuyi Creek",
-        "Host": "openRuyi Creek",
-        "Platform": "SpacemiT K3 Pico-ITX",
-        "Kernel": "Linux openruyi 7.3.4-2.0_561.1.or #1 SMP PREEMPT_DYNAMIC Wed Nov 11 12:08:11 UTC 2026 riscv64 GNU/Linux",
-        "Podman": "5.8.2",
-        "Firmware": "2022.10-g1f3cd97b"
-      },
-      "execution_UID_counts": {
-        "2000": 23
-      }
-    }
-  ],
-  "command_document_style": "The user-edited systemd RISC-V command/output document; complete result coverage and command/output records retained."
+  ]
 }

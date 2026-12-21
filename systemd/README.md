@@ -2856,4 +2856,4 @@ The [optional script and log appendix](appendix.md) provides the actual saved fi
 
 ## Source binding
 
-- Existing PR: [2003](https://github.com/openRuyi-Project/openRuyi/pull/2003).
+[PR #2003](https://github.com/openRuyi-Project/openRuyi/pull/2003) · [Package source](https://github.com/berial23/openRuyi/tree/ae67239371cdd010bb151537708911c22328df61/SPECS/systemd) · [Source identity](../artifacts/systemd/source.json)

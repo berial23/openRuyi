@@ -287,15 +287,7 @@ built with GNU 16.2.0 for Linux riscv64
 
 </details>
 
-**Recorded OBS unresolvable:** Current RISC-V CPU and ROCm flavor jobs are unresolvable: libomp23-devel or libomp22-devel needs libpython3.14.so.1.0()(64bit), which the configured repository does not provide.
-
-```text
-nothing provides libpython3.14.so.1.0()(64bit) needed by libomp23-devel
-```
-
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/build-failures/llama-cpp/riscv64/OFF/diagnosis.json).
-
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/architectures/riscv64/native-builds/riscv64/llama-cpp/OFF/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/llama-cpp/llama-cpp/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -2936,15 +2928,7 @@ Exit: 0.
 
 </details>
 
-**Recorded OBS unresolvable:** Current RISC-V CPU and ROCm flavor jobs are unresolvable: libomp23-devel or libomp22-devel needs libpython3.14.so.1.0()(64bit), which the configured repository does not provide.
-
-```text
-nothing provides libpython3.14.so.1.0()(64bit) needed by libomp23-devel
-```
-
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/build-failures/llama-cpp/riscv64/ON/diagnosis.json).
-
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/architectures/riscv64/native-builds/riscv64/llama-cpp/ON/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/llama-cpp/llama-cpp/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 

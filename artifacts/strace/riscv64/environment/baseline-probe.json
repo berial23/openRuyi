@@ -1,0 +1,77 @@
+{
+  "os_release": {
+    "command": [
+      "cat",
+      "/etc/os-release"
+    ],
+    "exit_code": 0,
+    "stdout": "NAME=\"openRuyi\"\nPRETTY_NAME=\"openRuyi Creek\"\nID=\"openruyi\"\nID_LIKE=\"openruyi\"\nLOGO=\"openRuyi\"\nVERSION_ID=\"Creek\"\n",
+    "stderr": ""
+  },
+  "arch": {
+    "command": [
+      "rpm",
+      "--eval",
+      "%{_arch}"
+    ],
+    "exit_code": 0,
+    "stdout": "riscv64\n",
+    "stderr": ""
+  },
+  "rpmdb": {
+    "command": [
+      "rpm",
+      "--eval",
+      "%{_dbpath} %{_db_backend}"
+    ],
+    "exit_code": 0,
+    "stdout": "/var/lib/rpm ndb\n",
+    "stderr": ""
+  },
+  "packages": {
+    "command": [
+      "rpm",
+      "-qa",
+      "--qf",
+      "%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}\n"
+    ],
+    "exit_code": 0,
+    "stdout": "python-unversioned-command 0:3.14.9-14.2.or.noarch\ngpgme 0:2.3.1-8.1.or.riscv64\nopenssl 0:4.1.0-22.1.or.riscv64\njitterentropy 0:3.6.3-3.31.or.riscv64\nlibgomp 0:16.2.0-16.3.or.riscv64\nnpth 0:1.8-5.2.or.riscv64\nlibarchive 0:3.8.9-9.4.or.riscv64\npublicsuffix-list 0:20260701-6.9.or.riscv64\nopenruyi-repos 0:4-6.2.or.riscv64\ncurl 0:8.23.0-14.1.or.riscv64\nlibblkid 0:2.42.4-17.2.or.riscv64\nlibsmartcols 0:2.42.4-17.2.or.riscv64\nlibuuid 0:2.42.4-17.2.or.riscv64\ngnupg 0:2.5.24-17.2.or.riscv64\nlibmount 0:2.42.4-17.2.or.riscv64\ntzdata 0:2026f-10.1.or.riscv64\nglib 0:2.87.1-17.1.or.riscv64\nopenssl-3 0:3.6.5-2.1.or.riscv64\nzchunk 0:1.5.3-5.41.or.riscv64\ngpg-pubkey 0:0ecf7bb14ffa0e0f280c91833db57260939a6f60-6a59e7fe.(none)\nnghttp2 0:1.69.0-8.13.or.riscv64\npython-pip-wheel 0:26.2.2-11.2.or.noarch\nlibrepo 0:1.21.1-7.4.or.riscv64\nopenruyi-release 0:2-11.8.or.riscv64\nsetup 0:2.15-11.22.or.noarch\nlibstdc++ 0:16.2.0-16.3.or.riscv64\nlibgpg-error 0:1.61-6.2.or.riscv64\nlibdnf5-cli 0:5.4.2.0-13.1.or.riscv64\nlibdnf5 0:5.4.2.0-13.1.or.riscv64\ndnf5 0:5.4.2.0-13.1.or.riscv64\nglibc-locale-base 0:2.44+git20261107.c5c6fc6f449d-26.3.or.riscv64\nglibc 0:2.44+git20261107.c5c6fc6f449d-26.3.or.riscv64\nlibgcc-s 0:16.2.0-16.3.or.riscv64\nzlib-ng-compat 0:2.3.3-10.10.or.riscv64\nexpat 0:2.11.0-16.1.or.riscv64\ngpg-pubkey 0:51101b1408f35f75be9c12807447da4c8d2e5d3a-6a5041a5.(none)\npython3 0:3.14.9-14.2.or.riscv64\nrpm 0:6.0.1-20.3.or.riscv64\npopt 0:1.19-5.2.or.riscv64\nlibassuan 0:3.0.2-6.2.or.riscv64\nfmt 0:12.1.0-7.10.or.riscv64\ngmp 0:6.3.0-3.36.or.riscv64\nbash 0:5.3.3-9.3.or.riscv64\nbzip2 0:1.0.8-3.28.or.riscv64\nzstd 0:1.5.7-5.5.or.riscv64\nmpdecimal 0:4.0.1-5.2.or.riscv64\nlibsolv 0:0.7.37-10.19.or.riscv64\nrpm-config-openruyi 0:20251216-41.1.or.noarch\npcre2 0:10.49-15.2.or.riscv64\nxz 0:5.8.4-7.3.or.riscv64\nlibunistring 0:1.4.2-6.9.or.riscv64\nlibidn2 0:2.3.8-6.7.or.riscv64\nsystemd-libs 0:261.1-25.2.or.riscv64\nsqlite 0:3.54.1-11.2.or.riscv64\nnettle 0:3.10.2-3.27.or.riscv64\nlibgcrypt 0:1.12.4-5.2.or.riscv64\nattr 0:2.6.0-9.2.or.riscv64\nacl 0:2.3.2-10.9.or.riscv64\njson-c 0:0.19-8.1.or.riscv64\nlibcap 0:2.76-5.29.or.riscv64\nlibeconf 0:0.7.8-4.40.or.riscv64\nlibffi 0:3.8.0-8.3.or.riscv64\nlibtasn1 0:4.21.0-6.12.or.riscv64\np11-kit 0:0.26.5-10.7.or.riscv64\ngnutls-libs 0:3.8.13-11.18.or.riscv64\nsed 0:4.9-3.27.or.riscv64\nsdbus-cpp 0:2.1.0-4.28.or.riscv64\nlibpsl 0:0.21.5-4.57.or.riscv64\nfindutils 0:4.10.0-3.29.or.riscv64\nlz4 0:1.10.0-8.8.or.riscv64\nncurses 0:6.5-9.5.or.riscv64\nreadline 0:8.3-5.6.or.riscv64\nlibxml2 0:2.14.5-8.14.or.riscv64\nlibselinux 0:3.10-8.14.or.riscv64\npython3-libs 0:3.14.9-14.2.or.riscv64\nfilesystem 0:3.18-16.10.or.riscv64\ncoreutils 0:9.11-13.10.or.riscv64\ngrep 0:3.12-3.21.or.riscv64\nca-certificates 0:20251015-3.34.or.riscv64\nca-certificates-mozilla 0:2.92-6.2.or.riscv64\nlua 0:5.4.8-6.12.or.riscv64\npinentry 0:1.3.2-5.10.or.riscv64\ngdbm-libs 0:1.26-4.30.or.riscv64\nlibksba 0:1.8.1-6.2.or.riscv64\n",
+    "stderr": ""
+  },
+  "required": {
+    "command": [
+      "rpm",
+      "-q",
+      "setup",
+      "filesystem",
+      "bash",
+      "rpm",
+      "dnf5",
+      "python3"
+    ],
+    "exit_code": 0,
+    "stdout": "setup-2.15-11.22.or.noarch\nfilesystem-3.18-16.10.or.riscv64\nbash-5.3.3-9.3.or.riscv64\nrpm-6.0.1-20.3.or.riscv64\ndnf5-5.4.2.0-13.1.or.riscv64\npython3-3.14.9-14.2.or.riscv64\n",
+    "stderr": ""
+  },
+  "bin_sh": {
+    "command": [
+      "rpm",
+      "-q",
+      "--whatprovides",
+      "/bin/sh"
+    ],
+    "exit_code": 0,
+    "stdout": "bash-5.3.3-9.3.or.riscv64\n",
+    "stderr": ""
+  },
+  "dnf_check": {
+    "command": [
+      "dnf",
+      "check"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+}

@@ -8,10 +8,10 @@ Add `%bcond tests 0` to make upstream test installation optional for mariadb 11.
 
 | Architecture | Tests | Build | Install / file check / smoke | Installed test outcome |
 |---|---|---|---|---|
-| x86_64 | OFF | FAILED | NOT RUN | NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0. |
-| x86_64 | ON | FAILED | NOT RUN | NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0. |
-| riscv64 | OFF | FAILED | NOT RUN | NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0. |
-| riscv64 | ON | FAILED | NOT RUN | NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0. |
+| x86_64 | OFF | FAILED | NOT RUN | NOT RUN |
+| x86_64 | ON | FAILED | NOT RUN | NOT RUN |
+| riscv64 | OFF | FAILED | NOT RUN | NOT RUN |
+| riscv64 | ON | FAILED | NOT RUN | NOT RUN |
 
 <a id="findings"></a>
 
@@ -41,31 +41,31 @@ No matching RPMs were produced; installed-file checks were not run on either arc
 ## Build, installation and smoke commands
 
 <details>
-<summary>Recorded installation and smoke commands for all four configurations</summary>
+<summary>Build and installation status by configuration</summary>
 
 <a id="x86_64-off"></a>
 
 ### x86_64 tests OFF
 
-No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
+The build failed during CTest. Installation and smoke checks did not run.
 
 <a id="x86_64-on"></a>
 
 ### x86_64 tests ON
 
-No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
+The build failed during CTest. Installation and smoke checks did not run.
 
 <a id="riscv64-off"></a>
 
 ### riscv64 tests OFF
 
-No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
+The build failed during CTest. Installation and smoke checks did not run.
 
 <a id="riscv64-on"></a>
 
 ### riscv64 tests ON
 
-No installation command was executed for this profile. NOT RUN — All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
+The build failed during CTest. Installation and smoke checks did not run.
 
 </details>
 
@@ -73,28 +73,15 @@ No installation command was executed for this profile. NOT RUN — All four curr
 
 ## Installed-test commands and results
 
-- **x86_64:** [every command, argument and output](x86_64-commands-and-output.md).
-- **riscv64:** [every command, argument and output](riscv64-commands-and-output.md).
-
-The per-entry prerequisites and skip output are retained in the linked logs.
+- **x86_64:** [CTest output and build diagnostics](x86_64-commands-and-output.md).
+- **riscv64:** [CTest output and build diagnostics](riscv64-commands-and-output.md).
 
 ## Saved scripts and logs
 
-[Actual scripts, configuration, complete original logs and input identities](appendix.md).
+[Build logs, input identities and upstream SPEC comparison](appendix.md).
 
 <a id="source-and-artifacts"></a>
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "c9bf19465587043c6c251b1404ddef9bdd703203",
-  "currenttree": "0dc3102eb0b21d7a7c83c3c71255b70610dd7da1",
-  "testedhead": "22ea4bb76f3784e689a143894d75f47f931c98c0",
-  "testedtree": "0dc3102eb0b21d7a7c83c3c71255b70610dd7da1",
-  "spec_sha256": "c6ee9d3de8e2641d3fbe414b096ada1ec25a371a70751fff1b365aaa93a0fd0c",
-  "input_equivalent": true
-}
-```
-
+[PR #2183](https://github.com/openRuyi-Project/openRuyi/pull/2183) · [Package source](https://github.com/berial23/openRuyi/tree/c9bf19465587043c6c251b1404ddef9bdd703203/SPECS/mariadb) · [Source identity](../artifacts/mariadb/source.json)

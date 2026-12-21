@@ -259,15 +259,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "b0d75ed82b807c856c2447cd18df680e67c35bf3",
-  "currenttree": "2a910581d76e5e906958ecc835fe18f848bdadb8",
-  "testedhead": "01b4981771fffddd4e0a425ac3bd85d4d098ec20",
-  "testedtree": "2a910581d76e5e906958ecc835fe18f848bdadb8",
-  "spec_sha256": "392730cf39cc85e7d32c3e886b28fbaec76c0c77bedcca9b2c371b169609fc4f",
-  "input_equivalent": true
-}
-```
-
+[PR #2177](https://github.com/openRuyi-Project/openRuyi/pull/2177) · [Package source](https://github.com/berial23/openRuyi/tree/e994d98b09c3babc0df5e598704f90ab79efde9e/SPECS/kpipewire) · [Source identity](../artifacts/kpipewire/source.json)

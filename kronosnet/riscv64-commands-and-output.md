@@ -311,7 +311,7 @@ libknet load OK
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/kronosnet/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/kronosnet/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -5603,7 +5603,7 @@ FOE: knet_handle_crypto_set_config(knet_h[i], &knet_handle_crypto_cfg, 1)
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/kronosnet/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/kronosnet/riscv64/ON/manifest.json).
 
 ## tests ON — passed entries
 

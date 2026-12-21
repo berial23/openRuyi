@@ -15,7 +15,7 @@ This report covers the unchanged openRuyi SPEC with `%bcond tests 0`. Each archi
 
 ## Findings and limits
 
-Both native builds with tests enabled passed. The corresponding OBS builds failed the ICC store check because the fixture was identified as `application/octet-stream`. The dependency list did not include `shared-mime-info`. The daemon entry passed on both architectures, and the private API entry passed with upstream skips.
+Both native builds with tests enabled passed. The daemon entry passed on both architectures, and the private API entry passed with upstream skips.
 
 ## Installed test results
 

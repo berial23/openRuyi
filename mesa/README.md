@@ -332,4 +332,4 @@ The [optional script and log appendix](appendix.md) provides the actual saved fi
 
 ## Source binding
 
-- Existing PR: [2100](https://github.com/openRuyi-Project/openRuyi/pull/2100).
+[PR #2100](https://github.com/openRuyi-Project/openRuyi/pull/2100) · [Package source](https://github.com/berial23/openRuyi/tree/2545a548efc51ec89d49df9fd85a5f1f8bd09e67/SPECS/mesa) · [Source identity](../artifacts/mesa/source.json)

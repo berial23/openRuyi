@@ -340,7 +340,7 @@ library load OK
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/builds/libsoup/x86_64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/libsoup/x86_64/OFF/manifest.json).
 
 <a id="x86_64-on"></a>
 
@@ -2771,7 +2771,7 @@ ok 68 /websocket/direct/bad-length-unmasked
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/builds/libsoup/x86_64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/libsoup/x86_64/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 

@@ -339,15 +339,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "71216028738d1b11e2fdb9b01bd37569955209fe",
-  "currenttree": "1361cd0b9fea184ec9591356a1ca2498fd473e2c",
-  "testedhead": "4ec427efa83634cb62a0ef2333d3243857778920",
-  "testedtree": "1361cd0b9fea184ec9591356a1ca2498fd473e2c",
-  "spec_sha256": "124494ff41e00e7826bfe684ee71d7ce871712b2e390351b060591e0dc82143d",
-  "input_equivalent": true
-}
-```
-
+[PR #2181](https://github.com/openRuyi-Project/openRuyi/pull/2181) · [Package source](https://github.com/berial23/openRuyi/tree/71216028738d1b11e2fdb9b01bd37569955209fe/SPECS/gimp) · [Source identity](../artifacts/gimp/source.json)

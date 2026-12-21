@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for libqb 2.0.9
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -280,15 +280,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "7cb31aec47d8715fd15f1c5e1b2749202d92a7e4",
-  "currenttree": "b3febbd273deaa4ca8cbcc78c14929615be39b37",
-  "testedhead": "6d4915a2b94b8e5f3b7b7fab3c6680ab6d9d8a8a",
-  "testedtree": "b3febbd273deaa4ca8cbcc78c14929615be39b37",
-  "spec_sha256": "7732bc5337437c59e98fbdcb6df5bc74e2ec5bef1a2f17c96052804154c8e25b",
-  "input_equivalent": true
-}
-```
-
+[PR #2166](https://github.com/openRuyi-Project/openRuyi/pull/2166) · [Package source](https://github.com/berial23/openRuyi/tree/4dbf2f027e83bc7ed4f56aff5182f487f70c8dd2/SPECS/libqb) · [Source identity](../artifacts/libqb/source.json)

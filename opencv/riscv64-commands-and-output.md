@@ -354,7 +354,7 @@ OpenCV core load OK
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/opencv/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/opencv/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -2486,7 +2486,7 @@ Expected: true
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/opencv/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/opencv/riscv64/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 

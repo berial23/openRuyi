@@ -347,7 +347,7 @@ Exit: 0.
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-dbus-python/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -1277,34 +1277,7 @@ ok 1 - <unittest.runner.TextTestResult run=1 errors=0 failures=0> (tap module no
 
 </details>
 
-**Recorded OBS failed:** Version 1.5.1 installs test helpers beneath Python sitearch/dbus/installed-tests/test, while the conditional %files list still requires /usr/libexec/installed-tests/dbus-python. Both ON builds fail RPM file-list processing.
-
-```text
-[  111s] ++ jobs -p
-[  111s] + exit 0
-[  111s] Processing files: python-dbus-python-1.5.1-1.1.nor.it20261201on.riscv64
-[  111s] error: Directory not found: /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/libexec/installed-tests
-[  111s] error: Directory not found: /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/libexec/installed-tests/dbus-python
-[  111s] Executing(%doc): /usr/bin/bash -e /var/tmp/rpm-tmp.ntMVNk
-[  111s] + umask 022
-[  111s] + cd /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build
-[  111s] + cd python-dbus-python-1.5.1
-[  111s] + DOCDIR=/home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/share/doc/python-dbus-python
-[  111s] + exit 0
-[  111s] Processing files: python-dbus-python-1.5.1-1.1.nor.it20261201on.riscv64
-[  111s] error: Directory not found: /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/libexec/installed-tests
-[  111s] error: Directory not found: /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/libexec/installed-tests/dbus-python
-[  111s] Executing(%doc): /usr/bin/bash -e /var/tmp/rpm-tmp.ntMVNk
-[  111s] + umask 022
-[  111s] + cd /home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build
-[  111s] + cd python-dbus-python-1.5.1
-[  111s] + DOCDIR=/home/abuild/rpmbuild/BUILD/python-dbus-python-1.5.1-build/BUILDROOT/usr/share/doc/python-dbus-python
-[  111s] + export LC_ALL=C.UTF-8
-```
-
-[Current build metadata and diagnosis](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/build-failures/python-dbus-python/riscv64/ON/diagnosis.json).
-
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/repairs/python-dbus-python/validation/builds/python-dbus-python/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/python-dbus-python/riscv64/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 

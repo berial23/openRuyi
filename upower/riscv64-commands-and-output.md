@@ -338,7 +338,7 @@ UPower library load OK
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/upower/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/upower/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -897,7 +897,7 @@ OK
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/upower/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/upower/riscv64/ON/manifest.json).
 
 ## tests ON — passed entries
 

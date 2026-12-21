@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for gdk-pixbuf 
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -1206,15 +1206,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "77835e79a041b309de8b40d9e23e9b2ea29a6c49",
-  "currenttree": "14fe8abdcacfd4c27dac08f730f385d640f16030",
-  "testedhead": "d325b766e009eb24d82716241dadff486cee9b63",
-  "testedtree": "14fe8abdcacfd4c27dac08f730f385d640f16030",
-  "spec_sha256": "be3567fae59525eca73afd167e221f88e6aa8e1deb029504d0a15178013d433c",
-  "input_equivalent": true
-}
-```
-
+[PR #2160](https://github.com/openRuyi-Project/openRuyi/pull/2160) · [Package source](https://github.com/berial23/openRuyi/tree/df61462f1c8bc0557bf19ff5ce85e03c6b336b35/SPECS/gdk-pixbuf) · [Source identity](../artifacts/gdk-pixbuf/source.json)

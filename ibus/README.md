@@ -350,15 +350,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "d25864e0d23b5de9f3cf5823a38ab8fa085750a5",
-  "currenttree": "9526a8484e15a42f7ddf767c6cfb94e26dece942",
-  "testedhead": "ac9a442e9e168d400eac299e397997a1acec9fb9",
-  "testedtree": "9526a8484e15a42f7ddf767c6cfb94e26dece942",
-  "spec_sha256": "7d77209948daef0d78b0f594bac4b2c2cbbfc7b440f378bf0fb0b95e19d586f5",
-  "input_equivalent": true
-}
-```
-
+[PR #2175](https://github.com/openRuyi-Project/openRuyi/pull/2175) · [Package source](https://github.com/berial23/openRuyi/tree/da32986ffa42dccd58eb68b8214c622ba9cebc0a/SPECS/ibus) · [Source identity](../artifacts/ibus/source.json)

@@ -483,7 +483,7 @@ test_clipboard_copy_callback: data transfer in progress, hit <ctrl>+c when paste
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/builds/gimp/x86_64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/gimp/x86_64/OFF/manifest.json).
 
 <a id="x86_64-on"></a>
 
@@ -2358,7 +2358,7 @@ INFO: a stray image seems to have been left around by a plug-in: "[Untitled]"INF
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/builds/gimp/x86_64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/gimp/x86_64/ON/manifest.json).
 
 ## tests OFF — passed entries
 
@@ -2586,19 +2586,19 @@ Subcases:
 ]
 ```
 
-[sphere-default PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-default-0.png)
+[sphere-default PNG](../artifacts/gimp/x86_64/OFF/sphere/sphere-default-0.png)
 
-![sphere-default PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-default-0.png)
+![sphere-default PNG](../artifacts/gimp/x86_64/OFF/sphere/sphere-default-0.png)
 
-[sphere-horizontal PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-horizontal-0.png)
+[sphere-horizontal PNG](../artifacts/gimp/x86_64/OFF/sphere/sphere-horizontal-0.png)
 
-![sphere-horizontal PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-horizontal-0.png)
+![sphere-horizontal PNG](../artifacts/gimp/x86_64/OFF/sphere/sphere-horizontal-0.png)
 
-[sphere-vertical PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-vertical-0.png)
+[sphere-vertical PNG](../artifacts/gimp/x86_64/OFF/sphere/sphere-vertical-0.png)
 
-![sphere-vertical PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/OFF/final-installed-tests/supplements/supplement10/sphere-vertical-0.png)
+![sphere-vertical PNG](../artifacts/gimp/x86_64/OFF/sphere/sphere-vertical-0.png)
 
-[PNG validation script](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/OFF/final-installed-tests/image-verification/verify-png.py) · [PNG and visual verification results](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/OFF/final-installed-tests/image-verification/results.json) · [Current commit input equality](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/OFF/final-installed-tests/image-verification/current-input-equality.json).
+[PNG validation script](../artifacts/gimp/x86_64/OFF/sphere/verify-png.py) · [PNG and visual verification results](../artifacts/gimp/x86_64/OFF/sphere/results.json) · [Current commit input equality](../artifacts/gimp/x86_64/OFF/sphere/current-input-equality.json).
 
 </details>
 
@@ -7114,19 +7114,19 @@ Subcases:
 ]
 ```
 
-[sphere-default PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-default-0.png)
+[sphere-default PNG](../artifacts/gimp/x86_64/ON/sphere/sphere-default-0.png)
 
-![sphere-default PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-default-0.png)
+![sphere-default PNG](../artifacts/gimp/x86_64/ON/sphere/sphere-default-0.png)
 
-[sphere-horizontal PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-horizontal-0.png)
+[sphere-horizontal PNG](../artifacts/gimp/x86_64/ON/sphere/sphere-horizontal-0.png)
 
-![sphere-horizontal PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-horizontal-0.png)
+![sphere-horizontal PNG](../artifacts/gimp/x86_64/ON/sphere/sphere-horizontal-0.png)
 
-[sphere-vertical PNG](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-vertical-0.png)
+[sphere-vertical PNG](../artifacts/gimp/x86_64/ON/sphere/sphere-vertical-0.png)
 
-![sphere-vertical PNG](https://raw.githubusercontent.com/berial23/openRuyi/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/ON/final-installed-tests/supplements/supplement10/sphere-vertical-0.png)
+![sphere-vertical PNG](../artifacts/gimp/x86_64/ON/sphere/sphere-vertical-0.png)
 
-[PNG validation script](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/ON/final-installed-tests/image-verification/verify-png.py) · [PNG and visual verification results](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/ON/final-installed-tests/image-verification/results.json) · [Current commit input equality](https://github.com/berial23/openRuyi/blob/7c0cfa17d3943b698ca213d91c3ddd622631b6ba/artifacts/gimp-final-validation/architectures/x86_64/results/x86_64/gimp/ON/final-installed-tests/image-verification/current-input-equality.json).
+[PNG validation script](../artifacts/gimp/x86_64/ON/sphere/verify-png.py) · [PNG and visual verification results](../artifacts/gimp/x86_64/ON/sphere/results.json) · [Current commit input equality](../artifacts/gimp/x86_64/ON/sphere/current-input-equality.json).
 
 </details>
 

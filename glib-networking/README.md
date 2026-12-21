@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for glib-networ
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -402,15 +402,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "cb5db0a2968b84442f7d91f346f9be20ee547f65",
-  "currenttree": "660b2823b02488fa402f296039f8fd2b8568cac9",
-  "testedhead": "35989da30c2ec04755951f4fd799422e8ae87d41",
-  "testedtree": "660b2823b02488fa402f296039f8fd2b8568cac9",
-  "spec_sha256": "599ebb2eef09150202e824229b5b1519c55872e8c20eaab2e1e305cb4bc4e959",
-  "input_equivalent": true
-}
-```
-
+[PR #2162](https://github.com/openRuyi-Project/openRuyi/pull/2162) · [Package source](https://github.com/berial23/openRuyi/tree/dbedbc1bc903a36dbdbdd637afd031931ea1a843/SPECS/glib-networking) · [Source identity](../artifacts/glib-networking/source.json)

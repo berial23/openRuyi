@@ -359,7 +359,7 @@ IBus 1.5.35
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/ibus/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/ibus/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -1300,7 +1300,7 @@ ok 2 /ibus-compose/C.UTF-8:: # SKIP Your locale uses en_US compose table.
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/672ebd92633154b399432a714269d5a0ed00c782/artifacts/pr-ready-remaining-20261218/builds/ibus/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/ibus/riscv64/ON/manifest.json).
 
 ## tests ON — skipped, prerequisite-limited and failed entries
 

@@ -352,7 +352,7 @@ signon Qt6 library load OK
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/builds/signon/riscv64/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/signon/riscv64/OFF/manifest.json).
 
 <a id="riscv64-on"></a>
 
@@ -1270,7 +1270,7 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 12258ms
 
 </details>
 
-[Build/source/RPM identity manifest](https://github.com/berial23/openRuyi/blob/1beb4895c2bbeafb83c872aa8330ac07c8b64db9/artifacts/pr-ready-10-20261218/builds/signon/riscv64-tests-on/manifest.json).
+[Build/source/RPM identity manifest](../artifacts/signon/riscv64/ON/manifest.json).
 
 ## tests ON — passed entries
 

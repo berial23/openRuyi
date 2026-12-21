@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for libsoup 3.7
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -426,15 +426,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "2f40a298114467fb389431298dfa83410f0ad85e",
-  "currenttree": "085d32d19145b4afcec21bccf335e39181ce116b",
-  "testedhead": "9aeeb48c79fe6dffcddfcec3decfc33ff6814c14",
-  "testedtree": "085d32d19145b4afcec21bccf335e39181ce116b",
-  "spec_sha256": "e7cbe7dc79cccbb08e9aa159279c1a7293ec60bbfaa04adec972b0e41515964b",
-  "input_equivalent": true
-}
-```
-
+[PR #2167](https://github.com/openRuyi-Project/openRuyi/pull/2167) · [Package source](https://github.com/berial23/openRuyi/tree/f77c58df08e46b4271d9b585a0fc8e5edb49c3ad/SPECS/libsoup) · [Source identity](../artifacts/libsoup/source.json)

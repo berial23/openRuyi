@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for upower 1.91
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -270,15 +270,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "90e7c5eb8bd1d7454d37e954f6d06f131e97730b",
-  "currenttree": "88298a4d053b20e908c957999cdb6b75012d5c76",
-  "testedhead": "fe01f24e97be243f87ba4e06c9e9554644590068",
-  "testedtree": "88298a4d053b20e908c957999cdb6b75012d5c76",
-  "spec_sha256": "462f7da56c7f4ccc59ddac98f322e38fa3afd8c85d2fd0e451286d34c2f4891d",
-  "input_equivalent": true
-}
-```
-
+[PR #2174](https://github.com/openRuyi-Project/openRuyi/pull/2174) · [Package source](https://github.com/berial23/openRuyi/tree/758d83cf5a0acf4e7f869562e37501aa0616e36b/SPECS/upower) · [Source identity](../artifacts/upower/source.json)

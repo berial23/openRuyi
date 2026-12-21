@@ -280,15 +280,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "092c1eb4269d8b9221901411dc0046888b2e024a",
-  "currenttree": "295c12c0ec813ef60a366f42a7b8e23956044957",
-  "testedhead": "aee01238c37675edf7197622c96e9a78eb76ac8c",
-  "testedtree": "295c12c0ec813ef60a366f42a7b8e23956044957",
-  "spec_sha256": "6cd1c04ebfc3bb47b1257ca50a8dcec9825f58c7576116846aca1068e5101868",
-  "input_equivalent": true
-}
-```
-
+[PR #2178](https://github.com/openRuyi-Project/openRuyi/pull/2178) · [Package source](https://github.com/berial23/openRuyi/tree/ac8b981fea16998fc554d77b05add250e8f7e2e2/SPECS/opencv) · [Source identity](../artifacts/opencv/source.json)

@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for json-glib 1
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -312,15 +312,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "8d741672565974f32c1829506758d4d6971ed61b",
-  "currenttree": "a81b0878f5b5128e8a6c9556af615159d36ea00d",
-  "testedhead": "594c15259ada66226ac2e4d7b46e0b44cda21c72",
-  "testedtree": "a81b0878f5b5128e8a6c9556af615159d36ea00d",
-  "spec_sha256": "28ce6c5e22981d29814f55cfc96a8d8ce6a255b8ba333986967dd1ed5b0c8a2c",
-  "input_equivalent": true
-}
-```
-
+[PR #2165](https://github.com/openRuyi-Project/openRuyi/pull/2165) · [Package source](https://github.com/berial23/openRuyi/tree/ea12b91f342f067398565ee5ba703681f90fadbc/SPECS/json-glib) · [Source identity](../artifacts/json-glib/source.json)

@@ -17,7 +17,7 @@ Add `%bcond tests 0` to make upstream test installation optional for signon 8.61
 
 ## Findings and limits
 
-No failure or prerequisite-limited outcome is recorded in the selected completed profiles.
+All installed test entries passed on both architectures.
 
 <a id="environment"></a>
 
@@ -271,15 +271,4 @@ The per-entry prerequisites and skip output are retained in the linked logs.
 
 ## Source binding
 
-```json
-{
-  "currentbase": "68cefa7f59840545a2415866c66c2ff55e86046d",
-  "currenthead": "bcf150bd7d6a28dcdae73e97938d361ee46abec4",
-  "currenttree": "08cb8523b44cd8d13a7d01a8e0df88e3a1927c17",
-  "testedhead": "909fae2b925ab3684695ddef79ff84a1ac471ff5",
-  "testedtree": "08cb8523b44cd8d13a7d01a8e0df88e3a1927c17",
-  "spec_sha256": "febad05a9bb9cd257ce578863956fc116a8c12d71e7d459fde64edb2f4a49699",
-  "input_equivalent": true
-}
-```
-
+[PR #2170](https://github.com/openRuyi-Project/openRuyi/pull/2170) · [Package source](https://github.com/berial23/openRuyi/tree/bbc787102cc02056612f59ec7e1743f53fa83ec3/SPECS/signon) · [Source identity](../artifacts/signon/source.json)
