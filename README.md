@@ -1,5 +1,7 @@
 # Installed-test validation reports
 
+[Installed-test runner and usage guide](installed-test-runner/README.md) · [运行器使用说明](installed-test-runner/README.zh-CN.md) · [Download the runner bundle](https://raw.githubusercontent.com/berial23/openRuyi/test-reports/installed-tests-reviewer-guide-20261214/installed-test-runner/installed-test-runner.tar.gz)
+
 Each package has a main reviewer page with final four-profile results, environments, named files and every command/result. One individual-command document per architecture retains the original detailed arguments, prerequisites and output excerpts. Saved scripts and full raw logs remain directly linked in a simple appendix.
 
 | Package | Version | Reviewer report |

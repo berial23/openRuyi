@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "package": "demo",
+  "cases": [
+    {"name": "smoke", "command": ["sh", "-c", "echo 'installed test runner OK'"]},
+    {"name": "optional", "command": ["sh", "-c", "echo 'optional fixture unavailable'; exit 77"]}
+  ]
+}

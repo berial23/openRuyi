@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "package": "mariadb",
+  "cases": [
+    {
+      "name": "main.select",
+      "command": ["sh", "mariadb.sh", "main.select"],
+      "timeout": 600
+    }
+  ]
+}
