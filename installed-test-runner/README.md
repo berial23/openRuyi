@@ -1,6 +1,6 @@
 # openRuyi installed-test runner
 
-[简体中文](README.zh-CN.md) · [Download the complete bundle](https://raw.githubusercontent.com/berial23/openRuyi/test-reports/installed-tests-reviewer-guide-20261214/installed-test-runner/installed-test-runner.tar.gz) · [Download runner.py](https://raw.githubusercontent.com/berial23/openRuyi/test-reports/installed-tests-reviewer-guide-20261214/installed-test-runner/runner.py) · [SHA-256 checksums](SHA256SUMS)
+[简体中文](README.zh-CN.md) · [Runner self-tests](#self-tests) · [Download the complete bundle](https://raw.githubusercontent.com/berial23/openRuyi/test-reports/installed-tests-reviewer-guide-20261214/installed-test-runner/installed-test-runner.tar.gz) · [Download runner.py](https://raw.githubusercontent.com/berial23/openRuyi/test-reports/installed-tests-reviewer-guide-20261214/installed-test-runner/runner.py) · [SHA-256 checksums](SHA256SUMS)
 
 Run installed tests by package or case name and collect a [JSON report](#results) with per-case logs. The standalone [runner.py](runner.py) needs Python 3.9 or newer on Linux and uses only the standard library. It runs commands as the current user. Use trusted manifests in an isolated environment.
 
@@ -19,7 +19,7 @@ python3 runner.py --suite examples/demo.json --list
 python3 runner.py --suite examples/demo.json --output test-results
 ```
 
-Expect one `PASS`, one `SKIP` and an overall exit code of 0. The first output line gives the new run directory. To exercise the runner's own tests, use `python3 -B test_runner.py`.
+Expect one `PASS`, one `SKIP` and an overall exit code of 0. The first output line gives the new run directory. See [Runner self-tests](#self-tests) for the nine checks.
 
 ## Run a package
 
@@ -78,6 +78,31 @@ Each `run-*/results.json` records the architecture, UTC timestamps, totals, stat
 | 1 | At least one FAIL, TIMEOUT, ERROR or BLOCKED |
 | 2 | Invalid arguments, input or output error, or no matches |
 | 130 | Interrupted execution |
+
+<a id="self-tests"></a>
+## Runner self-tests
+
+[CLI tests](test_runner.py) cover items 1–5 and [plan and adapter tests](test_plan.py) cover items 6–9. Follow Quick start to extract the complete bundle. Run the commands below in `installed-test-runner/` on Linux with Python 3.9 or later, `sh` and standard shell utilities. The tests run offline without target RPMs, Podman or root access.
+
+```sh
+python3 -B -m unittest -v test_runner test_plan
+```
+
+Expect nine `ok` lines, then `Ran 9 tests in …s` and `OK`, with exit code 0. Each command below runs one test and should report `Ran 1 test` and `OK`. The samples intentionally produce failures, skips, timeouts and nonzero exits. Check the final unittest result. Temporary directories are cleaned up automatically.
+
+| # | Coverage | Run individually | Expected behavior |
+|---|---|---|---|
+| 1 | Filtering and script I/O | `python3 -B -m unittest -v test_runner.RunnerTests.test_filter_list_and_script` | Listing selects only first / run/test and creates no results. The log contains a b yes followed by err. Two runs use distinct work directories. |
+| 2 | Parallel execution and status mapping | `python3 -B -m unittest -v test_runner.RunnerTests.test_outcomes` | Two workers handle six samples. Expect 1 PASS, 3 FAIL, 1 SKIP and 1 ERROR. The runner returns 1 and preserves codes 5 and 77. A missing command has a null exit code. |
+| 3 | Timeout and process cleanup | `python3 -B -m unittest -v test_runner.RunnerTests.test_timeout_kills_descendant_and_continues` | The 0.2 s override takes precedence over 5 s. The first case times out, retains begin in the log and leaves no leaked marker. The next case passes. |
+| 4 | Descriptor and inventory inputs | `python3 -B -m unittest -v test_runner.RunnerTests.test_inventory_and_descriptor` | The .test and JSON cases print a=b and ran. The manual case is BLOCKED with reason needs display and a null exit code. |
+| 5 | Preflight validation | `python3 -B -m unittest -v test_runner.RunnerTests.test_invalid_before_execution` | An empty selection, NaN timeout, zero workers, duplicate case, string command and negative timeout each return 2. No unexpected marker is created. |
+| 6 | Timeout signals | `python3 -B -m unittest -v test_plan.PlanTests.test_timeout_policy_preserves_process_status` | Zero grace records SIGKILL (−9). A 0.3 s grace period records SIGTERM (−15). Both outcomes remain TIMEOUT. |
+| 7 | Difference classification | `python3 -B -m unittest -v test_plan.PlanTests.test_strict_difference_categories` | Distinguish a changed timeout exit code, a changed skip marker on a passing entry and a new failure. |
+| 8 | Plan coverage and isolation | `python3 -B -m unittest -v test_plan.PlanTests.test_unique_paths_and_private_environments` | Each reference path occurs exactly once per package. Check the colord ICC directory and the private mount assignments for dbus and systemd. |
+| 9 | Selection during setup | `python3 -B -m unittest -v test_plan.PlanTests.test_preparation_cannot_reschedule_a_case` | After enumeration and setup, excluded entries remain NOT_SELECTED and selected entries stay PENDING even if setup resets an excluded entry. |
+
+Item 8 reads bundled snapshots for [x86_64](fixtures/x86_64.json) (29 packages, 3,291 paths) and [riscv64](fixtures/riscv64.json) (27 packages, 3,158 paths). It checks path and environment assignments without executing the 6,449 entries.
 
 ## Optional native container adapter
 

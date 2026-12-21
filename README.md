@@ -1,6 +1,6 @@
 # Installed-test validation reports
 
-[Installed-test runner and usage guide](installed-test-runner/README.md) · [运行器使用说明](installed-test-runner/README.zh-CN.md) · [Download the runner bundle](https://raw.githubusercontent.com/berial23/openRuyi/test-reports/installed-tests-reviewer-guide-20261214/installed-test-runner/installed-test-runner.tar.gz)
+[Installed-test runner and usage guide](installed-test-runner/README.md) · [运行器使用说明](installed-test-runner/README.zh-CN.md) · [Runner self-tests](installed-test-runner/README.md#self-tests) · [运行器九项自测](installed-test-runner/README.zh-CN.md#self-tests) · [Download the runner bundle](https://raw.githubusercontent.com/berial23/openRuyi/test-reports/installed-tests-reviewer-guide-20261214/installed-test-runner/installed-test-runner.tar.gz)
 
 [JSON index](report-index.json) · [Scripts and logs](artifacts/README.md)
 
