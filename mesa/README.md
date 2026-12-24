@@ -76,7 +76,7 @@ Both ON packages add nine executables and one license file to `mesa-vulkan-drive
 
 ### x86_64 · tests OFF
 
-[Build and installation output](appendix.md#x86_64-off) · [20 passed](x86_64-commands-and-output.md#x86_64-off)
+[Build and installation logs](appendix.md#x86_64-off) · [20 passed](x86_64-commands-and-output.md#x86_64-off)
 
 <details>
 <summary>Build, install, verify and load libraries</summary>
@@ -125,7 +125,7 @@ GBM/Mesa EGL/lavapipe load OK
 
 ### x86_64 · tests ON
 
-[Build and installation output](appendix.md#x86_64-on) · [108 passed, 1 skipped](x86_64-commands-and-output.md#x86_64-on)
+[Build and installation logs](appendix.md#x86_64-on) · [108 passed, 1 skipped](x86_64-commands-and-output.md#x86_64-on)
 
 <details>
 <summary>Build, install, verify and load libraries</summary>
@@ -177,7 +177,7 @@ GBM/Mesa EGL/lavapipe load OK
 
 ### riscv64 · tests OFF
 
-[Build and installation output](appendix.md#riscv64-off) · [20 passed](riscv64-commands-and-output.md#riscv64-off)
+[Build and installation logs](appendix.md#riscv64-off) · [20 passed](riscv64-commands-and-output.md#riscv64-off)
 
 <details>
 <summary>Build, install, verify and load libraries</summary>
@@ -226,7 +226,7 @@ GBM/Mesa EGL/lavapipe load OK
 
 ### riscv64 · tests ON
 
-[Build and installation output](appendix.md#riscv64-on) · [106 passed, 1 skipped](riscv64-commands-and-output.md#riscv64-on)
+[Build and installation logs](appendix.md#riscv64-on) · [106 passed, 1 skipped](riscv64-commands-and-output.md#riscv64-on)
 
 <details>
 <summary>Build, install, verify and load libraries</summary>
@@ -285,7 +285,7 @@ GBM/Mesa EGL/lavapipe load OK
 
 ## Saved scripts and logs
 
-[Script excerpts, recorded output and SHA256 checksums](appendix.md)
+[Scripts, build and installation logs, runtime output and SHA256 checksums](appendix.md)
 
 <a id="source-and-artifacts"></a>
 

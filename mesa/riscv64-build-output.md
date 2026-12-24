@@ -1,6 +1,6 @@
 # Mesa 26.3.2 — riscv64 ON build
 
-[Validation report](README.md#riscv64-on) · [Build output](appendix.md#riscv64-on)
+[Validation report](README.md#riscv64-on) · [Build logs](appendix.md#riscv64-on)
 
 Keep the four Mesa 26.3.2 patches and backport [Mesa !46048, commit `924b0c27`](https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/46048) as `Patch5`. It corrects the expected result for fallback rounding in `lp_test_arit` without changing runtime rounding or the `%check` command.
 
