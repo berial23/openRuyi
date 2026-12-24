@@ -1,105 +1,375 @@
-# mesa — x86_64 commands, skipped/failed entries and output
+# Mesa 26.3.2 — x86_64 commands and output
 
-[Return to the reviewer report](README.md#test-results).
+[Validation report](README.md) · [Scripts and output](appendix.md)
 
 ## Final result coverage
 
-Every one of the **9 installed entries** is included below. Recorded commands retain their arguments, exits and captured output. Entries not executed retain candidate commands and prerequisites, with an explicit absence of process output.
+| Tests | Installed programs | Passed | Upstream skips at runtime | Hardware prerequisites missing | Cases that failed in setup |
+|---|---|---|---|---|---|
+| OFF | 0 | 0 | 0 | 0 | 0 |
+| ON | 9 | 0 | 0 | 9 | 220 |
 
-| Final result | Entries | Recorded process runs / output | Not executed / no process output |
-|---|---:|---:|---:|
-| Hardware prerequisites missing | 9 | 0 | 9 |
+<a id="x86_64-off"></a>
 
-## Skipped, prerequisite-limited and failed entries
+## OFF
 
-9 hardware prerequisites missing.
-
-<details>
-<summary>All prerequisite-limited and manual entries — commands, reasons and output status</summary>
-
-### Not executed: missing prerequisites or manual scenarios
-
-Every entry below was **not executed**. Its recorded candidate command (or suite-definition file) and missing prerequisites are retained. **Exit code: not applicable; output: no process output was produced.**
-
-**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx11_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Candidate command and arguments — not executed |
-|---|
-| <code>/usr/bin/intel_gfx11_mi_builder_test</code> |
-
-**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx125_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Candidate command and arguments — not executed |
-|---|
-| <code>/usr/bin/intel_gfx125_mi_builder_test</code> |
-
-**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx12_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Candidate command and arguments — not executed |
-|---|
-| <code>/usr/bin/intel_gfx12_mi_builder_test</code> |
-
-**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx20_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Candidate command and arguments — not executed |
-|---|
-| <code>/usr/bin/intel_gfx20_mi_builder_test</code> |
-
-**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx30_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Candidate command and arguments — not executed |
-|---|
-| <code>/usr/bin/intel_gfx30_mi_builder_test</code> |
-
-**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx7_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Candidate command and arguments — not executed |
-|---|
-| <code>/usr/bin/intel_gfx7_mi_builder_test</code> |
-
-**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx8_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Candidate command and arguments — not executed |
-|---|
-| <code>/usr/bin/intel_gfx8_mi_builder_test</code> |
-
-**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_gfx9_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Candidate command and arguments — not executed |
-|---|
-| <code>/usr/bin/intel_gfx9_mi_builder_test</code> |
-
-**1 entry — Hardware prerequisites missing:** Intel MI builder requires a compatible accessible Intel GPU. The recorded DRM environment has none. Required setup: Intel GPU generation matching intel_hsw_mi_builder_test; matching Intel kernel DRM driver and accessible card/render node
-
-| Candidate command and arguments — not executed |
-|---|
-| <code>/usr/bin/intel_hsw_mi_builder_test</code> |
-
-</details>
-
-## Build-time rounding check and skip
-
-<details>
-<summary>tests ON — rounding check and skip</summary>
-
-**Recorded build-check invocation:**
+The harness confirmed that the nine programs and the GoogleTest license were absent. No installed test command applied. [Install and smoke commands](README.md#x86_64-off) · [File check and smoke output](appendix.md#x86_64-off)
 
 ```sh
 /usr/bin/meson test -C x86_64-openruyi-linux -j2 --print-errorlogs
 ```
 
-**Recorded Meson output:**
+```text
+Ok:                20
+Fail:              0
+```
+
+<a id="x86_64-on"></a>
+
+## ON
+
+[Install and smoke commands](README.md#x86_64-on) · [Program inventory](README.md#installed-files) · [Checksums](appendix.md#x86_64-on)
+
+### Build-time rounding check and skip
+
+```sh
+/usr/bin/meson test -C x86_64-openruyi-linux -j2 --print-errorlogs
+```
 
 ```text
  81/109 nouveau - mesa:nvk_rs                                 SKIP             0.01s
- 84/109 llvmpipe - mesa:lp_test_arit                          OK               1.08s
+ 84/109 llvmpipe - mesa:lp_test_arit                          OK               0.57s
 Ok:                108
 Fail:              0
 Skipped:           1
 ```
 
-Meson reported the skip without separate case output.
+Meson reported `nvk_rs` as skipped. The captured output has no separate invocation, exit code or reason for that case. [Build summary](appendix.md#x86_64-on)
 
-</details>
+## Skipped, prerequisite-limited and failed entries
 
-[Saved scripts and complete original logs](appendix.md).
+Each program requires an accessible Intel DRM render node matching its GPU generation. The container had only `/dev/dri/card0` with VMware `vmwgfx` (PCI vendor `0x15ad`). All cases stopped at the device lookup in `mi_builder_test.cpp:217`. The harness ran both commands from `/tmp/tester` with the inherited container environment. Lists and runs below show excerpts. The complete output is retained locally.
+
+### intel_gfx11_mi_builder_test
+
+26 cases failed during device discovery.
+
+```sh
+/usr/bin/intel_gfx11_mi_builder_test --gtest_list_tests
+```
+
+Exit 0
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+mi_builder_test.
+  imm_mem
+  mem_mem
+```
+
+```sh
+/usr/bin/intel_gfx11_mi_builder_test
+```
+
+Exit 1
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 26 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 26 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+```
+
+### intel_gfx125_mi_builder_test
+
+33 cases failed during device discovery.
+
+```sh
+/usr/bin/intel_gfx125_mi_builder_test --gtest_list_tests
+```
+
+Exit 0
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+mi_builder_test.
+  imm_mem
+  mem_mem
+```
+
+```sh
+/usr/bin/intel_gfx125_mi_builder_test
+```
+
+Exit 1
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 33 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 33 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+```
+
+### intel_gfx12_mi_builder_test
+
+26 cases failed during device discovery.
+
+```sh
+/usr/bin/intel_gfx12_mi_builder_test --gtest_list_tests
+```
+
+Exit 0
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+mi_builder_test.
+  imm_mem
+  mem_mem
+```
+
+```sh
+/usr/bin/intel_gfx12_mi_builder_test
+```
+
+Exit 1
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 26 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 26 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+```
+
+### intel_gfx20_mi_builder_test
+
+33 cases failed during device discovery.
+
+```sh
+/usr/bin/intel_gfx20_mi_builder_test --gtest_list_tests
+```
+
+Exit 0
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+mi_builder_test.
+  imm_mem
+  mem_mem
+```
+
+```sh
+/usr/bin/intel_gfx20_mi_builder_test
+```
+
+Exit 1
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 33 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 33 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+```
+
+### intel_gfx30_mi_builder_test
+
+33 cases failed during device discovery.
+
+```sh
+/usr/bin/intel_gfx30_mi_builder_test --gtest_list_tests
+```
+
+Exit 0
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+mi_builder_test.
+  imm_mem
+  mem_mem
+```
+
+```sh
+/usr/bin/intel_gfx30_mi_builder_test
+```
+
+Exit 1
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 33 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 33 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+```
+
+### intel_gfx7_mi_builder_test
+
+5 cases failed during device discovery.
+
+```sh
+/usr/bin/intel_gfx7_mi_builder_test --gtest_list_tests
+```
+
+Exit 0
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+mi_builder_test.
+  imm_mem
+  imm_reg
+```
+
+```sh
+/usr/bin/intel_gfx7_mi_builder_test
+```
+
+Exit 1
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+```
+
+### intel_gfx8_mi_builder_test
+
+20 cases failed during device discovery.
+
+```sh
+/usr/bin/intel_gfx8_mi_builder_test --gtest_list_tests
+```
+
+Exit 0
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+mi_builder_test.
+  imm_mem
+  mem_mem
+```
+
+```sh
+/usr/bin/intel_gfx8_mi_builder_test
+```
+
+Exit 1
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 20 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 20 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+```
+
+### intel_gfx9_mi_builder_test
+
+26 cases failed during device discovery.
+
+```sh
+/usr/bin/intel_gfx9_mi_builder_test --gtest_list_tests
+```
+
+Exit 0
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+mi_builder_test.
+  imm_mem
+  mem_mem
+```
+
+```sh
+/usr/bin/intel_gfx9_mi_builder_test
+```
+
+Exit 1
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 26 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 26 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+```
+
+### intel_hsw_mi_builder_test
+
+18 cases failed during device discovery.
+
+```sh
+/usr/bin/intel_hsw_mi_builder_test --gtest_list_tests
+```
+
+Exit 0
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+mi_builder_test.
+  imm_mem
+  mem_mem
+```
+
+```sh
+/usr/bin/intel_hsw_mi_builder_test
+```
+
+Exit 1
+
+```text
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 18 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 18 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+```

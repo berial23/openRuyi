@@ -26,7 +26,7 @@ Each package links to one report covering x86_64 and riscv64 with tests OFF and 
 | [libsoup](libsoup/README.md) | 3.7.1 | [#2167](https://github.com/openRuyi-Project/openRuyi/pull/2167) | 36 passed | 36 passed |
 | [llama-cpp](llama-cpp/README.md) | 0.4.1 | [#2179](https://github.com/openRuyi-Project/openRuyi/pull/2179) | 35 passed, 2 failed, 3 limited | 35 passed, 2 failed, 3 limited |
 | [mariadb](mariadb/README.md) | 11.8.6 | [#2183](https://github.com/openRuyi-Project/openRuyi/pull/2183) | Build failed | Build failed |
-| [mesa](mesa/README.md) | 26.3.1 | [#2100](https://github.com/openRuyi-Project/openRuyi/pull/2100) | 9 limited | 9 limited |
+| [mesa](mesa/README.md) | 26.3.2 | [#2100](https://github.com/openRuyi-Project/openRuyi/pull/2100) | 9 limited | 9 limited |
 | [opencv](opencv/README.md) | 5.1.0 | [#2178](https://github.com/openRuyi-Project/openRuyi/pull/2178) | 14 passed, 2 failed | 11 passed, 5 failed |
 | [pipewire](pipewire/README.md) | 1.5.84 | [#2102](https://github.com/openRuyi-Project/openRuyi/pull/2102) | 22 passed, 1 failed, 36 limited | 22 passed, 1 failed, 36 limited |
 | [python-dbus-python](python-dbus-python/README.md) | 1.5.1 | [#2169](https://github.com/openRuyi-Project/openRuyi/pull/2169) | 8 passed | 8 passed |

@@ -674,10 +674,10 @@
     },
     {
       "package": "mesa",
-      "version": "26.3.1",
+      "version": "26.3.2",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2100",
       "report": "mesa/README.md",
-      "source": "artifacts/mesa/source.json",
+      "source": "mesa/source-26.3.2.json",
       "profiles": [
         {
           "architecture": "x86_64",
@@ -691,7 +691,7 @@
           "mode": "ON",
           "build": "PASS (native openRuyi container rpmbuild)",
           "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "9 hardware prerequisites missing"
+          "outcome": "9 programs exited 1, 220 setup failures due to missing Intel GPU"
         },
         {
           "architecture": "riscv64",
@@ -705,7 +705,7 @@
           "mode": "ON",
           "build": "PASS (native openRuyi container rpmbuild)",
           "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "9 hardware prerequisites missing"
+          "outcome": "9 programs exited 1, 220 setup failures due to missing Intel GPU"
         }
       ],
       "appendix": "mesa/appendix.md",
