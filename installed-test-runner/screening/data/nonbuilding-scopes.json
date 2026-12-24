@@ -1,0 +1,88 @@
+{
+  "packages": {
+    "dotnet10.0-bin": {
+      "spec_sha256": "669974f1a134f75d44b2f2c7e74ae82e3073d71f34d7d329b35aea6b7da57de4",
+      "reason": "本 SPEC 的 %prep/%build 为空；%install 解包预编译 SDK，并原样复制 Private.SourceBuilt.Artifacts 归档，没有调用上游源码配置入口。通过宏启用源码测试安装配置不适用于这个包。",
+      "evidence": [
+        {
+          "path": "SPECS/dotnet10.0-bin/dotnet10.0-bin.spec",
+          "line": 214,
+          "context": "%prep\n\n%build\n"
+        },
+        {
+          "path": "SPECS/dotnet10.0-bin/dotnet10.0-bin.spec",
+          "line": 216,
+          "context": "%build\n\n%install\ninstall -dm 0755 %{buildroot}%{_libdir}/dotnet"
+        },
+        {
+          "path": "SPECS/dotnet10.0-bin/dotnet10.0-bin.spec",
+          "line": 218,
+          "context": "%install\ninstall -dm 0755 %{buildroot}%{_libdir}/dotnet\ntar xf %{_sourcedir}/dotnet-sdk-%{dotnet_version}-linux-%{runtime_arch}.tar.gz -C %{buildroot}%{_libdir}/dotnet/\n"
+        },
+        {
+          "path": "SPECS/dotnet10.0-bin/dotnet10.0-bin.spec",
+          "line": 220,
+          "context": "tar xf %{_sourcedir}/dotnet-sdk-%{dotnet_version}-linux-%{runtime_arch}.tar.gz -C %{buildroot}%{_libdir}/dotnet/\n\n%if %{dotnet_is_latest}\ninstall -dm 0755 %{buildroot}%{_bindir}"
+        },
+        {
+          "path": "SPECS/dotnet10.0-bin/dotnet10.0-bin.spec",
+          "line": 235,
+          "context": "install -m 0644 %{_sourcedir}/Private.SourceBuilt.Artifacts.*%{runtime_arch}.tar.gz %{buildroot}/%{_libdir}/dotnet/source-built-artifacts/\n\nfind %{buildroot}%{_libdir}/dotnet/shared/Microsoft.NETCore.App -type f -and -not -name '*.pdb' | sed -E 's|%{buildroot}||' > dotnet-runtime-non-dbg-files\nfind %{buildroot}%{_libdir}/dotnet/shared/Microsoft.NETCore.App -type f -name '*.pdb' -delete"
+        },
+        {
+          "path": "SPECS/dotnet10.0-bin/dotnet10.0-bin.spec",
+          "line": 257,
+          "context": "%check\n\n%if %{dotnet_is_latest}\n%{buildroot}%{_libdir}/dotnet/dotnet --info"
+        }
+      ],
+      "archive_content_reviewed": false
+    },
+    "texlive-texmf": {
+      "spec_sha256": "d397d6f979d76ce4025abf37d86a96f5f675ca5ae317cc7e32ab0113d2f67b32",
+      "reason": "本包安装 TeX Live 数据树，%build 明确无需编译；%check 说明数据归档没有关联的上游测试套件。没有上游测试安装配置入口。",
+      "evidence": [
+        {
+          "path": "SPECS/texlive-texmf/texlive-texmf.spec",
+          "line": 461,
+          "context": "%prep\n%autosetup -c -T\ntar -xf %{SOURCE0}\ntar -xf %{SOURCE1}"
+        },
+        {
+          "path": "SPECS/texlive-texmf/texlive-texmf.spec",
+          "line": 466,
+          "context": "%build\n# No build is required for TeX Live data.\n\n%install"
+        },
+        {
+          "path": "SPECS/texlive-texmf/texlive-texmf.spec",
+          "line": 467,
+          "context": "# No build is required for TeX Live data.\n\n%install\ninstall -d %{buildroot}%{_datadir}"
+        },
+        {
+          "path": "SPECS/texlive-texmf/texlive-texmf.spec",
+          "line": 469,
+          "context": "%install\ninstall -d %{buildroot}%{_datadir}\ncp -a %{tl_texmf_dir}/texmf-dist %{buildroot}%{_datadir}/texmf-dist\ncp -a %{tl_extra_dir}/tlpkg %{buildroot}%{_datadir}/tlpkg"
+        },
+        {
+          "path": "SPECS/texlive-texmf/texlive-texmf.spec",
+          "line": 471,
+          "context": "cp -a %{tl_texmf_dir}/texmf-dist %{buildroot}%{_datadir}/texmf-dist\ncp -a %{tl_extra_dir}/tlpkg %{buildroot}%{_datadir}/tlpkg\n\n# Split the very large documentation tree into texlive-doc."
+        },
+        {
+          "path": "SPECS/texlive-texmf/texlive-texmf.spec",
+          "line": 472,
+          "context": "cp -a %{tl_extra_dir}/tlpkg %{buildroot}%{_datadir}/tlpkg\n\n# Split the very large documentation tree into texlive-doc.\n# Use find+mv rather than globbing so empty directories and"
+        },
+        {
+          "path": "SPECS/texlive-texmf/texlive-texmf.spec",
+          "line": 584,
+          "context": "%check\n# No upstream test suite is associated with the data tarballs.\n\n%transfiletriggerin -n texlive-basic -- %{_datadir}/texmf-dist %{_sysconfdir}/texmf %{_datadir}/tlpkg %{_sharedstatedir}/texmf/arch/installedpkgs"
+        },
+        {
+          "path": "SPECS/texlive-texmf/texlive-texmf.spec",
+          "line": 585,
+          "context": "# No upstream test suite is associated with the data tarballs.\n\n%transfiletriggerin -n texlive-basic -- %{_datadir}/texmf-dist %{_sysconfdir}/texmf %{_datadir}/tlpkg %{_sharedstatedir}/texmf/arch/installedpkgs\n%texlive_refresh_caches"
+        }
+      ],
+      "archive_content_reviewed": false
+    }
+  }
+}

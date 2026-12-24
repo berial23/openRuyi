@@ -1,0 +1,439 @@
+{
+  "scope_review_commit": "1adeed772015c2d82090029aa5163dc5a6797a99",
+  "reference_funnel": {
+    "source_packages": 6688,
+    "initial_candidates": 243,
+    "reviewed_capability": 36,
+    "static_support_excluded": 2,
+    "deferred": 4,
+    "build_reproduction_excluded": 1,
+    "final_candidates": 29
+  },
+  "packages": [
+    {
+      "package": "bolt",
+      "version": "0.9.11",
+      "spec_path": "provenance/scope-inputs/bolt.spec",
+      "spec_sha256": "3fbecc8c7e539bf9a199882f8a5d1b113416735f18b09814ff4d0341fdd800bc",
+      "source_sha256": "cde4fc6d4a188e37d088cf59a5b2d174ac4b03d57bf9d084d711ba92105c33c0",
+      "spec_url": "https://github.com/openRuyi-Project/openRuyi/blob/1adeed772015c2d82090029aa5163dc5a6797a99/SPECS/bolt/bolt.spec",
+      "processing_status": "既有宏控制构建期检查，暂缓操作",
+      "reason": "tests 宏控制测试安装、依赖、文件清单和 %meson_test，暂缓操作。",
+      "evidence": [
+        {
+          "line": 8,
+          "text": "%bcond tests 0",
+          "conditions": []
+        },
+        {
+          "line": 23,
+          "text": "BuildOption(conf):  -Dinstall-tests=true",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 25,
+          "text": "BuildOption(conf):  -Dinstall-tests=false",
+          "conditions": [
+            "%if %{with tests} %else"
+          ]
+        },
+        {
+          "line": 47,
+          "text": "%check",
+          "conditions": []
+        },
+        {
+          "line": 49,
+          "text": "%meson_test",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 75,
+          "text": "%{_libexecdir}/installed-tests/bolt",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "gtk3",
+      "version": "3.24.52",
+      "spec_path": "provenance/scope-inputs/gtk3.spec",
+      "spec_sha256": "fa1c56e1139a55338341b2e9fdcc5ffec6842a903b3111e5c9fc473d23c2d06f",
+      "source_sha256": "80931fa472a77b9a164f6740e3c0b444fac6770054632d35a7ff9d679e5e7b9f",
+      "spec_url": "https://github.com/openRuyi-Project/openRuyi/blob/1adeed772015c2d82090029aa5163dc5a6797a99/SPECS/gtk3/gtk3.spec",
+      "processing_status": "纳入最终 29 包：原 SPEC 验证通道",
+      "reason": "tests 宏控制测试安装及文件清单，check 宏独立控制构建检查，进入原 SPEC 验证。",
+      "evidence": [
+        {
+          "line": 10,
+          "text": "%bcond check 1",
+          "conditions": []
+        },
+        {
+          "line": 11,
+          "text": "%bcond doc 0",
+          "conditions": []
+        },
+        {
+          "line": 13,
+          "text": "%bcond tests 0",
+          "conditions": []
+        },
+        {
+          "line": 44,
+          "text": "BuildOption(conf):  -Dinstalled_tests=%{?with_tests:true}%{!?with_tests:false}",
+          "conditions": []
+        },
+        {
+          "line": 123,
+          "text": "%check",
+          "conditions": []
+        },
+        {
+          "line": 126,
+          "text": "    dbus-run-session -- xwfb-run -- %{shrink:%meson_test --timeout-multiplier 4}",
+          "conditions": [
+            "%if %{with check}"
+          ]
+        },
+        {
+          "line": 189,
+          "text": "%{_libexecdir}/installed-tests/",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 190,
+          "text": "%{_datadir}/installed-tests/",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "libinput",
+      "version": "1.32.0",
+      "spec_path": "provenance/scope-inputs/libinput.spec",
+      "spec_sha256": "ddd6e9f9d84c4ff960b942c9ba8d984c1ba2531d687bdbcaa82a832677799ad9",
+      "source_sha256": "3a6065c07b118c08d0c7b7b85a265ecb050a8cfc91eeb360890d768a51b4cce9",
+      "spec_url": "https://github.com/openRuyi-Project/openRuyi/blob/1adeed772015c2d82090029aa5163dc5a6797a99/SPECS/libinput/libinput.spec",
+      "processing_status": "既有宏控制构建期检查，暂缓操作",
+      "reason": "tests 宏同时控制测试编译、安装和 %meson_test，暂缓操作。",
+      "evidence": [
+        {
+          "line": 8,
+          "text": "%bcond tests 0",
+          "conditions": []
+        },
+        {
+          "line": 25,
+          "text": "BuildOption(conf):  -Dinstall-tests=true",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 28,
+          "text": "BuildOption(conf):  -Dinstall-tests=false",
+          "conditions": [
+            "%if %{with tests} %else"
+          ]
+        },
+        {
+          "line": 68,
+          "text": "%check",
+          "conditions": []
+        },
+        {
+          "line": 70,
+          "text": "%meson_test",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "python-torch",
+      "version": "2.15.0",
+      "spec_path": "provenance/scope-inputs/python-torch.spec",
+      "spec_sha256": "8a8b25718f3b20cb541a4638a1c9065d0cd8af767d48b96d3d1ba29458904bb2",
+      "source_sha256": "d0688c9feb1139c6304675c41f4c5fbb8e5b084f19a83d9f95ddcb10ced9e3e7",
+      "spec_url": "https://github.com/openRuyi-Project/openRuyi/blob/1adeed772015c2d82090029aa5163dc5a6797a99/SPECS/python-torch/python-torch.spec",
+      "processing_status": "既有宏控制构建期检查，暂缓操作",
+      "reason": "test 宏控制 BUILD_TEST、测试子包和 %check 功能检查，暂缓操作。",
+      "evidence": [
+        {
+          "line": 17,
+          "text": "%bcond test 1",
+          "conditions": []
+        },
+        {
+          "line": 22,
+          "text": "%bcond rocm 1",
+          "conditions": [
+            "%if \"%{flavor}\" == \"rocm\""
+          ]
+        },
+        {
+          "line": 24,
+          "text": "%bcond rocm 0",
+          "conditions": [
+            "%if \"%{flavor}\" == \"rocm\" %else"
+          ]
+        },
+        {
+          "line": 29,
+          "text": "%bcond mpi 0",
+          "conditions": []
+        },
+        {
+          "line": 45,
+          "text": "%bcond system_flatbuffers 0",
+          "conditions": []
+        },
+        {
+          "line": 47,
+          "text": "%bcond system_httplib 0",
+          "conditions": []
+        },
+        {
+          "line": 49,
+          "text": "%bcond system_kineto 0",
+          "conditions": []
+        },
+        {
+          "line": 51,
+          "text": "%bcond system_tensorpipe 0",
+          "conditions": []
+        },
+        {
+          "line": 389,
+          "text": "export BUILD_TEST=OFF",
+          "conditions": []
+        },
+        {
+          "line": 391,
+          "text": "export BUILD_TEST=ON",
+          "conditions": [
+            "%if %{with test}"
+          ]
+        },
+        {
+          "line": 511,
+          "text": "%check -a",
+          "conditions": []
+        },
+        {
+          "line": 520,
+          "text": "%{__python3} -sP %{SOURCE1}",
+          "conditions": [
+            "%if %{with test}"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "xdg-desktop-portal",
+      "version": "1.22.1",
+      "spec_path": "provenance/scope-inputs/xdg-desktop-portal.spec",
+      "spec_sha256": "0d42933fc4bcfcee5deebdaa3be0fe89d6aae2741e1843ed9621b096c399fa1c",
+      "source_sha256": "d4879ddb3d65ff1a8f19187497e6f13dc5d267bcac404a5d501218be355753d3",
+      "spec_url": "https://github.com/openRuyi-Project/openRuyi/blob/1adeed772015c2d82090029aa5163dc5a6797a99/SPECS/xdg-desktop-portal/xdg-desktop-portal.spec",
+      "processing_status": "既有宏控制构建期检查，暂缓操作",
+      "reason": "tests 宏控制测试编译及默认构建检查，暂缓操作。",
+      "evidence": [
+        {
+          "line": 9,
+          "text": "%bcond docs 0",
+          "conditions": []
+        },
+        {
+          "line": 11,
+          "text": "%bcond tests 0",
+          "conditions": []
+        },
+        {
+          "line": 76,
+          "text": "%check",
+          "conditions": [
+            "%if %{without tests}"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "colord",
+      "version": "1.4.8",
+      "spec_path": "provenance/scope-inputs/colord.spec",
+      "spec_sha256": "0810dd2abbd7931a2f83d55aa2fff826c4a7be47ab52624f0a222e065a763bfe",
+      "source_sha256": "21500bd68975312a7f0f3ce6019d9f75f42aacaa75ca7115ec720b5445406896",
+      "spec_url": "https://github.com/openRuyi-Project/openRuyi/blob/1adeed772015c2d82090029aa5163dc5a6797a99/SPECS/colord/colord.spec",
+      "processing_status": "纳入最终 29 包：原 SPEC 验证通道",
+      "reason": "tests 宏已控制 installed_tests、测试子包和文件清单，进入原 SPEC 验证。",
+      "evidence": [
+        {
+          "line": 7,
+          "text": "%bcond enable_sane 0",
+          "conditions": []
+        },
+        {
+          "line": 8,
+          "text": "%bcond tests 0",
+          "conditions": []
+        },
+        {
+          "line": 9,
+          "text": "%bcond doc 0",
+          "conditions": []
+        },
+        {
+          "line": 41,
+          "text": "BuildOption(conf):  -Dinstalled_tests=true",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 44,
+          "text": "BuildOption(conf):  -Dinstalled_tests=false",
+          "conditions": [
+            "%if %{with tests} %else"
+          ]
+        },
+        {
+          "line": 89,
+          "text": "Summary:        Data files for installed tests",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 92,
+          "text": "Data files for installed tests.",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 191,
+          "text": "%dir %{_libexecdir}/installed-tests/colord",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 192,
+          "text": "%{_libexecdir}/installed-tests/colord/*",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 193,
+          "text": "%dir %{_datadir}/installed-tests/colord",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 194,
+          "text": "%{_datadir}/installed-tests/colord/*",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        }
+      ]
+    },
+    {
+      "package": "glib",
+      "version": "2.90.2",
+      "spec_path": "provenance/scope-inputs/glib.spec",
+      "spec_sha256": "12da504bb3833b072b80e8c88dfcb8bf6fe82245818fc82950ee79a3dcbe65d4",
+      "source_sha256": "edf473b4f5ee70a31d2410622ee605dc4a2c8c46dbc0ec53c9abbaf3960232fd",
+      "spec_url": "https://github.com/openRuyi-Project/openRuyi/blob/1adeed772015c2d82090029aa5163dc5a6797a99/SPECS/glib/glib.spec",
+      "processing_status": "纳入最终 29 包：原 SPEC 验证通道",
+      "reason": "tests 宏已控制测试安装、依赖和文件清单，构建检查独立执行，进入原 SPEC 验证。",
+      "evidence": [
+        {
+          "line": 11,
+          "text": "%bcond bootstrap 1",
+          "conditions": [
+            "%if \"%{flavor}\" == \"bootstrap\""
+          ]
+        },
+        {
+          "line": 13,
+          "text": "%bcond bootstrap 0",
+          "conditions": [
+            "%if \"%{flavor}\" == \"bootstrap\" %else"
+          ]
+        },
+        {
+          "line": 16,
+          "text": "%bcond  static        1",
+          "conditions": []
+        },
+        {
+          "line": 18,
+          "text": "%bcond  tests         1",
+          "conditions": []
+        },
+        {
+          "line": 19,
+          "text": "%bcond  doc           0",
+          "conditions": []
+        },
+        {
+          "line": 20,
+          "text": "%bcond  man           0",
+          "conditions": []
+        },
+        {
+          "line": 50,
+          "text": "BuildOption(conf):  -Dinstalled_tests=%{?with_tests:true}%{!?with_tests:false}",
+          "conditions": []
+        },
+        {
+          "line": 121,
+          "text": "Contains installed tests that can be used to verify the functionality",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 149,
+          "text": "%check",
+          "conditions": []
+        },
+        {
+          "line": 150,
+          "text": "%meson_test --timeout-multiplier 5 --no-suite flaky --print-errorlogs",
+          "conditions": []
+        },
+        {
+          "line": 252,
+          "text": "%{_libexecdir}/installed-tests/glib/",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        },
+        {
+          "line": 253,
+          "text": "%{_datadir}/installed-tests/glib/",
+          "conditions": [
+            "%if %{with tests}"
+          ]
+        }
+      ]
+    }
+  ]
+}

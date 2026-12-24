@@ -4,6 +4,11 @@
 
 Run installed tests by package or case name and collect a [JSON report](#results) with per-case logs. The standalone [runner.py](runner.py) needs Python 3.9 or newer on Linux and uses only the standard library. It runs commands as the current user. Use trusted manifests in an isolated environment.
 
+
+Package selection: [Source screening tool](screening/README.md) · [243 initial candidates](screening/curated/initial_candidates_243.txt) · [36 reviewed packages](screening/curated/reviewed_capability_36.txt) · [29 selected packages](screening/curated/final_candidates_29.txt).
+
+The `screening/` directory contains the complete source screening tool, configuration snapshot and review results. See its [download and replay instructions](screening/README.md#使用方法). The runner bundle below provides the installed-test execution tools.
+
 ## Quick start
 
 The bundle includes a two-case demo that works without installing any test RPMs. Run these commands in an empty directory with curl, tar and sha256sum available.

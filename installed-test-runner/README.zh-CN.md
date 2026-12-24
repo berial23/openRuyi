@@ -4,6 +4,11 @@
 
 可以按包名、用例名筛选已安装的测试，统一控制超时，收集日志和 JSON 结果。单文件 [runner.py](runner.py) 适用于 Linux 和 Python 3.9 及以上版本，仅依赖标准库。运行器使用当前用户身份执行命令，请在隔离环境中仅加载可信清单。
 
+
+源码包筛选：[筛选工具与使用说明](screening/README.md) · [初筛 243 包](screening/curated/initial_candidates_243.txt) · [复核通过 36 包](screening/curated/reviewed_capability_36.txt) · [最终纳入 29 包](screening/curated/final_candidates_29.txt)。
+
+`screening/` 子目录提供完整筛选工具、配置快照与复核结果，可按[下载和复现说明](screening/README.md#使用方法)获取。下方运行器压缩包用于执行已安装测试。
+
 ## 快速开始
 
 以下演示无需安装目标 RPM。在装有 curl、tar 和 sha256sum 的环境中，进入空目录后执行。
