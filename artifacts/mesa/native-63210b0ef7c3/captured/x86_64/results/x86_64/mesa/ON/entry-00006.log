@@ -1,0 +1,172 @@
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 20 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 20 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.imm_mem (1 ms)
+[ RUN      ] mi_builder_test.mem_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.mem_mem (0 ms)
+[ RUN      ] mi_builder_test.imm_reg
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.imm_reg (0 ms)
+[ RUN      ] mi_builder_test.mem_reg
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.mem_reg (0 ms)
+[ RUN      ] mi_builder_test.memset
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.memset (0 ms)
+[ RUN      ] mi_builder_test.memcpy
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.memcpy (0 ms)
+[ RUN      ] mi_builder_test.inot
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.inot (0 ms)
+[ RUN      ] mi_builder_test.add_imm
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.add_imm (0 ms)
+[ RUN      ] mi_builder_test.ult_uge_ieq_ine
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.ult_uge_ieq_ine (0 ms)
+[ RUN      ] mi_builder_test.z_nz
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.z_nz (0 ms)
+[ RUN      ] mi_builder_test.iand
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.iand (0 ms)
+[ RUN      ] mi_builder_test.imm_mem_relocated
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.imm_mem_relocated (0 ms)
+[ RUN      ] mi_builder_test.imm_reg_relocated
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.imm_reg_relocated (0 ms)
+[ RUN      ] mi_builder_test.imul_imm
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.imul_imm (0 ms)
+[ RUN      ] mi_builder_test.ishl_imm
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.ishl_imm (0 ms)
+[ RUN      ] mi_builder_test.ushr32_imm
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.ushr32_imm (0 ms)
+[ RUN      ] mi_builder_test.udiv32_imm
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.udiv32_imm (0 ms)
+[ RUN      ] mi_builder_test.umax2_32
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.umax2_32 (0 ms)
+[ RUN      ] mi_builder_test.umax2_64
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.umax2_64 (0 ms)
+[ RUN      ] mi_builder_test.store_if
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.store_if (0 ms)
+[----------] 20 tests from mi_builder_test (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 20 tests from 1 test suite ran. (8 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 20 tests, listed below:
+[  FAILED  ] mi_builder_test.imm_mem
+[  FAILED  ] mi_builder_test.mem_mem
+[  FAILED  ] mi_builder_test.imm_reg
+[  FAILED  ] mi_builder_test.mem_reg
+[  FAILED  ] mi_builder_test.memset
+[  FAILED  ] mi_builder_test.memcpy
+[  FAILED  ] mi_builder_test.inot
+[  FAILED  ] mi_builder_test.add_imm
+[  FAILED  ] mi_builder_test.ult_uge_ieq_ine
+[  FAILED  ] mi_builder_test.z_nz
+[  FAILED  ] mi_builder_test.iand
+[  FAILED  ] mi_builder_test.imm_mem_relocated
+[  FAILED  ] mi_builder_test.imm_reg_relocated
+[  FAILED  ] mi_builder_test.imul_imm
+[  FAILED  ] mi_builder_test.ishl_imm
+[  FAILED  ] mi_builder_test.ushr32_imm
+[  FAILED  ] mi_builder_test.udiv32_imm
+[  FAILED  ] mi_builder_test.umax2_32
+[  FAILED  ] mi_builder_test.umax2_64
+[  FAILED  ] mi_builder_test.store_if
+
+20 FAILED TESTS

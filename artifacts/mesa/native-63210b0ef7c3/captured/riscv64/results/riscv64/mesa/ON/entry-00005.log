@@ -1,0 +1,52 @@
+Running main() from ../src/gtest/src/gtest_main.cc
+[==========] Running 5 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 5 tests from mi_builder_test
+[ RUN      ] mi_builder_test.imm_mem
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.imm_mem (0 ms)
+[ RUN      ] mi_builder_test.imm_reg
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.imm_reg (0 ms)
+[ RUN      ] mi_builder_test.mem_reg
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.mem_reg (0 ms)
+[ RUN      ] mi_builder_test.memset
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.memset (0 ms)
+[ RUN      ] mi_builder_test.memcpy
+../src/intel/common/tests/mi_builder_test.cpp:217: Failure
+Value of: i < max_devices
+  Actual: false
+Expected: true
+Failed to find a DRM device
+[  FAILED  ] mi_builder_test.memcpy (0 ms)
+[----------] 5 tests from mi_builder_test (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 5 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 5 tests, listed below:
+[  FAILED  ] mi_builder_test.imm_mem
+[  FAILED  ] mi_builder_test.imm_reg
+[  FAILED  ] mi_builder_test.mem_reg
+[  FAILED  ] mi_builder_test.memset
+[  FAILED  ] mi_builder_test.memcpy
+
+ 5 FAILED TESTS

@@ -1,0 +1,201 @@
++ export LLVM_CONFIG=/usr/bin/llvm-config-23
++ LLVM_CONFIG=/usr/bin/llvm-config-23
++ set +x
++ umask 022
++ cd /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ cd /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ rm -rf mesa-26.3.2
++ /usr/lib/rpm/rpmuncompress -x -C mesa-26.3.2 /bundle/mesa/mesa-26.3.2.tar.xz
++ STATUS=0
++ '[' 0 -ne 0 ']'
++ cd mesa-26.3.2
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
++ /usr/lib/rpm/rpmuncompress /bundle/mesa/mesa-26.3.2-zink-backport.patch
++ /usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
++ /usr/lib/rpm/rpmuncompress /bundle/mesa/mesa-26.3.2-zink-remove-nulldescriptor-requirement.patch
++ /usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
++ /usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
++ /usr/lib/rpm/rpmuncompress /bundle/mesa/mesa-26.3.2-zink-kmsro-for-img-blob.patch
++ /usr/lib/rpm/rpmuncompress /bundle/mesa/mesa-26.3.2-pvr-conformance.patch
++ /usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
++ /usr/lib/rpm/rpmuncompress /bundle/mesa/1000-llvmpipe-fix-fallback-round-test.patch
++ /usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
++ update_crate_wrap unicode-ident-1
++ local dirname wrapfile cachedir
+++ ls -d /usr/share/cargo/registry/unicode-ident-1.0.24
++ dirname=/usr/share/cargo/registry/unicode-ident-1.0.24
++ test -d /usr/share/cargo/registry/unicode-ident-1.0.24
++ wrapfile=./subprojects/unicode-ident-1-rs.wrap
++ test -e ./subprojects/unicode-ident-1-rs.wrap
++ cachedir=./subprojects/packagecache/
++ mkdir -p ./subprojects/packagecache/
++ cp -r /usr/share/cargo/registry/unicode-ident-1.0.24 ./subprojects/packagecache/
++ cat
+++ basename /usr/share/cargo/registry/unicode-ident-1.0.24
++ update_crate_wrap proc-macro2-1
++ local dirname wrapfile cachedir
+++ ls -d /usr/share/cargo/registry/proc-macro2-1.0.107
++ dirname=/usr/share/cargo/registry/proc-macro2-1.0.107
++ test -d /usr/share/cargo/registry/proc-macro2-1.0.107
++ wrapfile=./subprojects/proc-macro2-1-rs.wrap
++ test -e ./subprojects/proc-macro2-1-rs.wrap
++ cachedir=./subprojects/packagecache/
++ mkdir -p ./subprojects/packagecache/
++ cp -r /usr/share/cargo/registry/proc-macro2-1.0.107 ./subprojects/packagecache/
++ cat
+++ basename /usr/share/cargo/registry/proc-macro2-1.0.107
++ update_crate_wrap quote-1
++ local dirname wrapfile cachedir
+++ ls -d /usr/share/cargo/registry/quote-1.0.47
++ dirname=/usr/share/cargo/registry/quote-1.0.47
++ test -d /usr/share/cargo/registry/quote-1.0.47
++ wrapfile=./subprojects/quote-1-rs.wrap
++ test -e ./subprojects/quote-1-rs.wrap
++ cachedir=./subprojects/packagecache/
++ mkdir -p ./subprojects/packagecache/
++ cp -r /usr/share/cargo/registry/quote-1.0.47 ./subprojects/packagecache/
++ cat
+++ basename /usr/share/cargo/registry/quote-1.0.47
++ update_crate_wrap syn-2
++ local dirname wrapfile cachedir
+++ ls -d /usr/share/cargo/registry/syn-2.0.119
++ dirname=/usr/share/cargo/registry/syn-2.0.119
++ test -d /usr/share/cargo/registry/syn-2.0.119
++ wrapfile=./subprojects/syn-2-rs.wrap
++ test -e ./subprojects/syn-2-rs.wrap
++ cachedir=./subprojects/packagecache/
++ mkdir -p ./subprojects/packagecache/
++ cp -r /usr/share/cargo/registry/syn-2.0.119 ./subprojects/packagecache/
++ cat
+++ basename /usr/share/cargo/registry/syn-2.0.119
++ update_crate_wrap rustc-hash-2
++ local dirname wrapfile cachedir
+++ ls -d /usr/share/cargo/registry/rustc-hash-2.1.2
++ dirname=/usr/share/cargo/registry/rustc-hash-2.1.2
++ test -d /usr/share/cargo/registry/rustc-hash-2.1.2
++ wrapfile=./subprojects/rustc-hash-2-rs.wrap
++ test -e ./subprojects/rustc-hash-2-rs.wrap
++ cachedir=./subprojects/packagecache/
++ mkdir -p ./subprojects/packagecache/
++ cp -r /usr/share/cargo/registry/rustc-hash-2.1.2 ./subprojects/packagecache/
++ cat
+++ basename /usr/share/cargo/registry/rustc-hash-2.1.2
++ update_crate_wrap paste-1
++ local dirname wrapfile cachedir
+++ ls -d /usr/share/cargo/registry/paste-1.0.15
++ dirname=/usr/share/cargo/registry/paste-1.0.15
++ test -d /usr/share/cargo/registry/paste-1.0.15
++ wrapfile=./subprojects/paste-1-rs.wrap
++ test -e ./subprojects/paste-1-rs.wrap
++ cachedir=./subprojects/packagecache/
++ mkdir -p ./subprojects/packagecache/
++ cp -r /usr/share/cargo/registry/paste-1.0.15 ./subprojects/packagecache/
++ cat
+++ basename /usr/share/cargo/registry/paste-1.0.15
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ export LLVM_CONFIG=/usr/bin/llvm-config-23
++ LLVM_CONFIG=/usr/bin/llvm-config-23
++ set +x
++ umask 022
++ cd /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ cd mesa-26.3.2
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ export LLVM_CONFIG=/usr/bin/llvm-config-23
++ LLVM_CONFIG=/usr/bin/llvm-config-23
++ set +x
++ umask 022
++ cd /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ cd mesa-26.3.2
++ ref=/usr/lib/rpm
++ mints=0
++ case $(uname -m) in
+++ uname -m
++ for s in guess sub
+++ find -maxdepth 8 -name config.guess
++ for s in guess sub
+++ find -maxdepth 8 -name config.sub
++ CONFIG_SHELL=/usr/bin/bash
++ export CONFIG_SHELL
++ CFLAGS='-O2 -g -fno-omit-frame-pointer -pipe  -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security  '
++ export CFLAGS
++ CXXFLAGS='-O2 -g -fno-omit-frame-pointer -pipe  -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security   -D_GLIBCXX_ASSERTIONS'
++ export CXXFLAGS
++ FFLAGS='-O2 -g -fno-omit-frame-pointer -pipe  -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security   '
++ export FFLAGS
++ FCFLAGS='-O2 -g -fno-omit-frame-pointer -pipe  -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security   '
++ export FCFLAGS
++ LDFLAGS='-Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed'
++ export LDFLAGS
++ CC=gcc
++ export CC
++ CXX=g++
++ export CXX
++ /usr/bin/meson setup --buildtype=plain --prefix=/usr --libdir=/usr/lib64 --libexecdir=/usr/libexec --bindir=/usr/bin --sbindir=/usr/bin --includedir=/usr/include --datadir=/usr/share --mandir=/usr/share/man --infodir=/usr/share/info --localedir=/usr/share/locale --sysconfdir=/etc --localstatedir=/var --sharedstatedir=/var/lib --wrap-mode=nodownload --auto-features=disabled . x86_64-openruyi-linux -Dgallium-drivers=llvmpipe,softpipe,r300,r600,radeonsi,nouveau,virgl,iris,etnaviv,zink,crocus -Dvulkan-drivers=amd,intel,swrast,imagination,virtio,gfxstream,intel_hasvk,nouveau -Dplatforms=x11,wayland -Degl=enabled -Dglx=dri -Dgles1=enabled -Dgles2=enabled -Dopengl=true -Dgbm=enabled -Dglvnd=enabled -Dllvm=enabled -Dshared-llvm=enabled -Ddraw-use-llvm=true -Damd-use-llvm=true -Dllvm-orcjit=true -Dxmlconfig=enabled -Dexpat=enabled -Dshader-cache=enabled -Dvalgrind=disabled -Dlibunwind=enabled -Dlmsensors=enabled -Dzlib=enabled -Dzstd=enabled -Dallow-kcmp=enabled -Dspirv-tools=enabled -Ddisplay-info=enabled -Dgallium-rusticl=false -Dgallium-va=enabled -Dvulkan-manifest-per-architecture=false -Dvulkan-layers=device-select,overlay,screenshot,vram-report-limit -Dxlib-lease=enabled -Dbuild-tests=true -Dinstall-intel-gpu-tests=true
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ export LLVM_CONFIG=/usr/bin/llvm-config-23
++ LLVM_CONFIG=/usr/bin/llvm-config-23
++ set +x
++ umask 022
++ cd /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ cd mesa-26.3.2
++ /usr/bin/meson compile -C x86_64-openruyi-linux -j2 --verbose
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ export LLVM_CONFIG=/usr/bin/llvm-config-23
++ LLVM_CONFIG=/usr/bin/llvm-config-23
++ set +x
++ umask 022
++ cd /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ /usr/bin/rm -rf /tmp/rpmbuild/BUILD/mesa-26.3.2-build/BUILDROOT
++ /usr/bin/mkdir -p /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ /usr/bin/mkdir /tmp/rpmbuild/BUILD/mesa-26.3.2-build/BUILDROOT
++ cd mesa-26.3.2
++ DESTDIR=/tmp/rpmbuild/BUILD/mesa-26.3.2-build/BUILDROOT
++ /usr/bin/meson install -C x86_64-openruyi-linux --no-rebuild
++ /usr/lib/rpm/find-debuginfo -j2 --build-id-seed 26.3.2-1.nor.it20261223on --unique-debug-suffix -26.3.2-1.nor.it20261223on.x86_64 --unique-debug-src-base mesa-26.3.2-1.nor.it20261223on.x86_64 /tmp/rpmbuild/BUILD/mesa-26.3.2-build/mesa-26.3.2
++ /usr/lib/rpm/brp-compress
++ /usr/lib/rpm/brp-remove-la-files
++ /usr/lib/rpm/brp-openruyi
++ export LLVM_CONFIG=/usr/bin/llvm-config-23
++ LLVM_CONFIG=/usr/bin/llvm-config-23
++ set +x
++ umask 022
++ cd /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ cd mesa-26.3.2
++ /usr/bin/meson test -C x86_64-openruyi-linux -j2 --print-errorlogs
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ export LLVM_CONFIG=/usr/bin/llvm-config-23
++ LLVM_CONFIG=/usr/bin/llvm-config-23
++ set +x
++ umask 022
++ cd /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ cd mesa-26.3.2
++ LICENSEDIR=/tmp/rpmbuild/BUILD/mesa-26.3.2-build/BUILDROOT/usr/share/licenses/mesa-vulkan-drivers
++ export LC_ALL=C.UTF-8
++ LC_ALL=C.UTF-8
++ export LICENSEDIR
++ /usr/bin/mkdir -p /tmp/rpmbuild/BUILD/mesa-26.3.2-build/BUILDROOT/usr/share/licenses/mesa-vulkan-drivers
++ cp -pr /tmp/rpmbuild/BUILD/mesa-26.3.2-build/mesa-26.3.2/src/gtest/src/gtest-all.cc /tmp/rpmbuild/BUILD/mesa-26.3.2-build/BUILDROOT/usr/share/licenses/mesa-vulkan-drivers
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ export LLVM_CONFIG=/usr/bin/llvm-config-23
++ LLVM_CONFIG=/usr/bin/llvm-config-23
++ set +x
++ umask 022
++ cd /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ test -d /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ rm -rf /tmp/rpmbuild/BUILD/mesa-26.3.2-build
++ RPM_EC=0
+++ jobs -p
++ exit 0

@@ -1,0 +1,378 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Name:           mesa
+Summary:        The Mesa 3D graphics library
+Version:        26.3.2
+Release:        1.nor.it20261223on
+License:        MIT
+URL:            https://mesa3d.org/
+VCS:            git:https://gitlab.freedesktop.org/mesa/mesa
+
+Source:         https://archive.mesa3d.org/mesa-26.3.2.tar.xz
+BuildSystem:    meson
+
+
+Patch1:         mesa-26.3.2-zink-backport.patch
+
+
+
+Patch2:         mesa-26.3.2-zink-remove-nulldescriptor-requirement.patch
+
+
+Patch3:         mesa-26.3.2-zink-kmsro-for-img-blob.patch
+
+
+Patch4:         mesa-26.3.2-pvr-conformance.patch
+
+
+Patch5:         1000-llvmpipe-fix-fallback-round-test.patch
+
+BuildOption(conf):  -Dgallium-drivers=llvmpipe,softpipe,r300,r600,radeonsi,nouveau,virgl,iris,etnaviv,zink,crocus
+BuildOption(conf):  -Dvulkan-drivers=amd,intel,swrast,imagination,virtio,gfxstream,intel_hasvk,nouveau
+BuildOption(conf):  -Dplatforms=x11,wayland
+
+BuildOption(conf):  -Degl=enabled
+BuildOption(conf):  -Dglx=dri
+BuildOption(conf):  -Dgles1=enabled
+BuildOption(conf):  -Dgles2=enabled
+BuildOption(conf):  -Dopengl=true
+BuildOption(conf):  -Dgbm=enabled
+BuildOption(conf):  -Dglvnd=enabled
+
+BuildOption(conf):  -Dllvm=enabled
+BuildOption(conf):  -Dshared-llvm=enabled
+BuildOption(conf):  -Ddraw-use-llvm=true
+BuildOption(conf):  -Damd-use-llvm=true
+BuildOption(conf):  -Dllvm-orcjit=true
+
+BuildOption(conf):  -Dxmlconfig=enabled
+BuildOption(conf):  -Dexpat=enabled
+BuildOption(conf):  -Dshader-cache=enabled
+BuildOption(conf):  -Dvalgrind=disabled
+BuildOption(conf):  -Dlibunwind=enabled
+BuildOption(conf):  -Dlmsensors=enabled
+BuildOption(conf):  -Dzlib=enabled
+BuildOption(conf):  -Dzstd=enabled
+BuildOption(conf):  -Dallow-kcmp=enabled
+BuildOption(conf):  -Dspirv-tools=enabled
+BuildOption(conf):  -Ddisplay-info=enabled
+
+
+BuildOption(conf):  -Dgallium-rusticl=false
+BuildOption(conf):  -Dgallium-va=enabled
+
+BuildOption(conf):  -Dvulkan-manifest-per-architecture=false
+BuildOption(conf):  -Dvulkan-layers=device-select,overlay,screenshot,vram-report-limit
+BuildOption(conf):  -Dxlib-lease=enabled
+
+BuildOption(conf):  -Dbuild-tests=true
+BuildOption(conf):  -Dinstall-intel-gpu-tests=true
+
+
+
+
+BuildRequires:  meson
+BuildRequires:  pkgconfig(python3)
+BuildRequires:  python3dist(mako)
+BuildRequires:  python3dist(pyyaml)
+BuildRequires:  python3dist(pycparser)
+BuildRequires:  flex
+BuildRequires:  bison
+BuildRequires:  glslang
+BuildRequires:  rust
+BuildRequires:  bindgen
+BuildRequires:  cbindgen
+BuildRequires:  pkgconfig(zlib)
+BuildRequires:  pkgconfig(libdrm)
+BuildRequires:  pkgconfig(libdrm_amdgpu)
+BuildRequires:  pkgconfig(libdrm_intel)
+BuildRequires:  pkgconfig(expat)
+BuildRequires:  pkgconfig(libclc)
+BuildRequires:  pkgconfig(libelf)
+BuildRequires:  pkgconfig(libpng)
+BuildRequires:  pkgconfig(libdisplay-info)
+BuildRequires:  pkgconfig(libunwind)
+BuildRequires:  pkgconfig(libglvnd)
+BuildRequires:  pkgconfig(LLVMSPIRVLib) >= 23
+BuildRequires:  pkgconfig(LLVMSPIRVLib) < 24
+BuildRequires:  pkgconfig(SPIRV-Tools)
+BuildRequires:  pkgconfig(x11) >= 1.6
+BuildRequires:  pkgconfig(xcb) >= 1.13
+BuildRequires:  pkgconfig(xrandr) >= 1.3
+BuildRequires:  pkgconfig(glproto) >= 1.4.14
+BuildRequires:  pkgconfig(xshmfence) >= 1.1
+BuildRequires:  pkgconfig(xext)
+BuildRequires:  pkgconfig(xcb-keysyms)
+BuildRequires:  pkgconfig(xxf86vm)
+BuildRequires:  pkgconfig(wayland-protocols)
+BuildRequires:  pkgconfig(wayland-client)
+BuildRequires:  pkgconfig(wayland-egl-backend)
+BuildRequires:  pkgconfig(libva)
+BuildRequires:  pkgconfig(venus-protocol)
+BuildRequires:  pkgconfig(vulkan)
+
+BuildRequires:  rust-syn-2 >= 2.0.87
+BuildRequires:  rust-quote-1 >= 1.0.35
+BuildRequires:  rust-proc-macro2-1 >= 1.0.86
+BuildRequires:  rust-rustc-hash-2 >= 2.1.1
+BuildRequires:  rust-paste-1 >= 1.0.14
+BuildRequires:  rust-unicode-ident-1 >= 1.0.12
+BuildRequires:  lm_sensors-devel
+BuildRequires:  zstd-devel
+BuildRequires:  llvm23-devel
+BuildRequires:  clang23-devel
+
+%description
+Mesa is a 3D graphics library containing implementation of OpenGL (along with
+related APIs such as OpenGL ES / EGL), Vulkan and some other arbitary
+acceleration APIs (e.g. libva).
+
+%package     -n libgbm
+Summary:        The GBM buffer management library
+
+%description -n libgbm
+GBM is a graphics buffer management library mainly for allocating graphics
+buffers without the invocation of window systems (useful for display servers
+themselves, headless multiple-application graphics acceleration, etc).
+
+This package contains the libgbm entry point library, which just behaves as
+a loader of different backends. Backends are provided by either Mesa or
+other proprietary vendors.
+
+%package     -n libgbm-devel
+Summary:        Development files for libgbm
+Requires:       libgbm = 26.3.2-1.nor.it20261223on
+
+%description -n libgbm-devel
+This package contains development files for libgbm, for either calling it or
+implementing backends for it.
+
+%package        drirc
+Summary:        The default drirc configuration files
+BuildArch:      noarch
+
+%description    drirc
+This package contains the default drirc configuration files for Mesa, which
+behave as an application quirk database.
+
+%package        gallium
+Summary:        The core gallium driver file
+
+
+Requires:       mesa-drirc
+
+
+Recommends:     mesa-vulkan-drivers
+
+%description    gallium
+This package contains a shared library that holds all core code for gallium
+drivers (GL/DRI loader/others).
+
+%package        gl
+Summary:        The gallium-based GL driver
+Requires:       mesa-gallium = 26.3.2-1.nor.it20261223on
+
+%description    gl
+This package contains the implementation of GL-related APIs (Desktop OpenGL,
+OpenGL ES, EGL and GLX) based on Gallium, along with the dri gbm backend,
+which is coupled with the EGL implementation.
+
+%package        gl-ext-headers
+Summary:        Extra headers for Mesa EGL extensions
+BuildArch:      noarch
+
+%description    gl-ext-headers
+This package contains extra headers with definitions for some EGL extensions
+implemented by Mesa, which are not available from Khronos.
+
+%package        dril
+Summary:        The gallium DRI loader entry libraries
+Requires:       mesa-gl = 26.3.2-1.nor.it20261223on
+
+%description    dril
+This package contains DRI loader entry libraries, which are available for
+X.org server to implement AIGLX.
+
+%package        dril-devel
+Summary:        The gallium DRI loader development files
+Requires:       mesa-dril = 26.3.2-1.nor.it20261223on
+BuildArch:      noarch
+
+%description    dril-devel
+This package contains development-related files for the DRI loader interface,
+including a header file describing the interface and a pkgconfig file.
+
+%package        va
+Summary:        The gallium-based libva hardware video codec driver
+Requires:       mesa-gallium = 26.3.2-1.nor.it20261223on
+
+%description    va
+This package contains libva drivers based on Gallium.
+
+%package        vulkan-drivers
+Summary:        Vulkan drivers provided by Mesa
+
+License:        MIT AND BSD-3-Clause
+
+
+Requires:       mesa-drirc
+
+%description    vulkan-drivers
+This package contains Vulkan drivers provided as part of Mesa project, which
+are to be loaded by the Khronos Vulkan loader.
+
+%package        vulkan-layers
+Summary:        Vulkan layers provided by Mesa
+
+%description    vulkan-layers
+This package contains Vulkan layers provided as part of Mesa project, which
+are to be loaded by the Khronos Vulkan loader, and can be used even for
+non-Mesa drivers.
+
+%prep -a
+# The .wrap files shipped by Mesa hardcodes a version number (which seems to be
+# the minimal requirement). Here, in semantics versioning we trust, so oR-shipped
+# version is wrapped instead.
+update_crate_wrap() {
+    local dirname wrapfile cachedir
+    dirname="$(ls -d /usr/share/cargo/registry/"$1"*)"
+    test -d "$dirname" || exit 1
+    wrapfile="./subprojects/$1-rs.wrap"
+    test -e "$wrapfile" || exit 1
+    cachedir="./subprojects/packagecache/"
+    mkdir -p "$cachedir"
+    cp -r "$dirname" "$cachedir"
+    cat > "$wrapfile" << EOF
+[wrap-file]
+directory = $(basename "$dirname")
+patch_directory = $1-rs
+EOF
+}
+
+update_crate_wrap unicode-ident-1
+update_crate_wrap proc-macro2-1
+update_crate_wrap quote-1
+update_crate_wrap syn-2
+update_crate_wrap rustc-hash-2
+update_crate_wrap paste-1
+
+%files -n libgbm
+/usr/lib64/libgbm.so.1*
+
+%files -n libgbm-devel
+/usr/lib64/libgbm.so
+/usr/include/gbm.h
+/usr/include/gbm_backend_abi.h
+/usr/lib64/pkgconfig/gbm.pc
+
+%files drirc
+/usr/share/drirc.d/*.conf
+
+%files gallium
+/usr/lib64/libgallium-26.3.2.so
+
+%files gl
+/usr/lib64/libEGL_mesa.so*
+/usr/lib64/libGLX_mesa.so*
+/usr/lib64/gbm/dri_gbm.so
+/usr/share/glvnd/egl_vendor.d/50_mesa.json
+
+%files gl-ext-headers
+/usr/include/EGL/eglext_angle.h
+/usr/include/EGL/eglmesaext.h
+
+%files dril
+/usr/lib64/dri/*_dri.so
+
+%files dril-devel
+/usr/include/GL/internal/dri_interface.h
+/usr/lib64/pkgconfig/dri.pc
+
+%files va
+/usr/lib64/dri/*_drv_video.so
+
+%files vulkan-drivers
+%license src/gtest/src/gtest-all.cc
+/usr/lib64/libvulkan_*.so
+/usr/share/vulkan/icd.d/*.json
+/usr/bin/intel_*_mi_builder_test
+
+%files vulkan-layers
+/usr/lib64/libVkLayer_*.so
+/usr/share/vulkan/*_layer.d/*.json
+/usr/bin/mesa-*-control.py
+
+%changelog
+
+%prep
+
+cd '/tmp/rpmbuild/BUILD/mesa-26.3.2-build'
+rm -rf 'mesa-26.3.2'
+/usr/lib/rpm/rpmuncompress -x -C mesa-26.3.2 '/bundle/mesa/mesa-26.3.2.tar.xz'
+STATUS=$?
+if [ $STATUS -ne 0 ]; then
+  exit $STATUS
+fi
+cd 'mesa-26.3.2'
+/usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
+
+
+
+
+/usr/lib/rpm/rpmuncompress /bundle/mesa/mesa-26.3.2-zink-backport.patch | 
+/usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
+
+
+/usr/lib/rpm/rpmuncompress /bundle/mesa/mesa-26.3.2-zink-remove-nulldescriptor-requirement.patch | 
+/usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
+
+
+/usr/lib/rpm/rpmuncompress /bundle/mesa/mesa-26.3.2-zink-kmsro-for-img-blob.patch | 
+/usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
+
+
+/usr/lib/rpm/rpmuncompress /bundle/mesa/mesa-26.3.2-pvr-conformance.patch | 
+/usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
+
+
+/usr/lib/rpm/rpmuncompress /bundle/mesa/1000-llvmpipe-fix-fallback-round-test.patch | 
+/usr/bin/patch -p1 -s --fuzz=0 --no-backup-if-mismatch -f
+
+
+%conf
+
+    
+  CONFIG_SHELL="${CONFIG_SHELL:-/usr/bin/bash}" ; export CONFIG_SHELL ; 
+  CFLAGS="${CFLAGS:--O2 -g -fno-omit-frame-pointer -pipe  -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security  }" ; export CFLAGS ; 
+  CXXFLAGS="${CXXFLAGS:--O2 -g -fno-omit-frame-pointer -pipe  -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security   -D_GLIBCXX_ASSERTIONS}" ; export CXXFLAGS ; 
+  FFLAGS="${FFLAGS:--O2 -g -fno-omit-frame-pointer -pipe  -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security   }" ; export FFLAGS ; 
+  FCFLAGS="${FCFLAGS:--O2 -g -fno-omit-frame-pointer -pipe  -funwind-tables -fasynchronous-unwind-tables -fstack-protector-strong -D_FORTIFY_SOURCE=3 -fstack-clash-protection -Wformat -Werror=format-security   }" ; export FCFLAGS ; 
+  LDFLAGS="${LDFLAGS:--Wl,-z,relro,-z,now,-z,noexecstack -Wl,--as-needed}" ; export LDFLAGS ; 
+  CC=gcc; export CC ; 
+  CXX=g++; export CXX 
+    /usr/bin/meson setup --buildtype=plain --prefix=/usr --libdir=/usr/lib64 --libexecdir=/usr/libexec --bindir=/usr/bin --sbindir=/usr/bin --includedir=/usr/include --datadir=/usr/share --mandir=/usr/share/man --infodir=/usr/share/info --localedir=/usr/share/locale --sysconfdir=/etc --localstatedir=/var --sharedstatedir=/var/lib --wrap-mode=nodownload --auto-features=disabled . x86_64-openruyi-linux -Dgallium-drivers=llvmpipe,softpipe,r300,r600,radeonsi,nouveau,virgl,iris,etnaviv,zink,crocus -Dvulkan-drivers=amd,intel,swrast,imagination,virtio,gfxstream,intel_hasvk,nouveau -Dplatforms=x11,wayland -Degl=enabled -Dglx=dri -Dgles1=enabled -Dgles2=enabled -Dopengl=true -Dgbm=enabled -Dglvnd=enabled -Dllvm=enabled -Dshared-llvm=enabled -Ddraw-use-llvm=true -Damd-use-llvm=true -Dllvm-orcjit=true -Dxmlconfig=enabled -Dexpat=enabled -Dshader-cache=enabled -Dvalgrind=disabled -Dlibunwind=enabled -Dlmsensors=enabled -Dzlib=enabled -Dzstd=enabled -Dallow-kcmp=enabled -Dspirv-tools=enabled -Ddisplay-info=enabled -Dgallium-rusticl=false -Dgallium-va=enabled -Dvulkan-manifest-per-architecture=false -Dvulkan-layers=device-select,overlay,screenshot,vram-report-limit -Dxlib-lease=enabled -Dbuild-tests=true -Dinstall-intel-gpu-tests=true
+%generate_buildrequires
+
+%build
+
+    /usr/bin/meson compile -C x86_64-openruyi-linux -j${RPM_BUILD_NCPUS} --verbose 
+%install
+
+    DESTDIR=/tmp/rpmbuild/BUILD/mesa-26.3.2-build/BUILDROOT /usr/bin/meson install -C x86_64-openruyi-linux --no-rebuild 
+%check
+
+    /usr/bin/meson test -C x86_64-openruyi-linux -j${RPM_BUILD_NCPUS} --print-errorlogs 

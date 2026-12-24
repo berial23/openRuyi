@@ -1,0 +1,293 @@
+{
+  "files": [
+    {
+      "path": "/usr/bin/intel_gfx11_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 899520,
+      "sha256": "fed990396f3e4fdf078e76ecea2bdd412259a9a990708007bcedf116f8396256",
+      "entries": [
+        "/usr/bin/intel_gfx11_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx125_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 920008,
+      "sha256": "b8fc59fad34bb7ddda43d32d0a5552fcecf91d4ef187cc49afe2cb6cdbf32b72",
+      "entries": [
+        "/usr/bin/intel_gfx125_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx12_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 899520,
+      "sha256": "ba19635d1996dad7eae1b27691ae2d2915386df8dfc7e708c92aca83aacda85c",
+      "entries": [
+        "/usr/bin/intel_gfx12_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx20_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 920000,
+      "sha256": "2d5c42059d892687834f42182fbda6f476b09b85954a8afd42d5e12e619f4fee",
+      "entries": [
+        "/usr/bin/intel_gfx20_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx30_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 920000,
+      "sha256": "9a6d7b8500598e466e870b5809522b2b4db4016bc43530ea89db5894fd2e3c37",
+      "entries": [
+        "/usr/bin/intel_gfx30_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx7_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 825792,
+      "sha256": "5111acdaa0d6d7469f18292aefb52b75aec9e2dbbbe29f3a49040a089a58a7fe",
+      "entries": [
+        "/usr/bin/intel_gfx7_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx8_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 883136,
+      "sha256": "cbf6b0ac9d6147550776fafa35c578ec1cd6c30306bc2751ff9bdf2d302964ba",
+      "entries": [
+        "/usr/bin/intel_gfx8_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_gfx9_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 899520,
+      "sha256": "0a9dfadf996e6e967bf9ac91b963f9b49b03d4992eb98680d6b65d67dc89cf5c",
+      "entries": [
+        "/usr/bin/intel_gfx9_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/bin/intel_hsw_mi_builder_test",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33261,
+      "role": "test-entry",
+      "bytes": 874944,
+      "sha256": "75d6241b44fb0dc49bbfaed68b6594b63ae652a6e1e8f2c4759b306449892b28",
+      "entries": [
+        "/usr/bin/intel_hsw_mi_builder_test"
+      ]
+    },
+    {
+      "path": "/usr/share/licenses/mesa-vulkan-drivers/gtest-all.cc",
+      "owner": "mesa-vulkan-drivers",
+      "rpm_mode": 33188,
+      "role": "data-or-configuration",
+      "bytes": 2201,
+      "sha256": "972d3016860f9aa6452e078cf77406290fb7003b66fd6c0744a030bd1c323606"
+    }
+  ],
+  "entries": [
+    {
+      "name": "/usr/bin/intel_gfx11_mi_builder_test",
+      "path": "/usr/bin/intel_gfx11_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx11_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx11_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "list_exit": 0,
+      "list_log": "list-00.log",
+      "exit_code": 1,
+      "log": "entry-00000.log",
+      "seconds": 0.02,
+      "timeout": false
+    },
+    {
+      "name": "/usr/bin/intel_gfx125_mi_builder_test",
+      "path": "/usr/bin/intel_gfx125_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx125_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx125_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "list_exit": 0,
+      "list_log": "list-01.log",
+      "exit_code": 1,
+      "log": "entry-00001.log",
+      "seconds": 0.02,
+      "timeout": false
+    },
+    {
+      "name": "/usr/bin/intel_gfx12_mi_builder_test",
+      "path": "/usr/bin/intel_gfx12_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx12_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx12_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "list_exit": 0,
+      "list_log": "list-02.log",
+      "exit_code": 1,
+      "log": "entry-00002.log",
+      "seconds": 0.02,
+      "timeout": false
+    },
+    {
+      "name": "/usr/bin/intel_gfx20_mi_builder_test",
+      "path": "/usr/bin/intel_gfx20_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx20_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx20_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "list_exit": 0,
+      "list_log": "list-03.log",
+      "exit_code": 1,
+      "log": "entry-00003.log",
+      "seconds": 0.02,
+      "timeout": false
+    },
+    {
+      "name": "/usr/bin/intel_gfx30_mi_builder_test",
+      "path": "/usr/bin/intel_gfx30_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx30_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx30_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "list_exit": 0,
+      "list_log": "list-04.log",
+      "exit_code": 1,
+      "log": "entry-00004.log",
+      "seconds": 0.02,
+      "timeout": false
+    },
+    {
+      "name": "/usr/bin/intel_gfx7_mi_builder_test",
+      "path": "/usr/bin/intel_gfx7_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx7_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx7_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "list_exit": 0,
+      "list_log": "list-05.log",
+      "exit_code": 1,
+      "log": "entry-00005.log",
+      "seconds": 0.012,
+      "timeout": false
+    },
+    {
+      "name": "/usr/bin/intel_gfx8_mi_builder_test",
+      "path": "/usr/bin/intel_gfx8_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx8_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx8_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "list_exit": 0,
+      "list_log": "list-06.log",
+      "exit_code": 1,
+      "log": "entry-00006.log",
+      "seconds": 0.02,
+      "timeout": false
+    },
+    {
+      "name": "/usr/bin/intel_gfx9_mi_builder_test",
+      "path": "/usr/bin/intel_gfx9_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_gfx9_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_gfx9_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "list_exit": 0,
+      "list_log": "list-07.log",
+      "exit_code": 1,
+      "log": "entry-00007.log",
+      "seconds": 0.02,
+      "timeout": false
+    },
+    {
+      "name": "/usr/bin/intel_hsw_mi_builder_test",
+      "path": "/usr/bin/intel_hsw_mi_builder_test",
+      "kind": "native",
+      "command": [
+        "/usr/bin/intel_hsw_mi_builder_test"
+      ],
+      "status": "BLOCKED_HARDWARE",
+      "prerequisites": [
+        "Intel GPU generation matching intel_hsw_mi_builder_test",
+        "matching Intel kernel DRM driver and accessible card/render node"
+      ],
+      "reason": "Intel MI builder requires a compatible accessible Intel GPU; the recorded DRM environment has none.",
+      "list_exit": 0,
+      "list_log": "list-08.log",
+      "exit_code": 1,
+      "log": "entry-00008.log",
+      "seconds": 0.012,
+      "timeout": false
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+Updating and loading repositories:
+ openruyi Base                          100% |  17.4 MiB/s |  24.6 MiB |  00m01s
+Repositories loaded.
+Package              Arch    Version                      Repository        Size
+Installing:
+ libgbm              riscv64 0:26.3.2-1.nor.it20261223off @commandline  17.8 KiB
+ libgbm-devel        riscv64 0:26.3.2-1.nor.it20261223off @commandline  30.1 KiB
+ mesa-dril           riscv64 0:26.3.2-1.nor.it20261223off @commandline 118.5 KiB
+ mesa-dril-devel     noarch  0:26.3.2-1.nor.it20261223off @commandline  80.8 KiB
+ mesa-drirc          noarch  0:26.3.2-1.nor.it20261223off @commandline  82.4 KiB
+ mesa-gallium        riscv64 0:26.3.2-1.nor.it20261223off @commandline  39.1 MiB
+ mesa-gl             riscv64 0:26.3.2-1.nor.it20261223off @commandline 726.9 KiB
+ mesa-gl-ext-headers noarch  0:26.3.2-1.nor.it20261223off @commandline  21.5 KiB
+ mesa-va             riscv64 0:26.3.2-1.nor.it20261223off @commandline  92.0   B
+ mesa-vulkan-drivers riscv64 0:26.3.2-1.nor.it20261223off @commandline  98.8 MiB
+ mesa-vulkan-layers  riscv64 0:26.3.2-1.nor.it20261223off @commandline   2.1 MiB
+Installing dependencies:
+ hwdata              noarch  0:0.407-9.12.or              Base           9.9 MiB
+ libX11              riscv64 0:1.8.13-9.10.or             Base           2.4 MiB
+ libXau              riscv64 0:1.0.12-8.6.or              Base          67.3 KiB
+ libXext             riscv64 0:1.3.7-7.13.or              Base          78.6 KiB
+ libXxf86vm          riscv64 0:1.1.6-7.12.or              Base          19.0 KiB
+ libdisplay-info     riscv64 0:0.2.0-4.34.or              Base         267.9 KiB
+ libdrm              riscv64 0:2.4.134-12.3.or            Base         451.8 KiB
+ libdrm-devel        riscv64 0:2.4.134-12.3.or            Base         803.0 KiB
+ libedit             riscv64 0:20250104.3.1-4.28.or       Base         221.2 KiB
+ libelf              riscv64 0:0.196-18.16.or             Base          97.9 KiB
+ libpciaccess        riscv64 0:0.18-5.34.or               Base          38.5 KiB
+ libpciaccess-devel  riscv64 0:0.18-5.34.or               Base          15.4 KiB
+ libpkgconf8         riscv64 0:3.0.11-9.3.or              Base         102.3 KiB
+ libpng              riscv64 0:1.6.59-12.2.or             Base         200.1 KiB
+ libunwind           riscv64 0:1.8.3-11.4.or              Base         163.8 KiB
+ libxcb              riscv64 0:1.17.0-6.14.or             Base         980.0 KiB
+ libxshmfence        riscv64 0:1.3.3-9.4.or               Base          10.8 KiB
+ linux-headers       riscv64 0:7.3.5-14.3.or              Base           6.9 MiB
+ llvm23-libs         riscv64 0:23.1.7-12.1.or             Base         123.5 MiB
+ lm_sensors-libs     riscv64 0:3.6.0-5.43.or              Base          76.1 KiB
+ pkgconf             riscv64 0:3.0.11-9.3.or              Base         202.8 KiB
+ pkgconf-m4          noarch  0:3.0.11-9.3.or              Base          14.3 KiB
+ pkgconf-pkg-config  riscv64 0:3.0.11-9.3.or              Base           1.3 KiB
+ spirv-tools         riscv64 0:1.4.357.0-8.7.or           Base           6.4 MiB
+ wayland             riscv64 0:1.26.0-10.4.or             Base         176.8 KiB
+ xcb-util-keysyms    riscv64 0:0.4.1-8.19.or              Base          11.6 KiB
+
+Transaction Summary:
+ Installing:        37 packages
+
+Total size of inbound packages is 90 MiB. Need to download 53 MiB.
+After this operation, 294 MiB extra will be used (install 294 MiB, remove 0 B).
+[ 1/26] libdrm-0:2.4.134-12.3.or.riscv6 100% |   6.5 MiB/s | 219.5 KiB |  00m00s
+[ 2/26] pkgconf-pkg-config-0:3.0.11-9.3 100% | 294.3 KiB/s |   9.1 KiB |  00m00s
+[ 3/26] libdrm-devel-0:2.4.134-12.3.or. 100% |   3.3 MiB/s | 211.4 KiB |  00m00s
+[ 4/26] libelf-0:0.196-18.16.or.riscv64 100% |   2.1 MiB/s |  62.9 KiB |  00m00s
+[ 5/26] libunwind-0:1.8.3-11.4.or.riscv 100% |   2.3 MiB/s |  81.1 KiB |  00m00s
+[ 6/26] libxcb-0:1.17.0-6.14.or.riscv64 100% |   6.2 MiB/s | 260.0 KiB |  00m00s
+[ 7/26] libxshmfence-0:1.3.3-9.4.or.ris 100% | 304.1 KiB/s |  11.6 KiB |  00m00s
+[ 8/26] libX11-0:1.8.13-9.10.or.riscv64 100% |   6.0 MiB/s | 904.2 KiB |  00m00s
+[ 9/26] lm_sensors-libs-0:3.6.0-5.43.or 100% |   1.2 MiB/s |  42.5 KiB |  00m00s
+[10/26] libXext-0:1.3.7-7.13.or.riscv64 100% |   1.3 MiB/s |  41.1 KiB |  00m00s
+[11/26] libXxf86vm-0:1.1.6-7.12.or.risc 100% | 418.7 KiB/s |  16.7 KiB |  00m00s
+[12/26] wayland-0:1.26.0-10.4.or.riscv6 100% |   1.7 MiB/s |  76.1 KiB |  00m00s
+[13/26] libdisplay-info-0:0.2.0-4.34.or 100% |   2.5 MiB/s | 122.4 KiB |  00m00s
+[14/26] xcb-util-keysyms-0:0.4.1-8.19.o 100% | 304.4 KiB/s |  13.1 KiB |  00m00s
+[15/26] spirv-tools-0:1.4.357.0-8.7.or. 100% |   7.1 MiB/s |   2.5 MiB |  00m00s
+[16/26] libpng-0:1.6.59-12.2.or.riscv64 100% |   1.9 MiB/s | 130.8 KiB |  00m00s
+[17/26] libpciaccess-0:0.18-5.34.or.ris 100% | 788.5 KiB/s |  26.8 KiB |  00m00s
+[18/26] pkgconf-0:3.0.11-9.3.or.riscv64 100% |   2.8 MiB/s | 104.4 KiB |  00m00s
+[19/26] pkgconf-m4-0:3.0.11-9.3.or.noar 100% | 474.4 KiB/s |  14.2 KiB |  00m00s
+[20/26] libpciaccess-devel-0:0.18-5.34. 100% | 398.8 KiB/s |  12.0 KiB |  00m00s
+[21/26] libXau-0:1.0.12-8.6.or.riscv64  100% | 901.6 KiB/s |  34.3 KiB |  00m00s
+[22/26] libedit-0:20250104.3.1-4.28.or. 100% |   2.5 MiB/s | 115.5 KiB |  00m00s
+[23/26] linux-headers-0:7.3.5-14.3.or.r 100% |   6.2 MiB/s |   2.0 MiB |  00m00s
+[24/26] libpkgconf8-0:3.0.11-9.3.or.ris 100% |   1.4 MiB/s |  58.1 KiB |  00m00s
+[25/26] hwdata-0:0.407-9.12.or.noarch   100% |   6.3 MiB/s |   2.2 MiB |  00m00s
+[26/26] llvm23-libs-0:23.1.7-12.1.or.ri 100% |  13.7 MiB/s |  44.3 MiB |  00m03s
+--------------------------------------------------------------------------------
+[26/26] Total                           100% |  15.6 MiB/s |  53.4 MiB |  00m03s
+Running transaction
+[ 1/39] Verify package files            100% |  90.0   B/s |  37.0   B |  00m00s
+[ 2/39] Prepare transaction             100% | 578.0   B/s |  37.0   B |  00m00s
+[ 3/39] Installing wayland-0:1.26.0-10. 100% |   7.3 MiB/s | 179.1 KiB |  00m00s
+[ 4/39] Installing libunwind-0:1.8.3-11 100% |   6.6 MiB/s | 167.7 KiB |  00m00s
+[ 5/39] Installing spirv-tools-0:1.4.35 100% |  95.9 MiB/s |   6.4 MiB |  00m00s
+[ 6/39] Installing libxshmfence-0:1.3.3 100% | 518.9 KiB/s |  11.9 KiB |  00m00s
+[ 7/39] Installing libelf-0:0.196-18.16 100% |   6.9 MiB/s |  98.7 KiB |  00m00s
+[ 8/39] Installing mesa-drirc-0:26.3.2- 100% |   2.4 MiB/s |  84.9 KiB |  00m00s
+[ 9/39] Installing libpkgconf8-0:3.0.11 100% |   5.1 MiB/s | 103.5 KiB |  00m00s
+[10/39] Installing pkgconf-0:3.0.11-9.3 100% |   8.4 MiB/s | 207.2 KiB |  00m00s
+[11/39] Installing libedit-0:20250104.3 100% |  10.4 MiB/s | 222.8 KiB |  00m00s
+[12/39] Installing llvm23-libs-0:23.1.7 100% | 212.6 MiB/s | 123.5 MiB |  00m01s
+[13/39] Installing libXau-0:1.0.12-8.6. 100% |   4.2 MiB/s |  68.8 KiB |  00m00s
+[14/39] Installing libxcb-0:1.17.0-6.14 100% |  21.1 MiB/s | 995.6 KiB |  00m00s
+[15/39] Installing libX11-0:1.8.13-9.10 100% |  28.0 MiB/s |   2.4 MiB |  00m00s
+[16/39] Installing libXext-0:1.3.7-7.13 100% |   3.6 MiB/s |  80.0 KiB |  00m00s
+[17/39] Installing libXxf86vm-0:1.1.6-7 100% |   1.4 MiB/s |  20.2 KiB |  00m00s
+[18/39] Installing xcb-util-keysyms-0:0 100% | 361.7 KiB/s |  13.0 KiB |  00m00s
+[19/39] Installing linux-headers-0:7.3. 100% |  27.3 MiB/s |   7.1 MiB |  00m00s
+[20/39] Installing pkgconf-m4-0:3.0.11- 100% | 890.6 KiB/s |  15.1 KiB |  00m00s
+[21/39] Installing pkgconf-pkg-config-0 100% | 146.6 KiB/s |   2.2 KiB |  00m00s
+[22/39] Installing hwdata-0:0.407-9.12. 100% | 152.5 MiB/s |   9.9 MiB |  00m00s
+[23/39] Installing libpciaccess-0:0.18- 100% |   2.3 MiB/s |  39.9 KiB |  00m00s
+[24/39] Installing libdrm-0:2.4.134-12. 100% |  14.9 MiB/s | 458.2 KiB |  00m00s
+[25/39] Installing libgbm-0:26.3.2-1.no 100% |   1.1 MiB/s |  18.6 KiB |  00m00s
+[26/39] Installing libpciaccess-devel-0 100% | 936.1 KiB/s |  15.9 KiB |  00m00s
+[27/39] Installing libdrm-devel-0:2.4.1 100% |  18.1 MiB/s | 814.7 KiB |  00m00s
+[28/39] Installing libpng-0:1.6.59-12.2 100% |  10.3 MiB/s | 201.3 KiB |  00m00s
+[29/39] Installing libdisplay-info-0:0. 100% |  15.5 MiB/s | 269.7 KiB |  00m00s
+[30/39] Installing lm_sensors-libs-0:3. 100% |   4.2 MiB/s |  77.3 KiB |  00m00s
+[31/39] Installing mesa-gallium-0:26.3. 100% | 219.7 MiB/s |  39.1 MiB |  00m00s
+[32/39] Installing mesa-gl-0:26.3.2-1.n 100% |  39.6 MiB/s | 729.1 KiB |  00m00s
+[33/39] Installing mesa-dril-0:26.3.2-1 100% |   5.6 MiB/s | 126.0 KiB |  00m00s
+[34/39] Installing mesa-dril-devel-0:26 100% |   4.0 MiB/s |  81.2 KiB |  00m00s
+[35/39] Installing mesa-va-0:26.3.2-1.n 100% |  56.6 KiB/s | 812.0   B |  00m00s
+[36/39] Installing mesa-vulkan-drivers- 100% | 245.8 MiB/s |  98.8 MiB |  00m00s
+[37/39] Installing mesa-vulkan-layers-0 100% |  47.4 MiB/s |   2.1 MiB |  00m00s
+[38/39] Installing libgbm-devel-0:26.3. 100% |   1.7 MiB/s |  30.8 KiB |  00m00s
+[39/39] Installing mesa-gl-ext-headers- 100% |   7.7 KiB/s |  21.9 KiB |  00m03s
+Warning: skipped OpenPGP checks for 11 packages from repository: @commandline
+Complete!

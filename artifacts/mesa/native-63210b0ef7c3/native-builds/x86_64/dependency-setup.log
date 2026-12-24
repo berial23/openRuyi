@@ -1,0 +1,128 @@
+spirv-llvm-translator-devel-23.1.2-10.1.or.x86_64.rpm: OK
+spirv-llvm-translator-23.1.2-10.1.or.x86_64.rpm: OK
+spirv-llvm-translator-23.1.2-10.1.or.x86_64.rpm:
+    Header OpenPGP V3 RSA/SHA256 signature, key fingerprint: 51101b1408f35f75be9c12807447da4c8d2e5d3a: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+    Legacy OpenPGP V3 RSA/SHA256 signature, key fingerprint: 51101b1408f35f75be9c12807447da4c8d2e5d3a: OK
+spirv-llvm-translator-devel-23.1.2-10.1.or.x86_64.rpm:
+    Header OpenPGP V3 RSA/SHA256 signature, key fingerprint: 51101b1408f35f75be9c12807447da4c8d2e5d3a: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+    Legacy OpenPGP V3 RSA/SHA256 signature, key fingerprint: 51101b1408f35f75be9c12807447da4c8d2e5d3a: OK
+ld-linux-x86-64.so.2()(64bit)
+ld-linux-x86-64.so.2(GLIBC_2.3)(64bit)
+libLLVM.so.23.1()(64bit)
+libLLVM.so.23.1(LLVM_23.1)(64bit)
+libLLVMSPIRVLib.so.23.1()(64bit)
+libc.so.6()(64bit)
+libc.so.6(GLIBC_2.14)(64bit)
+libc.so.6(GLIBC_2.2.5)(64bit)
+libc.so.6(GLIBC_2.3.4)(64bit)
+libc.so.6(GLIBC_2.32)(64bit)
+libc.so.6(GLIBC_2.34)(64bit)
+libc.so.6(GLIBC_2.38)(64bit)
+libc.so.6(GLIBC_2.4)(64bit)
+libstdc++.so.6()(64bit)
+libstdc++.so.6(CXXABI_1.3)(64bit)
+libstdc++.so.6(CXXABI_1.3.5)(64bit)
+libstdc++.so.6(CXXABI_1.3.9)(64bit)
+libstdc++.so.6(GLIBCXX_3.4)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.11)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.14)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.15)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.18)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.20)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.21)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.26)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.29)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.30)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.5)(64bit)
+libstdc++.so.6(GLIBCXX_3.4.9)(64bit)
+rpmlib(CompressedFileNames) <= 3.0.4-1
+rpmlib(FileDigests) <= 4.6.0-1
+rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+rpmlib(PayloadIsZstd) <= 5.4.18-1
+rtld(GNU_HASH)
+/usr/bin/pkg-config
+rpmlib(CompressedFileNames) <= 3.0.4-1
+rpmlib(FileDigests) <= 4.6.0-1
+rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+rpmlib(PayloadIsZstd) <= 5.4.18-1
+spirv-llvm-translator(x86-64) = 23.1.2-10.1.or
+Updating and loading repositories:
+ openruyi Base                          100% |  15.1 KiB/s |   1.6 KiB |  00m00s
+Repositories loaded.
+Package                                  Arch   Version          Repository        Size
+Upgrading:
+ clang23                                 x86_64 0:23.1.7-12.3.or Base         438.2 KiB
+   replacing clang23                     x86_64 0:23.1.7-12.2.or Base         442.3 KiB
+ clang23-libs                            x86_64 0:23.1.7-12.3.or Base         125.0 MiB
+   replacing clang23-libs                x86_64 0:23.1.7-12.2.or Base         125.3 MiB
+ llvm23-libs                             x86_64 0:23.1.7-12.3.or Base         136.4 MiB
+   replacing llvm23-libs                 x86_64 0:23.1.7-12.2.or Base         136.7 MiB
+ spirv-llvm-translator                   x86_64 0:23.1.2-10.1.or @commandline   4.3 MiB
+   replacing spirv-llvm-translator       x86_64 0:22.1.3-8.16.or Base           4.2 MiB
+ spirv-llvm-translator-devel             x86_64 0:23.1.2-10.1.or @commandline  28.8 KiB
+   replacing spirv-llvm-translator-devel x86_64 0:22.1.3-8.16.or Base          26.0 KiB
+Installing:
+ clang23-devel                           x86_64 0:23.1.7-12.3.or Base          34.3 MiB
+ llvm23-devel                            x86_64 0:23.1.7-12.3.or Base          37.8 MiB
+Installing dependencies:
+ clang23-tools-extra                     x86_64 0:23.1.7-12.3.or Base          77.2 MiB
+ llvm23                                  x86_64 0:23.1.7-12.3.or Base          90.4 MiB
+ llvm23-static                           x86_64 0:23.1.7-12.3.or Base           6.0 GiB
+
+Transaction Summary:
+ Installing:         5 packages
+ Upgrading:          5 packages
+ Replacing:          5 packages
+
+Total size of inbound packages is 3 GiB. Need to download 3 GiB.
+After this operation, 6 GiB extra will be used (install 6 GiB, remove 267 MiB).
+[1/8] clang23-devel-0:23.1.7-12.3.or.x8 100% |   6.6 MiB/s |   5.3 MiB |  00m01s
+[2/8] llvm23-devel-0:23.1.7-12.3.or.x86 100% |   5.1 MiB/s |   7.1 MiB |  00m01s
+[3/8] llvm23-0:23.1.7-12.3.or.x86_64    100% |   1.6 MiB/s |  32.3 MiB |  00m21s
+[4/8] clang23-tools-extra-0:23.1.7-12.3 100% |   1.3 MiB/s |  25.5 MiB |  00m20s
+[5/8] clang23-0:23.1.7-12.3.or.x86_64   100% | 328.8 KiB/s | 184.1 KiB |  00m01s
+[6/8] clang23-libs-0:23.1.7-12.3.or.x86 100% |   1.2 MiB/s |  39.0 MiB |  00m33s
+[7/8] llvm23-libs-0:23.1.7-12.3.or.x86_ 100% |   1.1 MiB/s |  44.0 MiB |  00m39s
+[8/8] llvm23-static-0:23.1.7-12.3.or.x8 100% |   1.9 MiB/s |   2.5 GiB |  21m48s
+--------------------------------------------------------------------------------
+[8/8] Total                             100% |   2.1 MiB/s |   2.6 GiB |  21m49s
+Running transaction
+[ 1/17] Verify package files            100% |   0.0   B/s |  10.0   B |  00m24s
+[ 2/17] Prepare transaction             100% |  61.0   B/s |  15.0   B |  00m00s
+[ 3/17] Upgrading llvm23-libs-0:23.1.7- 100% | 135.0 MiB/s | 136.4 MiB |  00m01s
+[ 4/17] Upgrading clang23-libs-0:23.1.7 100% |  95.5 MiB/s | 125.0 MiB |  00m01s
+[ 5/17] Installing clang23-tools-extra- 100% |  69.0 MiB/s |  77.3 MiB |  00m01s
+[ 6/17] Upgrading clang23-0:23.1.7-12.3 100% |  15.4 MiB/s | 442.5 KiB |  00m00s
+[ 7/17] Installing llvm23-0:23.1.7-12.3 100% | 130.7 MiB/s |  90.5 MiB |  00m01s
+[ 8/17] Upgrading spirv-llvm-translator 100% |  93.0 MiB/s |   4.3 MiB |  00m00s
+[ 9/17] Installing llvm23-static-0:23.1 100% |  68.4 MiB/s |   6.0 GiB |  01m29s
+[10/17] Installing llvm23-devel-0:23.1. 100% |  24.3 MiB/s |  38.2 MiB |  00m02s
+[11/17] Installing clang23-devel-0:23.1 100% |  62.1 MiB/s |  34.5 MiB |  00m01s
+[12/17] Upgrading spirv-llvm-translator 100% |   1.9 MiB/s |  29.8 KiB |  00m00s
+[13/17] Removing spirv-llvm-translator- 100% | 428.0   B/s |   6.0   B |  00m00s
+[14/17] Removing clang23-0:23.1.7-12.2. 100% |   2.4 KiB/s |  29.0   B |  00m00s
+[15/17] Removing clang23-libs-0:23.1.7- 100% |  12.9 KiB/s | 318.0   B |  00m00s
+[16/17] Removing llvm23-libs-0:23.1.7-1 100% |   1.3 KiB/s |  24.0   B |  00m00s
+[17/17] Removing spirv-llvm-translator- 100% |   1.0   B/s |  11.0   B |  00m08s
+Warning: skipped OpenPGP checks for 2 packages from repository: @commandline
+Complete!
+llvm23-devel-23.1.7-12.3.or.x86_64
+clang23-devel-23.1.7-12.3.or.x86_64
+spirv-llvm-translator-devel-23.1.2-10.1.or.x86_64
+meson-1.12.1-9.1.or.noarch
+23.1.7
+23.1.0.0
+1.12.1
+Getting image source signatures
+Copying blob sha256:d4b85416d47a61de9bda0d9cefa73ef35f5b5b5cd85996ecace381221690eeba
+Copying blob sha256:db15bd9513adadfff5d2c647006213a0795e523b090f87ae92ae2669d68187aa
+Copying blob sha256:a6ab4dea7e636528915752bfc1f68924388b844b9e3778816fc41459411ade92
+Copying blob sha256:3dd7205937af1f75fcdd320e916f3c7ccde2df039af26a261dca3ef2138c2500
+Copying blob sha256:c546bb3bf861b1b987441f2fa4376a20039124b99da77589e02666cc2e14bbf7
+Copying config sha256:d7bbe0d3118ce49af31912bf48dffa1edb21e617f46d1ef7f24773bce12dc98e
+Writing manifest to image destination
+mesa-2100-prepare-x86_64-1223
