@@ -28,7 +28,7 @@ for shift in [65536,0]:
 ' /usr/lib/systemd/tests/unit-tests/manual/test-shift-uid
 ```
 
-Required fixture/environment: a disposable file tree and user namespace mapping covering both original and shifted UID/GID ranges; this rootless namespace cannot chown to an additional shifted range.
+The recursive UID/GID change returned Invalid argument.
 
 <a id="on-580"></a>
 
@@ -40,4 +40,4 @@ Required fixture/environment: a disposable file tree and user namespace mapping 
 /usr/lib/systemd/tests/unit-tests/test-hostname-setup
 ```
 
-The process did not complete successfully. See the diagnostic output.
+The child process failed to create a namespace. The subsequent pipe assertion also failed.

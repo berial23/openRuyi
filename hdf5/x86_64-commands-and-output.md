@@ -4,14 +4,12 @@
 
 Exercise the HDF5 API and core file, group, dataset and attribute operations.
 
-> **Rebased candidate · OBS revision 6.** These results cover the local candidate `1545c4ce3a`. The PR still points to `44bc413529`. [Earlier report](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/hdf5/README.md)
-
 Test environment · openRuyi Creek container on a Fedora 44 VMware VM. OBS RPMs with openRuyi Base dependencies.
 
 | Tests | Build | Install | Conditional files | Smoke | Installed tests |
 |---|---|---|---|---|---|
 | [OFF](#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
-| [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/hdf5/_log?nostream=1) | PASS | present | PASS | 2 entries (2 passed) · 1,145 cases (1,083 passed, 62 skipped) |
+| [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/hdf5/_log?nostream=1) | PASS | present | PASS | 2 entries (2 passed) · 1,144 cases (1,082 passed, 62 skipped) |
 
 <a id="x86_64-off"></a>
 
@@ -72,7 +70,7 @@ Build-time checks · 100% tests passed out of 2730.
 
 | Test item | Entry result | Cases | Case outcomes |
 |---|---|---:|---|
-| [<code>h5_api_test</code>](#on-1) | PASS | 1143 | 1,081 passed, 62 skipped |
+| [<code>h5_api_test</code>](#on-1) | PASS | 1142 | 1,080 passed, 62 skipped |
 | [<code>testhdf5</code>](#on-2) | PASS | 2 | 2 passed |
 
 Cases share the command and process exit shown above them unless listed individually.
@@ -95,7 +93,7 @@ E1
 
 ### 1. h5_api_test
 
-**PASS** · exit 0 · 1143 HDF5 results · 1,081 passed, 62 skipped · E1 · <code>test-0001.log</code>
+**PASS** · exit 0 · 1142 HDF5 results · 1,080 passed, 62 skipped · E1 · <code>test-0001.log</code>
 
 ```sh
 /usr/bin/h5_api_test
@@ -103,7 +101,7 @@ E1
 
 The runner completed with skips. The skipped paths remain unverified.
 
-Counts use explicit outcome lines. The runner totals below are internally inconsistent. The extra unnamed result is retained for inspection.
+The dataset string-encoding group prints an extra PASSED after the UTF-8 check (H5_api_dataset_test.c, line 8356). This group marker is excluded. Raw counters follow.
 
 1081/1142 (94.66%) API tests passed with VOL connector 'native'
 
@@ -112,7 +110,7 @@ Counts use explicit outcome lines. The runner totals below are internally incons
 62/1142 (5.43%) API tests were skipped with VOL connector 'native'
 
 
-Case results · [1–950](cases/x86_64-on-1-1.md) · [951–1143](cases/x86_64-on-1-2.md)
+Case results · [1–950](cases/x86_64-on-1-1.md) · [951–1142](cases/x86_64-on-1-2.md)
 
 <a id="on-2"></a>
 

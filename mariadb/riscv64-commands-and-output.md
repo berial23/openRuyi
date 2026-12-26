@@ -10,17 +10,58 @@ Test environment · openRuyi Creek container on a SpacemiT K3 Pico-ITX running o
 
 | Tests | Build | Install | Conditional files | Smoke | Installed tests |
 |---|---|---|---|---|---|
-| [OFF](#riscv64-off) | [OBS building](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/mariadb/_log?nostream=1) | NOT RUN | — | — | NOT RUN |
-| [ON](#riscv64-on) | [OBS building](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/mariadb/_log?nostream=1) | NOT RUN | — | — | NOT RUN |
+| [OFF](#riscv64-off) | [OBS failed](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/mariadb/_log?nostream=1) | NOT RUN | — | — | NOT RUN |
+| [ON](#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/mariadb/_log?nostream=1) | PASS | IN PROGRESS | PENDING | IN PROGRESS |
+
+Both OFF builds failed on the same ten manual pages. The ON results cover only the enabled test subpackage.
 
 <a id="riscv64-off"></a>
 
 ## Tests OFF
 
-**Awaiting the OBS build result.**
+Build-time checks · 100% tests passed out of 99.
+
+**RPM found ten unpackaged manual pages for test clients. The OFF cleanup did not expand the file-list patterns.**
+
+[Build log](evidence/riscv64-off-build.log.gz)
 
 <a id="riscv64-on"></a>
 
 ## Tests ON
 
-**Awaiting the OBS build result.**
+Build-time checks · 100% tests passed out of 99.
+
+**Partial run. Pending entries are excluded from case counts.**
+
+[Build log](evidence/riscv64-on-build.log.gz) · [Run archive](evidence/riscv64-on-run.tar.gz) · [install.log](evidence/riscv64-on-install.log.gz) · [container.log](evidence/riscv64-on-container.log.gz)
+
+
+<details>
+<summary>Installation, verification and smoke commands</summary>
+
+**official-sources** · exit 0
+
+```sh
+dnf repolist
+```
+
+**install** · exit 0
+
+```sh
+dnf -y --repo=Base --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=False --setopt=optional_metadata_types=filelists --refresh install /bundle/rpms/mariadb-11.8.10-1.1.nor.it20261201on.riscv64.rpm /bundle/rpms/mariadb-bench-11.8.10-1.1.nor.it20261201on.riscv64.rpm /bundle/rpms/mariadb-client-11.8.10-1.1.nor.it20261201on.riscv64.rpm /bundle/rpms/mariadb-errormessages-11.8.10-1.1.nor.it20261201on.noarch.rpm /bundle/rpms/mariadb-libs-11.8.10-1.1.nor.it20261201on.riscv64.rpm /bundle/rpms/mariadb-test-11.8.10-1.1.nor.it20261201on.riscv64.rpm /bundle/rpms/mariadb-tools-11.8.10-1.1.nor.it20261201on.riscv64.rpm
+```
+
+**installed-nevra** · exit 0
+
+```sh
+rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}
+' mariadb mariadb-bench mariadb-client mariadb-errormessages mariadb-libs mariadb-test mariadb-tools
+```
+
+**dependency-check** · exit 0
+
+```sh
+dnf check
+```
+
+</details>

@@ -11,11 +11,11 @@ Test environment · openRuyi Creek container on a Fedora 44 VMware VM. OBS RPMs 
 | Tests | Build | Install | Conditional files | Smoke | Installed tests |
 |---|---|---|---|---|---|
 | [OFF](#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/llama-cpp/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
-| [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/_log?nostream=1) | PASS | present | PASS | In progress · 51 entries (12 pending, 35 passed, 3 failed, 1 limited) · 1,124 cases (1,107 passed, 4 failed, 13 skipped) |
-| [ROCm OFF](#rocm-x86_64-off) | [OBS building](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/llama-cpp:rocm/_log?nostream=1) | NOT RUN | — | — | NOT RUN |
-| [ROCm ON](#rocm-x86_64-on) | [OBS building](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp:rocm/_log?nostream=1) | NOT RUN | — | — | NOT RUN |
+| [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp/_log?nostream=1) | PASS | present | PASS | 51 entries (45 passed, 5 failed, 1 limited) · 1,236 cases (1,215 passed, 4 failed, 13 skipped, 4 limited) |
+| [ROCm OFF](#rocm-x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/llama-cpp:rocm/_log?nostream=1) | IN PROGRESS | — | — | IN PROGRESS |
+| [ROCm ON](#rocm-x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/llama-cpp:rocm/_log?nostream=1) | IN PROGRESS | — | — | IN PROGRESS |
 
-The CPU build reports assertion failures in test-jinja and test-mtmd-impl. The fusion test also needs a device-specific reference file.
+The CPU suite reports assertion failures in Jinja and multimodal tests. Graph export could not load a backend. Tokenizer checks also failed. Fusion requires a device-specific reference.
 
 <a id="x86_64-off"></a>
 
@@ -68,15 +68,13 @@ dnf check
 
 Build-time checks · 100% tests passed out of 57.
 
-**Partial run. Pending entries are excluded from case counts.**
+[Build log](evidence/x86_64-on-build.log.gz) · [Run archive](evidence/x86_64-on-run.tar.gz) · [install.log](evidence/x86_64-on-install.log.gz) · [container.log](evidence/x86_64-on-container.log.gz) · [Context run](evidence/extra-llama-args.tar.gz) · [FP8 run](evidence/extra-llama-dense.tar.gz) · [Sampling run](evidence/extra-llama-spec.tar.gz)
 
-[Build log](evidence/x86_64-on-build.log.gz) · [Run archive](evidence/x86_64-on-run.tar.gz) · [install.log](evidence/x86_64-on-install.log.gz) · [container.log](evidence/x86_64-on-container.log.gz) · [Context run](evidence/extra-llama-args.tar.gz) · [FP8 run](evidence/extra-llama-dense.tar.gz)
-
-The context and FP8 rows use the model-specific runs linked above. The original calls lacked a model. The FP8 check requires floating-point input.
+The context, sampling and FP8 rows use the model-specific runs linked above. The original calls lacked a model. The FP8 check requires floating-point input.
 
 ### Installed tests · ON
 
-38 of 51 entries invoked. Case totals use individually reported results.
+50 of 51 entries invoked. Case totals use individually reported results.
 
 | Test item | Entry result | Cases | Case outcomes |
 |---|---|---:|---|
@@ -119,18 +117,18 @@ The context and FP8 rows use the model-specific runs linked above. The original 
 | [<code>test-opt</code>](#on-37) | PASS | — | — |
 | [<code>test-peg-parser</code>](#on-38) | PASS | 217 | 217 passed |
 | [<code>test-quant-type-selection</code>](#on-39) | PASS | — | — |
-| [<code>test-quantize-target</code>](#on-40) | PENDING | — | — |
-| [<code>test-reasoning-budget</code>](#on-41) | PENDING | — | — |
-| [<code>test-sampling</code>](#on-42) | PENDING | — | — |
-| [<code>test-server-component</code>](#on-43) | PENDING | — | — |
-| [<code>test-sleep</code>](#on-44) | PENDING | — | — |
-| [<code>test-speculative-rejection-sampling</code>](#on-45) | PENDING | — | — |
-| [<code>test-thread-safety</code>](#on-46) | PENDING | — | — |
-| [<code>test-tiled-mulmat</code>](#on-47) | PENDING | — | — |
-| [<code>test-tokenizer-0</code>](#on-48) | PENDING | — | — |
-| [<code>test-tokenizer-1-bpe</code>](#on-49) | PENDING | — | — |
-| [<code>test-tokenizer-1-spm</code>](#on-50) | PENDING | — | — |
-| [<code>test-unicode</code>](#on-51) | PENDING | — | — |
+| [<code>test-quantize-target</code>](#on-40) | PASS | 21 | 21 passed |
+| [<code>test-reasoning-budget</code>](#on-41) | PASS | — | — |
+| [<code>test-sampling</code>](#on-42) | PASS | — | — |
+| [<code>test-server-component</code>](#on-43) | PASS | 72 | 72 passed |
+| [<code>test-sleep</code>](#on-44) | PASS | — | — |
+| [<code>test-speculative-rejection-sampling</code>](#on-45) | PASS | — | — |
+| [<code>test-thread-safety</code>](#on-46) | PASS | — | — |
+| [<code>test-tiled-mulmat</code>](#on-47) | PASS | — | — |
+| [<code>test-tokenizer-0</code>](#on-48) | FAIL | 19 | 15 passed, 4 limited |
+| [<code>test-tokenizer-1-bpe</code>](#on-49) | FAIL | — | — |
+| [<code>test-tokenizer-1-spm</code>](#on-50) | PASS | — | — |
+| [<code>test-unicode</code>](#on-51) | PASS | — | — |
 
 Cases share the command and process exit shown above them unless listed individually.
 
@@ -342,7 +340,7 @@ Runner totals · 42 tests, 215 assertions, 0 failures, 0 exceptions, 0 skipped.
 /usr/bin/test-export-graph-ops -m /bundle/stories15M-q4_0.gguf -t 2
 ```
 
-Model initialization failed before graph export.
+The process reported no loaded backends and failed before graph export.
 
 <a id="on-16"></a>
 
@@ -685,97 +683,185 @@ Case results · [1–217](cases/x86_64-on-38-1.md)
 
 ### 40. test-quantize-target
 
-**PENDING** · not run
+**PASS** · exit 0 · 21 unit test results · 21 passed · UID 2000 · <code>entry-00039.log</code>
 
-Installed path · <code>/usr/bin/test-quantize-target</code>
+```sh
+/usr/bin/test-quantize-target
+```
+
+Runner totals · 21 tests, 137 assertions, 0 failures, 0 exceptions, 0 skipped.
+
+
+| Case | Result |
+|---|---|
+| <code>target_bpw (2 assertion(s))</code> | PASS |
+| <code>target_size (2 assertion(s))</code> | PASS |
+| <code>state_checkpoint (6 assertion(s))</code> | PASS |
+| <code>excluded_type (9 assertion(s))</code> | PASS |
+| <code>unknown_type (6 assertion(s))</code> | PASS |
+| <code>zero_candidates (5 assertion(s))</code> | PASS |
+| <code>truncated (5 assertion(s))</code> | PASS |
+| <code>missing_dir (4 assertion(s))</code> | PASS |
+| <code>unreadable_file (5 assertion(s))</code> | PASS |
+| <code>directory_path (4 assertion(s))</code> | PASS |
+| <code>save_error (3 assertion(s))</code> | PASS |
+| <code>imatrix_swap (5 assertion(s))</code> | PASS |
+| <code>imatrix_parts (9 assertion(s))</code> | PASS |
+| <code>imatrix_order (3 assertion(s))</code> | PASS |
+| <code>pruned_layer (9 assertion(s))</code> | PASS |
+| <code>stats_order (3 assertion(s))</code> | PASS |
+| <code>stats_missing (14 assertion(s))</code> | PASS |
+| <code>abort_callback (14 assertion(s))</code> | PASS |
+| <code>interrupt_first_call (3 assertion(s))</code> | PASS |
+| <code>signal_handlers (6 assertion(s))</code> | PASS |
+| <code>type_flags (20 assertion(s))</code> | PASS |
 
 <a id="on-41"></a>
 
 ### 41. test-reasoning-budget
 
-**PENDING** · not run
+**PASS** · exit 0 · UID 2000 · <code>entry-00040.log</code>
 
-Installed path · <code>/usr/bin/test-reasoning-budget</code>
+```sh
+/usr/bin/test-reasoning-budget
+```
 
 <a id="on-42"></a>
 
 ### 42. test-sampling
 
-**PENDING** · not run
+**PASS** · exit 0 · UID 2000 · <code>entry-00041.log</code>
 
-Installed path · <code>/usr/bin/test-sampling</code>
+```sh
+/usr/bin/test-sampling
+```
 
 <a id="on-43"></a>
 
 ### 43. test-server-component
 
-**PENDING** · not run
+**PASS** · exit 0 · 72 unit test results · 72 passed · UID 2000 · <code>entry-00042.log</code>
 
-Installed path · <code>/usr/bin/test-server-component</code>
+```sh
+/usr/bin/test-server-component
+```
+
+Runner totals · 72 tests, 361 assertions, 0 failures, 0 exceptions, 0 skipped.
+
+
+Case results · [1–72](cases/x86_64-on-43-1.md)
 
 <a id="on-44"></a>
 
 ### 44. test-sleep
 
-**PENDING** · not run
+**PASS** · exit 0 · UID 2000 · <code>entry-00043.log</code>
 
-Installed path · <code>/usr/bin/test-sleep</code>
+```sh
+/usr/bin/test-sleep
+```
 
 <a id="on-45"></a>
 
 ### 45. test-speculative-rejection-sampling
 
-**PENDING** · not run
+**PASS** · exit 0 · UID 2000 · <code>extra-llama-spec/entry-00000.log</code>
 
-Installed path · <code>/usr/bin/test-speculative-rejection-sampling</code>
+```sh
+/usr/bin/test-speculative-rejection-sampling -m /tmp/tester/test-models/llama-dense.gguf
+```
 
 <a id="on-46"></a>
 
 ### 46. test-thread-safety
 
-**PENDING** · not run
+**PASS** · exit 0 · UID 2000 · <code>entry-00045.log</code>
 
-Installed path · <code>/usr/bin/test-thread-safety</code>
+```sh
+/usr/bin/test-thread-safety -m /bundle/stories15M-q4_0.gguf -t 2 -ngl 0 -p 'The meaning of life is' -n 128 -c 256 -ub 32 -np 4
+```
 
 <a id="on-47"></a>
 
 ### 47. test-tiled-mulmat
 
-**PENDING** · not run
+**PASS** · exit 0 · UID 2000 · <code>entry-00046.log</code>
 
-Installed path · <code>/usr/bin/test-tiled-mulmat</code>
+```sh
+/usr/bin/test-tiled-mulmat
+```
 
 <a id="on-48"></a>
 
 ### 48. test-tokenizer-0
 
-**PENDING** · not run
+**FAIL** · exit 1 · 19 vocabulary results · 15 passed, 4 limited · UID 2000 · <code>entry-00047.log</code>
 
-Installed path · <code>/usr/bin/test-tokenizer-0</code>
+```sh
+python3 -c 'import glob,subprocess,sys;paths=sorted(glob.glob("models/ggml-vocab-*.gguf"));rc=0
+for p in paths:
+ print("VOCAB",p,flush=True);c=subprocess.run([sys.argv[1],p]);rc=rc or c.returncode
+sys.exit(rc)' /usr/bin/test-tokenizer-0
+```
+
+The process did not complete successfully. See the diagnostic output.
+
+The wrapper ran each vocabulary separately. The process returned nonzero. Missing input files prevented some comparisons. Individual exit codes were not logged.
+
+
+| Case | Result | Command | Exit |
+|---|---|---|---|
+| <code>models/ggml-vocab-aquila.gguf</code> | BLOCKED | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-aquila.gguf</code> | — |
+| <code>models/ggml-vocab-baichuan.gguf</code> | BLOCKED | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-baichuan.gguf</code> | — |
+| <code>models/ggml-vocab-bert-bge.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-bert-bge.gguf</code> | — |
+| <code>models/ggml-vocab-command-r.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-command-r.gguf</code> | — |
+| <code>models/ggml-vocab-deepseek-coder.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-deepseek-coder.gguf</code> | — |
+| <code>models/ggml-vocab-deepseek-llm.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-deepseek-llm.gguf</code> | — |
+| <code>models/ggml-vocab-falcon.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-falcon.gguf</code> | — |
+| <code>models/ggml-vocab-gemma-4.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-gemma-4.gguf</code> | — |
+| <code>models/ggml-vocab-gpt-2.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-gpt-2.gguf</code> | — |
+| <code>models/ggml-vocab-gpt-neox.gguf</code> | BLOCKED | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-gpt-neox.gguf</code> | — |
+| <code>models/ggml-vocab-llama-bpe.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-llama-bpe.gguf</code> | — |
+| <code>models/ggml-vocab-llama-spm.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-llama-spm.gguf</code> | — |
+| <code>models/ggml-vocab-mpt.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-mpt.gguf</code> | — |
+| <code>models/ggml-vocab-nomic-bert-moe.gguf</code> | BLOCKED | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-nomic-bert-moe.gguf</code> | — |
+| <code>models/ggml-vocab-phi-3.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-phi-3.gguf</code> | — |
+| <code>models/ggml-vocab-qwen2.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-qwen2.gguf</code> | — |
+| <code>models/ggml-vocab-qwen35.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-qwen35.gguf</code> | — |
+| <code>models/ggml-vocab-refact.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-refact.gguf</code> | — |
+| <code>models/ggml-vocab-starcoder.gguf</code> | PASS | <code>/usr/bin/test-tokenizer-0 models/ggml-vocab-starcoder.gguf</code> | — |
 
 <a id="on-49"></a>
 
 ### 49. test-tokenizer-1-bpe
 
-**PENDING** · not run
+**FAIL** · exit 2 · UID 2000 · <code>entry-00048.log</code>
 
-Installed path · <code>/usr/bin/test-tokenizer-1-bpe</code>
+```sh
+/usr/bin/test-tokenizer-1-bpe models/ggml-vocab-gpt-2.gguf
+```
+
+The GPT-2 vocabulary failed the round trip for token 94.
 
 <a id="on-50"></a>
 
 ### 50. test-tokenizer-1-spm
 
-**PENDING** · not run
+**PASS** · exit 0 · UID 2000 · <code>entry-00049.log</code>
 
-Installed path · <code>/usr/bin/test-tokenizer-1-spm</code>
+```sh
+/usr/bin/test-tokenizer-1-spm models/ggml-vocab-llama-spm.gguf
+```
 
 <a id="on-51"></a>
 
 ### 51. test-unicode
 
-**PENDING** · not run
+**PASS** · exit 0 · UID 2000 · <code>entry-00050.log</code>
 
-Installed path · <code>/usr/bin/test-unicode</code>
+```sh
+/usr/bin/test-unicode
+```
 
 
 <details>
@@ -824,13 +910,21 @@ rpm -V llama-cpp
 
 ## Tests ROCm OFF
 
-**Awaiting the OBS build result.**
+Build-time checks · 100% tests passed out of 56.
+
+**Awaiting the installation record.**
+
+[Build log](evidence/rocm-x86_64-off-build.log.gz)
 
 <a id="rocm-x86_64-on"></a>
 
 ## Tests ROCm ON
 
-**Awaiting the OBS build result.**
+Build-time checks · 100% tests passed out of 56.
+
+**Awaiting the installation record.**
+
+[Build log](evidence/rocm-x86_64-on-build.log.gz)
 
 
 <a id="x86_64-rocm-off"></a><a id="x86_64-rocm-on"></a>

@@ -16,6 +16,15 @@
 | [<code>test-execute</code>](#on-552) | — | — |
 | [<code>test-firewall-util</code>](#on-564) | — | — |
 | [<code>test-namespace</code>](#on-656) | — | — |
+| [<code>test-path</code>](#on-687) | — | — |
+| [<code>test-pe-binary</code>](#on-690) | — | — |
+| [<code>test-procfs-util</code>](#on-702) | — | — |
+| [<code>test-recurse-dir</code>](#on-712) | — | — |
+| [<code>test-sd-device-monitor</code>](#on-727) | — | — |
+| [<code>test-udev.py</code>](#on-776) | — | — |
+| [<code>test-unit-name</code>](#on-783) | — | — |
+| [<code>test-watch-pid</code>](#on-803) | — | — |
+| [<code>test-console-stdio</code>](#on-808) | — | — |
 
 <a id="on-438"></a>
 
@@ -157,6 +166,114 @@ The upstream runner skipped this entry.
 
 ```sh
 /usr/lib/systemd/tests/unit-tests/test-namespace
+```
+
+The upstream runner skipped this entry.
+
+<a id="on-687"></a>
+
+### 687. test-path
+
+**SKIP** · exit 77 · E1 · UID 0 · <code>entry-00686.log</code>
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-path
+```
+
+The upstream runner skipped this entry.
+
+<a id="on-690"></a>
+
+### 690. test-pe-binary
+
+**SKIP** · exit 77 · E1 · UID 0 · <code>entry-00689.log</code>
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-pe-binary
+```
+
+The upstream runner skipped this entry.
+
+<a id="on-702"></a>
+
+### 702. test-procfs-util
+
+**SKIP** · exit 77 · E1 · UID 0 · <code>entry-00701.log</code>
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-procfs-util
+```
+
+The upstream runner skipped this entry.
+
+<a id="on-712"></a>
+
+### 712. test-recurse-dir
+
+**SKIP** · exit 77 · E1 · UID 0 · <code>entry-00711.log</code>
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-recurse-dir
+```
+
+The upstream runner skipped this entry.
+
+<a id="on-727"></a>
+
+### 727. test-sd-device-monitor
+
+**SKIP** · exit 77 · E1 · UID 0 · <code>entry-00726.log</code>
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-sd-device-monitor
+```
+
+The upstream runner skipped this entry.
+
+<a id="on-776"></a>
+
+### 776. test-udev.py
+
+**SKIP** · exit 77 · E1 · UID 0 · <code>entry-00775.log</code>
+
+```sh
+python3 /usr/lib/systemd/tests/unit-tests/test-udev.py
+```
+
+The upstream runner skipped this entry.
+
+<a id="on-783"></a>
+
+### 783. test-unit-name
+
+**SKIP** · exit 77 · E1 · UID 0 · <code>entry-00782.log</code>
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-unit-name
+```
+
+The upstream runner skipped this entry.
+
+<a id="on-803"></a>
+
+### 803. test-watch-pid
+
+**SKIP** · exit 77 · E1 · UID 0 · <code>entry-00802.log</code>
+
+```sh
+/usr/lib/systemd/tests/unit-tests/test-watch-pid
+```
+
+The upstream runner skipped this entry.
+
+<a id="on-808"></a>
+
+### 808. test-console-stdio
+
+**SKIP** · exit 77 · E1 · UID 0 · <code>entry-00807.log</code>
+
+```sh
+/usr/lib/systemd/tests/unit-tests/unsafe/test-console-stdio
 ```
 
 The upstream runner skipped this entry.

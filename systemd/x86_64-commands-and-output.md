@@ -11,7 +11,9 @@ Test environment · openRuyi Creek container on a Fedora 44 VMware VM. OBS RPMs 
 | Tests | Build | Install | Conditional files | Smoke | Installed tests |
 |---|---|---|---|---|---|
 | [OFF](#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/systemd/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
-| [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/systemd/_log?nostream=1) | PASS | present | PASS | In progress · 810 entries (149 pending, 230 passed, 2 failed, 12 skipped, 1 timed out, 416 limited) |
+| [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/systemd/_log?nostream=1) | PASS | present | PASS | 810 entries (370 passed, 2 failed, 21 skipped, 1 timed out, 416 limited) |
+
+The journal append test timed out. UID shifting and host name setup failed. Integration tests require a booted system.
 
 <a id="x86_64-off"></a>
 
@@ -70,22 +72,19 @@ dnf check
 
 Build-time checks · ok 1916, fail 0, skipped 36.
 
-**Partial run. Pending entries are excluded from case counts.**
-
 [Build log](evidence/x86_64-on-build.log.gz) · [Run archive](evidence/x86_64-on-run.tar.gz) · [install.log](evidence/x86_64-on-install.log.gz) · [container.log](evidence/x86_64-on-container.log.gz)
 
 ### Installed tests · ON
 
-245 of 810 entries invoked. Only entry results were reported.
+394 of 810 entries invoked. Only entry results were reported.
 
 | Entry result | Entries | Commands, results and reasons |
 |---|---:|---|
 | BLOCKED | 416 | [1–85](x86_64-on-blocked-1.md) · [86–170](x86_64-on-blocked-2.md) · [171–255](x86_64-on-blocked-3.md) · [256–340](x86_64-on-blocked-4.md) · [341–416](x86_64-on-blocked-5.md) |
 | FAIL | 2 | [1–2](x86_64-on-fail-1.md) |
-| PENDING | 149 | [1–85](x86_64-on-pending-1.md) · [86–149](x86_64-on-pending-2.md) |
-| SKIP | 12 | [1–12](x86_64-on-skip-1.md) |
+| SKIP | 21 | [1–21](x86_64-on-skip-1.md) |
 | TIMEOUT | 1 | [1–1](x86_64-on-timeout-1.md) |
-| PASS | 230 | [1–85](x86_64-on-pass-1.md) · [86–170](x86_64-on-pass-2.md) · [171–230](x86_64-on-pass-3.md) |
+| PASS | 370 | [1–85](x86_64-on-pass-1.md) · [86–170](x86_64-on-pass-2.md) · [171–255](x86_64-on-pass-3.md) · [256–340](x86_64-on-pass-4.md) · [341–370](x86_64-on-pass-5.md) |
 
 
 <details>

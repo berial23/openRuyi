@@ -15,7 +15,7 @@ Check audio conversion, graph processing, buffering and media benchmarks.
 
 <a id="findings"></a><a id="environment"></a>
 
-The AEC benchmark could not load the WebRTC AEC library. Continuous examples and the stress tool need live media peers or a bounded workload.
+The SPEC disables WebRTC echo cancellation. Its AEC benchmark cannot load the plug-in. Live examples require media peers.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

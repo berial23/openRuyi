@@ -9,9 +9,9 @@ Test environment · openRuyi Creek container on a SpacemiT K3 Pico-ITX running o
 | Tests | Build | Install | Conditional files | Smoke | Installed tests |
 |---|---|---|---|---|---|
 | [OFF](#riscv64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/opencv/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
-| [ON](#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/opencv/_log?nostream=1) | PASS | present | PASS | In progress · 16 entries (9 pending, 5 passed, 1 failed, 1 timed out) · 21,962 cases (21,958 passed, 3 failed, 1 timed out) |
+| [ON](#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/opencv/_log?nostream=1) | PASS | present | PASS | 16 entries (10 passed, 5 failed, 1 timed out) · 24,614 cases (24,552 passed, 59 failed, 1 timed out, 2 incomplete) |
 
-The core suite exceeded the 600-second limit. Its last started case and the recorded results are listed separately from the unstarted cases.
+The core suite exceeded 600 seconds. DNN, image codecs, image processing and stereo also failed. Counts cover only started cases.
 
 <a id="riscv64-off"></a>
 
@@ -60,13 +60,11 @@ python3 -c 'import ctypes; ctypes.CDLL('"'"'/usr/lib64/libopencv_core.so.501'"'"
 
 ## Tests ON
 
-**Partial run. Pending entries are excluded from case counts.**
-
 [Build log](evidence/riscv64-on-build.log.gz) · [Run archive](evidence/riscv64-on-run.tar.gz) · [install.log](evidence/riscv64-on-install.log.gz) · [container.log](evidence/riscv64-on-container.log.gz)
 
 ### Installed tests · ON
 
-7 of 16 entries invoked. Case totals use individually reported results.
+16 of 16 entries invoked. Case totals use individually reported results.
 
 | Test item | Entry result | Cases | Case outcomes |
 |---|---|---:|---|
@@ -77,15 +75,15 @@ python3 -c 'import ctypes; ctypes.CDLL('"'"'/usr/lib64/libopencv_core.so.501'"'"
 | [<code>opencv_test_flann</code>](#on-5) | PASS | 11 | 11 passed |
 | [<code>opencv_test_geometry</code>](#on-6) | PASS | 331 | 331 passed |
 | [<code>opencv_test_highgui</code>](#on-7) | PASS | 7 | 7 passed |
-| [<code>opencv_test_imgcodecs</code>](#on-8) | PENDING | — | — |
-| [<code>opencv_test_imgproc</code>](#on-9) | PENDING | — | — |
-| [<code>opencv_test_objdetect</code>](#on-10) | PENDING | — | — |
-| [<code>opencv_test_photo</code>](#on-11) | PENDING | — | — |
-| [<code>opencv_test_ptcloud</code>](#on-12) | PENDING | — | — |
-| [<code>opencv_test_stereo</code>](#on-13) | PENDING | — | — |
-| [<code>opencv_test_stitching</code>](#on-14) | PENDING | — | — |
-| [<code>opencv_test_video</code>](#on-15) | PENDING | — | — |
-| [<code>opencv_test_videoio</code>](#on-16) | PENDING | — | — |
+| [<code>opencv_test_imgcodecs</code>](#on-8) | FAIL | 790 | 775 passed, 15 failed |
+| [<code>opencv_test_imgproc</code>](#on-9) | FAIL | 60 | 59 passed, 1 incomplete |
+| [<code>opencv_test_objdetect</code>](#on-10) | PASS | 230 | 230 passed |
+| [<code>opencv_test_photo</code>](#on-11) | PASS | 109 | 109 passed |
+| [<code>opencv_test_ptcloud</code>](#on-12) | PASS | 675 | 675 passed |
+| [<code>opencv_test_stereo</code>](#on-13) | FAIL | 3 | 2 passed, 1 incomplete |
+| [<code>opencv_test_stitching</code>](#on-14) | PASS | 22 | 22 passed |
+| [<code>opencv_test_video</code>](#on-15) | PASS | 167 | 167 passed |
+| [<code>opencv_test_videoio</code>](#on-16) | FAIL | 596 | 555 passed, 41 failed |
 
 Cases share the command and process exit shown above them unless listed individually.
 
@@ -278,73 +276,218 @@ Case results · [1–331](cases/riscv64-on-6-1.md)
 
 ### 8. opencv_test_imgcodecs
 
-**PENDING** · not run
+**FAIL** · exit 1 · 790 GoogleTest results · 775 passed, 15 failed · E1 · UID 2000 · <code>entry-00007.log</code>
 
-Installed path · <code>/usr/bin/opencv_test_imgcodecs</code>
+```sh
+/usr/bin/opencv_test_imgcodecs
+```
+
+The runner reported failed assertions. The failing case names are listed below.
+
+
+Case results · [1–790 (15 failed)](cases/riscv64-on-8-1.md)
 
 <a id="on-9"></a>
 
 ### 9. opencv_test_imgproc
 
-**PENDING** · not run
+**FAIL** · exit -6 · 60 GoogleTest results · 59 passed, 1 incomplete · E1 · UID 2000 · <code>entry-00008.log</code>
 
-Installed path · <code>/usr/bin/opencv_test_imgproc</code>
+```sh
+/usr/bin/opencv_test_imgproc
+```
+
+The process did not complete successfully. See the diagnostic output.
+
+The runner announced 12375 tests and logged 60 starts.
+
+
+| Case | Result |
+|---|---|
+| <code>Imgproc_Watershed.regression</code> | PASS |
+| <code>Imgproc_Threshold.threshold_dryrun</code> | PASS |
+| <code>Imgproc_Threshold.regression_THRESH_TOZERO_IPP_16085</code> | PASS |
+| <code>Imgproc_Threshold.regression_THRESH_TOZERO_IPP_21258</code> | PASS |
+| <code>Imgproc_Threshold.regression_THRESH_TOZERO_IPP_21258_Min</code> | PASS |
+| <code>Imgproc_Threshold.regression_THRESH_TOZERO_IPP_21258_Max</code> | PASS |
+| <code>Imgproc_AdaptiveThreshold.mean</code> | PASS |
+| <code>Imgproc_AdaptiveThreshold.mean_inv</code> | PASS |
+| <code>Imgproc_AdaptiveThreshold.gauss</code> | PASS |
+| <code>Imgproc_AdaptiveThreshold.gauss_inv</code> | PASS |
+| <code>Imgproc_MatchTemplateWithMask.bug_26389</code> | PASS |
+| <code>Imgproc_MatchTemplate.bug_9597</code> | PASS |
+| <code>Imgproc_MatchTemplate.bug_21786</code> | PASS |
+| <code>MorphShapes.getStructuringElementDiamond</code> | PASS |
+| <code>Imgproc_StackBlur.regression_28233</code> | PASS |
+| <code>GaussianBlur_Bitexact.Linear8U</code> | PASS |
+| <code>GaussianBlur_Bitexact.Linear16U</code> | PASS |
+| <code>GaussianBlur_Bitexact.regression_15015</code> | PASS |
+| <code>GaussianBlur_Bitexact.overflow_20121</code> | PASS |
+| <code>GaussianBlur_Bitexact.regression_9863</code> | PASS |
+| <code>GaussianBlur_Bitexact.overflow_20792</code> | PASS |
+| <code>Resize_Bitexact.Linear8U</code> | PASS |
+| <code>Resize_Bitexact.Nearest8U</code> | PASS |
+| <code>Resize_Bitexact.NearestExact_PillowCompat</code> | PASS |
+| <code>Imgproc_PyrUp.pyrUp_regression_22184</code> | PASS |
+| <code>Imgproc_PyrUp.pyrUp_regression_22194</code> | PASS |
+| <code>Imgproc_PhaseCorrelatorTest.accuracy</code> | PASS |
+| <code>Imgproc_PhaseCorrelatorTest.accuracy_real_img</code> | PASS |
+| <code>Imgproc_PhaseCorrelatorTest.accuracy_1d_odd_fft</code> | PASS |
+| <code>Imgproc_PhaseCorrelatorTest.float32_overflow</code> | PASS |
+| <code>Imgproc_LSD_ADV.whiteNoise</code> | PASS |
+| <code>Imgproc_LSD_ADV.constColor</code> | PASS |
+| <code>Imgproc_LSD_ADV.lines</code> | PASS |
+| <code>Imgproc_LSD_ADV.rotatedRect</code> | PASS |
+| <code>Imgproc_LSD_STD.whiteNoise</code> | PASS |
+| <code>Imgproc_LSD_STD.constColor</code> | PASS |
+| <code>Imgproc_LSD_STD.lines</code> | PASS |
+| <code>Imgproc_LSD_STD.rotatedRect</code> | PASS |
+| <code>Imgproc_LSD_NONE.whiteNoise</code> | PASS |
+| <code>Imgproc_LSD_NONE.constColor</code> | PASS |
+| <code>Imgproc_LSD_NONE.lines</code> | PASS |
+| <code>Imgproc_LSD_NONE.rotatedRect</code> | PASS |
+| <code>Imgproc_LSD_Common.supportsVec4iResult</code> | PASS |
+| <code>Imgproc_LSD_Common.drawSegmentsVec4f</code> | PASS |
+| <code>Imgproc_LSD_Common.drawSegmentsVec4i</code> | PASS |
+| <code>Imgproc_LSD_Common.compareSegmentsVec4f</code> | PASS |
+| <code>Imgproc_LSD_Common.compareSegmentsVec4i</code> | PASS |
+| <code>Imgproc_LSD_Common.drawSegmentsEmpty</code> | PASS |
+| <code>Imgproc_fitLine_vector_3d.regression</code> | PASS |
+| <code>Imgproc_fitLine_vector_2d.regression</code> | PASS |
+| <code>Imgproc_fitLine_Mat_2dC2.regression</code> | PASS |
+| <code>Imgproc_fitLine_Mat_2dC1.regression</code> | PASS |
+| <code>Imgproc_fitLine_Mat_3dC3.regression</code> | PASS |
+| <code>Imgproc_fitLine_Mat_3dC1.regression</code> | PASS |
+| <code>Imgproc_PhaseCorrelationIterative.256x128_accuracy</code> | PASS |
+| <code>Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_1</code> | PASS |
+| <code>Imgproc_PhaseCorrelationIterative.64x64_accuracy_shift_16</code> | PASS |
+| <code>Imgproc_PhaseCorrelationIterative.64x64_float32_accuracy</code> | PASS |
+| <code>Imgproc_PhaseCorrelationIterative.0x0_image</code> | PASS |
+| <code>Imgproc_PhaseCorrelationIterative.1x1_image</code> | INCOMPLETE |
 
 <a id="on-10"></a>
 
 ### 10. opencv_test_objdetect
 
-**PENDING** · not run
+**PASS** · exit 0 · 230 GoogleTest results · 230 passed · E1 · UID 2000 · <code>entry-00009.log</code>
 
-Installed path · <code>/usr/bin/opencv_test_objdetect</code>
+```sh
+/usr/bin/opencv_test_objdetect
+```
+
+
+Case results · [1–230](cases/riscv64-on-10-1.md)
 
 <a id="on-11"></a>
 
 ### 11. opencv_test_photo
 
-**PENDING** · not run
+**PASS** · exit 0 · 109 GoogleTest results · 109 passed · E1 · UID 2000 · <code>entry-00010.log</code>
 
-Installed path · <code>/usr/bin/opencv_test_photo</code>
+```sh
+/usr/bin/opencv_test_photo
+```
+
+
+Case results · [1–109](cases/riscv64-on-11-1.md)
 
 <a id="on-12"></a>
 
 ### 12. opencv_test_ptcloud
 
-**PENDING** · not run
+**PASS** · exit 0 · 675 GoogleTest results · 675 passed · E1 · UID 2000 · <code>entry-00011.log</code>
 
-Installed path · <code>/usr/bin/opencv_test_ptcloud</code>
+```sh
+/usr/bin/opencv_test_ptcloud
+```
+
+
+Case results · [1–675](cases/riscv64-on-12-1.md)
 
 <a id="on-13"></a>
 
 ### 13. opencv_test_stereo
 
-**PENDING** · not run
+**FAIL** · exit -6 · 3 GoogleTest results · 2 passed, 1 incomplete · E1 · UID 2000 · <code>entry-00012.log</code>
 
-Installed path · <code>/usr/bin/opencv_test_stereo</code>
+```sh
+/usr/bin/opencv_test_stereo
+```
+
+The process did not complete successfully. See the diagnostic output.
+
+The runner announced 24 tests and logged 3 starts.
+
+
+| Case | Result |
+|---|---|
+| <code>Calib3d_StereoBM.regression</code> | PASS |
+| <code>Calib3d_StereoSGBM.regression</code> | PASS |
+| <code>Calib3d_StereoSGBM.deterministic</code> | INCOMPLETE |
 
 <a id="on-14"></a>
 
 ### 14. opencv_test_stitching
 
-**PENDING** · not run
+**PASS** · exit 0 · 22 GoogleTest results · 22 passed · E1 · UID 2000 · <code>entry-00013.log</code>
 
-Installed path · <code>/usr/bin/opencv_test_stitching</code>
+```sh
+/usr/bin/opencv_test_stitching
+```
+
+
+| Case | Result |
+|---|---|
+| <code>WaveCorrection.AutoWaveCorrection</code> | PASS |
+| <code>ImageStitcher.setTransform</code> | PASS |
+| <code>ReprojectionTest.PlaneWarper</code> | PASS |
+| <code>ReprojectionTest.AffineWarper</code> | PASS |
+| <code>ReprojectionTest.CylindricalWarper</code> | PASS |
+| <code>ReprojectionTest.SphericalWarper</code> | PASS |
+| <code>ReprojectionTest.FisheyeWarper</code> | PASS |
+| <code>ReprojectionTest.StereographicWarper</code> | PASS |
+| <code>ReprojectionTest.CompressedRectilinearWarper</code> | PASS |
+| <code>ReprojectionTest.CompressedRectilinearPortraitWarper</code> | PASS |
+| <code>ReprojectionTest.PaniniWarper</code> | PASS |
+| <code>ReprojectionTest.PaniniPortraitWarper</code> | PASS |
+| <code>ReprojectionTest.MercatorWarper</code> | PASS |
+| <code>ReprojectionTest.TransverseMercatorWarper</code> | PASS |
+| <code>ParallelFeaturesFinder.IsSameWithSerial</code> | PASS |
+| <code>RangeMatcher.MatchesRangeOnly</code> | PASS |
+| <code>ExposureCompensate.SimilarityThreshold</code> | PASS |
+| <code>MultiBandBlender.CanBlendTwoImages</code> | PASS |
+| <code>OCL_SphericalWarperTest.Mat</code> | PASS |
+| <code>OCL_CylindricalWarperTest.Mat</code> | PASS |
+| <code>OCL_PlaneWarperTest.Mat</code> | PASS |
+| <code>OCL_AffineWarperTest.Mat</code> | PASS |
 
 <a id="on-15"></a>
 
 ### 15. opencv_test_video
 
-**PENDING** · not run
+**PASS** · exit 0 · 167 GoogleTest results · 167 passed · E1 · UID 2000 · <code>entry-00014.log</code>
 
-Installed path · <code>/usr/bin/opencv_test_video</code>
+```sh
+/usr/bin/opencv_test_video
+```
+
+
+Case results · [1–167](cases/riscv64-on-15-1.md)
 
 <a id="on-16"></a>
 
 ### 16. opencv_test_videoio
 
-**PENDING** · not run
+**FAIL** · exit 1 · 596 GoogleTest results · 555 passed, 41 failed · E1 · UID 2000 · <code>entry-00015.log</code>
 
-Installed path · <code>/usr/bin/opencv_test_videoio</code>
+```sh
+/usr/bin/opencv_test_videoio
+```
+
+The runner reported failed assertions. The failing case names are listed below.
+
+
+Case results · [1–596 (41 failed)](cases/riscv64-on-16-1.md)
 
 
 <details>

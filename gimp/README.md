@@ -11,11 +11,11 @@ Check clipboard transfer, file plug-ins and rendered Sphere images.
 | [x86_64](x86_64-commands-and-output.md#x86_64-off) | OFF | succeeded | PASS | absent | PASS | 2 entries (2 passed) · 9 cases (9 passed) |
 | [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | present | PASS | 5 entries (2 passed, 3 failed) · 1,588 cases (1,466 passed, 122 failed) |
 | [riscv64](riscv64-commands-and-output.md#riscv64-off) | OFF | succeeded | PASS | absent | PASS | 2 entries (2 passed) · 4 cases (4 passed) |
-| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | PASS | present | PASS | 5 entries (1 passed, 2 failed, 2 limited) · 1 case (1 passed) |
+| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | PASS | present | PASS | 5 entries (1 passed, 2 failed, 2 limited) · 1,578 cases (1,458 passed, 120 failed) |
 
 <a id="findings"></a><a id="environment"></a>
 
-The x86_64 import run reports regressions including a plug-in crash. The export helper uses an unavailable num-drawables property. The riscv64 import exceeded 4 GiB.
+Both import runs report regressions and a plug-in crash. The export helper uses an unavailable num-drawables property.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

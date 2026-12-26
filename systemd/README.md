@@ -11,13 +11,13 @@ Exercise installed system and service manager tests, including unit handling and
 | System | Mode | OBS | Installation | Files | Smoke | Test results |
 |---|---|---|---|---|---|---|
 | [x86_64](x86_64-commands-and-output.md#x86_64-off) | OFF | succeeded | PASS | absent | PASS | No conditional tests |
-| [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | present | PASS | In progress · 810 entries (149 pending, 230 passed, 2 failed, 12 skipped, 1 timed out, 416 limited) |
+| [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | present | PASS | 810 entries (370 passed, 2 failed, 21 skipped, 1 timed out, 416 limited) |
 | [riscv64](riscv64-commands-and-output.md#riscv64-off) | OFF | failed | NOT RUN | — | — | NOT RUN |
-| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | building | NOT RUN | — | — | NOT RUN |
+| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | failed | NOT RUN | — | — | NOT RUN |
 
 <a id="findings"></a><a id="environment"></a>
 
-The riscv64 OFF worker failed during preinstall cleanup, before compilation. The journal append test timed out. Booted integration tests need a system manager.
+riscv64 OFF failed during worker cleanup. ON timed out in test-kernel-install during %check. Journal append timed out. UID shifting and hostname setup failed. Integration tests require a booted system.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

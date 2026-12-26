@@ -327,20 +327,21 @@
           "flavor": "gimp",
           "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "5 entries (1 passed, 2 failed, 2 limited) · 1 case (1 passed)",
+          "outcome": "5 entries (1 passed, 2 failed, 2 limited) · 1,578 cases (1,458 passed, 120 failed)",
           "entry_counts": {
             "PASS": 1,
             "FAIL": 2,
             "BLOCKED": 2
           },
           "case_counts": {
-            "PASS": 1
+            "PASS": 1458,
+            "FAIL": 120
           },
           "entries": 5,
           "ran": 3,
-          "cases": 1,
-          "detailed": 1,
-          "reason": "At least one test process was killed at the container memory limit."
+          "cases": 1578,
+          "detailed": 2,
+          "reason": ""
         }
       ],
       "appendix": "gimp/appendix.md",
@@ -552,17 +553,17 @@
           "flavor": "hdf5",
           "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "2 entries (2 passed) · 1,145 cases (1,083 passed, 62 skipped)",
+          "outcome": "2 entries (2 passed) · 1,144 cases (1,082 passed, 62 skipped)",
           "entry_counts": {
             "PASS": 2
           },
           "case_counts": {
-            "PASS": 1083,
+            "PASS": 1082,
             "SKIP": 62
           },
           "entries": 2,
           "ran": 2,
-          "cases": 1145,
+          "cases": 1144,
           "detailed": 2,
           "reason": ""
         },
@@ -570,31 +571,36 @@
           "architecture": "riscv64",
           "mode": "OFF",
           "flavor": "hdf5",
-          "build": "OBS building",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
           "flavor": "hdf5",
-          "build": "OBS building",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
-          "entry_counts": {},
-          "case_counts": {},
-          "entries": 0,
-          "ran": 0,
-          "cases": 0,
-          "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "2 entries (2 passed) · 1,144 cases (1,082 passed, 62 skipped)",
+          "entry_counts": {
+            "PASS": 2
+          },
+          "case_counts": {
+            "PASS": 1082,
+            "SKIP": 62
+          },
+          "entries": 2,
+          "ran": 2,
+          "cases": 1144,
+          "detailed": 2,
+          "reason": ""
         }
       ],
       "appendix": "hdf5/appendix.md",
@@ -602,8 +608,8 @@
         "hdf5/x86_64-commands-and-output.md",
         "hdf5/riscv64-commands-and-output.md"
       ],
-      "candidate": true,
-      "pr_head": "44bc413529b58282cd85fca2fbc5ec745e29df29",
+      "candidate": false,
+      "pr_head": "1545c4ce3af425778bb7fd4b132be4759ebdfe13",
       "reviewed_input": "1545c4ce3af425778bb7fd4b132be4759ebdfe13"
     },
     {
@@ -1185,113 +1191,113 @@
           "flavor": "llama-cpp",
           "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "In progress · 51 entries (12 pending, 35 passed, 3 failed, 1 limited) · 1,124 cases (1,107 passed, 4 failed, 13 skipped)",
+          "outcome": "51 entries (45 passed, 5 failed, 1 limited) · 1,236 cases (1,215 passed, 4 failed, 13 skipped, 4 limited)",
           "entry_counts": {
-            "PASS": 35,
-            "FAIL": 3,
-            "BLOCKED": 1,
-            "PENDING": 12
+            "PASS": 45,
+            "FAIL": 5,
+            "BLOCKED": 1
           },
           "case_counts": {
-            "PASS": 1107,
+            "PASS": 1215,
             "SKIP": 13,
-            "FAIL": 4
+            "FAIL": 4,
+            "BLOCKED": 4
           },
           "entries": 51,
-          "ran": 38,
-          "cases": 1124,
-          "detailed": 10,
-          "reason": "Partial run. Pending entries are excluded from case counts."
+          "ran": 50,
+          "cases": 1236,
+          "detailed": 13,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "OFF",
           "flavor": "llama-cpp:rocm",
-          "build": "OBS building",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "IN PROGRESS / — / —",
+          "outcome": "Install in progress",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": "Awaiting the installation record."
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
           "flavor": "llama-cpp:rocm",
-          "build": "OBS building",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "IN PROGRESS / — / —",
+          "outcome": "Install in progress",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": "Awaiting the installation record."
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
           "flavor": "llama-cpp",
-          "build": "OBS building",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
           "flavor": "llama-cpp",
-          "build": "OBS building",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "IN PROGRESS / — / —",
+          "outcome": "Install in progress",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": "Awaiting the installation record."
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
           "flavor": "llama-cpp:rocm",
-          "build": "OBS building",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
           "flavor": "llama-cpp:rocm",
-          "build": "OBS building",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "IN PROGRESS / — / —",
+          "outcome": "Install in progress",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": "Awaiting the installation record."
         }
       ],
       "appendix": "llama-cpp/appendix.md",
@@ -1314,61 +1320,61 @@
           "architecture": "x86_64",
           "mode": "OFF",
           "flavor": "mariadb",
-          "build": "OBS building",
+          "build": "OBS failed",
           "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "outcome": "OBS failed",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": "RPM found ten unpackaged manual pages for test clients. The OFF cleanup did not expand the file-list patterns."
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
           "flavor": "mariadb",
           "build": "OBS succeeded",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "Install not run",
+          "installation_file_check_smoke": "PASS / IN PROGRESS / PENDING",
+          "outcome": "IN PROGRESS",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Installation has not started."
+          "reason": "Partial run. Pending entries are excluded from case counts."
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
           "flavor": "mariadb",
-          "build": "OBS building",
+          "build": "OBS failed",
           "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "outcome": "OBS failed",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": "RPM found ten unpackaged manual pages for test clients. The OFF cleanup did not expand the file-list patterns."
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
           "flavor": "mariadb",
-          "build": "OBS building",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / IN PROGRESS / PENDING",
+          "outcome": "IN PROGRESS",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": "Partial run. Pending entries are excluded from case counts."
         }
       ],
       "appendix": "mariadb/appendix.md",
@@ -1486,23 +1492,23 @@
           "flavor": "opencv",
           "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "In progress · 16 entries (9 pending, 5 passed, 1 failed, 1 timed out) · 21,962 cases (21,958 passed, 3 failed, 1 timed out)",
+          "outcome": "16 entries (10 passed, 5 failed, 1 timed out) · 24,614 cases (24,552 passed, 59 failed, 1 timed out, 2 incomplete)",
           "entry_counts": {
-            "PASS": 5,
+            "PASS": 10,
             "TIMEOUT": 1,
-            "FAIL": 1,
-            "PENDING": 9
+            "FAIL": 5
           },
           "case_counts": {
-            "PASS": 21958,
+            "PASS": 24552,
             "TIMEOUT": 1,
-            "FAIL": 3
+            "FAIL": 59,
+            "INCOMPLETE": 2
           },
           "entries": 16,
-          "ran": 7,
-          "cases": 21962,
-          "detailed": 7,
-          "reason": "Partial run. Pending entries are excluded from case counts."
+          "ran": 16,
+          "cases": 24614,
+          "detailed": 16,
+          "reason": ""
         }
       ],
       "appendix": "opencv/appendix.md",
@@ -2159,21 +2165,20 @@
           "flavor": "systemd",
           "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "In progress · 810 entries (149 pending, 230 passed, 2 failed, 12 skipped, 1 timed out, 416 limited)",
+          "outcome": "810 entries (370 passed, 2 failed, 21 skipped, 1 timed out, 416 limited)",
           "entry_counts": {
             "BLOCKED": 416,
-            "PASS": 230,
+            "PASS": 370,
             "TIMEOUT": 1,
             "FAIL": 2,
-            "SKIP": 12,
-            "PENDING": 149
+            "SKIP": 21
           },
           "case_counts": {},
           "entries": 810,
-          "ran": 245,
+          "ran": 394,
           "cases": 0,
           "detailed": 0,
-          "reason": "Partial run. Pending entries are excluded from case counts."
+          "reason": ""
         },
         {
           "architecture": "riscv64",
@@ -2194,16 +2199,16 @@
           "architecture": "riscv64",
           "mode": "ON",
           "flavor": "systemd",
-          "build": "OBS building",
+          "build": "OBS failed",
           "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS building",
+          "outcome": "OBS failed",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the OBS build result."
+          "reason": "The build-time test-kernel-install timed out after 30.04 seconds in %check (SIGTERM). The worker produced no accepted RPM."
         }
       ],
       "appendix": "systemd/appendix.md",

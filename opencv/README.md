@@ -11,11 +11,11 @@ Test image processing, calibration, codecs, neural networks and video backends.
 | [x86_64](x86_64-commands-and-output.md#x86_64-off) | OFF | succeeded | PASS | absent | PASS | No conditional tests |
 | [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | present | PASS | 16 entries (14 passed, 2 failed) · 46,934 cases (46,878 passed, 56 failed) |
 | [riscv64](riscv64-commands-and-output.md#riscv64-off) | OFF | succeeded | PASS | absent | PASS | No conditional tests |
-| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | PASS | present | PASS | In progress · 16 entries (9 pending, 5 passed, 1 failed, 1 timed out) · 21,962 cases (21,958 passed, 3 failed, 1 timed out) |
+| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | PASS | present | PASS | 16 entries (10 passed, 5 failed, 1 timed out) · 24,614 cases (24,552 passed, 59 failed, 1 timed out, 2 incomplete) |
 
 <a id="findings"></a><a id="environment"></a>
 
-The x86_64 failures affect image codecs and video I/O. The individual GoogleTest records identify the failing parameters. The riscv64 core suite exceeded 600 seconds.
+The x86_64 failures affect image codecs and video I/O. The individual GoogleTest records identify the failing parameters. The riscv64 core suite exceeded 600 seconds. Other failures are listed by executable.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

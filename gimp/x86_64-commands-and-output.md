@@ -11,7 +11,7 @@ Test environment · openRuyi Creek container on a Fedora 44 VMware VM. OBS RPMs 
 | [OFF](#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/gimp/_log?nostream=1) | PASS | absent | PASS | 2 entries (2 passed) · 9 cases (9 passed) |
 | [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/gimp/_log?nostream=1) | PASS | present | PASS | 5 entries (2 passed, 3 failed) · 1,588 cases (1,466 passed, 122 failed) |
 
-The x86_64 import run reports regressions including a plug-in crash. The export helper uses an unavailable num-drawables property.
+Both import runs report regressions and a plug-in crash. The export helper uses an unavailable num-drawables property.
 
 <a id="x86_64-off"></a>
 

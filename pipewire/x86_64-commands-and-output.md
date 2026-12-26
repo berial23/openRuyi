@@ -11,7 +11,7 @@ Test environment · openRuyi Creek container on a Fedora 44 VMware VM. OBS RPMs 
 | [OFF](#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/pipewire/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
 | [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/pipewire/_log?nostream=1) | PASS | present | PASS | 59 entries (22 passed, 1 failed, 36 limited) |
 
-The AEC benchmark could not load the WebRTC AEC library. Continuous examples and the stress tool need live media peers or a bounded workload.
+The SPEC disables WebRTC echo cancellation. Its AEC benchmark cannot load the plug-in. Live examples require media peers.
 
 <a id="x86_64-off"></a>
 
