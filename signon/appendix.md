@@ -1,28 +1,12 @@
-# signon — saved scripts and complete logs
+# signon · Scripts and logs
 
-[Return to the reviewer report](README.md).
+[Package](README.md) · [OBS package](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/signon)
 
-## Executed scripts and raw output
+| Configuration | OBS | Evidence |
+|---|---|---|
+| [x86_64 OFF](x86_64-commands-and-output.md#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/signon/_log?nostream=1) | [Build log](evidence/x86_64-off-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/signon/appendix.md) |
+| [x86_64 ON](x86_64-commands-and-output.md#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/signon/_log?nostream=1) | [Build log](evidence/x86_64-on-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/signon/appendix.md) |
+| [riscv64 OFF](riscv64-commands-and-output.md#riscv64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/signon/_log?nostream=1) | [Build log](evidence/riscv64-off-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/signon/appendix.md) |
+| [riscv64 ON](riscv64-commands-and-output.md#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/signon/_log?nostream=1) | [Build log](evidence/riscv64-on-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/signon/appendix.md) |
 
-| Architecture | tests | Script / configuration | Complete logs and results |
-|---|---|---|---|
-| x86_64 | OFF | [harness.py](../artifacts/signon/x86_64/OFF/harness.py) · [base-harness.py](../artifacts/signon/x86_64/OFF/base-harness.py) · [config.json](../artifacts/signon/x86_64/OFF/config.json) · [command.json](../artifacts/signon/x86_64/OFF/command.json) | [result.json](../artifacts/signon/x86_64/OFF/result.json) · [install.log](../artifacts/signon/x86_64/OFF/install.log.gz) · [container.log](../artifacts/signon/x86_64/OFF/container.log.gz) · [Profile logs and scripts](../artifacts/signon/x86_64/OFF/logs.tar.gz) · [Build and RPM manifest](../artifacts/signon/x86_64/OFF/manifest.json) |
-| x86_64 | ON | [harness.py](../artifacts/signon/x86_64/ON/harness.py) · [base-harness.py](../artifacts/signon/x86_64/ON/base-harness.py) · [config.json](../artifacts/signon/x86_64/ON/config.json) · [command.json](../artifacts/signon/x86_64/ON/command.json) | [result.json](../artifacts/signon/x86_64/ON/result.json) · [install.log](../artifacts/signon/x86_64/ON/install.log.gz) · [container.log](../artifacts/signon/x86_64/ON/container.log.gz) · [installed-test-inventory.json](../artifacts/signon/x86_64/ON/installed-test-inventory.json) · [Profile logs and scripts](../artifacts/signon/x86_64/ON/logs.tar.gz) · [Build and RPM manifest](../artifacts/signon/x86_64/ON/manifest.json) |
-| riscv64 | OFF | [harness.py](../artifacts/signon/riscv64/OFF/harness.py) · [base-harness.py](../artifacts/signon/riscv64/OFF/base-harness.py) · [config.json](../artifacts/signon/riscv64/OFF/config.json) · [command.json](../artifacts/signon/riscv64/OFF/command.json) | [result.json](../artifacts/signon/riscv64/OFF/result.json) · [install.log](../artifacts/signon/riscv64/OFF/install.log.gz) · [container.log](../artifacts/signon/riscv64/OFF/container.log.gz) · [Profile logs and scripts](../artifacts/signon/riscv64/OFF/logs.tar.gz) · [Build and RPM manifest](../artifacts/signon/riscv64/OFF/manifest.json) |
-| riscv64 | ON | [harness.py](../artifacts/signon/riscv64/ON/harness.py) · [base-harness.py](../artifacts/signon/riscv64/ON/base-harness.py) · [config.json](../artifacts/signon/riscv64/ON/config.json) · [command.json](../artifacts/signon/riscv64/ON/command.json) | [result.json](../artifacts/signon/riscv64/ON/result.json) · [install.log](../artifacts/signon/riscv64/ON/install.log.gz) · [container.log](../artifacts/signon/riscv64/ON/container.log.gz) · [installed-test-inventory.json](../artifacts/signon/riscv64/ON/installed-test-inventory.json) · [Profile logs and scripts](../artifacts/signon/riscv64/ON/logs.tar.gz) · [Build and RPM manifest](../artifacts/signon/riscv64/ON/manifest.json) |
-
-## Runtime support
-
-Support-package checks and helper programs are separate from the target suite counts.
-
-[Actual helper preparation script](../artifacts/signon/runtime-support/signon-fixture/prepare-in-container.py) · [Frozen fixture manifest](../artifacts/signon/runtime-support/signon-fixture/fixture.json) · [Complete source fixture](../artifacts/signon/runtime-support/signon-fixture.tar).
-
-## Source, environment and hashes
-
-[PR source and SPEC checksum](../artifacts/signon/source.json).
-
-x86_64: [host-before.json](../artifacts/signon/x86_64/environment/host-before.json) · [baseline-rpm-audit.json](../artifacts/signon/x86_64/environment/baseline-rpm-audit.json).
-
-riscv64: [preflight.json](../artifacts/signon/riscv64/environment/preflight.json) · [baseline-probe.json](../artifacts/signon/riscv64/environment/baseline-probe.json) · [hardware.json](../artifacts/signon/riscv64/environment/hardware.json) · [hardware-firmware.json](../artifacts/signon/riscv64/environment/hardware-firmware.json).
-
-The build manifests identify the RPMs used for each configuration.
+Build logs use gzip. Run archives contain the scripts, configuration, transactions, exits and logs. The default working directory is `/tmp/tester`.

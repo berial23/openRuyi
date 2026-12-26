@@ -1,269 +1,29 @@
-# rtkit 0.14 — installation validation
+# rtkit 0.14
 
-Add `%bcond tests 0` to make upstream test installation optional for rtkit 0.14, disabled by default. The macro controls `-Dinstalled_tests=true/false` and the test-program file list in the existing main package.
+[PR #2101](https://github.com/openRuyi-Project/openRuyi/pull/2101) · [OBS](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/rtkit) · [Scripts and logs](appendix.md)
 
-This page shows conclusions, environments, file names and every command/result. The individual-command documents retain the original detailed output excerpts, one document per architecture. Long lists expand in place; no archive download is needed.
+Request a higher scheduling priority over a private D-Bus connection and verify the actual policy.
 
-<a id="results"></a>
+<a id="results"></a><a id="build"></a><a id="installation"></a><a id="test-results"></a>
 
-## Final results
+| System | Mode | OBS | Installation | Files | Smoke | Test results |
+|---|---|---|---|---|---|---|
+| [x86_64](x86_64-commands-and-output.md#x86_64-off) | OFF | succeeded | PASS | absent | PASS | No conditional tests |
+| [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | present | PASS | 1 entry (1 failed) |
+| [riscv64](riscv64-commands-and-output.md#riscv64-off) | OFF | succeeded | PASS | absent | PASS | No conditional tests |
+| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | PASS | present | PASS | 1 entry (1 passed) |
 
-| Architecture | Tests | Build | Install / file check / smoke | Installed test outcome |
-|---|---|---|---|---|
-| x86_64 | OFF | PASS (native openRuyi container rpmbuild) | PASS / PASS_ABSENT / PASS | Optional test payload absent, verified |
-| x86_64 | ON | PASS (native openRuyi container rpmbuild) | PASS / PASS / PASS | 1 passed |
-| riscv64 | OFF | PASS (OBS) | PASS / PASS_ABSENT / PASS | Optional test payload absent, verified |
-| riscv64 | ON | PASS (OBS) | PASS / PASS / PASS | 1 passed |
+<a id="findings"></a><a id="environment"></a>
 
-<a id="findings"></a>
+Scheduling changes were denied in the x86_64 container. The test process returned zero despite reporting both denials.
 
-## Findings and limits
+[x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 
-All four builds and installations passed. The installed `rtkit-test` passed on both architectures: it obtained **nice -10** and **SCHED_RR priority 10** through the private D-Bus/rtkit setup.
+<a id="scripts-and-files"></a><a id="source-and-artifacts"></a><a id="installed-files"></a>
 
-<a id="environment"></a>
-
-## Environment
-
-Fresh native openRuyi Creek containers were used for installation and runtime tests.
-
-| Environment | x86_64 | riscv64 |
-|---|---|---|
-| Test container | openRuyi Creek | openRuyi Creek |
-| Host | Fedora Linux 44 (Workstation Edition) | openRuyi Creek |
-| Platform | VMware20,1 | SpacemiT K3 Pico-ITX |
-
-<a id="installed-files"></a>
-
-## Installed test files
-
-| Installed file group | x86_64 ON paths | riscv64 ON paths | Purpose |
-|---|---:|---:|---|
-| Test program or descriptor | 1 | 1 | Independent test programs / installed test entries |
-
-<details>
-<summary>Both architectures: identical installed path lists — every installed file name</summary>
-
-### Test program or descriptor (1)
-
-```text
-/usr/libexec/installed-tests/rtkit/rtkit-test
-```
-
-</details>
-
-<a id="build"></a>
-<a id="installation"></a>
-
-## Build, installation and smoke commands
-
-The exact build and install commands are retained below.
+[Scripts, installation transactions and logs](appendix.md)
 
 <a id="x86_64-off"></a>
-
-<details>
-<summary>x86_64 / tests OFF — build, install and smoke commands</summary>
-
-**Build:** PASS (native openRuyi container rpmbuild).
-
-```sh
-rpmbuild \
-  -ba \
-  --define \
-  'autorelease 1%{?dist}' \
-  --define \
-  'autochangelog %{nil}' \
-  --define \
-  'dist .nor.it20261212off' \
-  --define \
-  'bcond_override_default_tests 0' \
-  --define \
-  '_topdir /tmp/rpmbuild' \
-  --define \
-  '_sourcedir /bundle/rtkit' \
-  --define \
-  '_smp_build_ncpus 2' \
-  /bundle/rtkit/rtkit.spec
-```
-
-Exit: **0**.
-
-### install
-
-```sh
-dnf \
-  -y \
-  --setopt=install_weak_deps=False \
-  --setopt=localpkg_gpgcheck=False \
-  --setopt=optional_metadata_types=filelists \
-  --refresh \
-  install \
-  /bundle/rpms/rtkit-0.14-1.nor.it20261212off.x86_64.rpm \
-  dbus-tools
-```
-
-Exit: **0**.
-
-### smoke-0
-
-```sh
-/usr/bin/rtkitctl --version
-```
-
-Exit: **0**.
-
-</details>
-
 <a id="x86_64-on"></a>
-
-<details>
-<summary>x86_64 / tests ON — build, install and smoke commands</summary>
-
-**Build:** PASS (native openRuyi container rpmbuild).
-
-```sh
-rpmbuild \
-  -ba \
-  --define \
-  'autorelease 1%{?dist}' \
-  --define \
-  'autochangelog %{nil}' \
-  --define \
-  'dist .nor.it20261212on' \
-  --define \
-  'bcond_override_default_tests 1' \
-  --define \
-  '_topdir /tmp/rpmbuild' \
-  --define \
-  '_sourcedir /bundle/rtkit' \
-  --define \
-  '_smp_build_ncpus 2' \
-  /bundle/rtkit/rtkit.spec
-```
-
-Exit: **0**.
-
-### install
-
-```sh
-dnf \
-  -y \
-  --setopt=install_weak_deps=False \
-  --setopt=localpkg_gpgcheck=False \
-  --setopt=optional_metadata_types=filelists \
-  --refresh \
-  install \
-  /bundle/rpms/rtkit-0.14-1.nor.it20261212on.x86_64.rpm \
-  dbus-tools
-```
-
-Exit: **0**.
-
-### smoke-0
-
-```sh
-/usr/bin/rtkitctl --version
-```
-
-Exit: **0**.
-
-</details>
-
 <a id="riscv64-off"></a>
-
-<details>
-<summary>riscv64 / tests OFF — build, install and smoke commands</summary>
-
-**Build:** PASS (OBS).
-
-OBS ran the submitted source on its architecture-matched worker; no synthetic manual invocation is substituted.
-
-### install
-
-```sh
-dnf \
-  -y \
-  --setopt=install_weak_deps=False \
-  --setopt=localpkg_gpgcheck=False \
-  --setopt=optional_metadata_types=filelists \
-  --refresh \
-  install \
-  /bundle/rpms/rtkit-0.14-3.1.nor.it20261201off.riscv64.rpm \
-  dbus-tools
-```
-
-Exit: **0**.
-
-### smoke-0
-
-```sh
-/usr/bin/rtkitctl --version
-```
-
-Exit: **0**.
-
-</details>
-
 <a id="riscv64-on"></a>
-
-<details>
-<summary>riscv64 / tests ON — build, install and smoke commands</summary>
-
-**Build:** PASS (OBS).
-
-OBS ran the submitted source on its architecture-matched worker; no synthetic manual invocation is substituted.
-
-### install
-
-```sh
-dnf \
-  -y \
-  --setopt=install_weak_deps=False \
-  --setopt=localpkg_gpgcheck=False \
-  --setopt=optional_metadata_types=filelists \
-  --refresh \
-  install \
-  /bundle/rpms/rtkit-0.14-3.1.nor.it20261201on.riscv64.rpm \
-  dbus-tools
-```
-
-Exit: **0**.
-
-### smoke-0
-
-```sh
-/usr/bin/rtkitctl --version
-```
-
-Exit: **0**.
-
-</details>
-
-<a id="test-results"></a>
-
-## Installed-test commands and results
-
-**Individual command records, with all original output excerpts:**
-
-[x86_64: every command, argument and output](x86_64-commands-and-output.md)
-
-[riscv64: every command, argument and output](riscv64-commands-and-output.md).
-
-<a id="scripts-and-files"></a>
-
-## Saved scripts and logs
-
-| Saved file | Contents |
-|---|---|
-| `harness.py` | Installs the RPMs, checks file ownership/presence, and runs smoke/tests. |
-| `config.json` | Exact RPM identities/hashes, dependencies, payload expectations and fixtures. |
-| `command.json` | Container invocation, image, mounts and permissions. |
-| Installation / test logs | Command stdout/stderr and process exits. The archive guide maps numbered logs to named tests. |
-
-The [optional script and log appendix](appendix.md) provides the actual saved files, complete output, ownership details and checksums. 
-
-<a id="source-and-artifacts"></a>
-
-## Source binding
-
-[PR #2101](https://github.com/openRuyi-Project/openRuyi/pull/2101) · [Package source](https://github.com/berial23/openRuyi/tree/b9c1785805d4fbdcf828088584d350690d6f94a4/SPECS/rtkit) · [Source identity](../artifacts/rtkit/source.json)

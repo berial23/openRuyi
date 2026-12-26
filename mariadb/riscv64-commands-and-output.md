@@ -1,71 +1,26 @@
-# mariadb — riscv64 commands and output
+# mariadb 11.8.10 · riscv64
 
-[Return to the reviewer report](README.md#test-results).
+[Package](README.md) · [Scripts and logs](appendix.md) · [OBS](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/mariadb)
 
-## Result coverage
+Check installation of the database test suite and its client tools.
 
-| Final result | Entries | Recorded process output | Not executed |
-|---|---:|---:|---:|
-| Not yet executed / no current successful build | 0 | 0 | 0 |
+> **Rebased candidate · OBS revision 3.** These results cover the local candidate `f98f8807ef`. The PR still points to `131c900c83`. [Earlier report](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/mariadb/README.md)
 
-## Build, installation and verification commands
+Test environment · openRuyi Creek container on a SpacemiT K3 Pico-ITX running openRuyi Creek. OBS RPMs with openRuyi Base dependencies.
+
+| Tests | Build | Install | Conditional files | Smoke | Installed tests |
+|---|---|---|---|---|---|
+| [OFF](#riscv64-off) | [OBS building](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/mariadb/_log?nostream=1) | NOT RUN | — | — | NOT RUN |
+| [ON](#riscv64-on) | [OBS building](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/mariadb/_log?nostream=1) | NOT RUN | — | — | NOT RUN |
 
 <a id="riscv64-off"></a>
 
-### tests OFF
+## Tests OFF
 
-**Recorded OBS failed:** All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
-
-```sh
-[  857s] + /usr/bin/cmake --build riscv64-openruyi-linux -j4 --verbose
-```
-
-```sh
-[11235s] + /usr/bin/ctest --test-dir riscv64-openruyi-linux --output-on-failure --force-new-ctest-process --timeout 6000 -j4 -E test-connect
-```
-
-```text
-[11434s] 
-[11434s] Total Test time (real) = 198.32 sec
-[11434s] 
-[11434s] The following tests FAILED:
-[11434s] 	 25 - aes (Failed)
-[11434s] 	 32 - mf_iocache (Failed)
-[11434s] Errors while running CTest
-[11434s] error: Bad exit status from /var/tmp/rpm-tmp.lCSXfb (%check)
-[11434s] 
-[11434s] RPM build errors:
-```
-
-[Current build metadata and diagnosis](../artifacts/mariadb/riscv64/OFF/diagnosis.json).
+**Awaiting the OBS build result.**
 
 <a id="riscv64-on"></a>
 
-### tests ON
+## Tests ON
 
-**Recorded OBS failed:** All four current profiles compile and reach CTest: 94/96 pass; aes and mf_iocache fail. The AES CBC padding/encrypt/decrypt/MD5 assertions and encrypted I/O-cache assertions fail with OpenSSL 4.1.0.
-
-```sh
-[  768s] + /usr/bin/cmake --build riscv64-openruyi-linux -j4 --verbose
-```
-
-```sh
-[10770s] + /usr/bin/ctest --test-dir riscv64-openruyi-linux --output-on-failure --force-new-ctest-process --timeout 6000 -j4 -E test-connect
-```
-
-```text
-[10982s] 
-[10982s] Total Test time (real) = 211.87 sec
-[10982s] 
-[10982s] The following tests FAILED:
-[10982s] 	 25 - aes (Failed)
-[10982s] 	 32 - mf_iocache (Failed)
-[10982s] Errors while running CTest
-[10982s] error: Bad exit status from /var/tmp/rpm-tmp.Wk0Pq0 (%check)
-[10982s] 
-[10982s] RPM build errors:
-```
-
-[Current build metadata and diagnosis](../artifacts/mariadb/riscv64/ON/diagnosis.json).
-
-
+**Awaiting the OBS build result.**

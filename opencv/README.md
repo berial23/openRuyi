@@ -1,283 +1,29 @@
-# opencv 5.1.0 — installation validation
+# opencv 5.1.0
 
-Add `%bcond tests 0` to make upstream test installation optional for opencv 5.1.0, disabled by default. The macro controls `-DBUILD_TESTS` and `-DINSTALL_TESTS` and the installed-test file lists. Existing package layout and build-time check commands are preserved.
+[PR #2178](https://github.com/openRuyi-Project/openRuyi/pull/2178) · [OBS](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/opencv) · [Scripts and logs](appendix.md)
 
-<a id="results"></a>
+Test image processing, calibration, codecs, neural networks and video backends.
 
-## Final results
+<a id="results"></a><a id="build"></a><a id="installation"></a><a id="test-results"></a>
 
-| Architecture | Tests | Build | Install / file check / smoke | Installed test outcome |
-|---|---|---|---|---|
-| x86_64 | OFF | PASS (OBS) | PASS / PASS_ABSENT / PASS | Macro-controlled test payload absent, verified |
-| x86_64 | ON | PASS (OBS) | PASS / PASS / PASS | 14 passed; 2 failed |
-| riscv64 | OFF | PASS (OBS) | PASS / PASS_ABSENT / PASS | Macro-controlled test payload absent, verified |
-| riscv64 | ON | PASS (OBS) | PASS / PASS / PASS | 11 passed; 5 failed |
+| System | Mode | OBS | Installation | Files | Smoke | Test results |
+|---|---|---|---|---|---|---|
+| [x86_64](x86_64-commands-and-output.md#x86_64-off) | OFF | succeeded | PASS | absent | PASS | No conditional tests |
+| [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | present | PASS | 16 entries (14 passed, 2 failed) · 46,934 cases (46,878 passed, 56 failed) |
+| [riscv64](riscv64-commands-and-output.md#riscv64-off) | OFF | succeeded | PASS | absent | PASS | No conditional tests |
+| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | PASS | present | PASS | In progress · 16 entries (9 pending, 5 passed, 1 failed, 1 timed out) · 21,962 cases (21,958 passed, 3 failed, 1 timed out) |
 
-<a id="findings"></a>
+<a id="findings"></a><a id="environment"></a>
 
-## Findings and limits
+The x86_64 failures affect image codecs and video I/O. The individual GoogleTest records identify the failing parameters. The riscv64 core suite exceeded 600 seconds.
 
-TIFF image-codec checks and GStreamer video-I/O cases fail on both architectures. RISC-V additionally reports DNN float8 conversion failures and image-processing/stereo assertions.
+[x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 
-<a id="environment"></a>
+<a id="scripts-and-files"></a><a id="source-and-artifacts"></a><a id="installed-files"></a>
 
-## Environment
-
-| Environment | x86_64 | riscv64 |
-|---|---|---|
-| Test container | openRuyi Creek | openRuyi Creek |
-| Host | Fedora Linux 44 (Workstation Edition) | openRuyi Creek |
-| Platform | VMware VM | SpacemiT K3 Pico-ITX |
-
-<a id="installed-files"></a>
-
-## Installed test files
-
-| File role | x86_64 | riscv64 |
-|---|---:|---:|
-| test-entry | 16 | 16 |
-
-<details>
-<summary>x86_64 — every installed test/support file name and role</summary>
-
-```text
-/usr/bin/opencv_test_calib — test-entry — owner opencv
-/usr/bin/opencv_test_core — test-entry — owner opencv
-/usr/bin/opencv_test_dnn — test-entry — owner opencv
-/usr/bin/opencv_test_features — test-entry — owner opencv
-/usr/bin/opencv_test_flann — test-entry — owner opencv
-/usr/bin/opencv_test_geometry — test-entry — owner opencv
-/usr/bin/opencv_test_highgui — test-entry — owner opencv
-/usr/bin/opencv_test_imgcodecs — test-entry — owner opencv
-/usr/bin/opencv_test_imgproc — test-entry — owner opencv
-/usr/bin/opencv_test_objdetect — test-entry — owner opencv
-/usr/bin/opencv_test_photo — test-entry — owner opencv
-/usr/bin/opencv_test_ptcloud — test-entry — owner opencv
-/usr/bin/opencv_test_stereo — test-entry — owner opencv
-/usr/bin/opencv_test_stitching — test-entry — owner opencv
-/usr/bin/opencv_test_video — test-entry — owner opencv
-/usr/bin/opencv_test_videoio — test-entry — owner opencv
-```
-
-</details>
-
-<details>
-<summary>riscv64 — every installed test/support file name and role</summary>
-
-```text
-/usr/bin/opencv_test_calib — test-entry — owner opencv
-/usr/bin/opencv_test_core — test-entry — owner opencv
-/usr/bin/opencv_test_dnn — test-entry — owner opencv
-/usr/bin/opencv_test_features — test-entry — owner opencv
-/usr/bin/opencv_test_flann — test-entry — owner opencv
-/usr/bin/opencv_test_geometry — test-entry — owner opencv
-/usr/bin/opencv_test_highgui — test-entry — owner opencv
-/usr/bin/opencv_test_imgcodecs — test-entry — owner opencv
-/usr/bin/opencv_test_imgproc — test-entry — owner opencv
-/usr/bin/opencv_test_objdetect — test-entry — owner opencv
-/usr/bin/opencv_test_photo — test-entry — owner opencv
-/usr/bin/opencv_test_ptcloud — test-entry — owner opencv
-/usr/bin/opencv_test_stereo — test-entry — owner opencv
-/usr/bin/opencv_test_stitching — test-entry — owner opencv
-/usr/bin/opencv_test_video — test-entry — owner opencv
-/usr/bin/opencv_test_videoio — test-entry — owner opencv
-```
-
-</details>
-
-<a id="build"></a>
-<a id="installation"></a>
-
-## Build, installation and smoke commands
-
-<details>
-<summary>Recorded installation and smoke commands for all four configurations</summary>
+[Scripts, installation transactions and logs](appendix.md)
 
 <a id="x86_64-off"></a>
-
-### x86_64 tests OFF
-
-```sh
-rpm --eval '%{_arch}'
-```
-
-Exit: 0.
-
-```sh
-dnf -y --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=False --setopt=optional_metadata_types=filelists --refresh install /bundle/rpms/opencv-5.1.0-3.1.nor.it20261201off.x86_64.rpm
-```
-
-Exit: 0.
-
-```sh
-rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}
-' opencv
-```
-
-Exit: 0.
-
-```sh
-dnf check
-```
-
-Exit: 0.
-
-```sh
-rpm -qa --qf '%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}
-'
-```
-
-Exit: 0.
-
-```sh
-python3 -c 'import ctypes; ctypes.CDLL('"'"'/usr/lib64/libopencv_core.so.501'"'"'); print("OpenCV core load OK")'
-```
-
-Exit: 0.
-
 <a id="x86_64-on"></a>
-
-### x86_64 tests ON
-
-```sh
-rpm --eval '%{_arch}'
-```
-
-Exit: 0.
-
-```sh
-dnf -y --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=False --setopt=optional_metadata_types=filelists --refresh install /bundle/rpms/opencv-5.1.0-3.1.nor.it20261201on.x86_64.rpm xorg-server-xvfb
-```
-
-Exit: 0.
-
-```sh
-rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}
-' opencv
-```
-
-Exit: 0.
-
-```sh
-dnf check
-```
-
-Exit: 0.
-
-```sh
-rpm -qa --qf '%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}
-'
-```
-
-Exit: 0.
-
-```sh
-python3 -c 'import ctypes; ctypes.CDLL('"'"'/usr/lib64/libopencv_core.so.501'"'"'); print("OpenCV core load OK")'
-```
-
-Exit: 0.
-
 <a id="riscv64-off"></a>
-
-### riscv64 tests OFF
-
-```sh
-rpm --eval '%{_arch}'
-```
-
-Exit: 0.
-
-```sh
-dnf -y --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=False --setopt=optional_metadata_types=filelists --refresh install /bundle/rpms/opencv-5.1.0-3.1.nor.it20261201off.riscv64.rpm /bundle/rpms/libtiff-4.7.2-8.2.or.riscv64.rpm xorg-server-xvfb
-```
-
-Exit: 0.
-
-```sh
-rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}
-' opencv libtiff
-```
-
-Exit: 0.
-
-```sh
-dnf check
-```
-
-Exit: 0.
-
-```sh
-rpm -qa --qf '%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}
-'
-```
-
-Exit: 0.
-
-```sh
-python3 -c 'import ctypes; ctypes.CDLL('"'"'/usr/lib64/libopencv_core.so.501'"'"'); print("OpenCV core load OK")'
-```
-
-Exit: 0.
-
 <a id="riscv64-on"></a>
-
-### riscv64 tests ON
-
-```sh
-rpm --eval '%{_arch}'
-```
-
-Exit: 0.
-
-```sh
-dnf -y --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=False --setopt=optional_metadata_types=filelists --refresh install /bundle/rpms/opencv-5.1.0-3.1.nor.it20261201on.riscv64.rpm /bundle/rpms/libtiff-4.7.2-8.2.or.riscv64.rpm xorg-server-xvfb
-```
-
-Exit: 0.
-
-```sh
-rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}
-' opencv libtiff
-```
-
-Exit: 0.
-
-```sh
-dnf check
-```
-
-Exit: 0.
-
-```sh
-rpm -qa --qf '%{NAME} %{EPOCHNUM}:%{VERSION}-%{RELEASE}.%{ARCH}
-'
-```
-
-Exit: 0.
-
-```sh
-python3 -c 'import ctypes; ctypes.CDLL('"'"'/usr/lib64/libopencv_core.so.501'"'"'); print("OpenCV core load OK")'
-```
-
-Exit: 0.
-
-</details>
-
-<a id="test-results"></a>
-
-## Installed-test commands and results
-
-- **x86_64:** [every command, argument and output](x86_64-commands-and-output.md).
-- **riscv64:** [every command, argument and output](riscv64-commands-and-output.md).
-
-The per-entry prerequisites and skip output are retained in the linked logs.
-
-## Saved scripts and logs
-
-[Actual scripts, configuration, complete original logs and input identities](appendix.md).
-
-<a id="source-and-artifacts"></a>
-
-## Source binding
-
-[PR #2178](https://github.com/openRuyi-Project/openRuyi/pull/2178) · [Package source](https://github.com/berial23/openRuyi/tree/ac8b981fea16998fc554d77b05add250e8f7e2e2/SPECS/opencv) · [Source identity](../artifacts/opencv/source.json)

@@ -1,52 +1,115 @@
-# rtkit — riscv64 individual commands and output
+# rtkit 0.14 · riscv64
 
-[Return to the reviewer report](README.md#test-results).
+[Package](README.md) · [Scripts and logs](appendix.md) · [OBS](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/rtkit)
 
-## Final result coverage
+Request a higher scheduling priority over a private D-Bus connection and verify the actual policy.
 
-Every one of the **1 installed entries** is included below. Recorded commands retain their arguments, exits and captured output. Entries not executed retain candidate commands and prerequisites, with an explicit absence of process output.
+Test environment · openRuyi Creek container on a SpacemiT K3 Pico-ITX running openRuyi Creek. OBS RPMs with openRuyi Base dependencies.
 
-| Final result | Entries | Recorded process runs / output | Not executed / no process output |
-|---|---:|---:|---:|
-| Passed | 1 | 1 | 0 |
+| Tests | Build | Install | Conditional files | Smoke | Installed tests |
+|---|---|---|---|---|---|
+| [OFF](#riscv64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/rtkit/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
+| [ON](#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/rtkit/_log?nostream=1) | PASS | present | PASS | 1 entry (1 passed) |
 
-## Skipped, prerequisite-limited and failed entries
+<a id="riscv64-off"></a>
 
-**No skipped, failed or prerequisite-limited installed entries were recorded for this architecture.**
+## Tests OFF
 
-## Passed command records
+[Build log](evidence/riscv64-off-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/rtkit/appendix.md)
 
-The original successful command records and their output excerpts are retained below.
-
-<a id="command-1"></a>
 
 <details>
-<summary>rtkit-test — PASS (exit 0)</summary>
+<summary>Installation, verification and smoke commands</summary>
 
-**Command and arguments:**
+**install** · exit 0
+
+```sh
+dnf -y --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=False --setopt=optional_metadata_types=filelists --refresh install /bundle/rpms/rtkit-0.14-3.1.nor.it20261201off.riscv64.rpm dbus-tools
+```
+
+**installed-nevra** · exit 0
+
+```sh
+rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}
+' rtkit
+```
+
+**dependency-check** · exit 0
+
+```sh
+dnf check
+```
+
+**smoke-0** · exit 0
+
+```sh
+/usr/bin/rtkitctl --version
+```
+
+</details>
+
+<a id="riscv64-on"></a>
+
+## Tests ON
+
+[Build log](evidence/riscv64-on-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/rtkit/appendix.md)
+
+### Installed tests · ON
+
+1 of 1 entry invoked. Only entry results were reported.
+
+| Test item | Entry result | Cases | Case outcomes |
+|---|---|---:|---|
+| [<code>rtkit-test</code>](#on-1) | PASS | — | — |
+
+<a id="on-1"></a>
+
+### 1. rtkit-test
+
+**PASS** · exit 0 · <code>test-0000.log</code>
 
 ```sh
 /usr/libexec/installed-tests/rtkit/rtkit-test
 ```
 
-**Output:**
 
-```text
-Max realtime priority is: 20
-Min nice level is: -15
-Rttime limit is: 200000 ns
-before:
-	SCHED_RESET_ON_FORK: no
-	SCHED_OTHER with nice level: 0
-Successfully became high priority.
-after high priority:
-	SCHED_RESET_ON_FORK: yes
-	SCHED_OTHER with nice level: -10
-Successfully became realtime.
-after realtime:
-	SCHED_RR with priority 10
+<details>
+<summary>Installation, verification and smoke commands</summary>
+
+**install** · exit 0
+
+```sh
+dnf -y --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=False --setopt=optional_metadata_types=filelists --refresh install /bundle/rpms/rtkit-0.14-3.1.nor.it20261201on.riscv64.rpm dbus-tools
+```
+
+**installed-nevra** · exit 0
+
+```sh
+rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}
+' rtkit
+```
+
+**dependency-check** · exit 0
+
+```sh
+dnf check
+```
+
+**rpm-verify** · exit 0
+
+```sh
+rpm -V rtkit
+```
+
+**smoke-0** · exit 0
+
+```sh
+/usr/bin/rtkitctl --version
 ```
 
 </details>
 
-[Saved scripts and complete original logs](appendix.md).
+
+<a id="command-1"></a>
+
+[Earlier command references](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/rtkit/riscv64-commands-and-output.md). These historical records are excluded from the current counts.

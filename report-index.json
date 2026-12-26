@@ -5,504 +5,1028 @@
       "version": "1.16.6",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2002",
       "report": "dbus/README.md",
-      "source": "artifacts/dbus/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/dbus",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (native openRuyi container rpmbuild)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "dbus",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (native openRuyi container rpmbuild)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "14 passed with upstream skips; 6 skipped by upstream; 44 passed; 1 manual interaction required"
+          "flavor": "dbus",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "65 entries (64 passed, 1 limited) · 477 cases (400 passed, 77 skipped)",
+          "entry_counts": {
+            "PASS": 64,
+            "BLOCKED": 1
+          },
+          "case_counts": {
+            "SKIP": 77,
+            "PASS": 400
+          },
+          "entries": 65,
+          "ran": 64,
+          "cases": 477,
+          "detailed": 57,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "dbus",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "FAILED / — / —",
+          "outcome": "Install failed",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "install failed; see install.log"
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "14 passed with upstream skips; 6 skipped by upstream; 43 passed; 1 manual interaction required; 1 failed"
+          "flavor": "dbus",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "FAILED / — / —",
+          "outcome": "Install failed",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "install failed; see install.log"
         }
       ],
       "appendix": "dbus/appendix.md",
       "command_output_documents": [
         "dbus/x86_64-commands-and-output.md",
         "dbus/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": true,
+      "pr_head": "2b99b031ea73b0b2f0aa6a0de3b9c65a4d22b318",
+      "reviewed_input": "07cf9328e2de081dd28897de5fa8292b00594d2a"
     },
     {
       "package": "gcab",
       "version": "1.6",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2161",
       "report": "gcab/README.md",
-      "source": "artifacts/gcab/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/gcab",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "gcab",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "1 passed"
+          "flavor": "gcab",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "1 entry (1 passed) · 13 cases (13 passed)",
+          "entry_counts": {
+            "PASS": 1
+          },
+          "case_counts": {
+            "PASS": 13
+          },
+          "entries": 1,
+          "ran": 1,
+          "cases": 13,
+          "detailed": 1,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "gcab",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "1 passed"
+          "flavor": "gcab",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "1 entry (1 passed) · 13 cases (13 passed)",
+          "entry_counts": {
+            "PASS": 1
+          },
+          "case_counts": {
+            "PASS": 13
+          },
+          "entries": 1,
+          "ran": 1,
+          "cases": 13,
+          "detailed": 1,
+          "reason": ""
         }
       ],
       "appendix": "gcab/appendix.md",
       "command_output_documents": [
         "gcab/x86_64-commands-and-output.md",
         "gcab/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "9402d03f80419d75eb163492d5d5b6b8d9e99551",
+      "reviewed_input": "9402d03f80419d75eb163492d5d5b6b8d9e99551"
     },
     {
       "package": "gdk-pixbuf",
       "version": "2.44.8",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2160",
       "report": "gdk-pixbuf/README.md",
-      "source": "artifacts/gdk-pixbuf/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/gdk-pixbuf",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "gdk-pixbuf",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "21 passed; 2 passed with upstream skips"
+          "flavor": "gdk-pixbuf",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "23 entries (23 passed) · 343 cases (319 passed, 24 skipped)",
+          "entry_counts": {
+            "PASS": 23
+          },
+          "case_counts": {
+            "PASS": 319,
+            "SKIP": 24
+          },
+          "entries": 23,
+          "ran": 23,
+          "cases": 343,
+          "detailed": 23,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "gdk-pixbuf",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "21 passed; 2 passed with upstream skips"
+          "flavor": "gdk-pixbuf",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "23 entries (23 passed) · 343 cases (319 passed, 24 skipped)",
+          "entry_counts": {
+            "PASS": 23
+          },
+          "case_counts": {
+            "PASS": 319,
+            "SKIP": 24
+          },
+          "entries": 23,
+          "ran": 23,
+          "cases": 343,
+          "detailed": 23,
+          "reason": ""
         }
       ],
       "appendix": "gdk-pixbuf/appendix.md",
       "command_output_documents": [
         "gdk-pixbuf/x86_64-commands-and-output.md",
         "gdk-pixbuf/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "bb1d77231474609357e1c86158b08f82edc7dec3",
+      "reviewed_input": "bb1d77231474609357e1c86158b08f82edc7dec3"
     },
     {
       "package": "gimp",
       "version": "3.2.0",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2181",
       "report": "gimp/README.md",
-      "source": "artifacts/gimp/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/gimp",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent; 2 pre-existing entries passed"
+          "flavor": "gimp",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "2 entries (2 passed) · 9 cases (9 passed)",
+          "entry_counts": {
+            "PASS": 2
+          },
+          "case_counts": {
+            "PASS": 9
+          },
+          "entries": 2,
+          "ran": 2,
+          "cases": 9,
+          "detailed": 2,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "2 passed; 3 failed"
+          "flavor": "gimp",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "5 entries (2 passed, 3 failed) · 1,588 cases (1,466 passed, 122 failed)",
+          "entry_counts": {
+            "PASS": 2,
+            "FAIL": 3
+          },
+          "case_counts": {
+            "PASS": 1466,
+            "FAIL": 122
+          },
+          "entries": 5,
+          "ran": 5,
+          "cases": 1588,
+          "detailed": 4,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent; 2 pre-existing entries passed"
+          "flavor": "gimp",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "2 entries (2 passed) · 4 cases (4 passed)",
+          "entry_counts": {
+            "PASS": 2
+          },
+          "case_counts": {
+            "PASS": 4
+          },
+          "entries": 2,
+          "ran": 2,
+          "cases": 4,
+          "detailed": 2,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "2 passed; 3 failed"
+          "flavor": "gimp",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "5 entries (1 passed, 2 failed, 2 limited) · 1 case (1 passed)",
+          "entry_counts": {
+            "PASS": 1,
+            "FAIL": 2,
+            "BLOCKED": 2
+          },
+          "case_counts": {
+            "PASS": 1
+          },
+          "entries": 5,
+          "ran": 3,
+          "cases": 1,
+          "detailed": 1,
+          "reason": "At least one test process was killed at the container memory limit."
         }
       ],
       "appendix": "gimp/appendix.md",
       "command_output_documents": [
         "gimp/x86_64-commands-and-output.md",
         "gimp/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "a8c7afddd2f960ddfab76a3c7202f11c8c34ad54",
+      "reviewed_input": "a8c7afddd2f960ddfab76a3c7202f11c8c34ad54"
     },
     {
       "package": "glib-networking",
       "version": "2.80.1",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2162",
       "report": "glib-networking/README.md",
-      "source": "artifacts/glib-networking/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/glib-networking",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "glib-networking",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "3 passed; 1 passed with upstream skips"
+          "flavor": "glib-networking",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "4 entries (4 passed) · 91 cases (90 passed, 1 skipped)",
+          "entry_counts": {
+            "PASS": 4
+          },
+          "case_counts": {
+            "PASS": 90,
+            "SKIP": 1
+          },
+          "entries": 4,
+          "ran": 4,
+          "cases": 91,
+          "detailed": 4,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "glib-networking",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "3 passed; 1 passed with upstream skips"
+          "flavor": "glib-networking",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "4 entries (4 passed) · 91 cases (90 passed, 1 skipped)",
+          "entry_counts": {
+            "PASS": 4
+          },
+          "case_counts": {
+            "PASS": 90,
+            "SKIP": 1
+          },
+          "entries": 4,
+          "ran": 4,
+          "cases": 91,
+          "detailed": 4,
+          "reason": ""
         }
       ],
       "appendix": "glib-networking/appendix.md",
       "command_output_documents": [
         "glib-networking/x86_64-commands-and-output.md",
         "glib-networking/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "ff107ed101bc3bc104836abb5f3d1b1ca55e3355",
+      "reviewed_input": "ff107ed101bc3bc104836abb5f3d1b1ca55e3355"
     },
     {
       "package": "graphene",
       "version": "1.10.8",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2171",
       "report": "graphene/README.md",
-      "source": "artifacts/graphene/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/graphene",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "graphene",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "19 passed"
+          "flavor": "graphene",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "19 entries (19 passed) · 647 cases (647 passed)",
+          "entry_counts": {
+            "PASS": 19
+          },
+          "case_counts": {
+            "PASS": 647
+          },
+          "entries": 19,
+          "ran": 19,
+          "cases": 647,
+          "detailed": 19,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "graphene",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "19 passed"
+          "flavor": "graphene",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "19 entries (19 passed) · 640 cases (640 passed)",
+          "entry_counts": {
+            "PASS": 19
+          },
+          "case_counts": {
+            "PASS": 640
+          },
+          "entries": 19,
+          "ran": 19,
+          "cases": 640,
+          "detailed": 19,
+          "reason": ""
         }
       ],
       "appendix": "graphene/appendix.md",
       "command_output_documents": [
         "graphene/x86_64-commands-and-output.md",
         "graphene/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "388530be94b1f831e604f0db844d2a798206ed51",
+      "reviewed_input": "388530be94b1f831e604f0db844d2a798206ed51"
     },
     {
       "package": "hdf5",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2164",
       "report": "hdf5/README.md",
-      "source": "artifacts/hdf5/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/hdf5",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "hdf5",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "2 passed"
+          "flavor": "hdf5",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "2 entries (2 passed) · 1,145 cases (1,083 passed, 62 skipped)",
+          "entry_counts": {
+            "PASS": 2
+          },
+          "case_counts": {
+            "PASS": 1083,
+            "SKIP": 62
+          },
+          "entries": 2,
+          "ran": 2,
+          "cases": 1145,
+          "detailed": 2,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "hdf5",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "2 passed"
+          "flavor": "hdf5",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
         }
       ],
       "appendix": "hdf5/appendix.md",
       "command_output_documents": [
         "hdf5/x86_64-commands-and-output.md",
         "hdf5/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": true,
+      "pr_head": "44bc413529b58282cd85fca2fbc5ec745e29df29",
+      "reviewed_input": "1545c4ce3af425778bb7fd4b132be4759ebdfe13"
     },
     {
       "package": "ibus",
       "version": "1.5.35",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2175",
       "report": "ibus/README.md",
-      "source": "artifacts/ibus/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/ibus",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "ibus",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "13 passed; 1 skipped by upstream; 1 manual interaction required; 1 passed with upstream skips"
+          "flavor": "ibus",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "16 entries (14 passed, 1 skipped, 1 limited) · 54 cases (53 passed, 1 skipped)",
+          "entry_counts": {
+            "PASS": 14,
+            "SKIP": 1,
+            "BLOCKED": 1
+          },
+          "case_counts": {
+            "PASS": 53,
+            "SKIP": 1
+          },
+          "entries": 16,
+          "ran": 15,
+          "cases": 54,
+          "detailed": 14,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "ibus",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "12 passed; 2 passed with upstream skips; 1 skipped by upstream; 1 manual interaction required"
+          "flavor": "ibus",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "16 entries (14 passed, 1 skipped, 1 limited) · 54 cases (50 passed, 4 skipped)",
+          "entry_counts": {
+            "PASS": 14,
+            "SKIP": 1,
+            "BLOCKED": 1
+          },
+          "case_counts": {
+            "PASS": 50,
+            "SKIP": 4
+          },
+          "entries": 16,
+          "ran": 15,
+          "cases": 54,
+          "detailed": 14,
+          "reason": ""
         }
       ],
       "appendix": "ibus/appendix.md",
       "command_output_documents": [
         "ibus/x86_64-commands-and-output.md",
         "ibus/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "fbcd680eba6bfea8cf8c6b2a22b0680d7927d7d3",
+      "reviewed_input": "fbcd680eba6bfea8cf8c6b2a22b0680d7927d7d3"
     },
     {
       "package": "json-glib",
       "version": "1.10.8",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2165",
       "report": "json-glib/README.md",
-      "source": "artifacts/json-glib/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/json-glib",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "json-glib",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "14 passed"
+          "flavor": "json-glib",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "14 entries (14 passed) · 240 cases (240 passed)",
+          "entry_counts": {
+            "PASS": 14
+          },
+          "case_counts": {
+            "PASS": 240
+          },
+          "entries": 14,
+          "ran": 14,
+          "cases": 240,
+          "detailed": 14,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "json-glib",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "14 passed"
+          "flavor": "json-glib",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "14 entries (14 passed) · 240 cases (240 passed)",
+          "entry_counts": {
+            "PASS": 14
+          },
+          "case_counts": {
+            "PASS": 240
+          },
+          "entries": 14,
+          "ran": 14,
+          "cases": 240,
+          "detailed": 14,
+          "reason": ""
         }
       ],
       "appendix": "json-glib/appendix.md",
       "command_output_documents": [
         "json-glib/x86_64-commands-and-output.md",
         "json-glib/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "92dc29b3d7088f6130a9f0ff35f87d657fdc14ff",
+      "reviewed_input": "92dc29b3d7088f6130a9f0ff35f87d657fdc14ff"
     },
     {
       "package": "kpipewire",
       "version": "6.8.2",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2177",
       "report": "kpipewire/README.md",
-      "source": "artifacts/kpipewire/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/kpipewire",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "kpipewire",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "3 environment prerequisites missing"
+          "flavor": "kpipewire",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "3 entries (3 limited)",
+          "entry_counts": {
+            "BLOCKED": 3
+          },
+          "case_counts": {},
+          "entries": 3,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "kpipewire",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "3 environment prerequisites missing"
+          "flavor": "kpipewire",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "3 entries (3 limited)",
+          "entry_counts": {
+            "BLOCKED": 3
+          },
+          "case_counts": {},
+          "entries": 3,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         }
       ],
       "appendix": "kpipewire/appendix.md",
       "command_output_documents": [
         "kpipewire/x86_64-commands-and-output.md",
         "kpipewire/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "bd1c1ed766c0a0f664881431a0278f42e6794678",
+      "reviewed_input": "bd1c1ed766c0a0f664881431a0278f42e6794678"
     },
     {
       "package": "kronosnet",
       "version": "1.33",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2176",
       "report": "kronosnet/README.md",
-      "source": "artifacts/kronosnet/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/kronosnet",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "kronosnet",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "78 passed; 1 blocked resource"
+          "flavor": "kronosnet",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "79 entries (78 passed, 1 limited)",
+          "entry_counts": {
+            "PASS": 78,
+            "BLOCKED": 1
+          },
+          "case_counts": {},
+          "entries": 79,
+          "ran": 78,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "kronosnet",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "79 passed"
+          "flavor": "kronosnet",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "79 entries (79 passed)",
+          "entry_counts": {
+            "PASS": 79
+          },
+          "case_counts": {},
+          "entries": 79,
+          "ran": 79,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         }
       ],
       "appendix": "kronosnet/appendix.md",
       "command_output_documents": [
         "kronosnet/x86_64-commands-and-output.md",
         "kronosnet/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "6b4bde002d619c14da9d7c14f458c9f47fe1660e",
+      "reviewed_input": "6b4bde002d619c14da9d7c14f458c9f47fe1660e"
     },
     {
       "package": "libdrm",
       "version": "2.4.134",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2099",
       "report": "libdrm/README.md",
-      "source": "artifacts/libdrm/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/libdrm",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "libdrm",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "15 hardware prerequisites missing; 3 passed; 1 manual interaction required"
+          "flavor": "libdrm",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "19 entries (3 passed, 16 limited)",
+          "entry_counts": {
+            "BLOCKED": 16,
+            "PASS": 3
+          },
+          "case_counts": {},
+          "entries": 19,
+          "ran": 4,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "libdrm",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "15 hardware prerequisites missing; 3 passed; 1 manual interaction required"
+          "flavor": "libdrm",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "19 entries (3 passed, 16 limited)",
+          "entry_counts": {
+            "BLOCKED": 16,
+            "PASS": 3
+          },
+          "case_counts": {},
+          "entries": 19,
+          "ran": 4,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         }
       ],
       "appendix": "libdrm/appendix.md",
       "command_output_documents": [
         "libdrm/x86_64-commands-and-output.md",
         "libdrm/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "785a03bdf22640637bf50f587ecbd8046677dfe6",
+      "reviewed_input": "785a03bdf22640637bf50f587ecbd8046677dfe6"
     },
     {
       "package": "libqb",
@@ -551,126 +1075,310 @@
       "version": "3.7.1",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2167",
       "report": "libsoup/README.md",
-      "source": "artifacts/libsoup/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/libsoup",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "libsoup",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "34 passed; 2 passed with upstream skips"
+          "flavor": "libsoup",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "36 entries (36 passed) · 562 cases (541 passed, 21 skipped)",
+          "entry_counts": {
+            "PASS": 36
+          },
+          "case_counts": {
+            "PASS": 541,
+            "SKIP": 21
+          },
+          "entries": 36,
+          "ran": 36,
+          "cases": 562,
+          "detailed": 36,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "libsoup",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "34 passed; 2 passed with upstream skips"
+          "flavor": "libsoup",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "36 entries (36 passed) · 562 cases (541 passed, 21 skipped)",
+          "entry_counts": {
+            "PASS": 36
+          },
+          "case_counts": {
+            "PASS": 541,
+            "SKIP": 21
+          },
+          "entries": 36,
+          "ran": 36,
+          "cases": 562,
+          "detailed": 36,
+          "reason": ""
         }
       ],
       "appendix": "libsoup/appendix.md",
       "command_output_documents": [
         "libsoup/x86_64-commands-and-output.md",
         "libsoup/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "d41237d6ed75ebf37613aa5f5bc144c8ca390aa8",
+      "reviewed_input": "d41237d6ed75ebf37613aa5f5bc144c8ca390aa8"
     },
     {
       "package": "llama-cpp",
-      "version": "0.4.1",
+      "version": "1.2.0",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2179",
       "report": "llama-cpp/README.md",
-      "source": "artifacts/llama-cpp/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/llama-cpp",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "llama-cpp",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "35 passed; 3 blocked data; 2 failed"
+          "flavor": "llama-cpp",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "In progress · 51 entries (12 pending, 35 passed, 3 failed, 1 limited) · 1,124 cases (1,107 passed, 4 failed, 13 skipped)",
+          "entry_counts": {
+            "PASS": 35,
+            "FAIL": 3,
+            "BLOCKED": 1,
+            "PENDING": 12
+          },
+          "case_counts": {
+            "PASS": 1107,
+            "SKIP": 13,
+            "FAIL": 4
+          },
+          "entries": 51,
+          "ran": 38,
+          "cases": 1124,
+          "detailed": 10,
+          "reason": "Partial run. Pending entries are excluded from case counts."
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "OFF",
+          "flavor": "llama-cpp:rocm",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
+        },
+        {
+          "architecture": "x86_64",
+          "mode": "ON",
+          "flavor": "llama-cpp:rocm",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (native)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "llama-cpp",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (native)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "35 passed; 3 blocked data; 2 failed"
+          "flavor": "llama-cpp",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "OFF",
+          "flavor": "llama-cpp:rocm",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
+        },
+        {
+          "architecture": "riscv64",
+          "mode": "ON",
+          "flavor": "llama-cpp:rocm",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
         }
       ],
       "appendix": "llama-cpp/appendix.md",
       "command_output_documents": [
         "llama-cpp/x86_64-commands-and-output.md",
         "llama-cpp/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": true,
+      "pr_head": "ee4af27a344e0629d4b0b48c76f9bc29b6801d52",
+      "reviewed_input": "f08063d5ec0959aaa42a93e6cb55f291a922f55e"
     },
     {
       "package": "mariadb",
-      "version": "11.8.6",
+      "version": "11.8.10",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2183",
       "report": "mariadb/README.md",
-      "source": "artifacts/mariadb/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/mariadb",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "FAILED",
-          "installation_file_check_smoke": "NOT RUN",
-          "outcome": "NOT RUN"
+          "flavor": "mariadb",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "FAILED",
-          "installation_file_check_smoke": "NOT RUN",
-          "outcome": "NOT RUN"
+          "flavor": "mariadb",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "Install not run",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Installation has not started."
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "FAILED",
-          "installation_file_check_smoke": "NOT RUN",
-          "outcome": "NOT RUN"
+          "flavor": "mariadb",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "FAILED",
-          "installation_file_check_smoke": "NOT RUN",
-          "outcome": "NOT RUN"
+          "flavor": "mariadb",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
         }
       ],
       "appendix": "mariadb/appendix.md",
       "command_output_documents": [
         "mariadb/x86_64-commands-and-output.md",
         "mariadb/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": true,
+      "pr_head": "131c900c83ccfccfd7951ebb7c72023e098fba17",
+      "reviewed_input": "f98f8807ef5aaeb6a9e5ee3ef44bafe7d0bc9593"
     },
     {
       "package": "mesa",
@@ -719,420 +1427,870 @@
       "version": "5.1.0",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2178",
       "report": "opencv/README.md",
-      "source": "artifacts/opencv/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/opencv",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "opencv",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "14 passed; 2 failed"
+          "flavor": "opencv",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "16 entries (14 passed, 2 failed) · 46,934 cases (46,878 passed, 56 failed)",
+          "entry_counts": {
+            "PASS": 14,
+            "FAIL": 2
+          },
+          "case_counts": {
+            "PASS": 46878,
+            "FAIL": 56
+          },
+          "entries": 16,
+          "ran": 16,
+          "cases": 46934,
+          "detailed": 16,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "opencv",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "11 passed; 5 failed"
+          "flavor": "opencv",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "In progress · 16 entries (9 pending, 5 passed, 1 failed, 1 timed out) · 21,962 cases (21,958 passed, 3 failed, 1 timed out)",
+          "entry_counts": {
+            "PASS": 5,
+            "TIMEOUT": 1,
+            "FAIL": 1,
+            "PENDING": 9
+          },
+          "case_counts": {
+            "PASS": 21958,
+            "TIMEOUT": 1,
+            "FAIL": 3
+          },
+          "entries": 16,
+          "ran": 7,
+          "cases": 21962,
+          "detailed": 7,
+          "reason": "Partial run. Pending entries are excluded from case counts."
         }
       ],
       "appendix": "opencv/appendix.md",
       "command_output_documents": [
         "opencv/x86_64-commands-and-output.md",
         "opencv/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "5e2ca66ec444b0ff88a111f8baca6689f27d2d5f",
+      "reviewed_input": "5e2ca66ec444b0ff88a111f8baca6689f27d2d5f"
     },
     {
       "package": "pipewire",
       "version": "1.5.84",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2102",
       "report": "pipewire/README.md",
-      "source": "artifacts/pipewire/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/pipewire",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (native openRuyi container rpmbuild)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "pipewire",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (native openRuyi container rpmbuild)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "22 passed; 36 environment prerequisites missing; 1 failed"
+          "flavor": "pipewire",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "59 entries (22 passed, 1 failed, 36 limited)",
+          "entry_counts": {
+            "PASS": 22,
+            "BLOCKED": 36,
+            "FAIL": 1
+          },
+          "case_counts": {},
+          "entries": 59,
+          "ran": 23,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "pipewire",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "22 passed; 36 environment prerequisites missing; 1 failed"
+          "flavor": "pipewire",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "59 entries (22 passed, 1 failed, 36 limited)",
+          "entry_counts": {
+            "PASS": 22,
+            "BLOCKED": 36,
+            "FAIL": 1
+          },
+          "case_counts": {},
+          "entries": 59,
+          "ran": 23,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         }
       ],
       "appendix": "pipewire/appendix.md",
       "command_output_documents": [
         "pipewire/x86_64-commands-and-output.md",
         "pipewire/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "4471d30233b7e47ddcb84e478379430fd283c6cd",
+      "reviewed_input": "4471d30233b7e47ddcb84e478379430fd283c6cd"
     },
     {
       "package": "python-dbus-python",
       "version": "1.5.1",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2169",
       "report": "python-dbus-python/README.md",
-      "source": "artifacts/python-dbus-python/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/python-dbus-python",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "python-dbus-python",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "7 passed; 1 passed with upstream skips"
+          "flavor": "python-dbus-python",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "8 entries (8 passed) · 12 cases (11 passed, 1 skipped)",
+          "entry_counts": {
+            "PASS": 8
+          },
+          "case_counts": {
+            "PASS": 11,
+            "SKIP": 1
+          },
+          "entries": 8,
+          "ran": 8,
+          "cases": 12,
+          "detailed": 8,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "python-dbus-python",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "7 passed; 1 passed with upstream skips"
+          "flavor": "python-dbus-python",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "8 entries (8 passed) · 12 cases (11 passed, 1 skipped)",
+          "entry_counts": {
+            "PASS": 8
+          },
+          "case_counts": {
+            "PASS": 11,
+            "SKIP": 1
+          },
+          "entries": 8,
+          "ran": 8,
+          "cases": 12,
+          "detailed": 8,
+          "reason": ""
         }
       ],
       "appendix": "python-dbus-python/appendix.md",
       "command_output_documents": [
         "python-dbus-python/x86_64-commands-and-output.md",
         "python-dbus-python/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "6b3c829667a2f9674bc97324b14eeba55effd7a2",
+      "reviewed_input": "6b3c829667a2f9674bc97324b14eeba55effd7a2"
     },
     {
       "package": "python-pyside6",
       "version": "6.12.0",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2184",
       "report": "python-pyside6/README.md",
-      "source": "artifacts/python-pyside6/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/python-pyside6",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent; pre-existing qtpy2cpp entry failed"
+          "flavor": "python-pyside6",
+          "build": "OBS succeeded (archived)",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "1 entry (1 failed) · 1 case (1 failed)",
+          "entry_counts": {
+            "FAIL": 1
+          },
+          "case_counts": {
+            "FAIL": 1
+          },
+          "entries": 1,
+          "ran": 1,
+          "cases": 1,
+          "detailed": 1,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "1 failed; 37 passed"
+          "flavor": "python-pyside6",
+          "build": "OBS succeeded (archived)",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "38 entries (37 passed, 1 failed) · 320 cases (318 passed, 1 failed, 1 expected failure)",
+          "entry_counts": {
+            "FAIL": 1,
+            "PASS": 37
+          },
+          "case_counts": {
+            "FAIL": 1,
+            "PASS": 318,
+            "XFAIL": 1
+          },
+          "entries": 38,
+          "ran": 38,
+          "cases": 320,
+          "detailed": 38,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent; pre-existing qtpy2cpp entry failed"
+          "flavor": "python-pyside6",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "1 entry (1 failed) · 1 case (1 failed)",
+          "entry_counts": {
+            "FAIL": 1
+          },
+          "case_counts": {
+            "FAIL": 1
+          },
+          "entries": 1,
+          "ran": 1,
+          "cases": 1,
+          "detailed": 1,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "1 failed; 37 passed"
+          "flavor": "python-pyside6",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "38 entries (37 passed, 1 failed) · 320 cases (318 passed, 1 failed, 1 expected failure)",
+          "entry_counts": {
+            "FAIL": 1,
+            "PASS": 37
+          },
+          "case_counts": {
+            "FAIL": 1,
+            "PASS": 318,
+            "XFAIL": 1
+          },
+          "entries": 38,
+          "ran": 38,
+          "cases": 320,
+          "detailed": 38,
+          "reason": ""
         }
       ],
       "appendix": "python-pyside6/appendix.md",
       "command_output_documents": [
         "python-pyside6/x86_64-commands-and-output.md",
         "python-pyside6/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "fbaf4b767ce1fb271b8b5d4a84248cff3e3b9d87",
+      "reviewed_input": "fbaf4b767ce1fb271b8b5d4a84248cff3e3b9d87"
     },
     {
       "package": "python-torch-ruyiai",
       "version": "2.15.0~a0+git20260921.6d667e1",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2186",
       "report": "python-torch-ruyiai/README.md",
-      "source": "artifacts/python-torch-ruyiai/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/python-torch-ruyiai",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "python-torch-ruyiai",
+          "build": "OBS succeeded (archived)",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "120 passed; 2 passed with upstream skips; 1 failed; 1 timed out"
+          "flavor": "python-torch-ruyiai",
+          "build": "OBS succeeded (archived)",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "124 entries (122 passed, 1 failed, 1 timed out) · 3,594 cases (3,576 passed, 12 failed, 4 skipped, 1 timed out, 1 incomplete)",
+          "entry_counts": {
+            "PASS": 122,
+            "FAIL": 1,
+            "TIMEOUT": 1
+          },
+          "case_counts": {
+            "PASS": 3576,
+            "SKIP": 4,
+            "FAIL": 12,
+            "INCOMPLETE": 1,
+            "TIMEOUT": 1
+          },
+          "entries": 124,
+          "ran": 124,
+          "cases": 3594,
+          "detailed": 119,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "python-torch-ruyiai",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "122 entries passed; other 2 entries: 620 case passes, 3 upstream skips (case isolation)"
+          "flavor": "python-torch-ruyiai",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "124 entries (122 passed, 2 failed) · 4,157 cases (4,151 passed, 6 skipped)",
+          "entry_counts": {
+            "PASS": 122,
+            "FAIL": 2
+          },
+          "case_counts": {
+            "PASS": 4151,
+            "SKIP": 6
+          },
+          "entries": 124,
+          "ran": 124,
+          "cases": 4157,
+          "detailed": 119,
+          "reason": ""
         }
       ],
       "appendix": "python-torch-ruyiai/appendix.md",
       "command_output_documents": [
         "python-torch-ruyiai/x86_64-commands-and-output.md",
         "python-torch-ruyiai/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "29c13701a1220640cc24f34a0baf00fc2dd34b29",
+      "reviewed_input": "29c13701a1220640cc24f34a0baf00fc2dd34b29"
     },
     {
       "package": "rtkit",
       "version": "0.14",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2101",
       "report": "rtkit/README.md",
-      "source": "artifacts/rtkit/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/rtkit",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (native openRuyi container rpmbuild)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "rtkit",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (native openRuyi container rpmbuild)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "1 passed"
+          "flavor": "rtkit",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "1 entry (1 failed)",
+          "entry_counts": {
+            "FAIL": 1
+          },
+          "case_counts": {},
+          "entries": 1,
+          "ran": 1,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "rtkit",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "1 passed"
+          "flavor": "rtkit",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "1 entry (1 passed)",
+          "entry_counts": {
+            "PASS": 1
+          },
+          "case_counts": {},
+          "entries": 1,
+          "ran": 1,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         }
       ],
       "appendix": "rtkit/appendix.md",
       "command_output_documents": [
         "rtkit/x86_64-commands-and-output.md",
         "rtkit/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "4df762030b072b6563157bd137756f66c15ee638",
+      "reviewed_input": "4df762030b072b6563157bd137756f66c15ee638"
     },
     {
       "package": "signon",
       "version": "8.61",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2170",
       "report": "signon/README.md",
-      "source": "artifacts/signon/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/signon",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "signon",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "8 passed"
+          "flavor": "signon",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "8 entries (8 passed) · 112 cases (106 passed, 6 skipped)",
+          "entry_counts": {
+            "PASS": 8
+          },
+          "case_counts": {
+            "PASS": 106,
+            "SKIP": 6
+          },
+          "entries": 8,
+          "ran": 8,
+          "cases": 112,
+          "detailed": 8,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "signon",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "8 passed"
+          "flavor": "signon",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "8 entries (8 passed) · 112 cases (106 passed, 6 skipped)",
+          "entry_counts": {
+            "PASS": 8
+          },
+          "case_counts": {
+            "PASS": 106,
+            "SKIP": 6
+          },
+          "entries": 8,
+          "ran": 8,
+          "cases": 112,
+          "detailed": 8,
+          "reason": ""
         }
       ],
       "appendix": "signon/appendix.md",
       "command_output_documents": [
         "signon/x86_64-commands-and-output.md",
         "signon/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "a9e1538cb37b8bfe9c71b99804bed5aab981104a",
+      "reviewed_input": "a9e1538cb37b8bfe9c71b99804bed5aab981104a"
     },
     {
       "package": "strace",
       "version": "6.19",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2182",
       "report": "strace/README.md",
-      "source": "artifacts/strace/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/strace",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "strace",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "199 skipped by upstream; 1260 passed; 8 failed"
+          "flavor": "strace",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "1,467 entries (1,260 passed, 8 failed, 199 skipped)",
+          "entry_counts": {
+            "SKIP": 199,
+            "PASS": 1260,
+            "FAIL": 8
+          },
+          "case_counts": {},
+          "entries": 1467,
+          "ran": 1467,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "strace",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "250 skipped by upstream; 1211 passed; 6 failed"
+          "flavor": "strace",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "1,467 entries (1,211 passed, 6 failed, 250 skipped)",
+          "entry_counts": {
+            "SKIP": 250,
+            "PASS": 1211,
+            "FAIL": 6
+          },
+          "case_counts": {},
+          "entries": 1467,
+          "ran": 1467,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         }
       ],
       "appendix": "strace/appendix.md",
       "command_output_documents": [
         "strace/x86_64-commands-and-output.md",
         "strace/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "95db0b0a0615d139455126f57e75ee0a8886e8aa",
+      "reviewed_input": "95db0b0a0615d139455126f57e75ee0a8886e8aa"
     },
     {
       "package": "systemd",
       "version": "262.2",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2003",
       "report": "systemd/README.md",
-      "source": "artifacts/systemd/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/systemd",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (native openRuyi container rpmbuild)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "systemd",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (native openRuyi container rpmbuild)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "399 environment prerequisites missing; 16 manual interaction required; 356 passed; 1 hardware prerequisites missing; 19 skipped by upstream; 19 passed with upstream skips"
+          "flavor": "systemd",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "In progress · 810 entries (149 pending, 230 passed, 2 failed, 12 skipped, 1 timed out, 416 limited)",
+          "entry_counts": {
+            "BLOCKED": 416,
+            "PASS": 230,
+            "TIMEOUT": 1,
+            "FAIL": 2,
+            "SKIP": 12,
+            "PENDING": 149
+          },
+          "case_counts": {},
+          "entries": 810,
+          "ran": 245,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Partial run. Pending entries are excluded from case counts."
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Optional test payload absent, verified"
+          "flavor": "systemd",
+          "build": "OBS failed",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS failed",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "The worker could not remove build-preinstall/dev/pts/ptmx. Its preinstall directory already existed. Compilation never started."
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "399 environment prerequisites missing; 16 manual interaction required; 356 passed; 1 hardware prerequisites missing; 19 skipped by upstream; 19 passed with upstream skips"
+          "flavor": "systemd",
+          "build": "OBS building",
+          "installation_file_check_smoke": "NOT RUN / — / —",
+          "outcome": "OBS building",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "Awaiting the OBS build result."
         }
       ],
       "appendix": "systemd/appendix.md",
       "command_output_documents": [
         "systemd/x86_64-commands-and-output.md",
         "systemd/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": true,
+      "pr_head": "5547d33a8b5c296d656ea94d60e72e74ae3fad30",
+      "reviewed_input": "608192a683838a97a8bb76ee5e6c715c50d1e791"
     },
     {
       "package": "upower",
       "version": "1.91.5",
       "pull_request": "https://github.com/openRuyi-Project/openRuyi/pull/2174",
       "report": "upower/README.md",
-      "source": "artifacts/upower/source.json",
+      "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/upower",
       "profiles": [
         {
           "architecture": "x86_64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "upower",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "1 passed"
+          "flavor": "upower",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "FAILED / — / —",
+          "outcome": "Install failed",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "install failed; see install.log"
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS_ABSENT / PASS",
-          "outcome": "Macro-controlled test payload absent, verified"
+          "flavor": "upower",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
           "mode": "ON",
-          "build": "PASS (OBS)",
-          "installation_file_check_smoke": "PASS / PASS / PASS",
-          "outcome": "1 passed"
+          "flavor": "upower",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "FAILED / — / —",
+          "outcome": "Install failed",
+          "entry_counts": {},
+          "case_counts": {},
+          "entries": 0,
+          "ran": 0,
+          "cases": 0,
+          "detailed": 0,
+          "reason": "install failed; see install.log"
         }
       ],
       "appendix": "upower/appendix.md",
       "command_output_documents": [
         "upower/x86_64-commands-and-output.md",
         "upower/riscv64-commands-and-output.md"
-      ]
+      ],
+      "candidate": false,
+      "pr_head": "4712e0769d01b84aa1013fba948f30d168e87aa8",
+      "reviewed_input": "4712e0769d01b84aa1013fba948f30d168e87aa8"
     },
     {
       "package": "colord",

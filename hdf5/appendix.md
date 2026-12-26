@@ -1,22 +1,14 @@
-# hdf5 — saved scripts and complete logs
+# hdf5 · Scripts and logs
 
-[Return to the reviewer report](README.md).
+[Package](README.md) · [OBS package](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/hdf5)
 
-## Executed scripts and raw output
+> **Rebased candidate · OBS revision 6.** These results cover the local candidate `1545c4ce3a`. The PR still points to `44bc413529`. [Earlier report](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/hdf5/README.md)
 
-| Architecture | tests | Script / configuration | Complete logs and results |
-|---|---|---|---|
-| x86_64 | OFF | [harness.py](../artifacts/hdf5/x86_64/OFF/harness.py) · [base-harness.py](../artifacts/hdf5/x86_64/OFF/base-harness.py) · [config.json](../artifacts/hdf5/x86_64/OFF/config.json) · [command.json](../artifacts/hdf5/x86_64/OFF/command.json) | [result.json](../artifacts/hdf5/x86_64/OFF/result.json) · [install.log](../artifacts/hdf5/x86_64/OFF/install.log.gz) · [container.log](../artifacts/hdf5/x86_64/OFF/container.log.gz) · [Profile logs and scripts](../artifacts/hdf5/x86_64/OFF/logs.tar.gz) · [Build and RPM manifest](../artifacts/hdf5/x86_64/OFF/manifest.json) |
-| x86_64 | ON | [harness.py](../artifacts/hdf5/x86_64/ON/harness.py) · [base-harness.py](../artifacts/hdf5/x86_64/ON/base-harness.py) · [config.json](../artifacts/hdf5/x86_64/ON/config.json) · [command.json](../artifacts/hdf5/x86_64/ON/command.json) | [result.json](../artifacts/hdf5/x86_64/ON/result.json) · [install.log](../artifacts/hdf5/x86_64/ON/install.log.gz) · [container.log](../artifacts/hdf5/x86_64/ON/container.log.gz) · [installed-test-inventory.json](../artifacts/hdf5/x86_64/ON/installed-test-inventory.json) · [Profile logs and scripts](../artifacts/hdf5/x86_64/ON/logs.tar.gz) · [Build and RPM manifest](../artifacts/hdf5/x86_64/ON/manifest.json) |
-| riscv64 | OFF | [harness.py](../artifacts/hdf5/riscv64/OFF/harness.py) · [base-harness.py](../artifacts/hdf5/riscv64/OFF/base-harness.py) · [config.json](../artifacts/hdf5/riscv64/OFF/config.json) · [command.json](../artifacts/hdf5/riscv64/OFF/command.json) | [result.json](../artifacts/hdf5/riscv64/OFF/result.json) · [install.log](../artifacts/hdf5/riscv64/OFF/install.log.gz) · [container.log](../artifacts/hdf5/riscv64/OFF/container.log.gz) · [Profile logs and scripts](../artifacts/hdf5/riscv64/OFF/logs.tar.gz) · [Build and RPM manifest](../artifacts/hdf5/riscv64/OFF/manifest.json) |
-| riscv64 | ON | [harness.py](../artifacts/hdf5/riscv64/ON/harness.py) · [base-harness.py](../artifacts/hdf5/riscv64/ON/base-harness.py) · [config.json](../artifacts/hdf5/riscv64/ON/config.json) · [command.json](../artifacts/hdf5/riscv64/ON/command.json) | [result.json](../artifacts/hdf5/riscv64/ON/result.json) · [install.log](../artifacts/hdf5/riscv64/ON/install.log.gz) · [container.log](../artifacts/hdf5/riscv64/ON/container.log.gz) · [installed-test-inventory.json](../artifacts/hdf5/riscv64/ON/installed-test-inventory.json) · [Profile logs and scripts](../artifacts/hdf5/riscv64/ON/logs.tar.gz) · [Build and RPM manifest](../artifacts/hdf5/riscv64/ON/manifest.json) |
+| Configuration | OBS | Evidence |
+|---|---|---|
+| [x86_64 OFF](x86_64-commands-and-output.md#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/hdf5/_log?nostream=1) | [Build log](evidence/x86_64-off-build.log.gz) · [Run archive](evidence/x86_64-off-run.tar.gz) · [install.log](evidence/x86_64-off-install.log.gz) · [container.log](evidence/x86_64-off-container.log.gz) |
+| [x86_64 ON](x86_64-commands-and-output.md#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/hdf5/_log?nostream=1) | [Build log](evidence/x86_64-on-build.log.gz) · [Run archive](evidence/x86_64-on-run.tar.gz) · [install.log](evidence/x86_64-on-install.log.gz) · [container.log](evidence/x86_64-on-container.log.gz) |
+| [riscv64 OFF](riscv64-commands-and-output.md#riscv64-off) | [OBS building](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/hdf5/_log?nostream=1) | No run log yet |
+| [riscv64 ON](riscv64-commands-and-output.md#riscv64-on) | [OBS building](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/hdf5/_log?nostream=1) | No run log yet |
 
-## Source, environment and hashes
-
-[PR source and SPEC checksum](../artifacts/hdf5/source.json).
-
-x86_64: [host-before.json](../artifacts/hdf5/x86_64/environment/host-before.json) · [baseline-rpm-audit.json](../artifacts/hdf5/x86_64/environment/baseline-rpm-audit.json).
-
-riscv64: [preflight.json](../artifacts/hdf5/riscv64/environment/preflight.json) · [baseline-probe.json](../artifacts/hdf5/riscv64/environment/baseline-probe.json) · [hardware.json](../artifacts/hdf5/riscv64/environment/hardware.json) · [hardware-firmware.json](../artifacts/hdf5/riscv64/environment/hardware-firmware.json).
-
-The build manifests identify the RPMs used for each configuration.
+Build logs use gzip. Run archives contain the scripts, configuration, transactions, exits and logs. The default working directory is `/tmp/tester`.

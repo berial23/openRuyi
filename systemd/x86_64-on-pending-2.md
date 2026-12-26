@@ -1,0 +1,70 @@
+# systemd · x86_64 · ON · PENDING
+
+[Return to the architecture report](x86_64-commands-and-output.md) · [Scripts and logs](appendix.md)
+
+**Pending**
+
+- <code>/usr/lib/systemd/tests/unit-tests/test-specifier</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-stat-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-static-destruct</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-stdio</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-strbuf</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-string-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-strip-tab-ansi</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-strv</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-strxcpyx</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-sysctl-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-sysupdate-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-sysusers.sh</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-tables</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-taint</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-terminal-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-tests</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-time-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-timesync</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-tlv-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-tmpfile-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-tpm2</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-udev-builtin</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-udev-device-thread</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-udev-format</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-udev-manager</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-udev-node</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-udev-rules</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-udev-spawn</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-udev-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-udev.py</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-uid-classification</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-uid-range</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-umask-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-umount</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-unaligned</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-unit-file</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-unit-name</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-unit-serialize</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-user-record</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-user-record-nss</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-user-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-utf8</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-utmp</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-varlink</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-varlink-idl</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-varlink-idl-job</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-varlink-idl-login</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-varlink-idl-machine</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-varlink-idl-manager</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-varlink-idl-unit</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-verbs</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-verify</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-vmspawn-mount</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-vmspawn-qemu-config</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-vmspawn-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-vpick</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-watch-pid</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-web-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-xattr-util</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-xdg-autostart</code>
+- <code>/usr/lib/systemd/tests/unit-tests/test-xml</code>
+- <code>/usr/lib/systemd/tests/unit-tests/unsafe/test-console-stdio</code>
+- <code>/usr/lib/systemd/tests/unit-tests/unsafe/test-ipcrm</code>
+- <code>/usr/lib/systemd/tests/unit-tests/unsafe/test-watchdog</code>

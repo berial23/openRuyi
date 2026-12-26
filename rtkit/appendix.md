@@ -1,19 +1,12 @@
-# rtkit — saved scripts and full logs
+# rtkit · Scripts and logs
 
-[Return to the reviewer report](README.md). These are the original saved files, retained without changes. The report and individual-command documents show the results directly; downloading archives is optional.
+[Package](README.md) · [OBS package](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/rtkit)
 
-| Profile | Saved run scripts/configuration | Complete installation log | Complete test logs | Complete build logs |
-|---|---|---|---|---|
-| x86_64 / OFF | [Scripts / configuration](https://github.com/berial23/openRuyi/tree/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/x86_64-off/scripts) | [Installation log](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/x86_64-off/installation.log) | [Full test logs](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/x86_64-off/logs.tar.gz) | [Full build logs](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/x86_64-off/build-logs.tar.gz) |
-| x86_64 / ON | [Scripts / configuration](https://github.com/berial23/openRuyi/tree/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/x86_64-on/scripts) | [Installation log](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/x86_64-on/installation.log) | [Full test logs](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/x86_64-on/logs.tar.gz) | [Full build logs](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/x86_64-on/build-logs.tar.gz) |
-| riscv64 / OFF | [Scripts / configuration](https://github.com/berial23/openRuyi/tree/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/riscv64-off/scripts) | [Installation log](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/riscv64-off/installation.log) | [Full test logs](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/riscv64-off/logs.tar.gz) | [Full build logs](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/riscv64-off/build-logs.tar.gz) |
-| riscv64 / ON | [Scripts / configuration](https://github.com/berial23/openRuyi/tree/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/riscv64-on/scripts) | [Installation log](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/riscv64-on/installation.log) | [Full test logs](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/riscv64-on/logs.tar.gz) | [Full build logs](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/rtkit/riscv64-on/build-logs.tar.gz) |
+| Configuration | OBS | Evidence |
+|---|---|---|
+| [x86_64 OFF](x86_64-commands-and-output.md#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/rtkit/_log?nostream=1) | [Build log](evidence/x86_64-off-build.log.gz) · [Run archive](evidence/x86_64-off-run.tar.gz) · [install.log](evidence/x86_64-off-install.log.gz) · [container.log](evidence/x86_64-off-container.log.gz) |
+| [x86_64 ON](x86_64-commands-and-output.md#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/rtkit/_log?nostream=1) | [Build log](evidence/x86_64-on-build.log.gz) · [Run archive](evidence/x86_64-on-run.tar.gz) · [install.log](evidence/x86_64-on-install.log.gz) · [container.log](evidence/x86_64-on-container.log.gz) |
+| [riscv64 OFF](riscv64-commands-and-output.md#riscv64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/rtkit/_log?nostream=1) | [Build log](evidence/riscv64-off-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/rtkit/appendix.md) |
+| [riscv64 ON](riscv64-commands-and-output.md#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/rtkit/_log?nostream=1) | [Build log](evidence/riscv64-on-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/rtkit/appendix.md) |
 
-`harness.py` runs installation/file/smoke/test checks; `config.json` records RPM identities and fixtures; `command.json` records the container invocation. Logs retain complete stdout/stderr and exits.
-
-[Archive filename guide and supporting command ledgers](https://github.com/berial23/openRuyi/blob/c5a2c6d66958e9de94feb408bdab8f83b4dd77eb/rtkit/README.md) · [Original checksums](https://github.com/berial23/openRuyi/blob/0053765c166821021e925f3c638efc9b6d36f1c8/SHA256SUMS).
-
-## Tested source identity
-
-- Tested source commit(s): `6aa0dc14de399866805b9841617a1cea6998689c`.
-- Recorded PR head: `b9c1785805d4fbdcf828088584d350690d6f94a4`. The package directory was verified against the tested input files.
+Build logs use gzip. Run archives contain the scripts, configuration, transactions, exits and logs. The default working directory is `/tmp/tester`.
