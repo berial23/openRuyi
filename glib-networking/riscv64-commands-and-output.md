@@ -11,6 +11,8 @@ Test environment · openRuyi Creek container on a SpacemiT K3 Pico-ITX running o
 | [OFF](#riscv64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/glib-networking/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
 | [ON](#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/glib-networking/_log?nostream=1) | PASS | present | PASS | 4 entries (4 passed) · 91 cases (90 passed, 1 skipped) |
 
+The tls-unique channel binding was unsupported.
+
 <a id="riscv64-off"></a>
 
 ## Tests OFF
@@ -62,12 +64,12 @@ Build-time checks · ok 5, fail 0.
 
 4 of 4 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>certificate-gnutls.test</code>](#on-1) | PASS | 29 | 29 passed |
-| [<code>connection-gnutls.test</code>](#on-2) | PASS | 47 | 46 passed, 1 skipped |
-| [<code>environment-libproxy.test</code>](#on-3) | PASS | 3 | 3 passed |
-| [<code>file-database-gnutls.test</code>](#on-4) | PASS | 12 | 12 passed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>certificate-gnutls.test</code>](#on-1) | PASS | 29 | 29 passed | Load and inspect TLS certificates |
+| [<code>connection-gnutls.test</code>](#on-2) | PASS | 47 | 46 passed, 1 skipped | Negotiate and use TLS connections |
+| [<code>environment-libproxy.test</code>](#on-3) | PASS | 3 | 3 passed | Resolve proxies from environment settings |
+| [<code>file-database-gnutls.test</code>](#on-4) | PASS | 12 | 12 passed | Verify certificates against a trust file |
 
 Cases share the command and process exit shown above them unless listed individually.
 
@@ -124,7 +126,7 @@ env /usr/libexec/installed-tests/glib-networking/certificate-gnutls
 env /usr/libexec/installed-tests/glib-networking/connection-gnutls
 ```
 
-The runner completed with skips. The skipped paths remain unverified.
+The TLS backend did not support the tls-unique binding, so that case was skipped.
 
 
 | Case | Result |

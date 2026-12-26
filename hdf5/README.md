@@ -15,7 +15,7 @@ Exercise the HDF5 API and core file, group, dataset and attribute operations.
 
 <a id="findings"></a><a id="environment"></a>
 
-
+The 62 skips per architecture came from the native VOL API suite.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

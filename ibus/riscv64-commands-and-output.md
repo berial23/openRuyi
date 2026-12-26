@@ -60,24 +60,24 @@ ibus version
 
 15 of 16 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>ibus-bus.test</code>](#on-1) | PASS | 16 | 16 passed |
-| [<code>ibus-compose-locales.test</code>](#on-2) | PASS | 12 | 9 passed, 3 skipped |
-| [<code>ibus-config.test</code>](#on-3) | PASS | 2 | 2 passed |
-| [<code>ibus-configservice.test</code>](#on-4) | PASS | 1 | 1 passed |
-| [<code>ibus-engine-switch.test</code>](#on-5) | PASS | 5 | 5 passed |
-| [<code>ibus-factory.test</code>](#on-6) | PASS | 1 | 1 passed |
-| [<code>ibus-inputcontext-create.test</code>](#on-7) | PASS | 2 | 2 passed |
-| [<code>ibus-inputcontext.test</code>](#on-8) | PASS | 2 | 2 passed |
-| [<code>ibus-keynames.test</code>](#on-9) | PASS | 1 | 1 passed |
-| [<code>ibus-registry.test</code>](#on-10) | PASS | 1 | 1 passed |
-| [<code>ibus-serializable.test</code>](#on-11) | PASS | 7 | 7 passed |
-| [<code>ibus-share.test</code>](#on-12) | PASS | 1 | 1 passed |
-| [<code>ibus-util.test</code>](#on-13) | PASS | 1 | 1 passed |
-| [<code>xkb-latin-layouts.test</code>](#on-14) | SKIP | — | — |
-| [<code>ibus-desktop-testing-runner</code>](#on-15) | BLOCKED | — | — |
-| [<code>ibus-compose</code>](#on-16) | PASS | 2 | 1 passed, 1 skipped |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>ibus-bus.test</code>](#on-1) | PASS | 16 | 16 passed | Exercise the input method bus |
+| [<code>ibus-compose-locales.test</code>](#on-2) | PASS | 12 | 9 passed, 3 skipped | Load locale-specific compose tables |
+| [<code>ibus-config.test</code>](#on-3) | PASS | 2 | 2 passed | Read and write settings |
+| [<code>ibus-configservice.test</code>](#on-4) | PASS | 1 | 1 passed | Expose settings through the service |
+| [<code>ibus-engine-switch.test</code>](#on-5) | PASS | 5 | 5 passed | Change input engines |
+| [<code>ibus-factory.test</code>](#on-6) | PASS | 1 | 1 passed | Create an input method engine |
+| [<code>ibus-inputcontext-create.test</code>](#on-7) | PASS | 2 | 2 passed | Create an input context |
+| [<code>ibus-inputcontext.test</code>](#on-8) | PASS | 2 | 2 passed | Use an input context |
+| [<code>ibus-keynames.test</code>](#on-9) | PASS | 1 | 1 passed | Resolve key names |
+| [<code>ibus-registry.test</code>](#on-10) | PASS | 1 | 1 passed | Inspect registered components |
+| [<code>ibus-serializable.test</code>](#on-11) | PASS | 7 | 7 passed | Serialize IBus objects |
+| [<code>ibus-share.test</code>](#on-12) | PASS | 1 | 1 passed | Check shared IBus helpers |
+| [<code>ibus-util.test</code>](#on-13) | PASS | 1 | 1 passed | Exercise utility functions |
+| [<code>xkb-latin-layouts.test</code>](#on-14) | SKIP | — | — | Verify Latin keyboard layouts |
+| [<code>ibus-desktop-testing-runner</code>](#on-15) | BLOCKED | — | — | Run desktop input scenarios |
+| [<code>ibus-compose</code>](#on-16) | PASS | 2 | 1 passed, 1 skipped | Check compose key sequences |
 
 Cases share the command and process exit shown above them unless listed individually.
 

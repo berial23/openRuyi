@@ -11,6 +11,8 @@ Test environment · openRuyi Creek container on a Fedora 44 VMware VM. OBS RPMs 
 | [OFF](#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/libsoup/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
 | [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/libsoup/_log?nostream=1) | PASS | present | PASS | 36 entries (36 passed) · 562 cases (541 passed, 21 skipped) |
 
+Apache and ntlm_auth were unavailable, accounting for the 21 skips per architecture.
+
 <a id="x86_64-off"></a>
 
 ## Tests OFF
@@ -62,44 +64,44 @@ Build-time checks · ok 36, fail 0.
 
 36 of 36 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>cache-test.test</code>](#on-1) | PASS | 7 | 7 passed |
-| [<code>chunk-io-test.test</code>](#on-2) | PASS | 1 | 1 passed |
-| [<code>coding-test.test</code>](#on-3) | PASS | 11 | 11 passed |
-| [<code>context-test.test</code>](#on-4) | PASS | 2 | 2 passed |
-| [<code>continue-test.test</code>](#on-5) | PASS | 12 | 12 passed |
-| [<code>cookies-test.test</code>](#on-6) | PASS | 33 | 33 passed |
-| [<code>date-test.test</code>](#on-7) | PASS | 87 | 87 passed |
-| [<code>decompressor-test.test</code>](#on-8) | PASS | 8 | 8 passed |
-| [<code>forms-test.test</code>](#on-9) | PASS | 6 | 6 passed |
-| [<code>header-parsing-test.test</code>](#on-10) | PASS | 12 | 12 passed |
-| [<code>hsts-db-test.test</code>](#on-11) | PASS | 3 | 3 passed |
-| [<code>hsts-test.test</code>](#on-12) | PASS | 25 | 25 passed |
-| [<code>http2-body-stream-test.test</code>](#on-13) | PASS | 3 | 3 passed |
-| [<code>http2-test.test</code>](#on-14) | PASS | 40 | 40 passed |
-| [<code>logger-test.test</code>](#on-15) | PASS | 7 | 7 passed |
-| [<code>misc-test.test</code>](#on-16) | PASS | 19 | 19 passed |
-| [<code>multipart-test.test</code>](#on-17) | PASS | 9 | 9 passed |
-| [<code>multithread-test.test</code>](#on-18) | PASS | 21 | 8 passed, 13 skipped |
-| [<code>no-ssl-test.test</code>](#on-19) | PASS | 1 | 1 passed |
-| [<code>ntlm-test.test</code>](#on-20) | PASS | 22 | 14 passed, 8 skipped |
-| [<code>range-test.test</code>](#on-21) | PASS | 1 | 1 passed |
-| [<code>redirect-test.test</code>](#on-22) | PASS | 29 | 29 passed |
-| [<code>request-body-test.test</code>](#on-23) | PASS | 18 | 18 passed |
-| [<code>samesite-test.test</code>](#on-24) | PASS | 16 | 16 passed |
-| [<code>server-auth-test.test</code>](#on-25) | PASS | 12 | 12 passed |
-| [<code>server-mem-limit-test.test</code>](#on-26) | PASS | 1 | 1 passed |
-| [<code>server-test.test</code>](#on-27) | PASS | 20 | 20 passed |
-| [<code>session-test.test</code>](#on-28) | PASS | 7 | 7 passed |
-| [<code>sniffing-test.test</code>](#on-29) | PASS | 38 | 38 passed |
-| [<code>ssl-test.test</code>](#on-30) | PASS | 7 | 7 passed |
-| [<code>streaming-test.test</code>](#on-31) | PASS | 4 | 4 passed |
-| [<code>timeout-test.test</code>](#on-32) | PASS | 4 | 4 passed |
-| [<code>tld-test.test</code>](#on-33) | PASS | 2 | 2 passed |
-| [<code>unix-socket-test.test</code>](#on-34) | PASS | 1 | 1 passed |
-| [<code>uri-parsing-test.test</code>](#on-35) | PASS | 5 | 5 passed |
-| [<code>websocket-test.test</code>](#on-36) | PASS | 68 | 68 passed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>cache-test.test</code>](#on-1) | PASS | 7 | 7 passed | Exercise HTTP caching |
+| [<code>chunk-io-test.test</code>](#on-2) | PASS | 1 | 1 passed | Handle chunked HTTP bodies |
+| [<code>coding-test.test</code>](#on-3) | PASS | 11 | 11 passed | Process content encodings |
+| [<code>context-test.test</code>](#on-4) | PASS | 2 | 2 passed | Dispatch requests in a main context |
+| [<code>continue-test.test</code>](#on-5) | PASS | 12 | 12 passed | Handle HTTP 100 Continue |
+| [<code>cookies-test.test</code>](#on-6) | PASS | 33 | 33 passed | Store and send cookies |
+| [<code>date-test.test</code>](#on-7) | PASS | 87 | 87 passed | Parse and format HTTP dates |
+| [<code>decompressor-test.test</code>](#on-8) | PASS | 8 | 8 passed | Decompress response data |
+| [<code>forms-test.test</code>](#on-9) | PASS | 6 | 6 passed | Process form submissions |
+| [<code>header-parsing-test.test</code>](#on-10) | PASS | 12 | 12 passed | Parse HTTP headers |
+| [<code>hsts-db-test.test</code>](#on-11) | PASS | 3 | 3 passed | Store HSTS policies |
+| [<code>hsts-test.test</code>](#on-12) | PASS | 25 | 25 passed | Apply HSTS policies |
+| [<code>http2-body-stream-test.test</code>](#on-13) | PASS | 3 | 3 passed | Stream HTTP/2 bodies |
+| [<code>http2-test.test</code>](#on-14) | PASS | 40 | 40 passed | Exchange HTTP/2 messages |
+| [<code>logger-test.test</code>](#on-15) | PASS | 7 | 7 passed | Log requests and responses |
+| [<code>misc-test.test</code>](#on-16) | PASS | 19 | 19 passed | Exercise HTTP edge cases |
+| [<code>multipart-test.test</code>](#on-17) | PASS | 9 | 9 passed | Parse multipart messages |
+| [<code>multithread-test.test</code>](#on-18) | PASS | 21 | 8 passed, 13 skipped | Run requests across threads |
+| [<code>no-ssl-test.test</code>](#on-19) | PASS | 1 | 1 passed | Handle missing TLS support |
+| [<code>ntlm-test.test</code>](#on-20) | PASS | 22 | 14 passed, 8 skipped | Exercise NTLM authentication |
+| [<code>range-test.test</code>](#on-21) | PASS | 1 | 1 passed | Process byte-range requests |
+| [<code>redirect-test.test</code>](#on-22) | PASS | 29 | 29 passed | Follow HTTP redirects |
+| [<code>request-body-test.test</code>](#on-23) | PASS | 18 | 18 passed | Send request data |
+| [<code>samesite-test.test</code>](#on-24) | PASS | 16 | 16 passed | Apply SameSite cookie rules |
+| [<code>server-auth-test.test</code>](#on-25) | PASS | 12 | 12 passed | Check server authentication |
+| [<code>server-mem-limit-test.test</code>](#on-26) | PASS | 1 | 1 passed | Exercise server memory limits |
+| [<code>server-test.test</code>](#on-27) | PASS | 20 | 20 passed | Handle server requests |
+| [<code>session-test.test</code>](#on-28) | PASS | 7 | 7 passed | Manage HTTP sessions |
+| [<code>sniffing-test.test</code>](#on-29) | PASS | 38 | 38 passed | Identify response content types |
+| [<code>ssl-test.test</code>](#on-30) | PASS | 7 | 7 passed | Negotiate TLS for HTTP |
+| [<code>streaming-test.test</code>](#on-31) | PASS | 4 | 4 passed | Stream HTTP responses |
+| [<code>timeout-test.test</code>](#on-32) | PASS | 4 | 4 passed | Enforce request timeouts |
+| [<code>tld-test.test</code>](#on-33) | PASS | 2 | 2 passed | Check top-level domain handling |
+| [<code>unix-socket-test.test</code>](#on-34) | PASS | 1 | 1 passed | Exchange HTTP over Unix sockets |
+| [<code>uri-parsing-test.test</code>](#on-35) | PASS | 5 | 5 passed | Parse request URIs |
+| [<code>websocket-test.test</code>](#on-36) | PASS | 68 | 68 passed | Exchange WebSocket messages |
 
 Cases share the command and process exit shown above them unless listed individually.
 
@@ -548,7 +550,7 @@ Case results · [1–87](cases/x86_64-on-7-1.md)
 /usr/libexec/installed-tests/libsoup-3.0/multithread-test --tap
 ```
 
-The runner completed with skips. The skipped paths remain unverified.
+Apache was unavailable, so 13 multithreaded HTTP cases were skipped.
 
 
 | Case | Result |
@@ -600,7 +602,7 @@ The runner completed with skips. The skipped paths remain unverified.
 /usr/libexec/installed-tests/libsoup-3.0/ntlm-test --tap
 ```
 
-The runner completed with skips. The skipped paths remain unverified.
+Eight authentication cases require /usr/bin/ntlm_auth, which was unavailable.
 
 
 | Case | Result |

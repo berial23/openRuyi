@@ -60,22 +60,22 @@ Build-time checks · ok 17, fail 0.
 
 14 of 14 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>array.test</code>](#on-1) | PASS | 4 | 4 passed |
-| [<code>boxed.test</code>](#on-2) | PASS | 2 | 2 passed |
-| [<code>builder.test</code>](#on-3) | PASS | 3 | 3 passed |
-| [<code>generator.test</code>](#on-4) | PASS | 17 | 17 passed |
-| [<code>gvariant.test</code>](#on-5) | PASS | 89 | 89 passed |
-| [<code>invalid.test</code>](#on-6) | PASS | 29 | 29 passed |
-| [<code>node.test</code>](#on-7) | PASS | 28 | 28 passed |
-| [<code>object.test</code>](#on-8) | PASS | 9 | 9 passed |
-| [<code>parser.test</code>](#on-9) | PASS | 18 | 18 passed |
-| [<code>path.test</code>](#on-10) | PASS | 32 | 32 passed |
-| [<code>reader.test</code>](#on-11) | PASS | 6 | 6 passed |
-| [<code>serialize-complex.test</code>](#on-12) | PASS | 1 | 1 passed |
-| [<code>serialize-full.test</code>](#on-13) | PASS | 1 | 1 passed |
-| [<code>serialize-simple.test</code>](#on-14) | PASS | 1 | 1 passed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>array.test</code>](#on-1) | PASS | 4 | 4 passed | Mutate and iterate JSON arrays |
+| [<code>boxed.test</code>](#on-2) | PASS | 2 | 2 passed | Convert boxed properties to and from JSON |
+| [<code>builder.test</code>](#on-3) | PASS | 3 | 3 passed | Build structures and reset the builder |
+| [<code>generator.test</code>](#on-4) | PASS | 17 | 17 passed | Write JSON text |
+| [<code>gvariant.test</code>](#on-5) | PASS | 89 | 89 passed | Convert between JSON and GVariant |
+| [<code>invalid.test</code>](#on-6) | PASS | 29 | 29 passed | Reject malformed input |
+| [<code>node.test</code>](#on-7) | PASS | 28 | 28 passed | Read, copy and change JSON nodes |
+| [<code>object.test</code>](#on-8) | PASS | 9 | 9 passed | Work with JSON object members |
+| [<code>parser.test</code>](#on-9) | PASS | 18 | 18 passed | Parse JSON documents |
+| [<code>path.test</code>](#on-10) | PASS | 32 | 32 passed | Match JSONPath expressions |
+| [<code>reader.test</code>](#on-11) | PASS | 6 | 6 passed | Navigate values with JsonReader |
+| [<code>serialize-complex.test</code>](#on-12) | PASS | 1 | 1 passed | Serialize a complex object |
+| [<code>serialize-full.test</code>](#on-13) | PASS | 1 | 1 passed | Exercise full object serialization |
+| [<code>serialize-simple.test</code>](#on-14) | PASS | 1 | 1 passed | Serialize a simple object |
 
 Cases share the command and process exit shown above them unless listed individually.
 

@@ -64,27 +64,27 @@ Build-time checks · ok 18, fail 0, skipped 2.
 
 4 of 19 entries invoked. Only entry results were reported.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>amdgpu_stress</code>](#on-1) | BLOCKED | — | — |
-| [<code>drmdevice</code>](#on-2) | PASS | — | — |
-| [<code>etnaviv_2d_test</code>](#on-3) | BLOCKED | — | — |
-| [<code>etnaviv_bo_cache_test</code>](#on-4) | BLOCKED | — | — |
-| [<code>etnaviv_cmd_stream_test</code>](#on-5) | BLOCKED | — | — |
-| [<code>exynos_fimg2d_event</code>](#on-6) | BLOCKED | — | — |
-| [<code>exynos_fimg2d_perf</code>](#on-7) | BLOCKED | — | — |
-| [<code>exynos_fimg2d_test</code>](#on-8) | BLOCKED | — | — |
-| [<code>modeprint</code>](#on-9) | PASS | — | — |
-| [<code>modetest</code>](#on-10) | PASS | — | — |
-| [<code>proptest</code>](#on-11) | BLOCKED | — | — |
-| [<code>tegra-gr2d-fill</code>](#on-12) | BLOCKED | — | — |
-| [<code>tegra-openclose</code>](#on-13) | BLOCKED | — | — |
-| [<code>tegra-syncpt-timeout</code>](#on-14) | BLOCKED | — | — |
-| [<code>tegra-syncpt-wait</code>](#on-15) | BLOCKED | — | — |
-| [<code>tegra-vic-blit</code>](#on-16) | BLOCKED | — | — |
-| [<code>tegra-vic-clear</code>](#on-17) | BLOCKED | — | — |
-| [<code>tegra-vic-flip</code>](#on-18) | BLOCKED | — | — |
-| [<code>vbltest</code>](#on-19) | BLOCKED | — | — |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>amdgpu_stress</code>](#on-1) | BLOCKED | — | — | Stress an AMDGPU device |
+| [<code>drmdevice</code>](#on-2) | PASS | — | — | Enumerate DRM devices |
+| [<code>etnaviv_2d_test</code>](#on-3) | BLOCKED | — | — | Exercise Etnaviv 2D operations |
+| [<code>etnaviv_bo_cache_test</code>](#on-4) | BLOCKED | — | — | Check Etnaviv buffer caching |
+| [<code>etnaviv_cmd_stream_test</code>](#on-5) | BLOCKED | — | — | Submit Etnaviv commands |
+| [<code>exynos_fimg2d_event</code>](#on-6) | BLOCKED | — | — | Receive Exynos 2D events |
+| [<code>exynos_fimg2d_perf</code>](#on-7) | BLOCKED | — | — | Measure Exynos 2D performance |
+| [<code>exynos_fimg2d_test</code>](#on-8) | BLOCKED | — | — | Exercise Exynos 2D operations |
+| [<code>modeprint</code>](#on-9) | PASS | — | — | Read display modes |
+| [<code>modetest</code>](#on-10) | PASS | — | — | Inspect connectors and modes |
+| [<code>proptest</code>](#on-11) | BLOCKED | — | — | Inspect or change a display property |
+| [<code>tegra-gr2d-fill</code>](#on-12) | BLOCKED | — | — | Fill a surface with Tegra GR2D |
+| [<code>tegra-openclose</code>](#on-13) | BLOCKED | — | — | Open and close a Tegra device |
+| [<code>tegra-syncpt-timeout</code>](#on-14) | BLOCKED | — | — | Check syncpoint timeouts |
+| [<code>tegra-syncpt-wait</code>](#on-15) | BLOCKED | — | — | Wait on a Tegra syncpoint |
+| [<code>tegra-vic-blit</code>](#on-16) | BLOCKED | — | — | Copy pixels with Tegra VIC |
+| [<code>tegra-vic-clear</code>](#on-17) | BLOCKED | — | — | Clear a surface with Tegra VIC |
+| [<code>tegra-vic-flip</code>](#on-18) | BLOCKED | — | — | Flip an image with Tegra VIC |
+| [<code>vbltest</code>](#on-19) | BLOCKED | — | — | Wait for vertical blanking |
 
 <a id="on-1"></a>
 

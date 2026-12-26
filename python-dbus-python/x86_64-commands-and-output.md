@@ -60,16 +60,16 @@ python3 -c 'import dbus; print(dbus.__version__)'
 
 8 of 8 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>run-test.sh.test</code>](#on-1) | PASS | 5 | 5 passed |
-| [<code>test-client.py.test</code>](#on-2) | PASS | 1 | 1 passed |
-| [<code>test-exception-py3.py.test</code>](#on-3) | PASS | 1 | 1 passed |
-| [<code>test-import-repeatedly.test</code>](#on-4) | PASS | 1 | 1 skipped |
-| [<code>test-p2p.py.test</code>](#on-5) | PASS | 1 | 1 passed |
-| [<code>test-signals.py.test</code>](#on-6) | PASS | 1 | 1 passed |
-| [<code>test-standalone.py.test</code>](#on-7) | PASS | 1 | 1 passed |
-| [<code>test-unusable-main-loop.py.test</code>](#on-8) | PASS | 1 | 1 passed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>run-test.sh.test</code>](#on-1) | PASS | 5 | 5 passed | Run the installed Python D-Bus test driver |
+| [<code>test-client.py.test</code>](#on-2) | PASS | 1 | 1 passed | Call D-Bus services from a Python client |
+| [<code>test-exception-py3.py.test</code>](#on-3) | PASS | 1 | 1 passed | Check Python 3 D-Bus exceptions |
+| [<code>test-import-repeatedly.test</code>](#on-4) | PASS | 1 | 1 skipped | Import the bindings repeatedly |
+| [<code>test-p2p.py.test</code>](#on-5) | PASS | 1 | 1 passed | Use a peer-to-peer connection |
+| [<code>test-signals.py.test</code>](#on-6) | PASS | 1 | 1 passed | Send and receive D-Bus signals |
+| [<code>test-standalone.py.test</code>](#on-7) | PASS | 1 | 1 passed | Exercise standalone bindings |
+| [<code>test-unusable-main-loop.py.test</code>](#on-8) | PASS | 1 | 1 passed | Handle an unusable event loop |
 
 Cases share the command and process exit shown above them unless listed individually.
 
@@ -136,7 +136,7 @@ The TAP record groups Python unittest checks. The runner did not emit a separate
 env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests DBUS_TOP_BUILDDIR=/usr/lib64/python3.15/site-packages/dbus/installed-tests /bin/dbus-run-session --config-file=/usr/lib64/python3.15/site-packages/dbus/installed-tests/test/tmp-session-bus.conf -- /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-import-repeatedly-3.15
 ```
 
-The runner completed with skips. The skipped paths remain unverified.
+The upstream test refers to dbus-python issue 55 and skips the repeated import.
 
 
 | Case | Result |

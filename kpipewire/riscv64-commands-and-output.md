@@ -62,11 +62,11 @@ Build-time checks · 100% tests passed out of 3.
 
 0 of 3 entries invoked. Only entry results were reported.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>kpipewireheadlesstest</code>](#on-1) | BLOCKED | — | — |
-| [<code>recordme</code>](#on-2) | BLOCKED | — | — |
-| [<code>xdp-recordme</code>](#on-3) | BLOCKED | — | — |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>kpipewireheadlesstest</code>](#on-1) | BLOCKED | — | — | Test capture without the recorder UI |
+| [<code>recordme</code>](#on-2) | BLOCKED | — | — | Record a PipeWire source |
+| [<code>xdp-recordme</code>](#on-3) | BLOCKED | — | — | Select a source through the desktop portal |
 
 <a id="on-1"></a>
 

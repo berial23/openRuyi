@@ -1191,21 +1191,20 @@
           "flavor": "llama-cpp",
           "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "51 entries (45 passed, 5 failed, 1 limited) · 1,236 cases (1,215 passed, 4 failed, 13 skipped, 4 limited)",
+          "outcome": "51 entries (46 passed, 4 failed, 1 limited) · 1,232 cases (1,215 passed, 4 failed, 13 skipped)",
           "entry_counts": {
-            "PASS": 45,
-            "FAIL": 5,
+            "PASS": 46,
+            "FAIL": 4,
             "BLOCKED": 1
           },
           "case_counts": {
             "PASS": 1215,
             "SKIP": 13,
-            "FAIL": 4,
-            "BLOCKED": 4
+            "FAIL": 4
           },
           "entries": 51,
           "ran": 50,
-          "cases": 1236,
+          "cases": 1232,
           "detailed": 13,
           "reason": ""
         },
@@ -1214,30 +1213,38 @@
           "mode": "OFF",
           "flavor": "llama-cpp:rocm",
           "build": "OBS succeeded",
-          "installation_file_check_smoke": "IN PROGRESS / — / —",
-          "outcome": "Install in progress",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "Awaiting the installation record."
+          "reason": ""
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
           "flavor": "llama-cpp:rocm",
           "build": "OBS succeeded",
-          "installation_file_check_smoke": "IN PROGRESS / — / —",
-          "outcome": "Install in progress",
-          "entry_counts": {},
-          "case_counts": {},
-          "entries": 0,
-          "ran": 0,
-          "cases": 0,
-          "detailed": 0,
-          "reason": "Awaiting the installation record."
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "51 entries (46 passed, 4 failed, 1 limited) · 1,232 cases (1,215 passed, 4 failed, 13 skipped)",
+          "entry_counts": {
+            "PASS": 46,
+            "FAIL": 4,
+            "BLOCKED": 1
+          },
+          "case_counts": {
+            "PASS": 1215,
+            "SKIP": 13,
+            "FAIL": 4
+          },
+          "entries": 51,
+          "ran": 50,
+          "cases": 1232,
+          "detailed": 13,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
@@ -1259,15 +1266,23 @@
           "mode": "ON",
           "flavor": "llama-cpp",
           "build": "OBS succeeded",
-          "installation_file_check_smoke": "IN PROGRESS / — / —",
-          "outcome": "Install in progress",
-          "entry_counts": {},
-          "case_counts": {},
-          "entries": 0,
-          "ran": 0,
-          "cases": 0,
-          "detailed": 0,
-          "reason": "Awaiting the installation record."
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "51 entries (46 passed, 4 failed, 1 limited) · 1,232 cases (1,215 passed, 4 failed, 13 skipped)",
+          "entry_counts": {
+            "PASS": 46,
+            "FAIL": 4,
+            "BLOCKED": 1
+          },
+          "case_counts": {
+            "PASS": 1215,
+            "SKIP": 13,
+            "FAIL": 4
+          },
+          "entries": 51,
+          "ran": 50,
+          "cases": 1232,
+          "detailed": 13,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
@@ -1289,15 +1304,23 @@
           "mode": "ON",
           "flavor": "llama-cpp:rocm",
           "build": "OBS succeeded",
-          "installation_file_check_smoke": "IN PROGRESS / — / —",
-          "outcome": "Install in progress",
-          "entry_counts": {},
-          "case_counts": {},
-          "entries": 0,
-          "ran": 0,
-          "cases": 0,
-          "detailed": 0,
-          "reason": "Awaiting the installation record."
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "51 entries (46 passed, 4 failed, 1 limited) · 1,232 cases (1,215 passed, 4 failed, 13 skipped)",
+          "entry_counts": {
+            "PASS": 46,
+            "FAIL": 4,
+            "BLOCKED": 1
+          },
+          "case_counts": {
+            "PASS": 1215,
+            "SKIP": 13,
+            "FAIL": 4
+          },
+          "entries": 51,
+          "ran": 50,
+          "cases": 1232,
+          "detailed": 13,
+          "reason": ""
         }
       ],
       "appendix": "llama-cpp/appendix.md",
@@ -1336,15 +1359,20 @@
           "mode": "ON",
           "flavor": "mariadb",
           "build": "OBS succeeded",
-          "installation_file_check_smoke": "PASS / IN PROGRESS / PENDING",
-          "outcome": "IN PROGRESS",
-          "entry_counts": {},
-          "case_counts": {},
-          "entries": 0,
-          "ran": 0,
-          "cases": 0,
-          "detailed": 0,
-          "reason": "Partial run. Pending entries are excluded from case counts."
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "2 entries (1 passed, 1 failed) · 19 cases (19 passed)",
+          "entry_counts": {
+            "FAIL": 1,
+            "PASS": 1
+          },
+          "case_counts": {
+            "PASS": 19
+          },
+          "entries": 2,
+          "ran": 2,
+          "cases": 19,
+          "detailed": 1,
+          "reason": ""
         },
         {
           "architecture": "riscv64",
@@ -1366,15 +1394,20 @@
           "mode": "ON",
           "flavor": "mariadb",
           "build": "OBS succeeded",
-          "installation_file_check_smoke": "PASS / IN PROGRESS / PENDING",
-          "outcome": "IN PROGRESS",
-          "entry_counts": {},
-          "case_counts": {},
-          "entries": 0,
-          "ran": 0,
-          "cases": 0,
-          "detailed": 0,
-          "reason": "Partial run. Pending entries are excluded from case counts."
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "2 entries (1 passed, 1 failed) · 19 cases (19 passed)",
+          "entry_counts": {
+            "FAIL": 1,
+            "PASS": 1
+          },
+          "case_counts": {
+            "PASS": 19
+          },
+          "entries": 2,
+          "ran": 2,
+          "cases": 19,
+          "detailed": 1,
+          "reason": ""
         }
       ],
       "appendix": "mariadb/appendix.md",

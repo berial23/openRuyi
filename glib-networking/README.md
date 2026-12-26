@@ -15,7 +15,7 @@ Verify TLS certificates, connections, trust databases and proxy discovery.
 
 <a id="findings"></a><a id="environment"></a>
 
-
+The tls-unique channel binding was unsupported.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

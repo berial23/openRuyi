@@ -66,24 +66,24 @@ python3 -c 'import ctypes; ctypes.CDLL('"'"'/usr/lib64/libopencv_core.so.501'"'"
 
 16 of 16 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>opencv_test_calib</code>](#on-1) | PASS | 51 | 51 passed |
-| [<code>opencv_test_core</code>](#on-2) | TIMEOUT | 15757 | 15,756 passed, 1 timed out |
-| [<code>opencv_test_dnn</code>](#on-3) | FAIL | 5642 | 5,639 passed, 3 failed |
-| [<code>opencv_test_features</code>](#on-4) | PASS | 163 | 163 passed |
-| [<code>opencv_test_flann</code>](#on-5) | PASS | 11 | 11 passed |
-| [<code>opencv_test_geometry</code>](#on-6) | PASS | 331 | 331 passed |
-| [<code>opencv_test_highgui</code>](#on-7) | PASS | 7 | 7 passed |
-| [<code>opencv_test_imgcodecs</code>](#on-8) | FAIL | 790 | 775 passed, 15 failed |
-| [<code>opencv_test_imgproc</code>](#on-9) | FAIL | 60 | 59 passed, 1 incomplete |
-| [<code>opencv_test_objdetect</code>](#on-10) | PASS | 230 | 230 passed |
-| [<code>opencv_test_photo</code>](#on-11) | PASS | 109 | 109 passed |
-| [<code>opencv_test_ptcloud</code>](#on-12) | PASS | 675 | 675 passed |
-| [<code>opencv_test_stereo</code>](#on-13) | FAIL | 3 | 2 passed, 1 incomplete |
-| [<code>opencv_test_stitching</code>](#on-14) | PASS | 22 | 22 passed |
-| [<code>opencv_test_video</code>](#on-15) | PASS | 167 | 167 passed |
-| [<code>opencv_test_videoio</code>](#on-16) | FAIL | 596 | 555 passed, 41 failed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>opencv_test_calib</code>](#on-1) | PASS | 51 | 51 passed | Camera calibration |
+| [<code>opencv_test_core</code>](#on-2) | TIMEOUT | 15757 | 15,756 passed, 1 timed out | Core arrays and arithmetic |
+| [<code>opencv_test_dnn</code>](#on-3) | FAIL | 5642 | 5,639 passed, 3 failed | Neural network operators |
+| [<code>opencv_test_features</code>](#on-4) | PASS | 163 | 163 passed | Image features and matching |
+| [<code>opencv_test_flann</code>](#on-5) | PASS | 11 | 11 passed | Nearest-neighbor searches |
+| [<code>opencv_test_geometry</code>](#on-6) | PASS | 331 | 331 passed | Geometric operations |
+| [<code>opencv_test_highgui</code>](#on-7) | PASS | 7 | 7 passed | High-level user interface |
+| [<code>opencv_test_imgcodecs</code>](#on-8) | FAIL | 790 | 775 passed, 15 failed | Image encoding and decoding |
+| [<code>opencv_test_imgproc</code>](#on-9) | FAIL | 60 | 59 passed, 1 incomplete | Pixel processing and transformations |
+| [<code>opencv_test_objdetect</code>](#on-10) | PASS | 230 | 230 passed | Object detection |
+| [<code>opencv_test_photo</code>](#on-11) | PASS | 109 | 109 passed | Computational photography |
+| [<code>opencv_test_ptcloud</code>](#on-12) | PASS | 675 | 675 passed | Point cloud operations |
+| [<code>opencv_test_stereo</code>](#on-13) | FAIL | 3 | 2 passed, 1 incomplete | Stereo vision |
+| [<code>opencv_test_stitching</code>](#on-14) | PASS | 22 | 22 passed | Panorama stitching |
+| [<code>opencv_test_video</code>](#on-15) | PASS | 167 | 167 passed | Video analysis |
+| [<code>opencv_test_videoio</code>](#on-16) | FAIL | 596 | 555 passed, 41 failed | Video capture and file I/O |
 
 Cases share the command and process exit shown above them unless listed individually.
 

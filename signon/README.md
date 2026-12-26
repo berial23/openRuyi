@@ -15,7 +15,7 @@ Test Qt client calls, password handling and single sign-on access controls.
 
 <a id="findings"></a><a id="environment"></a>
 
-
+The Qt suite skipped five client checks and one root-only proxy check per architecture.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

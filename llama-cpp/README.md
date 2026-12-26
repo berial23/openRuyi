@@ -11,17 +11,17 @@ Exercise installed model, tokenizer, sampling and backend test programs.
 | System | Mode | OBS | Installation | Files | Smoke | Test results |
 |---|---|---|---|---|---|---|
 | [x86_64](x86_64-commands-and-output.md#x86_64-off) | OFF | succeeded | PASS | absent | PASS | No conditional tests |
-| [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | present | PASS | 51 entries (45 passed, 5 failed, 1 limited) · 1,236 cases (1,215 passed, 4 failed, 13 skipped, 4 limited) |
-| [x86_64](x86_64-commands-and-output.md#rocm-x86_64-off) | ROCm OFF | succeeded | IN PROGRESS | — | — | IN PROGRESS |
-| [x86_64](x86_64-commands-and-output.md#rocm-x86_64-on) | ROCm ON | succeeded | IN PROGRESS | — | — | IN PROGRESS |
+| [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | present | PASS | 51 entries (46 passed, 4 failed, 1 limited) · 1,232 cases (1,215 passed, 4 failed, 13 skipped) |
+| [x86_64](x86_64-commands-and-output.md#rocm-x86_64-off) | ROCm OFF | succeeded | PASS | absent | PASS | No conditional tests |
+| [x86_64](x86_64-commands-and-output.md#rocm-x86_64-on) | ROCm ON | succeeded | PASS | present | PASS | 51 entries (46 passed, 4 failed, 1 limited) · 1,232 cases (1,215 passed, 4 failed, 13 skipped) |
 | [riscv64](riscv64-commands-and-output.md#riscv64-off) | OFF | succeeded | PASS | absent | PASS | No conditional tests |
-| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | IN PROGRESS | — | — | IN PROGRESS |
+| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | PASS | present | PASS | 51 entries (46 passed, 4 failed, 1 limited) · 1,232 cases (1,215 passed, 4 failed, 13 skipped) |
 | [riscv64](riscv64-commands-and-output.md#rocm-riscv64-off) | ROCm OFF | succeeded | PASS | absent | PASS | No conditional tests |
-| [riscv64](riscv64-commands-and-output.md#rocm-riscv64-on) | ROCm ON | succeeded | IN PROGRESS | — | — | IN PROGRESS |
+| [riscv64](riscv64-commands-and-output.md#rocm-riscv64-on) | ROCm ON | succeeded | PASS | present | PASS | 51 entries (46 passed, 4 failed, 1 limited) · 1,232 cases (1,215 passed, 4 failed, 13 skipped) |
 
 <a id="findings"></a><a id="environment"></a>
 
-The CPU failures affect graph export, Jinja, multimodal input and tokenization.
+Four cases referenced the OBS build directory. Graph export and BPE also failed. Fusion needs a device baseline. GPU execution was not verified.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

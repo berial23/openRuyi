@@ -11,13 +11,13 @@ Check installation of the database test suite and its client tools.
 | System | Mode | OBS | Installation | Files | Smoke | Test results |
 |---|---|---|---|---|---|---|
 | [x86_64](x86_64-commands-and-output.md#x86_64-off) | OFF | failed | NOT RUN | — | — | NOT RUN |
-| [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | IN PROGRESS | PENDING | IN PROGRESS |
+| [x86_64](x86_64-commands-and-output.md#x86_64-on) | ON | succeeded | PASS | present | PASS | 2 entries (1 passed, 1 failed) · 19 cases (19 passed) |
 | [riscv64](riscv64-commands-and-output.md#riscv64-off) | OFF | failed | NOT RUN | — | — | NOT RUN |
-| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | PASS | IN PROGRESS | PENDING | IN PROGRESS |
+| [riscv64](riscv64-commands-and-output.md#riscv64-on) | ON | succeeded | PASS | present | PASS | 2 entries (1 passed, 1 failed) · 19 cases (19 passed) |
 
 <a id="findings"></a><a id="environment"></a>
 
-Both OFF builds left ten test manual pages unpackaged.
+Both OFF builds left ten manual pages unpackaged. The default ON run stopped before any cases because the package excludes wsrep_sst_rsync. The SQL cases ran separately.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

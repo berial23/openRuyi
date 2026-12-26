@@ -11,6 +11,8 @@ Test environment · openRuyi Creek container on a SpacemiT K3 Pico-ITX running o
 | [OFF](#riscv64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/gdk-pixbuf/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
 | [ON](#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/gdk-pixbuf/_log?nostream=1) | PASS | present | PASS | 23 entries (23 passed) · 343 cases (319 passed, 24 skipped) |
 
+Each architecture skipped 24 unsupported-format cases.
+
 <a id="riscv64-off"></a>
 
 ## Tests OFF
@@ -62,31 +64,31 @@ Build-time checks · ok 23, fail 0.
 
 23 of 23 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>animation.test</code>](#on-1) | PASS | 2 | 2 passed |
-| [<code>cve-2015-4491.test</code>](#on-2) | PASS | 4 | 4 passed |
-| [<code>pixbuf-area-updated.test</code>](#on-3) | PASS | 4 | 4 passed |
-| [<code>pixbuf-composite.test</code>](#on-4) | PASS | 2 | 2 passed |
-| [<code>pixbuf-construction.test</code>](#on-5) | PASS | 3 | 3 passed |
-| [<code>pixbuf-dpi.test</code>](#on-6) | PASS | 6 | 6 passed |
-| [<code>pixbuf-fail.test</code>](#on-7) | PASS | 82 | 70 passed, 12 skipped |
-| [<code>pixbuf-gif-circular-table.test</code>](#on-8) | PASS | 1 | 1 passed |
-| [<code>pixbuf-gif.test</code>](#on-9) | PASS | 66 | 66 passed |
-| [<code>pixbuf-icc.test</code>](#on-10) | PASS | 4 | 4 passed |
-| [<code>pixbuf-icon-serialize.test</code>](#on-11) | PASS | 1 | 1 passed |
-| [<code>pixbuf-jpeg.test</code>](#on-12) | PASS | 4 | 4 passed |
-| [<code>pixbuf-pixdata.test</code>](#on-13) | PASS | 4 | 4 passed |
-| [<code>pixbuf-randomly-modified.test</code>](#on-14) | PASS | 67 | 67 passed |
-| [<code>pixbuf-readonly-to-mutable.test</code>](#on-15) | PASS | 2 | 2 passed |
-| [<code>pixbuf-reftest.test</code>](#on-16) | PASS | 52 | 40 passed, 12 skipped |
-| [<code>pixbuf-resource.test</code>](#on-17) | PASS | 2 | 2 passed |
-| [<code>pixbuf-save.test</code>](#on-18) | PASS | 3 | 3 passed |
-| [<code>pixbuf-scale-two-step.test</code>](#on-19) | PASS | 9 | 9 passed |
-| [<code>pixbuf-scale.test</code>](#on-20) | PASS | 18 | 18 passed |
-| [<code>pixbuf-short-gif-write.test</code>](#on-21) | PASS | 2 | 2 passed |
-| [<code>pixbuf-stream.test</code>](#on-22) | PASS | 4 | 4 passed |
-| [<code>pixbuf-threads.test</code>](#on-23) | PASS | 1 | 1 passed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>animation.test</code>](#on-1) | PASS | 2 | 2 passed | Decode animation frames |
+| [<code>cve-2015-4491.test</code>](#on-2) | PASS | 4 | 4 passed | Check the image-decoder regression |
+| [<code>pixbuf-area-updated.test</code>](#on-3) | PASS | 4 | 4 passed | Track updated image regions |
+| [<code>pixbuf-composite.test</code>](#on-4) | PASS | 2 | 2 passed | Blend pixels into a destination image |
+| [<code>pixbuf-construction.test</code>](#on-5) | PASS | 3 | 3 passed | Create pixel buffers |
+| [<code>pixbuf-dpi.test</code>](#on-6) | PASS | 6 | 6 passed | Read or preserve resolution metadata |
+| [<code>pixbuf-fail.test</code>](#on-7) | PASS | 82 | 70 passed, 12 skipped | Handle malformed images and size limits |
+| [<code>pixbuf-gif-circular-table.test</code>](#on-8) | PASS | 1 | 1 passed | Handle circular GIF table references |
+| [<code>pixbuf-gif.test</code>](#on-9) | PASS | 66 | 66 passed | Decode GIF data |
+| [<code>pixbuf-icc.test</code>](#on-10) | PASS | 4 | 4 passed | Handle embedded color profiles |
+| [<code>pixbuf-icon-serialize.test</code>](#on-11) | PASS | 1 | 1 passed | Serialize icon data |
+| [<code>pixbuf-jpeg.test</code>](#on-12) | PASS | 4 | 4 passed | Decode JPEG data |
+| [<code>pixbuf-pixdata.test</code>](#on-13) | PASS | 4 | 4 passed | Handle serialized pixel data |
+| [<code>pixbuf-randomly-modified.test</code>](#on-14) | PASS | 67 | 67 passed | Read modified image data |
+| [<code>pixbuf-readonly-to-mutable.test</code>](#on-15) | PASS | 2 | 2 passed | Obtain writable pixels from read-only data |
+| [<code>pixbuf-reftest.test</code>](#on-16) | PASS | 52 | 40 passed, 12 skipped | Compare decoded images with references |
+| [<code>pixbuf-resource.test</code>](#on-17) | PASS | 2 | 2 passed | Load images from resources |
+| [<code>pixbuf-save.test</code>](#on-18) | PASS | 3 | 3 passed | Write image data |
+| [<code>pixbuf-scale-two-step.test</code>](#on-19) | PASS | 9 | 9 passed | Resize images in two passes |
+| [<code>pixbuf-scale.test</code>](#on-20) | PASS | 18 | 18 passed | Scale pixel data |
+| [<code>pixbuf-short-gif-write.test</code>](#on-21) | PASS | 2 | 2 passed | Process short GIF writes |
+| [<code>pixbuf-stream.test</code>](#on-22) | PASS | 4 | 4 passed | Read images through streams |
+| [<code>pixbuf-threads.test</code>](#on-23) | PASS | 1 | 1 passed | Exercise concurrent image operations |
 
 Cases share the command and process exit shown above them unless listed individually.
 
@@ -205,7 +207,7 @@ Cases share the command and process exit shown above them unless listed individu
 /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-fail
 ```
 
-The runner completed with skips. The skipped paths remain unverified.
+The runner skipped 12 malformed image inputs because their formats were unsupported.
 
 
 Case results · [1–82](cases/riscv64-on-7-1.md)
@@ -346,7 +348,7 @@ Case results · [1–67](cases/riscv64-on-14-1.md)
 /usr/libexec/installed-tests/gdk-pixbuf/pixbuf-reftest
 ```
 
-The runner completed with skips. The skipped paths remain unverified.
+The runner skipped 12 reference images because their formats were unsupported.
 
 
 | Case | Result |

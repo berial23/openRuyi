@@ -15,7 +15,7 @@ Verify HTTP requests, streaming, authentication, caching and WebSocket handling.
 
 <a id="findings"></a><a id="environment"></a>
 
-
+Apache and ntlm_auth were unavailable, accounting for the 21 skips per architecture.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

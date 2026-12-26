@@ -62,27 +62,27 @@ Build-time checks · ok 22, fail 0.
 
 19 of 19 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>box.test</code>](#on-1) | PASS | 65 | 65 passed |
-| [<code>euler.test</code>](#on-2) | PASS | 10 | 10 passed |
-| [<code>frustum.test</code>](#on-3) | PASS | 14 | 14 passed |
-| [<code>introspection.py.test</code>](#on-4) | PASS | 1 | 1 passed |
-| [<code>matrix.test</code>](#on-5) | PASS | 70 | 70 passed |
-| [<code>plane.test</code>](#on-6) | PASS | 13 | 13 passed |
-| [<code>point.test</code>](#on-7) | PASS | 24 | 24 passed |
-| [<code>point3d.test</code>](#on-8) | PASS | 36 | 36 passed |
-| [<code>quad.test</code>](#on-9) | PASS | 12 | 12 passed |
-| [<code>quaternion.test</code>](#on-10) | PASS | 24 | 24 passed |
-| [<code>ray.test</code>](#on-11) | PASS | 26 | 26 passed |
-| [<code>rect.test</code>](#on-12) | PASS | 69 | 69 passed |
-| [<code>simd.test</code>](#on-13) | PASS | 35 | 35 passed |
-| [<code>size.test</code>](#on-14) | PASS | 17 | 17 passed |
-| [<code>sphere.test</code>](#on-15) | PASS | 17 | 17 passed |
-| [<code>triangle.test</code>](#on-16) | PASS | 56 | 56 passed |
-| [<code>vec2.test</code>](#on-17) | PASS | 37 | 37 passed |
-| [<code>vec3.test</code>](#on-18) | PASS | 51 | 51 passed |
-| [<code>vec4.test</code>](#on-19) | PASS | 63 | 63 passed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>box.test</code>](#on-1) | PASS | 65 | 65 passed | Check 3D bounding boxes |
+| [<code>euler.test</code>](#on-2) | PASS | 10 | 10 passed | Represent rotations with Euler angles |
+| [<code>frustum.test</code>](#on-3) | PASS | 14 | 14 passed | Check viewing volumes |
+| [<code>introspection.py.test</code>](#on-4) | PASS | 1 | 1 passed | Access Graphene via Python introspection |
+| [<code>matrix.test</code>](#on-5) | PASS | 70 | 70 passed | Exercise matrix operations and transforms |
+| [<code>plane.test</code>](#on-6) | PASS | 13 | 13 passed | Represent planes and point distances |
+| [<code>point.test</code>](#on-7) | PASS | 24 | 24 passed | Calculate with 2D points |
+| [<code>point3d.test</code>](#on-8) | PASS | 36 | 36 passed | Calculate with 3D points |
+| [<code>quad.test</code>](#on-9) | PASS | 12 | 12 passed | Check quadrilaterals |
+| [<code>quaternion.test</code>](#on-10) | PASS | 24 | 24 passed | Represent rotations with quaternions |
+| [<code>ray.test</code>](#on-11) | PASS | 26 | 26 passed | Check ray geometry and intersections |
+| [<code>rect.test</code>](#on-12) | PASS | 69 | 69 passed | Check rectangle geometry |
+| [<code>simd.test</code>](#on-13) | PASS | 35 | 35 passed | Exercise vectorized arithmetic |
+| [<code>size.test</code>](#on-14) | PASS | 17 | 17 passed | Compare and scale dimensions |
+| [<code>sphere.test</code>](#on-15) | PASS | 17 | 17 passed | Check bounding spheres |
+| [<code>triangle.test</code>](#on-16) | PASS | 56 | 56 passed | Check triangle geometry |
+| [<code>vec2.test</code>](#on-17) | PASS | 37 | 37 passed | Exercise two-component vectors |
+| [<code>vec3.test</code>](#on-18) | PASS | 51 | 51 passed | Exercise three-component vectors |
+| [<code>vec4.test</code>](#on-19) | PASS | 63 | 63 passed | Exercise four-component vectors |
 
 Cases share the command and process exit shown above them unless listed individually.
 

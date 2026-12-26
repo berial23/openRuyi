@@ -15,7 +15,7 @@ Decode images and animations and check transformations, metadata and malformed i
 
 <a id="findings"></a><a id="environment"></a>
 
-
+Each architecture skipped 24 unsupported-format cases.
 
 [x86_64 test items and commands](x86_64-commands-and-output.md) · [riscv64 test items and commands](riscv64-commands-and-output.md)
 

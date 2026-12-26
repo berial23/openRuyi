@@ -27,10 +27,10 @@ These entries also ship with tests disabled.
 
 2 of 2 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>gimp-test-clipboard-3.2</code>](#off-1) | PASS | 1 | 1 passed |
-| [<code>test-sphere-v3.scm</code>](#off-2) | PASS | 3 | 3 passed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>gimp-test-clipboard-3.2</code>](#off-1) | PASS | 1 | 1 passed | Transfer image data via the clipboard |
+| [<code>test-sphere-v3.scm</code>](#off-2) | PASS | 3 | 3 passed | Render a sphere using Script-Fu |
 
 Cases share the command and process exit shown above them unless listed individually.
 
@@ -146,13 +146,13 @@ The table uses the 10 GiB run. The first import was killed at 4 GiB. [Initial at
 
 3 of 5 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>gimp-test-clipboard-3.2</code>](#on-1) | PASS | 1 | 1 passed |
-| [<code>batch-export-tests.py</code>](#on-2) | FAIL | — | — |
-| [<code>batch-import-tests.py</code>](#on-3) | FAIL | 1577 | 1,457 passed, 120 failed |
-| [<code>test-file-plug-ins.py</code>](#on-4) | BLOCKED | — | — |
-| [<code>test-sphere-v3.scm</code>](#on-5) | BLOCKED | — | — |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>gimp-test-clipboard-3.2</code>](#on-1) | PASS | 1 | 1 passed | Transfer image data via the clipboard |
+| [<code>batch-export-tests.py</code>](#on-2) | FAIL | — | — | Export test images through file plug-ins |
+| [<code>batch-import-tests.py</code>](#on-3) | FAIL | 1577 | 1,457 passed, 120 failed | Compare image imports with expected results |
+| [<code>test-file-plug-ins.py</code>](#on-4) | BLOCKED | — | — | Test plug-in import and export |
+| [<code>test-sphere-v3.scm</code>](#on-5) | BLOCKED | — | — | Render a sphere using Script-Fu |
 
 Cases share the command and process exit shown above them unless listed individually.
 

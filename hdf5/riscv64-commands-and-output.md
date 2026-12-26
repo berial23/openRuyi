@@ -11,6 +11,8 @@ Test environment · openRuyi Creek container on a SpacemiT K3 Pico-ITX running o
 | [OFF](#riscv64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/hdf5/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
 | [ON](#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/hdf5/_log?nostream=1) | PASS | present | PASS | 2 entries (2 passed) · 1,144 cases (1,082 passed, 62 skipped) |
 
+The 62 skips per architecture came from the native VOL API suite.
+
 <a id="riscv64-off"></a>
 
 ## Tests OFF
@@ -68,10 +70,10 @@ Build-time checks · 100% tests passed out of 2730.
 
 2 of 2 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>h5_api_test</code>](#on-1) | PASS | 1142 | 1,080 passed, 62 skipped |
-| [<code>testhdf5</code>](#on-2) | PASS | 2 | 2 passed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>h5_api_test</code>](#on-1) | PASS | 1142 | 1,080 passed, 62 skipped | Check public HDF5 APIs through the native VOL connector |
+| [<code>testhdf5</code>](#on-2) | PASS | 2 | 2 passed | Run the core HDF5 regression driver |
 
 Cases share the command and process exit shown above them unless listed individually.
 
@@ -99,7 +101,7 @@ E1
 /usr/bin/h5_api_test
 ```
 
-The runner completed with skips. The skipped paths remain unverified.
+The native VOL run reported 1,080 API passes and 62 skips. None of the executed API cases failed.
 
 The dataset string-encoding group prints an extra PASSED after the UTF-8 check (H5_api_dataset_test.c, line 8356). This group marker is excluded. Raw counters follow.
 

@@ -11,6 +11,8 @@ Test environment · openRuyi Creek container on a SpacemiT K3 Pico-ITX running o
 | [OFF](#riscv64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/signon/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
 | [ON](#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/signon/_log?nostream=1) | PASS | present | PASS | 8 entries (8 passed) · 112 cases (106 passed, 6 skipped) |
 
+The Qt suite skipped five client checks and one root-only proxy check per architecture.
+
 <a id="riscv64-off"></a>
 
 ## Tests OFF
@@ -58,16 +60,16 @@ python3 -c 'import ctypes; ctypes.CDLL("libsignon-qt6.so.1"); print("signon Qt6 
 
 8 of 8 entries invoked. Case totals use individually reported results.
 
-| Test item | Entry result | Cases | Case outcomes |
-|---|---|---:|---|
-| [<code>libsignon-qt-tests</code>](#on-1) | PASS | 44 | 39 passed, 5 skipped |
-| [<code>signon-passwordplugin-tests</code>](#on-2) | PASS | 9 | 9 passed |
-| [<code>tst_access_control</code>](#on-3) | PASS | 8 | 8 passed |
-| [<code>tst_access_control_manager</code>](#on-4) | PASS | 4 | 4 passed |
-| [<code>tst_access_control_manager_helper</code>](#on-5) | PASS | 15 | 15 passed |
-| [<code>tst_database</code>](#on-6) | PASS | 17 | 17 passed |
-| [<code>tst_pluginproxy</code>](#on-7) | PASS | 11 | 10 passed, 1 skipped |
-| [<code>tst_timeouts</code>](#on-8) | PASS | 4 | 4 passed |
+| Test item | Entry result | Cases | Case outcomes | Purpose |
+|---|---|---:|---|---|
+| [<code>libsignon-qt-tests</code>](#on-1) | PASS | 44 | 39 passed, 5 skipped | Exercise Qt clients and authentication sessions |
+| [<code>signon-passwordplugin-tests</code>](#on-2) | PASS | 9 | 9 passed | Check password authentication |
+| [<code>tst_access_control</code>](#on-3) | PASS | 8 | 8 passed | Check access decisions |
+| [<code>tst_access_control_manager</code>](#on-4) | PASS | 4 | 4 passed | Exercise the access manager |
+| [<code>tst_access_control_manager_helper</code>](#on-5) | PASS | 15 | 15 passed | Test the access manager helper |
+| [<code>tst_database</code>](#on-6) | PASS | 17 | 17 passed | Store and retrieve sign-on data |
+| [<code>tst_pluginproxy</code>](#on-7) | PASS | 11 | 10 passed, 1 skipped | Check communication with plug-ins |
+| [<code>tst_timeouts</code>](#on-8) | PASS | 4 | 4 passed | Exercise timeout handling |
 
 Cases share the command and process exit shown above them unless listed individually.
 
@@ -92,7 +94,7 @@ sleep 1
 ' sh /usr/lib64/signon/libsignon-qt-tests
 ```
 
-The runner completed with skips. The skipped paths remain unverified.
+Four secure storage checks and one session signal check were skipped by the Qt tests.
 
 Qt includes setup and cleanup checks in its totals.
 
@@ -354,7 +356,7 @@ sleep 1
 ' sh /usr/lib64/signon/tst_pluginproxy
 ```
 
-The runner completed with skips. The skipped paths remain unverified.
+The wrong-user check requires root and was skipped under the test account.
 
 Qt includes setup and cleanup checks in its totals.
 
