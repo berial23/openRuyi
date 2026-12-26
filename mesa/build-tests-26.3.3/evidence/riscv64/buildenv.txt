@@ -1,0 +1,433 @@
+<buildinfo project="home:berial:installed-tests-20261126" repository="riscv64" package="mesa">
+  <arch>riscv64</arch>
+  <srcmd5>bc0401274473976700bf75415c4ae9d2</srcmd5>
+  <verifymd5>1dfdd0d60052c635607642c24b5b0599</verifymd5>
+  <versrel>26.3.3-1</versrel>
+  <bcnt>1</bcnt>
+  <release>%{lua:print(rpm.expand(string.gsub(&quot;&lt;SPEC_REL&gt;&quot;,&quot;%%{?autorelease}?&quot;,&quot;1.1%%{?dist}&quot;))..&quot;\n&quot;)}</release>
+  <config>%define _project home:berial:installed-tests-20261126
+
+### from openruyi
+%define _repository riscv64
+%define _is_this_project 0
+%define _is_in_project 0
+#!!line openruyi:0
+
+Macros:
+%vendor obs://private/home
+%_download_url https://repo.build.openruyi.cn
+%_project home:berial:installed-tests-20261126
+
+### from openruyi
+
+%_repository riscv64
+:Macros
+
+Type: spec
+Repotype: rpm-md sha512:rsyncable:zchunk:compression-zstd:filelists-ex
+Release: %{lua:print(rpm.expand(string.gsub(&quot;&lt;SPEC_REL&gt;&quot;,&quot;%%{?autorelease}?&quot;,&quot;&lt;CI_CNT&gt;.&lt;B_CNT&gt;%%{?dist}&quot;))..&quot;\n&quot;)}
+PublishFilter: .*-bootstrap.* linux-obs-build
+DistMacro: __default_python3_version 3.15
+Preinstall: rpm-build
+Preinstall: gcc-c++
+VMinstall: linux-obs-build
+VMinstall: perl
+VMinstall: util-linux
+VMinstall: grep
+# obs 还不支持 rpmv6格式
+Macros:
+%_rpmformat 4
+:Macros
+
+ExpandFlags: preinstallexpand
+ExpandFlags: ignorerebuildforsupport 
+Required: rpm-config-openruyi
+
+Support: perl-rpm-packaging
+Support: build-compare 
+Support: glibc-gconv-modules-extra
+Prefer: python-torch
+Prefer: python-torchvision
+Prefer: libomp22
+Prefer: curl
+Prefer: systemd-udev
+Prefer: cmake
+Prefer: ninja
+Prefer: shadow
+Prefer: libevent
+Prefer: glib-devel glib
+Prefer: python3-libs python3-devel
+Prefer: python3 python-packaging python-pip python-wheel python-setuptools python-flit-core
+Prefer: rust
+Prefer: libomp
+Prefer: gcc16-lib
+Prefer: libatomic
+
+Prefer: libstdc++-gcc16
+Prefer: libgomp-gcc16
+Prefer: libatomic-gcc16
+Prefer: libquadmath-gcc16
+Prefer: libgfortran-gcc16
+
+Prefer: python-setuptools-scm python-pyyaml python-cython python-pytest
+Prefer: openssl
+
+
+
+Prefer: libgomp
+Prefer: libatomic
+Prefer: libgcc-s
+Prefer: libgomp
+Prefer: libquadmath
+Prefer: libgfortran
+Prefer: libstdc++ 
+
+%if &quot;%_repository&quot; == &quot;x86_64&quot; 
+Prefer: libgomp
+Prefer: libatomic
+Prefer: libgcc-s
+Prefer: libgomp
+Prefer: libquadmath
+Prefer: libgfortran
+Prefer: libstdc++
+%endif
+
+
+%if &quot;%_repository&quot; == &quot;riscv64&quot; || &quot;%_repository&quot; == &quot;x86_64&quot;
+%if  &quot;%_project&quot; == &quot;openruyi&quot;
+Macros:
+%dist .or
+:Macros
+%else
+Macros:
+%dist .nor
+:Macros
+%endif
+%endif
+
+Macros:
+%_vendor openruyi
+%ext_info .gz
+%gcc_version 16
+%bcond_override_default_systemd 1
+%_with_systemd 1
+%bcond_override_default_rust_bin 1
+%_with_rust_bin 1
+%ext_man .gz
+%__python /usr/bin/python3
+%bcond_override_default_acl_tests 1
+%__systemd_sysusers /usr/bin/systemd-sysusers
+%autorelease 1%{?dist}
+%autochangelog %{nil}
+:Macros
+
+%if &quot;%_repository&quot; == &quot;riscv64&quot; &amp;&amp; &quot;%_project&quot; == &quot;openruyi&quot;
+Macros:
+%_vendor_repo_url https://boat.openruyi.cn/stable/rva23/
+:Macros
+%endif
+
+%if &quot;%_repository&quot; == &quot;rva20&quot; &amp;&amp; &quot;%_project&quot; == &quot;openruyi&quot;
+Macros:
+%_vendor_repo_url https://boat.openruyi.cn/stable/rva20/
+:Macros
+%endif
+
+FileProvides: /usr/bin/passwd busybox-adduser shadow
+FileProvides: /usr/bin/useradd shadow
+FileProvides: /usr/bin/userdel shadow
+FileProvides: /usr/bin/usermod shadow
+FileProvides: /usr/bin/dbus-daemon dbus-tools
+FileProvides: /usr/bin/xsltproc libxslt
+FileProvides: /usr/bin/vainfo libva-utils
+FileProvides: /usr/bin/vulkaninfo vulkan-tools
+
+%if &quot;%_repository&quot; == &quot;riscv64&quot;
+Prefer: python-pip:python3-bootstrap-libs
+Prefer: python-pip:python3-bootstrap
+
+Constraint: 
+Constraint: hostlabel RVA23
+Constraint: hostlabel NATIVE
+%endif
+
+### from home:berial:installed-tests-20261126
+%define _repository riscv64
+%define _is_this_project 1
+%define _is_in_project 1
+#!!line home:berial:installed-tests-20261126:0
+
+Macros:
+
+%distribution home:berial:installed-tests-20261126 / riscv64
+%_project home:berial:installed-tests-20261126
+
+### from home:berial:installed-tests-20261126
+
+%_repository riscv64
+:Macros
+
+# Keep ON and OFF artifacts distinguishable by their release suffix.
+Macros:
+%bcond_override_default_tests 0
+%dist .nor.it20261201off
+:Macros
+
+%if &quot;%_repository&quot; == &quot;x86_64-tests-on&quot; || &quot;%_repository&quot; == &quot;riscv64-tests-on&quot;
+Macros:
+%bcond_override_default_tests 1
+%dist .nor.it20261201on
+:Macros
+%endif
+
+# Preserve the target worker requirements of the upstream riscv64 repository.
+%if &quot;%_repository&quot; == &quot;riscv64-tests-on&quot;
+Constraint:
+Constraint: hostlabel RVA23
+Constraint: hostlabel NATIVE
+%endif
+</config>
+  <bdep name="acl" version="2.3.2" release="10.11.or" arch="riscv64" hdrmd5="5f395d564926e3e7d7361e43f1c498c6" project="openruyi" repository="riscv64"/>
+  <bdep name="attr" version="2.6.0" release="9.4.or" arch="riscv64" hdrmd5="62844625a8317833876f79b34abc462b" project="openruyi" repository="riscv64"/>
+  <bdep name="audit" version="4.2.1" release="9.4.or" arch="riscv64" hdrmd5="1a1a728f677bc9b7dd01b1b094a59aed" project="openruyi" repository="riscv64"/>
+  <bdep name="authselect" version="1.8.0" release="15.1.or" arch="riscv64" hdrmd5="39abf2731448e1f5aac2e0c06f42c0ad" project="openruyi" repository="riscv64"/>
+  <bdep name="bash" version="5.3.3" release="9.6.or" arch="riscv64" hdrmd5="7a411e7bea4d306abb1856efb4e5e426" project="openruyi" repository="riscv64"/>
+  <bdep name="binutils" version="2.47+git20261210.ff656a7c4936" release="18.2.or" arch="riscv64" hdrmd5="3d41319f26d3ec87bd95d12f6a9efc08" project="openruyi" repository="riscv64"/>
+  <bdep name="bzip2" version="1.0.8" release="3.44.or" arch="riscv64" hdrmd5="caeb4a522ae4d5d17edabc950e3eb4a1" project="openruyi" repository="riscv64"/>
+  <bdep name="coreutils" version="9.11" release="13.13.or" arch="riscv64" hdrmd5="e1c89a120c481f3ddfcd4b19197f028f" project="openruyi" repository="riscv64"/>
+  <bdep name="cpio" version="2.15" release="3.19.or" arch="riscv64" hdrmd5="033af009e779f0bc2b1642e93940ca60" project="openruyi" repository="riscv64"/>
+  <bdep name="cpp" version="16" release="11.4.or" arch="riscv64" hdrmd5="259ddd9a5da1a8825a1c10df92aa503f" project="openruyi" repository="riscv64"/>
+  <bdep name="cpp16" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="b766ce9984372083b3803ccccd13d7dc" project="openruyi" repository="riscv64"/>
+  <bdep name="cracklib" version="2.10.3" release="5.4.or" arch="riscv64" hdrmd5="c63c8394a7476884bbad6023f66c79da" project="openruyi" repository="riscv64"/>
+  <bdep name="dbus" version="1.16.6" release="22.1.or" arch="riscv64" hdrmd5="9b5071a7388d35831c9170790141c566" project="openruyi" repository="riscv64"/>
+  <bdep name="dbus-common" version="1.16.6" release="22.1.or" arch="noarch" hdrmd5="8047a913f56848e95f9f34aa68c41f9b" project="openruyi" repository="riscv64"/>
+  <bdep name="dbus-tools" version="1.16.6" release="22.1.or" arch="riscv64" hdrmd5="0b709fe280a698d3fed1ad1ef4633cc6" project="openruyi" repository="riscv64"/>
+  <bdep name="debugedit" version="5.4" release="9.3.or" arch="riscv64" hdrmd5="6c2199d0e458f2225eeb7582e2ab263f" project="openruyi" repository="riscv64"/>
+  <bdep name="diffutils" version="3.12" release="4.21.or" arch="riscv64" hdrmd5="19cdff6119e1bcc82548d478b3e7616d" project="openruyi" repository="riscv64"/>
+  <bdep name="dwz" version="0.17" release="10.8.or" arch="riscv64" hdrmd5="bdbbd8cac7fd47400fc981beeb206822" project="openruyi" repository="riscv64"/>
+  <bdep name="elfutils" version="0.196" release="18.17.or" arch="riscv64" hdrmd5="6aad3829110245720b4b720f8ed5a208" project="openruyi" repository="riscv64"/>
+  <bdep name="envsubst" version="1.0" release="9.8.or" arch="riscv64" hdrmd5="12c798a2358e837db0152cc12da95df8" project="openruyi" repository="riscv64"/>
+  <bdep name="expat" version="2.11.0" release="16.3.or" arch="riscv64" hdrmd5="f93974162f22553f7062f97c452c554a" project="openruyi" repository="riscv64"/>
+  <bdep name="file" version="5.47" release="6.15.or" arch="riscv64" hdrmd5="515ad6332b352840709fbb1d33c9a53a" project="openruyi" repository="riscv64"/>
+  <bdep name="filesystem" version="3.18" release="16.11.or" arch="riscv64" hdrmd5="5fbfae40d15bab966588d4568b660305" project="openruyi" repository="riscv64"/>
+  <bdep name="findutils" version="4.10.0" release="3.32.or" arch="riscv64" hdrmd5="6f18f50f6a3269deec3e4f8c4ce97ba1" project="openruyi" repository="riscv64"/>
+  <bdep name="gawk" version="5.4.0" release="7.11.or" arch="riscv64" hdrmd5="57167a18683507e91298933c873edc0d" project="openruyi" repository="riscv64"/>
+  <bdep name="gcc" version="16" release="11.4.or" arch="riscv64" hdrmd5="e8b0e8cc5ff21251d6057bc519285038" project="openruyi" repository="riscv64"/>
+  <bdep name="gcc-c++" version="16" release="11.4.or" arch="riscv64" hdrmd5="14cfeba29405979f429c57b2a0ed40ff" project="openruyi" repository="riscv64"/>
+  <bdep name="gcc16" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="f13bcdd087e78c39005dad7f98ef2e9d" project="openruyi" repository="riscv64"/>
+  <bdep name="gcc16-c++" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="b87ef405667838e42b270311cc726750" project="openruyi" repository="riscv64"/>
+  <bdep name="gdbm-libs" version="1.26" release="4.32.or" arch="riscv64" hdrmd5="8712742ed516c4dc3574a12638735109" project="openruyi" repository="riscv64"/>
+  <bdep name="gettext-runtime" version="1.0" release="9.8.or" arch="riscv64" hdrmd5="22ccbe447361c5f363e228da22dc06f5" project="openruyi" repository="riscv64"/>
+  <bdep name="gettext-tools" version="1.0" release="9.8.or" arch="riscv64" hdrmd5="23edceef44add409fd3b84234a6fc0a4" project="openruyi" repository="riscv64"/>
+  <bdep name="glibc" version="2.44+git20261107.c5c6fc6f449d" release="28.2.or" arch="riscv64" hdrmd5="16485bd0aa4848c5b4ef809fecfea630" project="openruyi" repository="riscv64"/>
+  <bdep name="glibc-devel" version="2.44+git20261107.c5c6fc6f449d" release="28.2.or" arch="riscv64" hdrmd5="a5c74859f05eaca8e42a2e7c9029ba4e" project="openruyi" repository="riscv64"/>
+  <bdep name="glibc-locale-base" version="2.44+git20261107.c5c6fc6f449d" release="28.2.or" arch="riscv64" hdrmd5="fac4dc81f0d4ececd3c25130c2090702" project="openruyi" repository="riscv64"/>
+  <bdep name="gmp" version="6.3.0" release="3.41.or" arch="riscv64" hdrmd5="df348461d73a85b2010afae9d869e823" project="openruyi" repository="riscv64"/>
+  <bdep name="gnupg" version="2.5.24" release="17.4.or" arch="riscv64" hdrmd5="016623ede05d6f61e8174471177fb084" project="openruyi" repository="riscv64"/>
+  <bdep name="grep" version="3.12" release="3.24.or" arch="riscv64" hdrmd5="a4f7cf0ea3ad4de6f3a5249d94e140ed" project="openruyi" repository="riscv64"/>
+  <bdep name="gzip" version="1.15" release="6.1.or" arch="riscv64" hdrmd5="a718b1ac41169078a3e6aef96f61bc4b" project="openruyi" repository="riscv64"/>
+  <bdep name="isl" version="0.28" release="7.7.or" arch="riscv64" hdrmd5="62d95ea04f3ba981d35f0d758aa157f4" project="openruyi" repository="riscv64"/>
+  <bdep name="jitterentropy" version="3.6.3" release="3.33.or" arch="riscv64" hdrmd5="a460dfcb0a3319c16d3adb0d7d4c51e9" project="openruyi" repository="riscv64"/>
+  <bdep name="kbd" version="2.9.0" release="8.13.or" arch="riscv64" hdrmd5="ef0c1705e18ddec90dd345eac02c329a" project="openruyi" repository="riscv64"/>
+  <bdep name="libarchive" version="3.8.9" release="9.8.or" arch="riscv64" hdrmd5="fa0cd596f43d34ff37751ffff2f59197" project="openruyi" repository="riscv64"/>
+  <bdep name="libasan" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="37f2046dd88fd457fb19d77562b235da" project="openruyi" repository="riscv64"/>
+  <bdep name="libassuan" version="3.0.2" release="6.4.or" arch="riscv64" hdrmd5="af9a630639eed5a1c9f8c2f806c24317" project="openruyi" repository="riscv64"/>
+  <bdep name="libatomic" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="1babbc896ffbcfe63ada7b666befc08d" project="openruyi" repository="riscv64"/>
+  <bdep name="libblkid" version="2.42.4" release="17.11.or" arch="riscv64" hdrmd5="f274aa2f47e99e19b5e6776998e67ee5" project="openruyi" repository="riscv64"/>
+  <bdep name="libcap" version="2.78" release="9.14.or" arch="riscv64" hdrmd5="1e4a84b9defbcc5722ee0bcf1046cd2b" project="openruyi" repository="riscv64"/>
+  <bdep name="libcap-ng" version="0.8.5" release="4.28.or" arch="riscv64" hdrmd5="8d528a6240e68400d432481972544e04" project="openruyi" repository="riscv64"/>
+  <bdep name="libeconf" version="0.7.8" release="4.54.or" arch="riscv64" hdrmd5="38fffb09d99ca33b5cf9777420198089" project="openruyi" repository="riscv64"/>
+  <bdep name="libelf" version="0.196" release="18.17.or" arch="riscv64" hdrmd5="18136cc99a2d806d4c546689bc29be43" project="openruyi" repository="riscv64"/>
+  <bdep name="libfdisk" version="2.42.4" release="17.11.or" arch="riscv64" hdrmd5="da6fd7ec1808616fd61c011f99e1551e" project="openruyi" repository="riscv64"/>
+  <bdep name="libgcc-s" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="25acc83b5361e6195860950d47dec8be" project="openruyi" repository="riscv64"/>
+  <bdep name="libgcrypt" version="1.12.4" release="5.4.or" arch="riscv64" hdrmd5="1b18b9b055ac4a54d187b2b9aac7adf8" project="openruyi" repository="riscv64"/>
+  <bdep name="libgomp" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="fba7e90a51e91c81cface13d1a6a9a2a" project="openruyi" repository="riscv64"/>
+  <bdep name="libgpg-error" version="1.61" release="6.5.or" arch="riscv64" hdrmd5="e173267bf6d25bcb3984f46176b3d27a" project="openruyi" repository="riscv64"/>
+  <bdep name="libitm" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="5f244a9966535a2dce157ab4a9e52111" project="openruyi" repository="riscv64"/>
+  <bdep name="libksba" version="1.8.1" release="6.4.or" arch="riscv64" hdrmd5="8e461f61f13068d8e66367b8fdc44e0f" project="openruyi" repository="riscv64"/>
+  <bdep name="liblastlog2" version="2.42.4" release="17.11.or" arch="riscv64" hdrmd5="eb4da9ea82c165bc505cd115efd4cbc1" project="openruyi" repository="riscv64"/>
+  <bdep name="liblsan" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="cea2251eba9574c69f5aa244ababc2f8" project="openruyi" repository="riscv64"/>
+  <bdep name="libmount" version="2.42.4" release="17.11.or" arch="riscv64" hdrmd5="26f00ddfac8cb23644b331a91fc2bfd2" project="openruyi" repository="riscv64"/>
+  <bdep name="libpkgconf8" version="3.0.11" release="9.3.or" arch="riscv64" hdrmd5="393684a452cbf2c6cd1f861a795118ad" project="openruyi" repository="riscv64"/>
+  <bdep name="libpwquality" version="1.4.5" release="10.12.or" arch="riscv64" hdrmd5="117c466ac244ef18c403e03c54d1075d" project="openruyi" repository="riscv64"/>
+  <bdep name="libselinux" version="3.10" release="10.1.or" arch="riscv64" hdrmd5="6b8f1b78982b750f9321fc1c1ac35867" project="openruyi" repository="riscv64"/>
+  <bdep name="libsmartcols" version="2.42.4" release="17.11.or" arch="riscv64" hdrmd5="68f67b7e341bfeaa1336c390e7ca71cd" project="openruyi" repository="riscv64"/>
+  <bdep name="libstdc++" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="95000439cd083c0154692ccdd5cae75c" project="openruyi" repository="riscv64"/>
+  <bdep name="libstdc++-devel-gcc16" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="fe1b0818d618a4e056221e62fa2c15c5" project="openruyi" repository="riscv64"/>
+  <bdep name="libtsan" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="e1cd1c31636fd9c75ecbe07b02040dfb" project="openruyi" repository="riscv64"/>
+  <bdep name="libubsan" version="16.2.1+git20261211.245545e1d732" release="18.2.or" arch="riscv64" hdrmd5="4ff2c6e713967831003329c4dae9296a" project="openruyi" repository="riscv64"/>
+  <bdep name="libunistring" version="1.4.2" release="6.11.or" arch="riscv64" hdrmd5="3106ddf9c2b23e355455591c56b7ea2f" project="openruyi" repository="riscv64"/>
+  <bdep name="libuuid" version="2.42.4" release="17.11.or" arch="riscv64" hdrmd5="dba2225a736105b28a065ed5e916b88f" project="openruyi" repository="riscv64"/>
+  <bdep name="libxcrypt" version="4.5.2" release="7.15.or" arch="riscv64" hdrmd5="8c5bd4477e4f87e8327c07983165c6bc" project="openruyi" repository="riscv64"/>
+  <bdep name="libxcrypt-devel" version="4.5.2" release="7.15.or" arch="riscv64" hdrmd5="16bf162dd775a60e8d0638daa6e35943" project="openruyi" repository="riscv64"/>
+  <bdep name="libxml2" version="2.14.5" release="8.18.or" arch="riscv64" hdrmd5="59f87308a2a24f5a18b30b68d7415f35" project="openruyi" repository="riscv64"/>
+  <bdep name="linux-headers" version="7.3.10" release="16.1.or" arch="riscv64" hdrmd5="d0256e82d9a4575f2979429b3aa88187" project="openruyi" repository="riscv64"/>
+  <bdep name="lua" version="5.4.8" release="6.14.or" arch="riscv64" hdrmd5="eb033cc7c6af83cc4be1f7284bb2e8af" project="openruyi" repository="riscv64"/>
+  <bdep name="lz4" version="1.11.1" release="10.1.or" arch="riscv64" hdrmd5="530d66d3d2582bad31af2ffc6eb0ad9a" project="openruyi" repository="riscv64"/>
+  <bdep name="make" version="4.4.1" release="3.38.or" arch="riscv64" hdrmd5="a92ba5a7aaf463e55db25a87b62b7871" project="openruyi" repository="riscv64"/>
+  <bdep name="mpc" version="1.4.1" release="6.15.or" arch="riscv64" hdrmd5="e8d1089329443fcd79188767b009bb2d" project="openruyi" repository="riscv64"/>
+  <bdep name="mpfr" version="4.2.2" release="3.27.or" arch="riscv64" hdrmd5="b61e143310c84c4ef5ee615a988a0945" project="openruyi" repository="riscv64"/>
+  <bdep name="ncurses" version="6.5" release="9.9.or" arch="riscv64" hdrmd5="379dbe6b214994d42860e5d63a6d7a50" project="openruyi" repository="riscv64"/>
+  <bdep name="npth" version="1.8" release="5.3.or" arch="riscv64" hdrmd5="4c2f7596a78623ef4b3709b580231a4c" project="openruyi" repository="riscv64"/>
+  <bdep name="openruyi-authselect-profiles" version="1.8.0" release="15.1.or" arch="noarch" hdrmd5="6e056091a9ccdea24cb3a7e797106718" project="openruyi" repository="riscv64"/>
+  <bdep name="openruyi-release" version="2" release="11.8.or" arch="riscv64" hdrmd5="b73f7694a2441cd5ad8a5f8637bf8aad" project="openruyi" repository="riscv64"/>
+  <bdep name="openssl" version="4.1.0" release="22.16.or" arch="riscv64" hdrmd5="80076da7b30dc3962351b3eeb3ec3fa8" project="openruyi" repository="riscv64"/>
+  <bdep name="pam" version="1.7.4" release="13.1.or" arch="riscv64" hdrmd5="a2c89eb6311077abee318fe303b5eb59" project="openruyi" repository="riscv64"/>
+  <bdep name="patch" version="2.8.1" release="5.5.or" arch="riscv64" hdrmd5="9acc994c2adf1486356181651f926627" project="openruyi" repository="riscv64"/>
+  <bdep name="pcre2" version="10.49" release="15.16.or" arch="riscv64" hdrmd5="69531e348d9b25c43a5aed81a1cb6b8b" project="openruyi" repository="riscv64"/>
+  <bdep name="pinentry" version="1.3.2" release="5.12.or" arch="riscv64" hdrmd5="9435d96ecfd8c4fafe2801104bbcb471" project="openruyi" repository="riscv64"/>
+  <bdep name="pkgconf" version="3.0.11" release="9.3.or" arch="riscv64" hdrmd5="69906a79f90c278da21ebd5c8657e20b" project="openruyi" repository="riscv64"/>
+  <bdep name="pkgconf-m4" version="3.0.11" release="9.3.or" arch="noarch" hdrmd5="d7a9a76699dd74d09dc8367b116342fd" project="openruyi" repository="riscv64"/>
+  <bdep name="pkgconf-pkg-config" version="3.0.11" release="9.3.or" arch="riscv64" hdrmd5="7e0b4108d5f32cace0bd4de5198fcb05" project="openruyi" repository="riscv64"/>
+  <bdep name="popt" version="1.19" release="5.4.or" arch="riscv64" hdrmd5="46fe95f4e2d5be84074ce41cec36fff6" project="openruyi" repository="riscv64"/>
+  <bdep name="readline" version="8.3" release="5.12.or" arch="riscv64" hdrmd5="0815c373725f0432b1e1cf7c9c988961" project="openruyi" repository="riscv64"/>
+  <bdep name="rpm" version="6.1.0" release="26.2.or" arch="riscv64" hdrmd5="f45e9c7d8005e1b4ebdc9baa09f70cc4" project="openruyi" repository="riscv64"/>
+  <bdep name="rpm-build" version="6.1.0" release="26.2.or" arch="riscv64" hdrmd5="a345c16f8c100d1a6a70075cf7a2cd89" project="openruyi" repository="riscv64"/>
+  <bdep name="rpm-config-openruyi" version="20251216" release="49.1.or" arch="noarch" hdrmd5="1501410e15e68dafb6f37b9132e79601" project="openruyi" repository="riscv64"/>
+  <bdep name="sed" version="4.9" release="3.29.or" arch="riscv64" hdrmd5="7e728862291d455b3fd54c4338b30dde" project="openruyi" repository="riscv64"/>
+  <bdep name="setup" version="2.15" release="11.26.or" arch="noarch" hdrmd5="e330dfb27b35929b689fc1b374b0d650" project="openruyi" repository="riscv64"/>
+  <bdep name="sqlite" version="3.54.1" release="11.5.or" arch="riscv64" hdrmd5="1cf54bac00d529cd678207d8608f2427" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd" version="262.2" release="31.1.or" arch="riscv64" hdrmd5="50142366e8655a7ef5a382d7eae7d853" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-libs" version="262.2" release="31.1.or" arch="riscv64" hdrmd5="5e5a06bcb65558ddea5bd535f85438dc" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-pam" version="262.2" release="31.1.or" arch="riscv64" hdrmd5="d1f614d76b5462f6a47d69c832d7965f" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-rpm-macros" version="262.2" release="31.1.or" arch="noarch" hdrmd5="e0f2e4ba21e269b9458fb4d2812e6b4a" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-shared" version="262.2" release="31.1.or" arch="riscv64" hdrmd5="e00a98b0d82ef9c634fd844e2aed1b3f" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-sysusers" version="262.2" release="31.1.or" arch="riscv64" hdrmd5="0497cf199507b0afc8b1bf3e94be1f3e" project="openruyi" repository="riscv64"/>
+  <bdep name="systemd-udev" version="262.2" release="31.1.or" arch="riscv64" hdrmd5="4410e63cb92b292671ab1885a24c323e" project="openruyi" repository="riscv64"/>
+  <bdep name="tar" version="1.35" release="4.37.or" arch="riscv64" hdrmd5="94e25469720c057892ae5a9cf58262f2" project="openruyi" repository="riscv64"/>
+  <bdep name="update-alternatives" version="1.33" release="12.12.or" arch="riscv64" hdrmd5="a6d3d31bd4acf2c5f03e73756c694ea5" project="openruyi" repository="riscv64"/>
+  <bdep name="util-linux" version="2.42.4" release="17.11.or" arch="riscv64" hdrmd5="839983afb51686c6f89b9d57996e1261" project="openruyi" repository="riscv64"/>
+  <bdep name="which" version="2.23" release="3.24.or" arch="riscv64" hdrmd5="581474afe9c20b4cc5afdd0f42d5df9b" project="openruyi" repository="riscv64"/>
+  <bdep name="xz" version="5.8.4" release="7.5.or" arch="riscv64" hdrmd5="7a2da889d7dcd33dc52fe87f3db0693c" project="openruyi" repository="riscv64"/>
+  <bdep name="zlib-ng-compat" version="2.3.3" release="12.1.or" arch="riscv64" hdrmd5="9240871c62f4a2bde9f1221a8a425fd4" project="openruyi" repository="riscv64"/>
+  <bdep name="zstd" version="1.6.0" release="7.1.or" arch="riscv64" hdrmd5="45dc6177732ad53800ceba1d87bf6529" project="openruyi" repository="riscv64"/>
+  <bdep name="linux-obs-build" version="0.0.1" release="3.10.or" arch="riscv64" hdrmd5="3754b4f603db651b3713d71feb7aa8a6" project="openruyi" repository="riscv64"/>
+  <bdep name="perl" version="5.42.0" release="7.40.or" arch="riscv64" hdrmd5="f732e65f32602b3cde205a40f9fde65a" project="openruyi" repository="riscv64"/>
+  <bdep name="perl-rpm-packaging" version="1.2" release="2.25.or" arch="noarch" hdrmd5="f104cec5b28d0d83d8dfbec2c56fb357" project="openruyi" repository="riscv64"/>
+  <bdep name="build-compare" version="20261202T103439.23dc6c9" release="0" arch="noarch" hdrmd5="968581b67b4a1227df0b2f49a8477f04" project="openruyi" repository="riscv64"/>
+  <bdep name="glibc-gconv-modules-extra" version="2.44+git20261107.c5c6fc6f449d" release="28.2.or" arch="riscv64" hdrmd5="e68ef8d202e626603c8dff5385cc4cf6" project="openruyi" repository="riscv64"/>
+  <bdep name="bindgen" version="0.72.1" release="2.18.or" arch="riscv64" hdrmd5="e9e8654c4a7c23c3cab3edca019a3eda" project="openruyi" repository="riscv64"/>
+  <bdep name="bison" version="3.8.2" release="4.54.or" arch="riscv64" hdrmd5="4edb1d17e7fd24e4d3354748add472c6" project="openruyi" repository="riscv64"/>
+  <bdep name="ca-certificates" version="20251015" release="3.36.or" arch="riscv64" hdrmd5="2660e996dfbf5fbd8fb780d06ac50f54" project="openruyi" repository="riscv64"/>
+  <bdep name="ca-certificates-mozilla" version="2.92" release="6.6.or" arch="riscv64" hdrmd5="6e348f1766a0bee504e43b7cc0b7663a" project="openruyi" repository="riscv64"/>
+  <bdep name="cbindgen" version="0.29.4" release="9.9.or" arch="riscv64" hdrmd5="cfe13d287cf896119e06b676f7ef6a07" project="openruyi" repository="riscv64"/>
+  <bdep name="clang" version="23" release="26.2.or" arch="riscv64" hdrmd5="b1d741f208eb78b55398ce3a5ac97ed0" project="openruyi" repository="riscv64"/>
+  <bdep name="clang-rpm-macros" version="23" release="26.2.or" arch="noarch" hdrmd5="54c7a4e5b16bfadf44bca859b596e951" project="openruyi" repository="riscv64"/>
+  <bdep name="clang23" version="23.1.7" release="14.1.or" arch="riscv64" hdrmd5="19dccefe0b55197ec7182ada7a940fed" project="openruyi" repository="riscv64"/>
+  <bdep name="clang23-devel" version="23.1.7" release="14.1.or" arch="riscv64" hdrmd5="c2fa69c31106eadf63b9f8e025ad1ae9" project="openruyi" repository="riscv64"/>
+  <bdep name="clang23-libs" version="23.1.7" release="14.1.or" arch="riscv64" hdrmd5="8bd4d02059e0c82146096311284535ee" project="openruyi" repository="riscv64"/>
+  <bdep name="clang23-tools-extra" version="23.1.7" release="14.1.or" arch="riscv64" hdrmd5="c202c27896658ce7ec5ce3d1034a443c" project="openruyi" repository="riscv64"/>
+  <bdep name="cmake-filesystem" version="4.4.5" release="19.5.or" arch="riscv64" hdrmd5="136449d3e91973b3bd9e5db226a9ad8e" project="openruyi" repository="riscv64"/>
+  <bdep name="curl" version="8.23.0" release="14.4.or" arch="riscv64" hdrmd5="fa5a0f492b60eb0341a62d6f87543fea" project="openruyi" repository="riscv64"/>
+  <bdep name="expat-devel" version="2.11.0" release="16.3.or" arch="riscv64" hdrmd5="b2d668262f42b9bd94d733ab1132c491" project="openruyi" repository="riscv64"/>
+  <bdep name="flex" version="2.6.4" release="7.22.or" arch="riscv64" hdrmd5="a197bc7a5e89f667be7f0f7eb8cebc11" project="openruyi" repository="riscv64"/>
+  <bdep name="glslang" version="1.4.357.0" release="5.6.or" arch="riscv64" hdrmd5="16a6d1c096f86579e7c9605fb39d76f2" project="openruyi" repository="riscv64"/>
+  <bdep name="gnutls-libs" version="3.8.13" release="11.19.or" arch="riscv64" hdrmd5="cc8375a3ba99af9606652fa5eb1c8bdc" project="openruyi" repository="riscv64"/>
+  <bdep name="hwdata" version="0.413" release="11.1.or" arch="noarch" hdrmd5="d4d0fecd2a9b92ef8c72069ba4a3be5d" project="openruyi" repository="riscv64"/>
+  <bdep name="libX11" version="1.8.13" release="9.10.or" arch="riscv64" hdrmd5="bec02898337516c02150764e080da0f5" project="openruyi" repository="riscv64"/>
+  <bdep name="libX11-devel" version="1.8.13" release="9.10.or" arch="riscv64" hdrmd5="8b0606568a262e15efb87b017fc53c0e" project="openruyi" repository="riscv64"/>
+  <bdep name="libXau" version="1.0.12" release="8.6.or" arch="riscv64" hdrmd5="74f8063d8a811f42de92875bd174d44e" project="openruyi" repository="riscv64"/>
+  <bdep name="libXau-devel" version="1.0.12" release="8.6.or" arch="riscv64" hdrmd5="75a551f4ed73910dbbde6ed1630a3af8" project="openruyi" repository="riscv64"/>
+  <bdep name="libXext" version="1.3.7" release="7.13.or" arch="riscv64" hdrmd5="5eedd25b94b953e0a2607d20f280ded6" project="openruyi" repository="riscv64"/>
+  <bdep name="libXext-devel" version="1.3.7" release="7.13.or" arch="riscv64" hdrmd5="d76ea850c84b503e70a2d003e7282998" project="openruyi" repository="riscv64"/>
+  <bdep name="libXfixes" version="6.0.2" release="8.4.or" arch="riscv64" hdrmd5="71e58ee614f2160bb949d8ca983707a8" project="openruyi" repository="riscv64"/>
+  <bdep name="libXrandr" version="1.5.4" release="3.24.or" arch="riscv64" hdrmd5="9cac72313aa4eb1c4aefda87f3e5ae53" project="openruyi" repository="riscv64"/>
+  <bdep name="libXrandr-devel" version="1.5.4" release="3.24.or" arch="riscv64" hdrmd5="ab021017a5c13bb080be6688860f5263" project="openruyi" repository="riscv64"/>
+  <bdep name="libXrender" version="0.9.12" release="8.6.or" arch="riscv64" hdrmd5="e65cc2de670d6ccc69072cbe5344300a" project="openruyi" repository="riscv64"/>
+  <bdep name="libXrender-devel" version="0.9.12" release="8.6.or" arch="riscv64" hdrmd5="f3929d38c8c1a9ddf10390b36539c0ba" project="openruyi" repository="riscv64"/>
+  <bdep name="libXxf86vm" version="1.1.6" release="7.12.or" arch="riscv64" hdrmd5="114b9ed32946ab9c7e3c3f41bd06426b" project="openruyi" repository="riscv64"/>
+  <bdep name="libXxf86vm-devel" version="1.1.6" release="7.12.or" arch="riscv64" hdrmd5="3b3621833602daf53d6f13edf90657d1" project="openruyi" repository="riscv64"/>
+  <bdep name="libclc" version="21.1.7" release="4.9.or" arch="noarch" hdrmd5="da36daeed24581439e3215eeede22d4a" project="openruyi" repository="riscv64"/>
+  <bdep name="libdisplay-info" version="0.2.0" release="4.34.or" arch="riscv64" hdrmd5="4b89112a9ef2b98849ba77279380f188" project="openruyi" repository="riscv64"/>
+  <bdep name="libdisplay-info-devel" version="0.2.0" release="4.34.or" arch="riscv64" hdrmd5="a8c8c0ebbed78b385da5d6d1c4244b08" project="openruyi" repository="riscv64"/>
+  <bdep name="libdrm" version="2.4.134" release="12.3.or" arch="riscv64" hdrmd5="d6943d2a2a13ecfe364c2a899eabab11" project="openruyi" repository="riscv64"/>
+  <bdep name="libdrm-devel" version="2.4.134" release="12.3.or" arch="riscv64" hdrmd5="6163d66e160229f22e8cd3f459dbb5ac" project="openruyi" repository="riscv64"/>
+  <bdep name="libedit" version="20250104.3.1" release="4.28.or" arch="riscv64" hdrmd5="d32fbbbdd3056627a3104619ab82b736" project="openruyi" repository="riscv64"/>
+  <bdep name="libedit-devel" version="20250104.3.1" release="4.28.or" arch="riscv64" hdrmd5="fb6e36df29bcd8bf8f4956ffa6512572" project="openruyi" repository="riscv64"/>
+  <bdep name="libelf-devel" version="0.196" release="18.17.or" arch="riscv64" hdrmd5="f9e95e09ab3355b9778cbbba8aaeeb3c" project="openruyi" repository="riscv64"/>
+  <bdep name="libffi" version="3.8.3" release="10.1.or" arch="riscv64" hdrmd5="ff02ea8ef180800c514449a0eaa75e6b" project="openruyi" repository="riscv64"/>
+  <bdep name="libffi-devel" version="3.8.3" release="10.1.or" arch="riscv64" hdrmd5="507d64be5783170f1ff88553f03f27cb" project="openruyi" repository="riscv64"/>
+  <bdep name="libgit2" version="1.9.7" release="8.3.or" arch="riscv64" hdrmd5="eba751610729aa6e2d74f3897309e437" project="openruyi" repository="riscv64"/>
+  <bdep name="libglvnd" version="1.7.0" release="9.3.or" arch="riscv64" hdrmd5="b79ddf6e1f322c516506ac493b6b52c6" project="openruyi" repository="riscv64"/>
+  <bdep name="libglvnd-core-devel" version="1.7.0" release="9.3.or" arch="riscv64" hdrmd5="8936a2e24a18bc78ed303381e413da12" project="openruyi" repository="riscv64"/>
+  <bdep name="libidn2" version="2.3.8" release="6.8.or" arch="riscv64" hdrmd5="108a8372e5971066bc6d4e57eae2dc97" project="openruyi" repository="riscv64"/>
+  <bdep name="libpciaccess" version="0.18" release="5.34.or" arch="riscv64" hdrmd5="6faca700ff04149145207cd343f4a3aa" project="openruyi" repository="riscv64"/>
+  <bdep name="libpciaccess-devel" version="0.18" release="5.34.or" arch="riscv64" hdrmd5="65951495f6824d2bb608e921e811d7cb" project="openruyi" repository="riscv64"/>
+  <bdep name="libpng" version="1.6.59" release="12.2.or" arch="riscv64" hdrmd5="fad8e81e2f1420389c7ff23678ad50ab" project="openruyi" repository="riscv64"/>
+  <bdep name="libpng-devel" version="1.6.59" release="12.2.or" arch="riscv64" hdrmd5="46fd814b5b0231b12a48e65cfc4e6241" project="openruyi" repository="riscv64"/>
+  <bdep name="libpsl" version="0.23.3" release="6.1.or" arch="riscv64" hdrmd5="1111078d03cf01110e40d75247612358" project="openruyi" repository="riscv64"/>
+  <bdep name="libssh2" version="1.11.1" release="6.5.or" arch="riscv64" hdrmd5="a7ea30c5a4169b6f4ae6dd3bbb5f336f" project="openruyi" repository="riscv64"/>
+  <bdep name="libstdc++-devel" version="16" release="11.4.or" arch="riscv64" hdrmd5="e37e27d1138f735761cc36c5906702c2" project="openruyi" repository="riscv64"/>
+  <bdep name="libtasn1" version="4.21.0" release="6.14.or" arch="riscv64" hdrmd5="23568e72988f58ff5a87a3d7e9d33781" project="openruyi" repository="riscv64"/>
+  <bdep name="libunwind" version="1.8.3" release="11.4.or" arch="riscv64" hdrmd5="7b0a269d4405977939d71d08a17c396f" project="openruyi" repository="riscv64"/>
+  <bdep name="libunwind-devel" version="1.8.3" release="11.4.or" arch="riscv64" hdrmd5="a290081cf3e634c200a48b3163d315f4" project="openruyi" repository="riscv64"/>
+  <bdep name="libva" version="2.23.0" release="7.16.or" arch="riscv64" hdrmd5="5bf39f86a5089b38f2e8e305e550dce7" project="openruyi" repository="riscv64"/>
+  <bdep name="libva-devel" version="2.23.0" release="7.16.or" arch="riscv64" hdrmd5="ead3806d4ec21ca4934c577a0b4372ee" project="openruyi" repository="riscv64"/>
+  <bdep name="libxcb" version="1.17.0" release="6.14.or" arch="riscv64" hdrmd5="dc6ec4b615850fdf62681dd1957ef83b" project="openruyi" repository="riscv64"/>
+  <bdep name="libxcb-devel" version="1.17.0" release="6.14.or" arch="riscv64" hdrmd5="62e6279be4fd58528545a082671efb4e" project="openruyi" repository="riscv64"/>
+  <bdep name="libxshmfence" version="1.3.3" release="9.4.or" arch="riscv64" hdrmd5="90817db36580213db2fd512025f81e18" project="openruyi" repository="riscv64"/>
+  <bdep name="libxshmfence-devel" version="1.3.3" release="9.4.or" arch="riscv64" hdrmd5="cfb049a0f10ef5daa775a82d3453c32d" project="openruyi" repository="riscv64"/>
+  <bdep name="libyaml" version="0.2.5" release="6.3.or" arch="riscv64" hdrmd5="7af40380d6bf0269fa2463cd66b4524d" project="openruyi" repository="riscv64"/>
+  <bdep name="llhttp" version="9.4.1" release="8.11.or" arch="riscv64" hdrmd5="d4fa3018f9ccbdee54be9154d27a853b" project="openruyi" repository="riscv64"/>
+  <bdep name="llvm23" version="23.1.7" release="14.1.or" arch="riscv64" hdrmd5="10e4c7dedf839e4b7e665f269e9e580a" project="openruyi" repository="riscv64"/>
+  <bdep name="llvm23-devel" version="23.1.7" release="14.1.or" arch="riscv64" hdrmd5="da93a9fccee5528fc05bdeea08698c4a" project="openruyi" repository="riscv64"/>
+  <bdep name="llvm23-libs" version="23.1.7" release="14.1.or" arch="riscv64" hdrmd5="db8928cc7f557a5b1c7f6b53db6ab7be" project="openruyi" repository="riscv64"/>
+  <bdep name="llvm23-static" version="23.1.7" release="14.1.or" arch="riscv64" hdrmd5="e61faa1ca9087c35c308297f15ffa38e" project="openruyi" repository="riscv64"/>
+  <bdep name="lm_sensors-devel" version="3.6.0" release="5.43.or" arch="riscv64" hdrmd5="5c3382e958f0c5eeb7a4cac4c1f70af9" project="openruyi" repository="riscv64"/>
+  <bdep name="lm_sensors-libs" version="3.6.0" release="5.43.or" arch="riscv64" hdrmd5="011aeeb92aa0c45a010f7ff7654f0e6f" project="openruyi" repository="riscv64"/>
+  <bdep name="m4" version="1.4.21" release="10.8.or" arch="riscv64" hdrmd5="ea2eb2cd8fa6345f7875c47f13b568e4" project="openruyi" repository="riscv64"/>
+  <bdep name="meson" version="1.12.1" release="9.5.or" arch="noarch" hdrmd5="6dd47c5654fbb7e906939f19aacdb003" project="openruyi" repository="riscv64"/>
+  <bdep name="mpdecimal" version="4.0.1" release="5.4.or" arch="riscv64" hdrmd5="333d0ce9d1cd177acbb806cd238f8bcc" project="openruyi" repository="riscv64"/>
+  <bdep name="nettle" version="3.10.2" release="3.29.or" arch="riscv64" hdrmd5="e3a98576748c9920332de58c54c95289" project="openruyi" repository="riscv64"/>
+  <bdep name="nghttp2" version="1.69.0" release="8.15.or" arch="riscv64" hdrmd5="be8dbf79907ab20b198473eb7a565e55" project="openruyi" repository="riscv64"/>
+  <bdep name="ninja" version="1.13.2" release="9.16.or" arch="riscv64" hdrmd5="d9a630a781f78dac7d38deac432c723e" project="openruyi" repository="riscv64"/>
+  <bdep name="p11-kit" version="0.26.5" release="10.10.or" arch="riscv64" hdrmd5="56ccf1d50f59f278a41c797a97f9186f" project="openruyi" repository="riscv64"/>
+  <bdep name="publicsuffix-list" version="20261217" release="8.1.or" arch="noarch" hdrmd5="5cfaa324bb83706a071e6dc427e8c5f4" project="openruyi" repository="riscv64"/>
+  <bdep name="pyproject-rpm-macros" version="1.18.3" release="2.47.or" arch="noarch" hdrmd5="e77c9b3d21f64a8b43dcb9b8c531abeb" project="openruyi" repository="riscv64"/>
+  <bdep name="python-chameleon" version="4.6.0" release="1.18.or" arch="noarch" hdrmd5="47e78ec9c8d4a96ca05329cc8498d5c6" project="openruyi" repository="riscv64"/>
+  <bdep name="python-click" version="8.5.1" release="7.3.or" arch="noarch" hdrmd5="59b5ddd1f2724b3d4de1a6c5142772cd" project="openruyi" repository="riscv64"/>
+  <bdep name="python-lingua" version="4.16.2" release="1.17.or" arch="noarch" hdrmd5="79bd843df2d05420e68574e2224deda2" project="openruyi" repository="riscv64"/>
+  <bdep name="python-mako" version="1.3.12" release="7.18.or" arch="noarch" hdrmd5="0c53a7eaf533607c7300dffa6db29180" project="openruyi" repository="riscv64"/>
+  <bdep name="python-markupsafe" version="3.0.2" release="5.31.or" arch="riscv64" hdrmd5="fcddc55da4f321af460d56a4066acbac" project="openruyi" repository="riscv64"/>
+  <bdep name="python-packaging" version="26.4" release="7.2.or" arch="noarch" hdrmd5="c39d62ba675afa5ef0c7e9bd58936a58" project="openruyi" repository="riscv64"/>
+  <bdep name="python-pip-wheel" version="26.2.2" release="13.3.or" arch="noarch" hdrmd5="bd7640f593149430c01f60d3c993c93d" project="openruyi" repository="riscv64"/>
+  <bdep name="python-polib" version="1.2.0" release="1.17.or" arch="noarch" hdrmd5="bf193b4c962774c3eefb5a1ab158602b" project="openruyi" repository="riscv64"/>
+  <bdep name="python-pycparser" version="3.0" release="5.17.or" arch="noarch" hdrmd5="ef2809c9981fbb1147f29d5561a97716" project="openruyi" repository="riscv64"/>
+  <bdep name="python-pyyaml" version="6.0.3" release="3.14.or" arch="riscv64" hdrmd5="99c6b8fec5664f4691bcde17a6686294" project="openruyi" repository="riscv64"/>
+  <bdep name="python-rpm-macros" version="3.15" release="6.1.or" arch="noarch" hdrmd5="2433279a22c3db337b045e64ea4e3856" project="openruyi" repository="riscv64"/>
+  <bdep name="python-setuptools" version="83.0.0" release="13.2.or" arch="noarch" hdrmd5="f3268c2e1c7188e81edabfa8d733a9f3" project="openruyi" repository="riscv64"/>
+  <bdep name="python-six" version="1.17.0" release="4.18.or" arch="noarch" hdrmd5="f329dc260160e604a19e554413b80e45" project="openruyi" repository="riscv64"/>
+  <bdep name="python-srpm-macros" version="3.15" release="6.1.or" arch="noarch" hdrmd5="fe9cc7686798ef220ef72424050bc6fa" project="openruyi" repository="riscv64"/>
+  <bdep name="python3" version="3.15.2" release="20.1.or" arch="riscv64" hdrmd5="22a6cbf8ef61558fc74e1b8c461f689d" project="openruyi" repository="riscv64"/>
+  <bdep name="python3-devel" version="3.15.2" release="20.1.or" arch="riscv64" hdrmd5="7c55350d9323c17509c402555234af44" project="openruyi" repository="riscv64"/>
+  <bdep name="python3-libs" version="3.15.2" release="20.1.or" arch="riscv64" hdrmd5="621651bd9f97a99fe796e998d047288f" project="openruyi" repository="riscv64"/>
+  <bdep name="python3-rpm-generators" version="14" release="6.5.or" arch="noarch" hdrmd5="43bf2c4c33711f3926206be723bbe742" project="openruyi" repository="riscv64"/>
+  <bdep name="python3-rpm-macros" version="3.15" release="6.1.or" arch="noarch" hdrmd5="9163376265b8e6103b884920f2bed361" project="openruyi" repository="riscv64"/>
+  <bdep name="rust" version="1.99.1" release="17.4.or" arch="riscv64" hdrmd5="30bfcc3fd12ba59c1b63400ae560d93f" project="openruyi" repository="riscv64"/>
+  <bdep name="rust-paste-1" version="1.0.15" release="2.8.or" arch="noarch" hdrmd5="560f5d76062251f45fad2107b2fc2152" project="openruyi" repository="riscv64"/>
+  <bdep name="rust-proc-macro2-1" version="1.0.107" release="4.2.or" arch="noarch" hdrmd5="09b51d1cfa76977bcc28220e74c43406" project="openruyi" repository="riscv64"/>
+  <bdep name="rust-quote-1" version="1.0.47" release="4.2.or" arch="noarch" hdrmd5="100fbfae0740049662366634f7ff7978" project="openruyi" repository="riscv64"/>
+  <bdep name="rust-rustc-hash-2" version="2.1.3" release="4.1.or" arch="noarch" hdrmd5="cfa03d80d6d51a5f8c5cfcf06769e5e1" project="openruyi" repository="riscv64"/>
+  <bdep name="rust-syn-2" version="2.0.119" release="4.2.or" arch="noarch" hdrmd5="cd6221dad4103e4afe8472e5c394c0c7" project="openruyi" repository="riscv64"/>
+  <bdep name="rust-unicode-ident-1" version="1.0.24" release="2.8.or" arch="noarch" hdrmd5="bcc504bca4a9f2dd14034c19435bd894" project="openruyi" repository="riscv64"/>
+  <bdep name="spirv-headers-devel" version="1.4.357.0" release="8.4.or" arch="riscv64" hdrmd5="d1589e28111ad28e04a6a7fedcd0b2c9" project="openruyi" repository="riscv64"/>
+  <bdep name="spirv-llvm-translator" version="23.1.2" release="10.1.or" arch="riscv64" hdrmd5="5bc9e9d3b5d62f5a5fdd1a263023fe52" project="openruyi" repository="riscv64"/>
+  <bdep name="spirv-llvm-translator-devel" version="23.1.2" release="10.1.or" arch="riscv64" hdrmd5="601341f69558963ee1a9e0aefc5dc633" project="openruyi" repository="riscv64"/>
+  <bdep name="spirv-tools" version="1.4.357.0" release="8.7.or" arch="riscv64" hdrmd5="77bdc8c4ba303def15d0f544c6cf6e41" project="openruyi" repository="riscv64"/>
+  <bdep name="spirv-tools-devel" version="1.4.357.0" release="8.7.or" arch="riscv64" hdrmd5="bcc63f259ff33bf1e517d39ba7bae162" project="openruyi" repository="riscv64"/>
+  <bdep name="tzdata" version="2026f" release="10.4.or" arch="riscv64" hdrmd5="3fbea69e2a015d2762f9332416ede535" project="openruyi" repository="riscv64"/>
+  <bdep name="unzip" version="6.0" release="3.28.or" arch="riscv64" hdrmd5="4b4cac1d5bfc518c403ef09967c9dffa" project="openruyi" repository="riscv64"/>
+  <bdep name="venus-protocol" version="1.1.3" release="2.2.or" arch="noarch" hdrmd5="f35ae2f90ad73f370d11a63e04f04cd4" project="openruyi" repository="riscv64"/>
+  <bdep name="vulkan-headers" version="1.4.357.0" release="5.4.or" arch="riscv64" hdrmd5="5d5634f14e973552cc4760fc45765809" project="openruyi" repository="riscv64"/>
+  <bdep name="vulkan-loader" version="1.4.357.0" release="6.4.or" arch="riscv64" hdrmd5="8dcf02fa909b55873a6a9fd06e540191" project="openruyi" repository="riscv64"/>
+  <bdep name="vulkan-loader-devel" version="1.4.357.0" release="6.4.or" arch="riscv64" hdrmd5="2e94f22d9b31335a360e3dd880d09722" project="openruyi" repository="riscv64"/>
+  <bdep name="wayland" version="1.26.0" release="10.4.or" arch="riscv64" hdrmd5="a6684b9edd9c059046d6faa5eb2dbeab" project="openruyi" repository="riscv64"/>
+  <bdep name="wayland-devel" version="1.26.0" release="10.4.or" arch="riscv64" hdrmd5="032fc22fb4bd47df602c6fe02b310015" project="openruyi" repository="riscv64"/>
+  <bdep name="wayland-egl" version="1.26.0" release="10.4.or" arch="riscv64" hdrmd5="f72f68f325df6775a711c2a164a8a3aa" project="openruyi" repository="riscv64"/>
+  <bdep name="wayland-protocols" version="1.50" release="7.3.or" arch="riscv64" hdrmd5="37e188326d5cd63ae27a2ded6b86ae88" project="openruyi" repository="riscv64"/>
+  <bdep name="xcb-util-keysyms" version="0.4.1" release="8.19.or" arch="riscv64" hdrmd5="74a6ac0c1e1b1345d5cd0303d5ccc11f" project="openruyi" repository="riscv64"/>
+  <bdep name="xcb-util-keysyms-devel" version="0.4.1" release="8.19.or" arch="riscv64" hdrmd5="07d906d2e7754c040e684b3b7edf6ba6" project="openruyi" repository="riscv64"/>
+  <bdep name="xorgproto" version="2025.1" release="7.5.or" arch="noarch" hdrmd5="361c3c128da8b6bd55c897f62f9c955e" project="openruyi" repository="riscv64"/>
+  <bdep name="zlib-ng-compat-devel" version="2.3.3" release="12.1.or" arch="riscv64" hdrmd5="32ab00ee6e9cbcc8d8704a9fea19d91c" project="openruyi" repository="riscv64"/>
+  <bdep name="zstd-devel" version="1.6.0" release="7.1.or" arch="riscv64" hdrmd5="f22df055dff4bb596d99ce03080bd89e" project="openruyi" repository="riscv64"/>
+</buildinfo>

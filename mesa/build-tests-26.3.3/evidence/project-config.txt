@@ -1,0 +1,19 @@
+# Keep ON and OFF artifacts distinguishable by their release suffix.
+Macros:
+%bcond_override_default_tests 0
+%dist .nor.it20261201off
+:Macros
+
+%if "%_repository" == "x86_64-tests-on" || "%_repository" == "riscv64-tests-on"
+Macros:
+%bcond_override_default_tests 1
+%dist .nor.it20261201on
+:Macros
+%endif
+
+# Preserve the target worker requirements of the upstream riscv64 repository.
+%if "%_repository" == "riscv64-tests-on"
+Constraint:
+Constraint: hostlabel RVA23
+Constraint: hostlabel NATIVE
+%endif

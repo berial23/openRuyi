@@ -1,0 +1,38 @@
+[  971s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.1GSHMY
+[  971s] + export LLVM_CONFIG=/usr/bin/llvm-config-23
+[  971s] + LLVM_CONFIG=/usr/bin/llvm-config-23
+[  971s] + set +x
+[  971s] + umask 022
+[  971s] + cd /home/abuild/rpmbuild/BUILD/mesa-26.3.3-build
+[  971s] + cd mesa-26.3.3
+[  971s] + /usr/bin/meson test -C x86_64-openruyi-linux -j4 --print-errorlogs
+[  972s] ninja: Entering directory `/home/abuild/rpmbuild/BUILD/mesa-26.3.3-build/mesa-26.3.3/x86_64-openruyi-linux'
+[  972s] ninja: no work to do.
+[  972s]  1/20 mesa:etnaviv_isa_disasm                               OK              0.02s
+[  972s]  2/20 intel - mesa:genxml sort gen45.xml                    OK              0.32s
+[  972s]  3/20 intel - mesa:genxml sort gen40.xml                    OK              0.35s
+[  972s]  4/20 intel - mesa:genxml sort gen50.xml                    OK              0.36s
+[  972s]  5/20 intel - mesa:genxml sort gen60.xml                    OK              0.39s
+[  973s]  6/20 intel - mesa:genxml sort gen70.xml                    OK              0.39s
+[  973s]  7/20 intel - mesa:genxml sort gen75.xml                    OK              0.38s
+[  973s]  8/20 intel - mesa:genxml sort gen80.xml                    OK              0.39s
+[  973s]  9/20 intel - mesa:genxml sort gen90.xml                    OK              0.40s
+[  973s] 10/20 intel - mesa:genxml sort gen120.xml                   OK              0.37s
+[  973s] 11/20 intel - mesa:genxml sort gen110.xml                   OK              0.40s
+[  973s] 12/20 intel - mesa:genxml sort gen125.xml                   OK              0.39s
+[  973s] 13/20 intel - mesa:genxml sort xe2.xml                      OK              0.36s
+[  973s] 14/20 intel - mesa:genxml sort xe3.xml                      OK              0.35s
+[  973s] 15/20 intel - mesa:genxml sort xe3p.xml                     OK              0.35s
+[  973s] 16/20 intel - mesa:genxml sort gen125_rt.xml                OK              0.34s
+[  973s] 17/20 intel - mesa:genxml sort xe2_rt.xml                   OK              0.33s
+[  974s] 18/20 intel - mesa:genxml sort ../decoder/tests/gentest.xml OK              0.23s
+[  974s] 19/20 intel - mesa:genxml sort xe3_rt.xml                   OK              0.33s
+[  974s] 20/20 intel - mesa:genxml sort xe3p_rt.xml                  OK              0.33s
+[  974s] 
+[  974s] Ok:                20  
+[  974s] Fail:              0   
+[  974s] 
+[  974s] Full log written to /home/abuild/rpmbuild/BUILD/mesa-26.3.3-build/mesa-26.3.3/x86_64-openruyi-linux/meson-logs/testlog.txt
+[  974s] + RPM_EC=0
+[  974s] ++ jobs -p
+[  974s] + exit 0
