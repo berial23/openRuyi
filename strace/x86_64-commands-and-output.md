@@ -1,124 +1,36 @@
-# strace 6.19 · x86_64
+# strace · x86_64
 
-[Package](README.md) · [Scripts and logs](appendix.md) · [OBS](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/strace)
-
-Compare decoded system calls, options and diagnostics with the installed test expectations.
-
-Test environment · openRuyi Creek container on a Fedora 44 VMware VM. OBS RPMs with openRuyi Base dependencies.
-
-| Tests | Build | Install | Conditional files | Smoke | Installed tests |
-|---|---|---|---|---|---|
-| [OFF](#x86_64-off) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/strace/_log?nostream=1) | PASS | absent | PASS | No conditional tests |
-| [ON](#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/strace/_log?nostream=1) | PASS | present | PASS | 1,467 entries (1,260 passed, 8 failed, 199 skipped) |
+**1,467 entries (1,260 passed, 8 failed, 199 skipped)**
 
 Six stack-trace scripts per architecture require unsupported stack tracing. Two more x86_64 scripts hit the SELinux context parser assertion.
 
 <a id="x86_64-off"></a>
 
-## Tests OFF
-
-[Build log](evidence/x86_64-off-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/strace/appendix.md)
-
-
-<details>
-<summary>Installation, verification and smoke commands</summary>
-
-**install** · exit 0
-
-```sh
-dnf -y --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=False --setopt=optional_metadata_types=filelists --refresh install /bundle/rpms/strace-6.19-8.1.nor.it20261201off.x86_64.rpm
-```
-
-**installed-nevra** · exit 0
-
-```sh
-rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}
-' strace
-```
-
-**dependency-check** · exit 0
-
-```sh
-dnf check
-```
-
-**smoke-0** · exit 0
-
-```sh
-strace -V
-```
-
-</details>
-
 <a id="x86_64-on"></a>
 
-## Tests ON
-
-[Build log](evidence/x86_64-on-build.log.gz) · [Run scripts and logs](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/strace/appendix.md)
-
-### Installed tests · ON
-
-1467 of 1,467 entries invoked. Only entry results were reported.
-
-| Entry result | Entries | Commands, results and reasons |
-|---|---:|---|
-| FAIL | 8 | [1–8](x86_64-on-fail-1.md) |
-| SKIP | 199 | [1–85](x86_64-on-skip-1.md) · [86–170](x86_64-on-skip-2.md) · [171–199](x86_64-on-skip-3.md) |
-| PASS | 1260 | [1–85](x86_64-on-pass-1.md) · [86–170](x86_64-on-pass-2.md) · [171–255](x86_64-on-pass-3.md) · [256–340](x86_64-on-pass-4.md) · [341–425](x86_64-on-pass-5.md) · [426–510](x86_64-on-pass-6.md) · [511–595](x86_64-on-pass-7.md) · [596–680](x86_64-on-pass-8.md) · [681–765](x86_64-on-pass-9.md) · [766–850](x86_64-on-pass-10.md) · [851–935](x86_64-on-pass-11.md) · [936–1020](x86_64-on-pass-12.md) · [1021–1105](x86_64-on-pass-13.md) · [1106–1190](x86_64-on-pass-14.md) · [1191–1260](x86_64-on-pass-15.md) |
-
-
 <details>
-<summary>Environment variables per invocation</summary>
-
-E1
+<summary>Run settings</summary>
 
 ```json
 {
-  "SIZEOF_KERNEL_LONG_T": "8",
-  "SIZEOF_LONG": "8",
-  "STRACE": "/usr/bin/strace",
-  "STRACE_ARCH": "x86_64",
-  "STRACE_NATIVE_ARCH": "x86_64",
-  "TIMEOUT_DURATION": "300",
-  "srcdir": "/tmp/tester/strace-source-support"
+  "environment": {
+    "srcdir": "/tmp/tester/strace-source-support",
+    "STRACE": "/usr/bin/strace",
+    "TIMEOUT_DURATION": "300",
+    "SIZEOF_LONG": "8",
+    "SIZEOF_KERNEL_LONG_T": "8",
+    "STRACE_ARCH": "x86_64",
+    "STRACE_NATIVE_ARCH": "x86_64"
+  }
 }
 ```
 
 </details>
 
+Only program outcomes were recorded.
 
-<details>
-<summary>Installation, verification and smoke commands</summary>
-
-**install** · exit 0
-
-```sh
-dnf -y --setopt=install_weak_deps=False --setopt=localpkg_gpgcheck=False --setopt=optional_metadata_types=filelists --refresh install /bundle/rpms/strace-6.19-8.1.nor.it20261201on.x86_64.rpm
-```
-
-**installed-nevra** · exit 0
-
-```sh
-rpm -q --qf '%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}
-' strace
-```
-
-**dependency-check** · exit 0
-
-```sh
-dnf check
-```
-
-**rpm-verify** · exit 0
-
-```sh
-rpm -V strace
-```
-
-**smoke-0** · exit 0
-
-```sh
-strace -V
-```
-
-</details>
+| Result | Entries | Commands and output by entry |
+|---|---:|---|
+| FAIL | 8 | [1–8](details/x86_64-on-fail-1.md) |
+| SKIP | 199 | [1–110](details/x86_64-on-skip-1.md) · [111–199](details/x86_64-on-skip-2.md) |
+| PASS | 1260 | [1–110](details/x86_64-on-pass-1.md) · [111–220](details/x86_64-on-pass-2.md) · [221–330](details/x86_64-on-pass-3.md) · [331–440](details/x86_64-on-pass-4.md) · [441–550](details/x86_64-on-pass-5.md) · [551–660](details/x86_64-on-pass-6.md) · [661–770](details/x86_64-on-pass-7.md) · [771–880](details/x86_64-on-pass-8.md) · [881–990](details/x86_64-on-pass-9.md) · [991–1100](details/x86_64-on-pass-10.md) · [1101–1210](details/x86_64-on-pass-11.md) · [1211–1260](details/x86_64-on-pass-12.md) |
