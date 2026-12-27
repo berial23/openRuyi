@@ -14,7 +14,7 @@ The manual authorization scenario requires operator interaction.
 
 ## 1. transient-services.sh.test · PASS
 
-Check D-Bus transient services.
+Check transient service activation.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/integration/transient-services.sh --tap
@@ -33,7 +33,7 @@ env /usr/libexec/installed-tests/dbus/integration/transient-services.sh --tap
 
 ## 2. transient-services.sh_with_config.test · PASS
 
-Check D-Bus transient services with a custom configuration.
+Check transient service activation with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/integration/transient-services.sh --tap
@@ -52,7 +52,7 @@ env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec
 
 ## 3. test-apparmor-activation.sh.test · PASS
 
-Check D-Bus apparmor activation.
+Check service activation under AppArmor.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-apparmor-activation.sh --tap
@@ -71,7 +71,7 @@ env /usr/libexec/installed-tests/dbus/test-apparmor-activation.sh --tap
 
 ## 4. test-apparmor-activation.sh_with_config.test · PASS
 
-Check D-Bus apparmor activation with a custom configuration.
+Check service activation under AppArmor with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-apparmor-activation.sh --tap
@@ -90,7 +90,7 @@ env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec
 
 ## 5. test-assertions.test · 5 skipped
 
-Check D-Bus assertions.
+Exercise D-Bus assertion checks.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-assertions --tap
@@ -126,7 +126,7 @@ ok 5 /assertions/assert_error_xor_false # SKIP Assertions or checks disabled
 
 ## 6. test-assertions_with_config.test · 5 skipped
 
-Check D-Bus assertions with a custom configuration.
+Exercise D-Bus assertion checks with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-assertions --tap
@@ -162,7 +162,7 @@ ok 5 /assertions/assert_error_xor_false # SKIP Assertions or checks disabled
 
 ## 7. test-atomic.test · 3 cases · 2 passed, 1 skipped
 
-Check D-Bus atomic.
+Test atomic operations.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-atomic --tap
@@ -196,7 +196,7 @@ ok 3 - atomic_set_[non]zero
 
 ## 8. test-atomic_with_config.test · 3 cases · 2 passed, 1 skipped
 
-Check D-Bus atomic with a custom configuration.
+Test atomic operations with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-atomic --tap
@@ -230,7 +230,7 @@ ok 3 - atomic_set_[non]zero
 
 ## 9. test-corrupt.test · 4 passed
 
-Check D-Bus corrupt.
+Check how D-Bus handles malformed messages.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-corrupt --tap
@@ -266,7 +266,7 @@ ok 4 /corrupt/byte-order/unix
 
 ## 10. test-corrupt_with_config.test · 4 passed
 
-Check D-Bus corrupt with a custom configuration.
+Check how D-Bus handles malformed messages with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-corrupt --tap
@@ -302,7 +302,7 @@ ok 4 /corrupt/byte-order/unix
 
 ## 11. test-dbus-daemon-eavesdrop.test · 3 passed
 
-Check D-Bus daemon eavesdrop.
+Check message monitoring by a bus client.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop --tap
@@ -336,7 +336,7 @@ ok 3 /eavedrop/match_keyword/unicast_to_sender
 
 ## 12. test-dbus-daemon-eavesdrop_with_config.test · 3 passed
 
-Check D-Bus daemon eavesdrop with a custom configuration.
+Check message monitoring by a bus client with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon-eavesdrop --tap
@@ -370,7 +370,7 @@ ok 3 /eavedrop/match_keyword/unicast_to_sender
 
 ## 13. test-dbus-daemon-fork.sh.test · 3 passed
 
-Check D-Bus daemon fork.
+Check daemon startup in the background.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh --tap
@@ -416,7 +416,7 @@ ok 3 - dbus-daemon with stdin, stdout, stderr closed
 
 ## 14. test-dbus-daemon-fork.sh_with_config.test · 3 passed
 
-Check D-Bus daemon fork with a custom configuration.
+Check daemon startup in the background with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon-fork.sh --tap
@@ -462,7 +462,7 @@ ok 3 - dbus-daemon with stdin, stdout, stderr closed
 
 ## 15. test-dbus-daemon.test · 37 cases · 21 passed, 16 skipped
 
-Check D-Bus daemon.
+Exercise the bus daemon.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap
@@ -693,7 +693,7 @@ ok 37 /activation/forking # SKIP DBUS_TEST_DATA not set
 
 ## 16. test-dbus-daemon_with_config.test · 37 cases · 35 passed, 2 skipped
 
-Check D-Bus daemon with a custom configuration.
+Exercise the bus daemon with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-dbus-daemon --tap
@@ -2080,7 +2080,7 @@ ok 37 /activation/forking
 
 ## 17. test-desktop-file.test · 25 passed
 
-Check D-Bus desktop file.
+Parse desktop entry files.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-desktop-file --tap
@@ -2160,7 +2160,7 @@ ok 25 /desktop-file/invalid/empty section name
 
 ## 18. test-desktop-file_with_config.test · 25 passed
 
-Check D-Bus desktop file with a custom configuration.
+Parse desktop entry files with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-desktop-file --tap
@@ -2240,7 +2240,7 @@ ok 25 /desktop-file/invalid/empty section name
 
 ## 19. test-fdpass.test · 15 passed
 
-Check D-Bus fdpass.
+Pass file descriptors between processes.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-fdpass --tap
@@ -2300,7 +2300,7 @@ ok 15 /odd-limit/plus2
 
 ## 20. test-fdpass_with_config.test · 15 passed
 
-Check D-Bus fdpass with a custom configuration.
+Pass file descriptors between processes with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-fdpass --tap
@@ -2360,7 +2360,7 @@ ok 15 /odd-limit/plus2
 
 ## 21. test-hash.test · 3 cases · 1 passed, 2 skipped
 
-Check D-Bus hash.
+Exercise hash table operations.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-hash --tap
@@ -2394,7 +2394,7 @@ ok 3 # SKIP unable to determine whether hash leaked memory (not compiled with me
 
 ## 22. test-hash_with_config.test · 3 cases · 1 passed, 2 skipped
 
-Check D-Bus hash with a custom configuration.
+Exercise hash table operations with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-hash --tap
@@ -2428,7 +2428,7 @@ ok 3 # SKIP unable to determine whether hash leaked memory (not compiled with me
 
 ## 23. test-header-fields.test · 5 passed
 
-Check D-Bus header fields.
+Validate message header fields.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-header-fields --tap
@@ -2476,7 +2476,7 @@ ok 5 /message/weird-header-field/multi
 
 ## 24. test-header-fields_with_config.test · 5 passed
 
-Check D-Bus header fields with a custom configuration.
+Validate message header fields with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-header-fields --tap
@@ -2524,7 +2524,7 @@ ok 5 /message/weird-header-field/multi
 
 ## 25. test-loopback.test · 15 passed
 
-Check D-Bus loopback.
+Exchange messages over a loopback connection.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-loopback --tap
@@ -2624,7 +2624,7 @@ ok 15 /epipe/unix
 
 ## 26. test-loopback_with_config.test · 15 passed
 
-Check D-Bus loopback with a custom configuration.
+Exchange messages over a loopback connection with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-loopback --tap
@@ -2724,7 +2724,7 @@ ok 15 /epipe/unix
 
 ## 27. test-marshal.test · 4 passed
 
-Check D-Bus marshal.
+Encode and decode D-Bus values.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-marshal --tap
@@ -2760,7 +2760,7 @@ ok 4 /demarshal/needed/be
 
 ## 28. test-marshal_with_config.test · 4 passed
 
-Check D-Bus marshal with a custom configuration.
+Encode and decode D-Bus values with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-marshal --tap
@@ -2796,7 +2796,7 @@ ok 4 /demarshal/needed/be
 
 ## 29. test-message.test · 13 passed
 
-Check D-Bus message.
+Construct and inspect D-Bus messages.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-message --tap
@@ -2862,7 +2862,7 @@ ok 13 /message/invalid/zero-length-variant-sig
 
 ## 30. test-message_with_config.test · 13 passed
 
-Check D-Bus message with a custom configuration.
+Construct and inspect D-Bus messages with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-message --tap
@@ -2928,7 +2928,7 @@ ok 13 /message/invalid/zero-length-variant-sig
 
 ## 31. test-misc-internals.test · 15 cases · 7 passed, 8 skipped
 
-Check D-Bus misc internals.
+Exercise internal D-Bus utilities.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-misc-internals --tap
@@ -3011,7 +3011,7 @@ ok 15 # SKIP unable to determine whether userdb leaked memory (not compiled with
 
 ## 32. test-misc-internals_with_config.test · 15 cases · 7 passed, 8 skipped
 
-Check D-Bus misc internals with a custom configuration.
+Exercise internal D-Bus utilities with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-misc-internals --tap
@@ -3094,7 +3094,7 @@ ok 15 # SKIP unable to determine whether userdb leaked memory (not compiled with
 
 ## 33. test-monitor.test · 19 cases · 13 passed, 6 skipped
 
-Check D-Bus monitor.
+Monitor messages on the bus.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-monitor --tap
@@ -3973,7 +3973,7 @@ ok 19 /monitor/activation # SKIP DBUS_TEST_DATA not set
 
 ## 34. test-monitor_with_config.test · 19 passed
 
-Check D-Bus monitor with a custom configuration.
+Monitor messages on the bus with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-monitor --tap
@@ -5785,7 +5785,7 @@ ok 19 /monitor/activation
 
 ## 35. test-printf.test · 8 passed
 
-Check D-Bus printf.
+Check formatted output.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-printf --tap
@@ -5823,7 +5823,7 @@ ok 8
 
 ## 36. test-printf_with_config.test · 8 passed
 
-Check D-Bus printf with a custom configuration.
+Check formatted output with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-printf --tap
@@ -5861,7 +5861,7 @@ ok 8
 
 ## 37. test-refs.test · 4 passed
 
-Check D-Bus refs.
+Check reference counting.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-refs --tap
@@ -5906,7 +5906,7 @@ ok 4 /refs/server
 
 ## 38. test-refs_with_config.test · 4 passed
 
-Check D-Bus refs with a custom configuration.
+Check reference counting with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-refs --tap
@@ -5952,7 +5952,7 @@ ok 4 /refs/server
 
 ## 39. test-relay.test · 8 passed
 
-Check D-Bus relay.
+Forward messages between connections.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-relay --tap
@@ -6042,7 +6042,7 @@ ok 8 /limit/unix
 
 ## 40. test-relay_with_config.test · 8 passed
 
-Check D-Bus relay with a custom configuration.
+Forward messages between connections with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-relay --tap
@@ -6132,7 +6132,7 @@ ok 8 /limit/unix
 
 ## 41. test-sd-activation.test · 8 skipped
 
-Check D-Bus sd activation.
+Check service activation through systemd.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-sd-activation --tap
@@ -6188,7 +6188,7 @@ ok 8 /sd-activation/transient-services/in-advance # SKIP DBUS_TEST_DATA not set
 
 ## 42. test-sd-activation_with_config.test · 8 passed
 
-Check D-Bus sd activation with a custom configuration.
+Check service activation through systemd with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-sd-activation --tap
@@ -6269,7 +6269,7 @@ ok 8 /sd-activation/transient-services/in-advance
 
 ## 43. test-server-oom.test · 5 passed
 
-Check D-Bus server oom.
+Check server behavior under memory pressure.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-server-oom --tap
@@ -6305,7 +6305,7 @@ ok 5 /server/unix
 
 ## 44. test-server-oom_with_config.test · 5 passed
 
-Check D-Bus server oom with a custom configuration.
+Check server behavior under memory pressure with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-server-oom --tap
@@ -6341,7 +6341,7 @@ ok 5 /server/unix
 
 ## 45. test-shell.test · 11 passed
 
-Check D-Bus shell.
+Parse shell arguments.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-shell --tap
@@ -6435,7 +6435,7 @@ ok 11
 
 ## 46. test-shell_with_config.test · 11 passed
 
-Check D-Bus shell with a custom configuration.
+Parse shell arguments with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-shell --tap
@@ -6529,7 +6529,7 @@ ok 11
 
 ## 47. test-strings.test · 3 cases · 1 passed, 2 skipped
 
-Check D-Bus strings.
+Exercise string operations.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-strings --tap
@@ -6561,7 +6561,7 @@ ok 3 # SKIP unable to determine whether skip_blank leaked memory (not compiled w
 
 ## 48. test-strings_with_config.test · 3 cases · 1 passed, 2 skipped
 
-Check D-Bus strings with a custom configuration.
+Exercise string operations with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-strings --tap
@@ -6593,7 +6593,7 @@ ok 3 # SKIP unable to determine whether skip_blank leaked memory (not compiled w
 
 ## 49. test-syntax.test · 8 passed
 
-Check D-Bus syntax.
+Validate D-Bus syntax.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-syntax --tap
@@ -6635,7 +6635,7 @@ ok 8 /syntax/utf8
 
 ## 50. test-syntax_with_config.test · 8 passed
 
-Check D-Bus syntax with a custom configuration.
+Validate D-Bus syntax with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-syntax --tap
@@ -6677,7 +6677,7 @@ ok 8 /syntax/utf8
 
 ## 51. test-sysdeps.test · 6 cases · 5 passed, 1 skipped
 
-Check D-Bus sysdeps.
+Exercise system-dependent utilities.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-sysdeps --tap
@@ -6719,7 +6719,7 @@ ok 6 /sysdeps/set_all_close_on_exec
 
 ## 52. test-sysdeps_with_config.test · 6 passed
 
-Check D-Bus sysdeps with a custom configuration.
+Exercise system-dependent utilities with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-sysdeps --tap
@@ -6764,7 +6764,7 @@ ok 6 /sysdeps/set_all_close_on_exec
 
 ## 53. test-syslog.test · 1 passed
 
-Check D-Bus syslog.
+Send messages to the system log.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-syslog --tap
@@ -6792,7 +6792,7 @@ ok 1 /syslog/normal
 
 ## 54. test-syslog_with_config.test · 1 passed
 
-Check D-Bus syslog with a custom configuration.
+Send messages to the system log with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-syslog --tap
@@ -6820,7 +6820,7 @@ ok 1 /syslog/normal
 
 ## 55. test-uid-permissions.test · 4 skipped
 
-Check D-Bus uid permissions.
+Check access permissions by user ID.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-uid-permissions --tap
@@ -6862,7 +6862,7 @@ ok 4 /uid-permissions/monitor/other # SKIP DBUS_TEST_DATA not set
 
 ## 56. test-uid-permissions_with_config.test · 4 skipped
 
-Check D-Bus uid permissions with a custom configuration.
+Check access permissions by user ID with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-uid-permissions --tap
@@ -6900,7 +6900,7 @@ ok 4 /uid-permissions/monitor/other # SKIP cannot use alternative uid when not u
 
 ## 57. test-userdb.test · 1 passed
 
-Check D-Bus userdb.
+Look up user information.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-userdb --tap
@@ -6935,7 +6935,7 @@ ok 1 /userdb/groups_from_uid
 
 ## 58. test-userdb_with_config.test · 1 passed
 
-Check D-Bus userdb with a custom configuration.
+Look up user information with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-userdb --tap
@@ -6970,7 +6970,7 @@ ok 1 /userdb/groups_from_uid
 
 ## 59. test-variant.test · 2 passed
 
-Check D-Bus variant.
+Handle D-Bus variant values.
 
 ```sh
 env /usr/libexec/installed-tests/dbus/test-variant --tap
@@ -7000,7 +7000,7 @@ ok 2 /variant/oom
 
 ## 60. test-variant_with_config.test · 2 passed
 
-Check D-Bus variant with a custom configuration.
+Handle D-Bus variant values with a custom configuration.
 
 ```sh
 env DBUS_TEST_EXEC=/usr/libexec/installed-tests/dbus DBUS_TEST_DATA=/usr/libexec/installed-tests/dbus/data /usr/libexec/installed-tests/dbus/test-variant --tap
@@ -7030,7 +7030,7 @@ ok 2 /variant/oom
 
 ## 61. manual-authz · BLOCKED
 
-Check D-Bus manual authz.
+Check client authorization decisions.
 
 Not run. Requires clients with distinct user IDs and an authorization policy.
 
@@ -7038,7 +7038,7 @@ Not run. Requires clients with distinct user IDs and an authorization policy.
 
 ## 62. manual-backtrace · PASS
 
-Check D-Bus manual backtrace.
+Capture a stack trace.
 
 ```sh
 /usr/libexec/installed-tests/dbus/manual-backtrace
@@ -7057,7 +7057,7 @@ Check D-Bus manual backtrace.
 
 ## 63. manual-dir-iter · PASS
 
-Check D-Bus manual dir iter.
+Iterate through directory entries.
 
 ```sh
 /usr/libexec/installed-tests/dbus/manual-dir-iter /usr/libexec/installed-tests/dbus/data
@@ -7088,7 +7088,7 @@ Check D-Bus manual dir iter.
 
 ## 64. manual-tcp · PASS
 
-Check D-Bus manual tcp.
+Check a TCP connection.
 
 ```sh
 python3 -c 'import subprocess,sys;rc=0
@@ -9111,7 +9111,7 @@ ADDRESS FAMILY ipv6
 
 ## 65. manual-test-thread-blocking · 1 passed
 
-Check D-Bus manual test thread blocking.
+Check blocking behavior across threads.
 
 ```sh
 /usr/libexec/installed-tests/dbus/manual-test-thread-blocking

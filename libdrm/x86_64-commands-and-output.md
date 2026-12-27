@@ -16,7 +16,7 @@ Only program outcomes were recorded.
 
 Stress an AMDGPU device.
 
-Not run. No accessible AMD AMDGPU device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible AMDGPU device with a matching driver.
 
 <a id="on-2"></a>
 
@@ -106,7 +106,7 @@ device[0]
 
 Exercise Etnaviv 2D operations.
 
-Not run. No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible Vivante etnaviv device with a matching driver.
 
 <a id="on-4"></a>
 
@@ -114,7 +114,7 @@ Not run. No accessible Vivante etnaviv device with a matching driver; actual car
 
 Check Etnaviv buffer caching.
 
-Not run. No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible Vivante etnaviv device with a matching driver.
 
 <a id="on-5"></a>
 
@@ -122,7 +122,7 @@ Not run. No accessible Vivante etnaviv device with a matching driver; actual car
 
 Submit Etnaviv commands.
 
-Not run. No accessible Vivante etnaviv device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible Vivante etnaviv device with a matching driver.
 
 <a id="on-6"></a>
 
@@ -130,7 +130,7 @@ Not run. No accessible Vivante etnaviv device with a matching driver; actual car
 
 Receive Exynos 2D events.
 
-Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver.
 
 <a id="on-7"></a>
 
@@ -138,7 +138,7 @@ Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver; ac
 
 Measure Exynos 2D performance.
 
-Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver.
 
 <a id="on-8"></a>
 
@@ -146,7 +146,7 @@ Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver; ac
 
 Exercise Exynos 2D operations.
 
-Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver.
 
 <a id="on-9"></a>
 
@@ -726,7 +726,7 @@ Not run. Property mutation test needs an operator-selected DRM object/property/v
 
 Fill a surface with Tegra GR2D.
 
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
 
 <a id="on-13"></a>
 
@@ -734,7 +734,7 @@ Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actua
 
 Open and close a Tegra device.
 
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
 
 <a id="on-14"></a>
 
@@ -742,7 +742,7 @@ Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actua
 
 Check syncpoint timeouts.
 
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
 
 <a id="on-15"></a>
 
@@ -750,7 +750,7 @@ Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actua
 
 Wait on a Tegra syncpoint.
 
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
 
 <a id="on-16"></a>
 
@@ -758,7 +758,7 @@ Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actua
 
 Copy pixels with Tegra VIC.
 
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
 
 <a id="on-17"></a>
 
@@ -766,7 +766,7 @@ Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actua
 
 Clear a surface with Tegra VIC.
 
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
 
 <a id="on-18"></a>
 
@@ -774,7 +774,7 @@ Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actua
 
 Flip an image with Tegra VIC.
 
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver; actual card/permission probe is recorded in drm_environment..
+Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
 
 <a id="on-19"></a>
 

@@ -14,7 +14,7 @@ Only program outcomes were recorded.
 
 ## 1. benchmark-fmt-ops.test · PASS
 
-Measure fmt ops.
+Measure audio sample format conversion speed.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audioconvert/benchmark-fmt-ops
@@ -1858,7 +1858,7 @@ got get CPU flags 1035225
 
 ## 2. benchmark-resample.test · PASS
 
-Measure resample.
+Measure audio resampling performance.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audioconvert/benchmark-resample
@@ -1997,7 +1997,7 @@ got get CPU flags 1035225
 
 ## 3. test-audioadapter.test · PASS
 
-Check audioadapter.
+Check audio adapter behavior.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-audioadapter
@@ -2204,7 +2204,7 @@ input 0, output 129
 
 ## 4. test-audioconvert.test · PASS
 
-Check audioconvert.
+Convert audio between formats.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-audioconvert
@@ -2319,7 +2319,7 @@ port 1 2 (nil)
 
 ## 5. test-channelmix.test · PASS
 
-Check channelmix.
+Mix audio channels.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-channelmix
@@ -2437,7 +2437,7 @@ got CPU flags 1035225
 
 ## 6. test-fmt-ops.test · PASS
 
-Check fmt ops.
+Check audio sample format conversions.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-fmt-ops
@@ -2565,7 +2565,7 @@ got CPU flags 1035225
 
 ## 7. test-peaks.test · PASS
 
-Check peaks.
+Detect audio signal peaks.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-peaks
@@ -2588,7 +2588,7 @@ sse peaks abs-max:1.249104
 
 ## 8. test-resample-delay.test · PASS
 
-Check resample delay.
+Check the delay introduced by resampling.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-resample-delay
@@ -2629,7 +2629,7 @@ delay: expect = 28, got = 27.9999
 
 ## 9. test-resample.test · PASS
 
-Check resample.
+Check sample rate conversion.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audioconvert/test-resample
@@ -3002,7 +3002,7 @@ Check resample.
 
 ## 10. benchmark-mix-ops.test · PASS
 
-Measure mix ops.
+Measure audio mixing performance.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audiomixer/benchmark-mix-ops
@@ -3471,7 +3471,7 @@ got get CPU flags 1035225
 
 ## 11. test-mix-ops.test · PASS
 
-Check mix ops.
+Check audio mixing operations.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/audiomixer/test-mix-ops
@@ -3535,7 +3535,7 @@ got get CPU flags 1035225
 
 ## 12. test-mixer-ump-sort.test · PASS
 
-Check mixer ump sort.
+Check Universal MIDI Packet ordering in the mixer.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/control/test-mixer-ump-sort
@@ -3559,7 +3559,7 @@ All tests passed!
 
 ## 13. pw-test-cpp.test · PASS
 
-Check cpp.
+Exercise the C++ interface.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/pw-test-cpp
@@ -3578,7 +3578,7 @@ Check cpp.
 
 ## 14. pw-test-endpoint.test · PASS
 
-Check endpoint.
+Exercise PipeWire endpoints.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/pw-test-endpoint
@@ -3597,7 +3597,7 @@ Check endpoint.
 
 ## 15. pw-test-filter.test · PASS
 
-Check filter.
+Exercise stream filters.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/pw-test-filter
@@ -3656,7 +3656,7 @@ destroy
 
 ## 16. pw-test-interfaces.test · PASS
 
-Check interfaces.
+Check PipeWire interfaces.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/pw-test-interfaces
@@ -3675,7 +3675,7 @@ Check interfaces.
 
 ## 17. pw-test-pipewire-alsa-stress.test · BLOCKED
 
-Check pipewire alsa stress.
+Stress the PipeWire ALSA interface.
 
 Not run. Requires an isolated capture graph and a defined stress workload.
 
@@ -3683,7 +3683,7 @@ Not run. Requires an isolated capture graph and a defined stress workload.
 
 ## 18. pw-test-protocol-native.test · PASS
 
-Check protocol native.
+Check the native PipeWire protocol.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/pw-test-protocol-native
@@ -3702,7 +3702,7 @@ Check protocol native.
 
 ## 19. pw-test-security-context.test · PASS
 
-Check security context.
+Exercise security contexts.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/pw-test-security-context
@@ -3721,7 +3721,7 @@ Check security context.
 
 ## 20. pw-test-stream.test · PASS
 
-Check stream.
+Exercise PipeWire streams.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/pw-test-stream
@@ -3740,7 +3740,7 @@ Check stream.
 
 ## 21. spa-benchmark-aec.test · FAIL
 
-Measure aec.
+Measure acoustic echo cancellation performance.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-aec
@@ -3761,7 +3761,7 @@ The WebRTC AEC plug-in could not be loaded.
 
 ## 22. spa-benchmark-dict.test · PASS
 
-Measure dict.
+Measure dictionary operations.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-dict
@@ -3794,7 +3794,7 @@ Measure dict.
 
 ## 23. spa-benchmark-pod.test · PASS
 
-Measure pod.
+Measure SPA object operations.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-pod
@@ -3816,7 +3816,7 @@ test_parser() : elapsed 771439215 count 10000000 = 12962784/sec
 
 ## 24. spa-stress-ringbuffer.test · PASS
 
-Check stress ringbuffer.
+Stress ring buffer operations.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/spa-stress-ringbuffer

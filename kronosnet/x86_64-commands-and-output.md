@@ -14,7 +14,7 @@ Only program outcomes were recorded.
 
 ## 1. api_knet_addrtostr_test · PASS
 
-Check addrtostr.
+Format a network address as text.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_addrtostr_test
@@ -38,7 +38,7 @@ Checking knet_addrtostr with valid data ([fd00::1]:50000)
 
 ## 2. api_knet_get_compress_list_test · PASS
 
-Check get compress list.
+List available compression algorithms.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_get_compress_list_test
@@ -66,7 +66,7 @@ Detected compress: zstd
 
 ## 3. api_knet_get_crypto_list_test · PASS
 
-Check get crypto list.
+List available cryptographic providers.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_get_crypto_list_test
@@ -89,7 +89,7 @@ Detected crypto: openssl
 
 ## 4. api_knet_get_transport_id_by_name_test · PASS
 
-Check get transport id by name.
+Look up a transport ID by name.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_get_transport_id_by_name_test
@@ -110,7 +110,7 @@ Test knet_get_transport_id_by_name with correct values
 
 ## 5. api_knet_get_transport_list_test · PASS
 
-Check get transport list.
+List supported transports.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_get_transport_list_test
@@ -134,7 +134,7 @@ Detected transport: SCTP id: 2 properties: 0
 
 ## 6. api_knet_get_transport_name_by_id_test · PASS
 
-Check get transport name by id.
+Look up a transport name by ID.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_get_transport_name_by_id_test
@@ -154,7 +154,7 @@ Test knet_get_transport_name_by_id with correct values
 
 ## 7. api_knet_handle_add_datafd_test · PASS
 
-Check handle add datafd.
+Attach a data file descriptor to a handle.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_add_datafd_test
@@ -301,7 +301,7 @@ FOE: knet_handle_remove_datafd(knet_h1, datafdmax[i])
 
 ## 8. api_knet_handle_clear_stats_test · PASS
 
-Check handle clear stats.
+Reset handle statistics.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_clear_stats_test
@@ -410,7 +410,7 @@ FOE: knet_link_get_status(knet_h1, 1, 0, &link_status, sizeof(link_status))
 
 ## 9. api_knet_handle_compress_test · PASS
 
-Check handle compress.
+Configure data compression.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_compress_test
@@ -512,7 +512,7 @@ FOE: knet_handle_compress(knet_h1, &knet_handle_compress_cfg)
 
 ## 10. api_knet_handle_crypto_rx_clear_traffic_test · PASS
 
-Check handle crypto rx clear traffic.
+Check how the receiver handles unencrypted traffic.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_crypto_rx_clear_traffic_test
@@ -588,7 +588,7 @@ FOE: knet_handle_crypto_rx_clear_traffic(knet_h1, KNET_CRYPTO_RX_DISALLOW_CLEAR_
 
 ## 11. api_knet_handle_crypto_set_config_test · PASS
 
-Check handle crypto set config.
+Set the cryptographic configuration.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_crypto_set_config_test
@@ -828,7 +828,7 @@ FOE: knet_handle_crypto_set_config(knet_h1, &knet_handle_crypto_cfg, 2)
 
 ## 12. api_knet_handle_crypto_test · PASS
 
-Check handle crypto.
+Configure encryption on a handle.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_crypto_test
@@ -1072,7 +1072,7 @@ FOE: knet_handle_crypto(knet_h1, &knet_handle_crypto_cfg)
 
 ## 13. api_knet_handle_crypto_use_config_test · PASS
 
-Check handle crypto use config.
+Select a cryptographic configuration.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_crypto_use_config_test
@@ -1242,7 +1242,7 @@ FOE: knet_handle_crypto_set_config(knet_h1, &knet_handle_crypto_cfg, 2)
 
 ## 14. api_knet_handle_enable_access_lists_test · PASS
 
-Check handle enable access lists.
+Enable access control lists.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_enable_access_lists_test
@@ -1311,7 +1311,7 @@ FOE: knet_handle_enable_access_lists(knet_h1, 0)
 
 ## 15. api_knet_handle_enable_filter_test · PASS
 
-Check handle enable filter.
+Register a packet filter.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_enable_filter_test
@@ -1391,7 +1391,7 @@ FOE: knet_handle_enable_filter(knet_h1, NULL, dhost_filter)
 
 ## 16. api_knet_handle_enable_pmtud_notify_test · PASS
 
-Check handle enable pmtud notify.
+Register a callback for path MTU changes.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_enable_pmtud_notify_test
@@ -1464,7 +1464,7 @@ FOE: knet_handle_enable_pmtud_notify(knet_h1, NULL, pmtud_notify)
 
 ## 17. api_knet_handle_enable_sock_notify_test · PASS
 
-Check handle enable sock notify.
+Register a socket notification callback.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_enable_sock_notify_test
@@ -1543,7 +1543,7 @@ FOE: knet_handle_enable_sock_notify(knet_h1, NULL, sock_notify)
 
 ## 18. api_knet_handle_free_test · PASS
 
-Check handle free.
+Release a network handle.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_free_test
@@ -1615,7 +1615,7 @@ FOE: knet_handle_free(knet_h1)
 
 ## 19. api_knet_handle_get_channel_test · PASS
 
-Check handle get channel.
+Look up the channel for a data file descriptor.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_get_channel_test
@@ -1687,7 +1687,7 @@ FOE: knet_handle_get_channel(knet_h1, datafd, &channel)
 
 ## 20. api_knet_handle_get_datafd_test · PASS
 
-Check handle get datafd.
+Look up the data file descriptor for a channel.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_get_datafd_test
@@ -1766,7 +1766,7 @@ FOE: knet_handle_get_datafd(knet_h1, channel, &datafd)
 
 ## 21. api_knet_handle_get_stats_test · PASS
 
-Check handle get stats.
+Read handle statistics.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_get_stats_test
@@ -1840,7 +1840,7 @@ FOE: knet_handle_get_stats(knet_h1, &stats, sizeof(struct knet_handle_stats))
 
 ## 22. api_knet_handle_get_transport_reconnect_interval_test · PASS
 
-Check handle get transport reconnect interval.
+Read the transport reconnection interval.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_get_transport_reconnect_interval_test
@@ -1912,7 +1912,7 @@ FOE: knet_handle_get_transport_reconnect_interval(knet_h1, &msecs)
 
 ## 23. api_knet_handle_new_limit_test · BLOCKED
 
-Check handle new limit.
+Check the limit on simultaneous handles.
 
 Not run. The VM lacks the resources for 255 simultaneous handles.
 
@@ -1920,7 +1920,7 @@ Not run. The VM lacks the resources for 255 simultaneous handles.
 
 ## 24. api_knet_handle_new_test · PASS
 
-Check handle new.
+Create a network handle.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_new_test
@@ -1993,7 +1993,7 @@ knet_handle_new at 0x7fec44026010
 
 ## 25. api_knet_handle_pmtud_get_test · PASS
 
-Check handle pmtud get.
+Read the discovered path MTU.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_pmtud_get_test
@@ -2064,7 +2064,7 @@ FOE: knet_handle_pmtud_get(knet_h1, &data_mtu)
 
 ## 26. api_knet_handle_pmtud_getfreq_test · PASS
 
-Check handle pmtud getfreq.
+Read the path MTU discovery interval.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_pmtud_getfreq_test
@@ -2135,7 +2135,7 @@ FOE: knet_handle_pmtud_getfreq(knet_h1, &interval)
 
 ## 27. api_knet_handle_pmtud_set_test · PASS
 
-Check handle pmtud set.
+Set the path MTU.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_pmtud_set_test
@@ -2252,7 +2252,7 @@ FOE: knet_handle_pmtud_set(knet_h1, 0)
 
 ## 28. api_knet_handle_pmtud_setfreq_test · PASS
 
-Check handle pmtud setfreq.
+Set the path MTU discovery interval.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_pmtud_setfreq_test
@@ -2320,7 +2320,7 @@ FOE: knet_handle_pmtud_setfreq(knet_h1, 1)
 
 ## 29. api_knet_handle_remove_datafd_test · PASS
 
-Check handle remove datafd.
+Detach a data file descriptor.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_remove_datafd_test
@@ -2397,7 +2397,7 @@ FOE: knet_handle_remove_datafd(knet_h1, datafd)
 
 ## 30. api_knet_handle_set_transport_reconnect_interval_test · PASS
 
-Check handle set transport reconnect interval.
+Set the transport reconnection interval.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_set_transport_reconnect_interval_test
@@ -2462,7 +2462,7 @@ FOE: knet_handle_set_transport_reconnect_interval(knet_h1, 2000)
 
 ## 31. api_knet_handle_setfwd_test · PASS
 
-Check handle setfwd.
+Configure packet forwarding.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_setfwd_test
@@ -2542,7 +2542,7 @@ FOE: knet_handle_setfwd(knet_h1, 0)
 
 ## 32. api_knet_handle_setprio_dscp_test · PASS
 
-Check handle setprio dscp.
+Set the packet priority and DSCP value.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_handle_setprio_dscp_test
@@ -2614,7 +2614,7 @@ FOE: knet_handle_setprio_dscp(knet_h1, 40)
 
 ## 33. api_knet_host_add_test · PASS
 
-Check host add.
+Add a host.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_add_test
@@ -2689,7 +2689,7 @@ FOS: knet_host_add(knet_h1, 1)
 
 ## 34. api_knet_host_enable_status_change_notify_test · PASS
 
-Check host enable status change notify.
+Register a callback for host status changes.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_enable_status_change_notify_test
@@ -2762,7 +2762,7 @@ FOE: knet_host_enable_status_change_notify(knet_h1, NULL, host_notify)
 
 ## 35. api_knet_host_get_host_list_test · PASS
 
-Check host get host list.
+List configured hosts.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_get_host_list_test
@@ -2840,7 +2840,7 @@ FOE: knet_host_get_host_list(knet_h1, host_ids, &host_ids_entries)
 
 ## 36. api_knet_host_get_id_by_host_name_test · PASS
 
-Check host get id by host name.
+Resolve a host name to an ID.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_get_id_by_host_name_test
@@ -2917,7 +2917,7 @@ FOE: knet_host_get_id_by_host_name(knet_h1, "1", &host_id)
 
 ## 37. api_knet_host_get_name_by_host_id_test · PASS
 
-Check host get name by host id.
+Resolve a host ID to a name.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_get_name_by_host_id_test
@@ -2986,7 +2986,7 @@ FOE: knet_host_get_name_by_host_id(knet_h1, 1, name)
 
 ## 38. api_knet_host_get_policy_test · PASS
 
-Check host get policy.
+Read the link selection policy.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_get_policy_test
@@ -3059,7 +3059,7 @@ FOE: knet_host_get_policy(knet_h1, 1, &policy)
 
 ## 39. api_knet_host_get_status_test · PASS
 
-Check host get status.
+Query host status.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_get_status_test
@@ -3128,7 +3128,7 @@ FOE: knet_host_get_status(knet_h1, 1, &status)
 
 ## 40. api_knet_host_remove_test · PASS
 
-Check host remove.
+Remove a host.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_remove_test
@@ -3219,7 +3219,7 @@ FOE: knet_host_get_host_list(knet_h1, host_ids, &host_ids_entries)
 
 ## 41. api_knet_host_set_name_test · PASS
 
-Check host set name.
+Assign a host name.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_set_name_test
@@ -3303,7 +3303,7 @@ Test knet_host_set_name with (too) long name
 
 ## 42. api_knet_host_set_policy_test · PASS
 
-Check host set policy.
+Set the link selection policy.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_host_set_policy_test
@@ -3375,7 +3375,7 @@ FOE: knet_host_set_policy(knet_h1, 1, KNET_LINK_POLICY_RR)
 
 ## 43. api_knet_link_add_acl_test · PASS
 
-Check link add acl.
+Add an access rule to a link.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_add_acl_test
@@ -3487,7 +3487,7 @@ FOE: knet_link_add_acl(knet_h1, 1, 0, &lo, &lo, CHECK_TYPE_ADDRESS, CHECK_ACCEPT
 
 ## 44. api_knet_link_clear_acl_test · PASS
 
-Check link clear acl.
+Clear a link’s access rules.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_clear_acl_test
@@ -3581,7 +3581,7 @@ FOE: knet_link_clear_acl(knet_h1, 1, 0)
 
 ## 45. api_knet_link_clear_config_test · PASS
 
-Check link clear config.
+Remove a link configuration.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_clear_config_test
@@ -3672,7 +3672,7 @@ FOE: knet_link_clear_config(knet_h1, 1, 0)
 
 ## 46. api_knet_link_get_config_test · PASS
 
-Check link get config.
+Read a link configuration.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_get_config_test
@@ -3785,7 +3785,7 @@ FOE: knet_link_get_config(knet_h1, 1, 0, &transport, &get_src, &get_dst, &dynami
 
 ## 47. api_knet_link_get_enable_test · PASS
 
-Check link get enable.
+Check whether a link is enabled.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_get_enable_test
@@ -3876,7 +3876,7 @@ FOE: knet_link_get_enable(knet_h1, 1, 0, &enabled)
 
 ## 48. api_knet_link_get_link_list_test · PASS
 
-Check link get link list.
+List the links for a host.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_get_link_list_test
@@ -3965,7 +3965,7 @@ FOE: knet_link_get_link_list(knet_h1, 1, link_ids, &link_ids_entries)
 
 ## 49. api_knet_link_get_ping_timers_test · PASS
 
-Check link get ping timers.
+Read link ping timers.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_get_ping_timers_test
@@ -4060,7 +4060,7 @@ DEFAULT: int: 1000 timeout: 2000 prec: 2048
 
 ## 50. api_knet_link_get_pong_count_test · PASS
 
-Check link get pong count.
+Read the required number of ping replies.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_get_pong_count_test
@@ -4145,7 +4145,7 @@ FOE: knet_link_get_pong_count(knet_h1, 1, 0, &pong_count)
 
 ## 51. api_knet_link_get_priority_test · PASS
 
-Check link get priority.
+Read link priority.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_get_priority_test
@@ -4232,7 +4232,7 @@ FOE: knet_link_get_priority(knet_h1, 1, 0, &priority)
 
 ## 52. api_knet_link_get_status_test · PASS
 
-Check link get status.
+Query link status.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_get_status_test
@@ -4315,7 +4315,7 @@ FOE: knet_link_get_status(knet_h1, 1, 0, &status, sizeof(struct knet_link_status
 
 ## 53. api_knet_link_insert_acl_test · PASS
 
-Check link insert acl.
+Insert a rule into a link’s access list.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_insert_acl_test
@@ -4427,7 +4427,7 @@ FOE: knet_link_insert_acl(knet_h1, 1, 0, 0, &lo, &lo, CHECK_TYPE_ADDRESS, CHECK_
 
 ## 54. api_knet_link_rm_acl_test · PASS
 
-Check link rm acl.
+Remove a link access rule.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_rm_acl_test
@@ -4533,7 +4533,7 @@ FOE: knet_link_rm_acl(knet_h1, 1, 0, &lo, &lo, CHECK_TYPE_ADDRESS, CHECK_ACCEPT)
 
 ## 55. api_knet_link_set_config_test · PASS
 
-Check link set config.
+Configure a network link.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_set_config_test
@@ -4647,7 +4647,7 @@ FOE: knet_link_get_status(knet_h1, 1, 0, &link_status, sizeof(struct knet_link_s
 
 ## 56. api_knet_link_set_enable_test · PASS
 
-Check link set enable.
+Enable or disable a link.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_set_enable_test
@@ -4866,7 +4866,7 @@ FOE: knet_link_set_enable(knet_h1, 1, 0, 0)
 
 ## 57. api_knet_link_set_ping_timers_test · PASS
 
-Check link set ping timers.
+Configure link ping timers.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_set_ping_timers_test
@@ -4965,7 +4965,7 @@ FOE: knet_link_set_ping_timers(knet_h1, 1, 0, 1000, 2000, 2048)
 
 ## 58. api_knet_link_set_pong_count_test · PASS
 
-Check link set pong count.
+Set the required number of ping replies.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_set_pong_count_test
@@ -5050,7 +5050,7 @@ FOE: knet_link_set_pong_count(knet_h1, 1, 0, 3)
 
 ## 59. api_knet_link_set_priority_test · PASS
 
-Check link set priority.
+Set link priority.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_link_set_priority_test
@@ -5135,7 +5135,7 @@ FOE: knet_link_set_priority(knet_h1, 1, 0, 3)
 
 ## 60. api_knet_log_get_loglevel_id_test · PASS
 
-Check log get loglevel id.
+Look up a log level ID by name.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_id_test
@@ -5155,7 +5155,7 @@ Testing knet_log_get_loglevel_id bad lookup
 
 ## 61. api_knet_log_get_loglevel_name_test · PASS
 
-Check log get loglevel name.
+Look up a log level name by ID.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_name_test
@@ -5175,7 +5175,7 @@ Testing knet_log_get_loglevel_name bad lookup
 
 ## 62. api_knet_log_get_loglevel_test · PASS
 
-Check log get loglevel.
+Read the logging level.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_log_get_loglevel_test
@@ -5201,7 +5201,7 @@ FOE: knet_log_get_loglevel(knet_h1, KNET_SUB_UNKNOWN, &level)
 
 ## 63. api_knet_log_get_subsystem_id_test · PASS
 
-Check log get subsystem id.
+Look up a logging subsystem ID.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_log_get_subsystem_id_test
@@ -5221,7 +5221,7 @@ Testing knet_log_get_subsystem_id bad lookup
 
 ## 64. api_knet_log_get_subsystem_name_test · PASS
 
-Check log get subsystem name.
+Look up a logging subsystem name.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_log_get_subsystem_name_test
@@ -5242,7 +5242,7 @@ Testing knet_log_get_subsystem_name bad lookup (outside boundaries)
 
 ## 65. api_knet_log_set_loglevel_test · PASS
 
-Check log set loglevel.
+Set the logging level.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_log_set_loglevel_test
@@ -5269,7 +5269,7 @@ FOE: knet_log_set_loglevel(knet_h1, KNET_SUB_UNKNOWN, KNET_LOG_TRACE)
 
 ## 66. api_knet_recv_test · PASS
 
-Check recv.
+Receive data through a network handle.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_recv_test
@@ -5353,7 +5353,7 @@ FOE: knet_handle_add_datafd(knet_h1, &datafd, &channel)
 
 ## 67. api_knet_send_compress_test · PASS
 
-Check send compress.
+Send compressed data.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_send_compress_test
@@ -6151,7 +6151,7 @@ FOE: knet_handle_get_stats(knet_h1, &stats, sizeof(stats))
 
 ## 68. api_knet_send_crypto_test · PASS
 
-Check send crypto.
+Send encrypted data.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_send_crypto_test
@@ -6373,7 +6373,7 @@ stats look wrong: tx_packets: 18, rx_packets: 2
 
 ## 69. api_knet_send_loopback_test · PASS
 
-Check send loopback.
+Send data through the loopback transport.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_send_loopback_test
@@ -6511,7 +6511,7 @@ FOE: wait_for_packet(knet_h1, 10, datafd, logfds[0], stdout)
 
 ## 70. api_knet_send_sync_test · PASS
 
-Check send sync.
+Send data synchronously.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_send_sync_test
@@ -6649,7 +6649,7 @@ FOE: knet_handle_setfwd(knet_h1, 0)
 
 ## 71. api_knet_send_test · PASS
 
-Check send.
+Send data through a network handle.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_send_test
@@ -6927,7 +6927,7 @@ FOE: knet_handle_setfwd(knet_h1, 1)
 
 ## 72. api_knet_strtoaddr_test · PASS
 
-Check strtoaddr.
+Parse a network address from text.
 
 ```sh
 /usr/lib64/kronosnet/tests/api_knet_strtoaddr_test
@@ -6950,6 +6950,8 @@ Checking knet_strtoaddr with valid data ([fd00::1]:50000)
 <a id="on-73"></a>
 
 ## 73. fun_acl_check_test · PASS
+
+Check access rule enforcement.
 
 ```sh
 /usr/lib64/kronosnet/tests/fun_acl_check_test
@@ -7365,6 +7367,8 @@ recv: (5) QUIT
 
 ## 74. fun_config_crypto_test · PASS
 
+Check cryptographic configuration.
+
 ```sh
 /usr/lib64/kronosnet/tests/fun_config_crypto_test
 ```
@@ -7753,6 +7757,8 @@ FOE: knet_handle_crypto_set_config(knet_h[i], &knet_handle_crypto_cfg, 1)
 
 ## 75. fun_pmtud_crypto_test · PASS
 
+Check path MTU discovery with encryption enabled.
+
 ```sh
 /usr/lib64/kronosnet/tests/fun_pmtud_crypto_test
 ```
@@ -7883,6 +7889,8 @@ FOE: knet_handle_pmtud_get(knet_h[1], &data_mtu)
 
 ## 76. int_links_acl_ip_test · PASS
 
+Match IP addresses against link access rules.
+
 ```sh
 /usr/lib64/kronosnet/tests/int_links_acl_ip_test
 ```
@@ -7935,6 +7943,8 @@ Parsing rule: AM3ffe:1::0/ffff:ffff:ffff:ffff::0
 
 ## 77. int_timediff_test · PASS
 
+Calculate elapsed time.
+
 ```sh
 /usr/lib64/kronosnet/tests/int_timediff_test
 ```
@@ -7952,6 +7962,8 @@ Checking 4999995000 == 4999995000
 <a id="on-78"></a>
 
 ## 78. knet_bench_test · PASS
+
+Measure network performance.
 
 ```sh
 python3 -c 'import subprocess,sys
@@ -8014,6 +8026,8 @@ NODE 2 EXIT 0
 <a id="on-79"></a>
 
 ## 79. pckt_test · PASS
+
+Exercise packet handling.
 
 ```sh
 /usr/lib64/kronosnet/tests/pckt_test
