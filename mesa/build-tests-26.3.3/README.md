@@ -1,17 +1,36 @@
-# Mesa 26.3.3 · Additional tests in `%check`
+# Mesa 26.3.3 · Enabling `build-tests` adds more tests to `%check`
 
-| Architecture | Targets (off → on) | Added | Passed | Failed | Skipped |
-|---|---:|---:|---:|---:|---:|
-| x86_64 | 20 → 109 | 89 | 88 | 0 | 1 |
-| riscv64 | 20 → 107 | 87 | 86 | 0 | 1 |
+`%bcond tests 1` enables `-Dbuild-tests=true` by default. Mesa builds additional unit tests and `%check` runs them. The table compares both settings on x86_64 and riscv64. Each row counts Meson test targets, including skips.
 
-On both architectures, **`lp_test_arit` passed** and `nvk_rs` was the only skipped target.
+## Results
 
-`ac_surface_meta_address_test` and `hasvk_tests` passed on x86_64. Mesa does not register them on riscv64.
+| Arch | `%bcond tests` | `%check` targets | Added | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 20 | – | 20 | 0 | 0 |
+| x86_64 | 1 (on) | 109 | 89 | 108 | 1 | 0 |
+| riscv64 | 0 (off) | 20 | – | 20 | 0 | 0 |
+| riscv64 | 1 (on) | 107 | 87 | 106 | 1 | 0 |
 
-## Passed on both architectures (86 targets)
+- Enabling `build-tests` added **89 targets on x86_64** (88 passed, 1 skipped) and **87 targets on riscv64** (86 passed, 1 skipped). **No tests failed** on either architecture.
+- `lp_test_arit` **passed** on both architectures with Patch7 ([Mesa !46048](https://gitlab.freedesktop.org/mesa/mesa/-/merge_requests/46048)), which corrects the expected result for fallback rounding.
+- `nvk_rs` was the only skip on both architectures. The logs give no explicit reason. Its Rust crate defines no `#[test]` cases in Mesa 26.3.3, consistent with [how Meson 1.12.1 handles an empty Rust test run](https://github.com/mesonbuild/meson/blob/1.12.1/mesonbuild/mtest.py#L1110-L1151).
+- The two extra targets on x86_64, `ac_surface_meta_address_test` and `hasvk_tests`, both passed. Mesa does not register them on riscv64.
 
-| Suite | Passed | Test targets |
+## How this was measured
+
+- **Revision** · [openRuyi-Project/openRuyi#2100](https://github.com/openRuyi-Project/openRuyi/pull/2100), commit `1acd719f`
+- **Build** · All four runs used `rpmbuild -ba` with `bcond_override_default_tests` set to `0` (off) or `1` (on).
+- **`%check`** · `meson test -C <builddir> -jN --print-errorlogs` ran with `-j4` on x86_64 with tests enabled and `-j32` in the other three runs.
+- **`%check` logs** · [x86_64](logs/x86_64.txt) · [riscv64](logs/riscv64.txt) · Each log contains both settings.
+
+## Targets added by `build-tests`
+
+<details>
+<summary>Per-suite breakdown (86 targets passed on both architectures)</summary>
+
+Meson lists `anv symbols check` twice, once for ANV and once for HasVK.
+
+| Suite | Targets | Test targets |
 |---|---:|---|
 | `llvmpipe` | 7 | `lp_test_arit`, `lp_test_blend`, `lp_test_conv`, `lp_test_format`, `lp_test_lerp`, `lp_test_lookup_multiple`, `lp_test_printf` |
 | `amd` | 3 | `ac_nir_tests`, `ac_surface_modifier_test`, `radv symbols check` |
@@ -37,3 +56,5 @@ On both architectures, **`lp_test_arit` passed** and `nvk_rs` was the only skipp
 | `util` | 19 | `clear`, `clone_into`, `collision`, `delete_and_lookup`, `delete_management`, `destroy_callback`, `drirc xml validation`, `insert_and_lookup`, `insert_many`, `null_destroy`, `process`, `process_with_overrides`, `random_entry`, `remove_key`, `remove_null`, `replacement`, `util_tests`, `vma_random`, `xmlconfig` |
 | `virgl` | 1 | `virgl_staging_mgr` |
 | `zink` | 1 | `zink_format_test` |
+
+</details>

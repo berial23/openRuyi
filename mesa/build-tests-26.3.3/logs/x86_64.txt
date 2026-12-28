@@ -1,0 +1,179 @@
+=== Mesa 26.3.3 | x86_64 | tests OFF ===
+
+[   36s]     build-tests                     : false
+
+[  190s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.B5Zwx1
+[  190s] + export LLVM_CONFIG=/usr/bin/llvm-config-23
+[  190s] + LLVM_CONFIG=/usr/bin/llvm-config-23
+[  190s] + set +x
+[  190s] + umask 022
+[  190s] + cd /home/abuild/rpmbuild/BUILD/mesa-26.3.3-build
+[  190s] + cd mesa-26.3.3
+[  190s] + /usr/bin/meson test -C x86_64-openruyi-linux -j32 --print-errorlogs
+[  191s] ninja: Entering directory `/home/abuild/rpmbuild/BUILD/mesa-26.3.3-build/mesa-26.3.3/x86_64-openruyi-linux'
+[  191s] ninja: no work to do.
+[  192s]  1/20 mesa:etnaviv_isa_disasm                               OK              0.17s
+[  192s]  2/20 intel - mesa:genxml sort gen45.xml                    OK              0.23s
+[  192s]  3/20 intel - mesa:genxml sort gen40.xml                    OK              0.24s
+[  192s]  4/20 intel - mesa:genxml sort gen50.xml                    OK              0.23s
+[  192s]  5/20 intel - mesa:genxml sort gen60.xml                    OK              0.25s
+[  192s]  6/20 intel - mesa:genxml sort gen75.xml                    OK              0.25s
+[  192s]  7/20 intel - mesa:genxml sort gen70.xml                    OK              0.26s
+[  192s]  8/20 intel - mesa:genxml sort gen80.xml                    OK              0.26s
+[  192s]  9/20 intel - mesa:genxml sort gen120.xml                   OK              0.25s
+[  192s] 10/20 intel - mesa:genxml sort gen90.xml                    OK              0.27s
+[  192s] 11/20 intel - mesa:genxml sort xe3.xml                      OK              0.24s
+[  192s] 12/20 intel - mesa:genxml sort xe2.xml                      OK              0.25s
+[  192s] 13/20 intel - mesa:genxml sort gen125.xml                   OK              0.26s
+[  192s] 14/20 intel - mesa:genxml sort xe2_rt.xml                   OK              0.24s
+[  192s] 15/20 intel - mesa:genxml sort gen110.xml                   OK              0.32s
+[  192s] 16/20 intel - mesa:genxml sort gen125_rt.xml                OK              0.29s
+[  192s] 17/20 intel - mesa:genxml sort xe3p.xml                     OK              0.30s
+[  192s] 18/20 intel - mesa:genxml sort xe3_rt.xml                   OK              0.29s
+[  192s] 19/20 intel - mesa:genxml sort ../decoder/tests/gentest.xml OK              0.28s
+[  192s] 20/20 intel - mesa:genxml sort xe3p_rt.xml                  OK              0.29s
+[  192s] 
+[  192s] Ok:                20  
+[  192s] Fail:              0   
+[  192s] 
+[  192s] Full log written to /home/abuild/rpmbuild/BUILD/mesa-26.3.3-build/mesa-26.3.3/x86_64-openruyi-linux/meson-logs/testlog.txt
+[  192s] + RPM_EC=0
+[  192s] ++ jobs -p
+[  192s] + exit 0
+
+=== Mesa 26.3.3 | x86_64 | tests ON ===
+
+[   34s]     build-tests                     : true
+
+[ 1263s] Executing(%check): /usr/bin/bash -e /var/tmp/rpm-tmp.Gc3mzO
+[ 1263s] + export LLVM_CONFIG=/usr/bin/llvm-config-23
+[ 1263s] + LLVM_CONFIG=/usr/bin/llvm-config-23
+[ 1263s] + set +x
+[ 1263s] + umask 022
+[ 1263s] + cd /home/abuild/rpmbuild/BUILD/mesa-26.3.3-build
+[ 1263s] + cd mesa-26.3.3
+[ 1263s] + /usr/bin/meson test -C x86_64-openruyi-linux -j4 --print-errorlogs
+[ 1264s] ninja: Entering directory `/home/abuild/rpmbuild/BUILD/mesa-26.3.3-build/mesa-26.3.3/x86_64-openruyi-linux'
+[ 1264s] [1/90] Compiling C object src/compiler/glsl/glcpp/glcpp.p/glcpp.c.o
+[ 1264s] [2/90] Linking target src/compiler/glsl/glcpp/glcpp
+[ 1264s] [3/90] Generating src/git_sha1.h with a custom command
+[ 1265s] [4/5] Compiling C++ object src/compiler/glsl/glsl_compiler.p/main.cpp.o
+[ 1265s] [5/5] Linking target src/compiler/glsl/glsl_compiler
+[ 1265s]   1/109 util - mesa:drirc xml validation                      OK               0.01s
+[ 1265s]   2/109 util - mesa:xmlconfig                                 OK               0.01s
+[ 1267s]   3/109 util - mesa:util_tests                                OK               1.14s
+[ 1267s]   4/109 util - mesa:process                                   OK               0.03s
+[ 1267s]   5/109 util - mesa:process_with_overrides                    OK               0.02s
+[ 1267s]   6/109 util - mesa:clear                                     OK               0.02s
+[ 1267s]   7/109 util - mesa:clone_into                                OK               0.01s
+[ 1267s]   8/109 util - mesa:collision                                 OK               0.03s
+[ 1267s]   9/109 util - mesa:delete_and_lookup                         OK               0.02s
+[ 1267s]  10/109 util - mesa:delete_management                         OK               0.02s
+[ 1267s]  11/109 util - mesa:destroy_callback                          OK               0.01s
+[ 1267s]  12/109 util - mesa:insert_and_lookup                         OK               0.03s
+[ 1267s]  13/109 util - mesa:insert_many                               OK               0.02s
+[ 1267s]  14/109 util - mesa:null_destroy                              OK               0.02s
+[ 1267s]  15/109 util - mesa:random_entry                              OK               0.01s
+[ 1267s]  16/109 util - mesa:remove_key                                OK               0.03s
+[ 1267s]  17/109 util - mesa:remove_null                               OK               0.02s
+[ 1267s]  18/109 util - mesa:replacement                               OK               0.01s
+[ 1267s]  19/109 util - mesa:vma_random                                OK               0.03s
+[ 1267s]  20/109 format - mesa:srgb                                    OK               0.03s
+[ 1267s]  21/109 format - mesa:u_format_compatible_test                OK               0.02s
+[ 1267s]  22/109 format - mesa:u_format_test                           OK               0.03s
+[ 1267s]  23/109 compiler+spirv - mesa:spirv_tests                     OK               0.01s
+[ 1267s]  24/109 compiler+glcpp - mesa:glcpp test (windows)            OK               0.56s
+[ 1267s]  25/109 compiler+glcpp - mesa:glcpp test (unix)               OK               0.58s
+[ 1267s]  26/109 compiler+nir - mesa:nir_algebraic_parser              OK               0.66s
+[ 1268s]  27/109 compiler+glsl - mesa:general_ir_test                  OK               0.06s
+[ 1268s]  28/109 compiler+glsl - mesa:sampler_types_test               OK               0.01s
+[ 1268s]  29/109 compiler+glsl - mesa:list_iterators                   OK               0.01s
+[ 1268s]  30/109 compiler+glcpp - mesa:glcpp test (oldmac)             OK               0.56s
+[ 1268s]  31/109 compiler+glcpp - mesa:glcpp test (bizarro)            OK               0.55s
+[ 1268s]  32/109 compiler+glsl - mesa:glsl compiler warnings           OK               0.71s
+[ 1269s]  33/109 compiler+nir - mesa:nir_tests                         OK               2.60s
+[ 1269s]  34/109 compiler+rs - mesa:compiler_test                      OK               0.05s   47 subtests passed
+[ 1270s]  35/109 amd - mesa:ac_nir_tests                               OK               0.07s
+[ 1270s]  36/109 etnaviv - mesa:etnaviv_layout_tests                   OK               0.01s
+[ 1270s]  37/109 mesa:etnaviv_isa_disasm                               OK               0.02s
+[ 1270s]  38/109 amd - mesa:radv symbols check                         OK               0.28s
+[ 1270s]  39/109 mda - mesa:mda_tests                                  OK               0.01s
+[ 1270s]  40/109 imagination - mesa:pvr symbols check                  OK               0.30s
+[ 1270s]  41/109 intel - mesa:genxml sort gen40.xml                    OK               0.33s
+[ 1270s]  42/109 intel - mesa:genxml sort gen45.xml                    OK               0.35s
+[ 1270s]  43/109 amd - mesa:ac_surface_modifier_test                   OK               0.80s
+[ 1270s]  44/109 intel - mesa:genxml sort gen50.xml                    OK               0.34s
+[ 1271s]  45/109 intel - mesa:genxml sort gen60.xml                    OK               0.39s
+[ 1271s]  46/109 intel - mesa:genxml sort gen70.xml                    OK               0.39s
+[ 1271s]  47/109 intel - mesa:genxml sort gen75.xml                    OK               0.38s
+[ 1271s]  48/109 intel - mesa:genxml sort gen80.xml                    OK               0.42s
+[ 1271s]  49/109 intel - mesa:genxml sort gen90.xml                    OK               0.41s
+[ 1271s]  50/109 intel - mesa:genxml sort gen110.xml                   OK               0.39s
+[ 1271s]  51/109 intel - mesa:genxml sort gen125.xml                   OK               0.39s
+[ 1272s]  52/109 intel - mesa:genxml sort gen120.xml                   OK               0.50s
+[ 1272s]  53/109 intel - mesa:genxml sort xe2.xml                      OK               0.40s
+[ 1272s]  54/109 amd - mesa:ac_surface_meta_address_test               OK               2.21s
+[ 1272s]  55/109 intel - mesa:genxml sort xe3.xml                      OK               0.37s
+[ 1272s]  56/109 intel - mesa:genxml sort xe3p.xml                     OK               0.40s
+[ 1272s]  57/109 intel - mesa:genxml sort gen125_rt.xml                OK               0.35s
+[ 1272s]  58/109 intel - mesa:genxml sort xe2_rt.xml                   OK               0.34s
+[ 1272s]  59/109 intel - mesa:intel_device_info_test                   OK               0.01s
+[ 1272s]  60/109 intel - mesa:isl_surf_get_image_offset                OK               0.01s
+[ 1272s]  61/109 intel - mesa:isl_aux_info                             OK               0.01s
+[ 1272s]  62/109 intel - mesa:isl_tile_std_y                           OK               0.01s
+[ 1272s]  63/109 intel - mesa:isl_tilememcpy                           OK               0.03s
+[ 1272s]  64/109 intel - mesa:isl_surf_get_image_range_B_tile          OK               0.01s
+[ 1272s]  65/109 intel - mesa:intel_compiler_gen_tests                 OK               0.06s
+[ 1272s]  66/109 intel - mesa:genxml sort xe3_rt.xml                   OK               0.35s
+[ 1272s]  67/109 intel - mesa:jay_tests                                OK               0.01s
+[ 1272s]  68/109 intel - mesa:intel_compiler_brw_tests                 OK               0.03s
+[ 1272s]  69/109 intel - mesa:genxml_test                              OK               0.01s
+[ 1272s]  70/109 intel - mesa:genxml sort xe3p_rt.xml                  OK               0.34s
+[ 1272s]  71/109 intel - mesa:genxml sort ../decoder/tests/gentest.xml OK               0.32s
+[ 1272s]  72/109 intel - mesa:anv symbols check                        OK               0.25s
+[ 1273s]  73/109 intel - mesa:intel_compiler_elk_tests                 OK               0.39s
+[ 1273s]  74/109 intel - mesa:anv_tests                                OK               0.12s
+[ 1273s]  75/109 intel - mesa:anv_slab_bo_test                         OK               0.01s
+[ 1273s]  76/109 intel - mesa:anv symbols check                        OK               0.25s
+[ 1273s]  77/109 intel - mesa:hasvk_tests                              OK               0.60s
+[ 1273s]  78/109 nouveau - mesa:nil                                    OK               0.01s   1 subtests passed
+[ 1273s]  79/109 nouveau - mesa:nak                                    OK               0.01s   5 subtests passed
+[ 1273s]  80/109 nouveau - mesa:mme_builder                            OK               0.01s
+[ 1273s]  81/109 nouveau - mesa:nvk_rs                                 SKIP             0.01s
+[ 1273s]  82/109 nouveau - mesa:nvk_mme                                OK               0.03s
+[ 1273s]  83/109 gallium - mesa:gallium-aux                            OK               0.02s
+[ 1273s]  84/109 llvmpipe - mesa:lp_test_lerp                          OK               0.10s
+[ 1274s]  85/109 llvmpipe - mesa:lp_test_arit                          OK               0.15s
+[ 1274s]  86/109 llvmpipe - mesa:lp_test_printf                        OK               0.03s
+[ 1274s]  87/109 llvmpipe - mesa:lp_test_lookup_multiple               OK               0.04s
+[ 1274s]  88/109 r600 - mesa:valuefactory                              OK               0.01s
+[ 1274s]  89/109 r600 - mesa:value                                     OK               0.01s
+[ 1274s]  90/109 r600 - mesa:instr                                     OK               0.01s
+[ 1274s]  91/109 r600 - mesa:instrfromstring                           OK               0.01s
+[ 1274s]  92/109 r600 - mesa:liverange                                 OK               0.01s
+[ 1274s]  93/109 r600 - mesa:optimizer                                 OK               0.02s
+[ 1274s]  94/109 r600 - mesa:regression                                OK               0.01s
+[ 1274s]  95/109 r600 - mesa:shaderfromstring                          OK               0.01s
+[ 1274s]  96/109 r600 - mesa:split_address_loads                       OK               0.01s
+[ 1274s]  97/109 compiler+etnaviv - mesa:lower_ubo                     OK               0.01s
+[ 1274s]  98/109 virgl - mesa:virgl_staging_mgr                        OK               0.01s
+[ 1274s]  99/109 zink - mesa:zink_format_test                          OK               0.01s
+[ 1274s] 100/109 mesa - mesa:main-test                                 OK               0.02s
+[ 1274s] 101/109 st_mesa - mesa:st_format_test                         OK               0.02s
+[ 1274s] 102/109 glx - mesa:libGL-ABI-check                            OK               0.32s
+[ 1274s] 103/109 gbm - mesa:gbm-abi-check                              OK               0.01s
+[ 1274s] 104/109 gbm - mesa:gbm-symbols-check                          OK               0.31s
+[ 1274s] 105/109 llvmpipe - mesa:lp_test_format                        OK               1.05s
+[ 1274s] 106/109 llvmpipe - mesa:lp_test_conv                          OK               0.94s
+[ 1275s] 107/109 egl - mesa:egl-entrypoint-check                       OK               0.22s
+[ 1275s] 108/109 egl - mesa:egl-symbols-check                          OK               0.27s
+[ 1276s] 109/109 llvmpipe - mesa:lp_test_blend                         OK               2.39s
+[ 1276s] 
+[ 1276s] Ok:                108 
+[ 1276s] Fail:              0   
+[ 1276s] Skipped:           1   
+[ 1276s] 
+[ 1276s] Full log written to /home/abuild/rpmbuild/BUILD/mesa-26.3.3-build/mesa-26.3.3/x86_64-openruyi-linux/meson-logs/testlog.txt
+[ 1276s] + RPM_EC=0
+[ 1276s] ++ jobs -p
+[ 1276s] + exit 0
