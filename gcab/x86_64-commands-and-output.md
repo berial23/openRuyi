@@ -1,8 +1,15 @@
 # gcab · x86_64 · Record some test commands and actual outputs
 
-**1 entry (1 passed) · 13 cases (13 passed)**
+**Installed tests** · With `-Dinstalled_tests=true`, `gcab` installs `gcab-self-test`, its test descriptor and sample cabinet archives.
 
-The self-test covers cabinet creation, extraction, compression and error handling.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 1 | 13 | 13 | 0 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 1 | 13 | 13 | 0 | 0 |
+
+The self-test passed all checks for cabinet creation, extraction, compression and error handling.
 
 <a id="x86_64-off"></a>
 

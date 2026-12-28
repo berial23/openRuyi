@@ -1,8 +1,15 @@
 # hdf5 · riscv64 · Record some test commands, actual outputs and results
 
-**2 entries (2 passed) · 1,144 cases (1,082 passed, 62 skipped)**
+**Installed tests** · With `-DHDF5_TEST_API_INSTALL=ON`, HDF5 installs `h5_api_test`, `testhdf5` and the test library.
 
-The two programs check the HDF5 API and core library. Each entry shows the command, actual output, exit code and case results. The native VOL API suite accounted for all 62 skips. Both `testhdf5` checks passed.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 2 | 1,144 | 1,082 | 62 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 2 | 1,144 | 1,082 | 62 | 0 |
+
+Both programs passed on both architectures. The native VOL API suite accounted for all 62 skips.
 
 <a id="riscv64-off"></a>
 

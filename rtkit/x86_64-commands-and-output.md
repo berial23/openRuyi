@@ -1,8 +1,15 @@
 # rtkit · x86_64 · Record some test commands and actual outputs
 
-**1 entry (1 failed)**
+**Installed tests** · With `-Dinstalled_tests=true`, RealtimeKit installs `rtkit-test` to check high-priority and real-time scheduling over D-Bus.
 
-Scheduling changes were denied in the x86_64 container. The test process returned zero despite reporting both denials.
+| Arch | `%bcond tests` | Entries | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – |
+| x86_64 | 1 (on) | 1 | 0 | 0 | 1 |
+| riscv64 | 0 (off) | 0 | – | – | – |
+| riscv64 | 1 (on) | 1 | 1 | 0 | 0 |
+
+On x86_64, `rtkit-test` exited with code 0 but reported that both scheduling requests were denied. Both requests succeeded on riscv64.
 
 <a id="x86_64-off"></a>
 

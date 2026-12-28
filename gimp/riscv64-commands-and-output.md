@@ -1,10 +1,17 @@
 # gimp · riscv64 · Record some test commands, actual outputs and results
 
-**OFF · 2 entries (2 passed) · 4 cases (4 passed)**
+**Installed tests** · Enabling `-Dfile-plug-ins-test=true` adds three file plug-in tests alongside the Clipboard and Sphere tests installed with either setting.
 
-**ON · 5 entries (1 passed, 2 failed, 2 limited) · 1,578 cases (1,458 passed, 120 failed)**
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 2 | 9 | 9 | 0 | 0 |
+| x86_64 | 1 (on) | 5 | 1,588 | 1,466 | 0 | 122 |
+| riscv64 | 0 (off) | 2 | 4 | 4 | 0 | 0 |
+| riscv64 | 1 (on) | 5 | 1,578 | 1,458 | 0 | 120 |
 
-Clipboard and Sphere are installed in both modes. Enabling tests adds three file plug-in entries. The importer reported 120 failures despite exiting with code 0. Three scripted Sphere scenes passed and both file procedures failed.
+With tests enabled, 2 entries passed and 3 failed on x86_64. On riscv64, 1 passed, 2 failed and 2 required a GUI.
+
+The importer reported 120 failures despite exiting with code 0. The exporter rejected `num-drawables`. On riscv64, all three scripted Sphere scenes passed and both file procedures failed.
 
 <a id="riscv64-off"></a>
 

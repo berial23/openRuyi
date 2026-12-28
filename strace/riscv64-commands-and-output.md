@@ -1,10 +1,15 @@
 # strace · riscv64 · Record some test commands, actual outputs and results
 
-**Installed tests · 1,467 entries (1,211 passed, 6 failed, 250 skipped)**
+**Installed tests** · With `--enable-install-tests=yes`, strace installs the syscall tests and their support files.
 
-Six scripts require stack tracing, which is unavailable in this build.
+| Arch | `%bcond tests` | Entries | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – |
+| x86_64 | 1 (on) | 1,467 | 1,260 | 199 | 8 |
+| riscv64 | 0 (off) | 0 | – | – | – |
+| riscv64 | 1 (on) | 1,467 | 1,211 | 250 | 6 |
 
-**Build-time tests** · `--enable-install-tests=yes` moves compilation of the test programs from `%check` to `%build`. Both settings ran the same 1,461 checks. 1,213 passed and 248 were skipped.
+Six scripts failed on each architecture because the installed binary lacks stack tracing support. Two additional `linkat` tests failed on x86_64 while parsing SELinux contexts.
 
 <a id="riscv64-off"></a>
 

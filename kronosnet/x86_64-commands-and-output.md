@@ -1,8 +1,15 @@
 # kronosnet · x86_64 · Record some test commands, actual outputs and results
 
-**79 entries (78 passed, 1 limited)**
+**Installed tests** · With `--enable-install-tests`, Kronosnet installs 79 API and functional tests for network links, transports and packet delivery.
 
-All 79 network API and functional tests are listed below. Each executed program includes the command, actual output, exit code and result. The VM lacked the resources for the simultaneous handle limit test.
+| Arch | `%bcond tests` | Entries | Passed | Skipped | Failed | Blocked |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 79 | 78 | 0 | 0 | 1 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 79 | 79 | 0 | 0 | 0 |
+
+The x86_64 VM lacked the resources to create the 255 simultaneous handles required by `api_knet_handle_new_limit_test`.
 
 <a id="x86_64-off"></a>
 

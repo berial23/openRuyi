@@ -1,8 +1,15 @@
 # ibus · riscv64 · Record some test commands, actual outputs and results
 
-**16 entries (14 passed, 1 skipped, 1 limited) · 54 cases (50 passed, 4 skipped)**
+**Installed tests** · With the switch on, `--enable-install-tests` installs the input method tests and `--enable-dconf` enables the dconf settings backend.
 
-The 16 entries cover input methods, keyboard layouts and compose sequences. Each executed entry shows the command, actual output, exit code and result. The layout check lacked `setxkbmap` and the desktop runner required a graphical login session.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 16 | 54 | 53 | 1 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 16 | 54 | 50 | 4 | 0 |
+
+On each architecture, 14 entries passed. The layout test skipped its checks because `setxkbmap` was missing, and the desktop runner required a graphical login. The compose tests skipped cases that used the `en_US` compose table.
 
 <a id="riscv64-off"></a>
 

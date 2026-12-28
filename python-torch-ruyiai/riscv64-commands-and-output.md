@@ -1,10 +1,17 @@
 # python-torch-ruyiai · riscv64 · Record some test commands, actual outputs and results
 
-**Installed tests · 124 entries (122 passed, 2 failed) · 4,157 cases (4,151 passed, 6 skipped)**
+**Installed tests** · With the switch on, `BUILD_TEST=ON` builds the C++ tests and `INSTALL_TEST=ON` installs the 124 programs and their support files.
 
-`test_lazy` and `inline_container_test` crashed. Run individually, 620 of their 623 cases passed and 3 were skipped.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed | Timed out | Incomplete |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – | – | – |
+| x86_64 | 1 (on) | 124 | 3,594 | 3,576 | 4 | 12 | 1 | 1 |
+| riscv64 | 0 (off) | 0 | – | – | – | – | – | – |
+| riscv64 | 1 (on) | 124 | 4,157 | 4,151 | 6 | 0 | 0 | 0 |
 
-**Build-time tests** · `BUILD_TEST` controls compilation of the C++ tests and `INSTALL_TEST` controls packaging. The Python import checks and functional smoke test passed in `%check` with the switch off and on.
+On x86_64, 122 programs passed, `test_lazy` crashed after 12 allocation failures and `inline_container_test` timed out.
+
+On riscv64, 122 programs passed and both suites crashed. Of their 623 individual cases, 620 passed and 3 were skipped.
 
 <a id="riscv64-off"></a>
 

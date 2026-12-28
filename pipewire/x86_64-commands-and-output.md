@@ -1,8 +1,15 @@
 # pipewire · x86_64 · Record some test commands, actual outputs and results
 
-**59 entries (22 passed, 1 failed, 36 limited)**
+**Installed tests** · With `-Dinstalled_tests=enabled`, PipeWire installs the test programs, benchmarks, examples and test descriptors.
 
-All 59 installed test programs, benchmarks, and examples are recorded in this page. Each executed test entry includes the command, actual output, exit code, and result. Failed and blocked test entries include an explanation of the failure or unmet prerequisites.
+| Arch | `%bcond tests` | Entries | Passed | Skipped | Failed | Blocked |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 59 | 22 | 0 | 1 | 36 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 59 | 22 | 0 | 1 | 36 |
+
+The AEC benchmark failed because the build disables WebRTC echo cancellation. On each architecture, 35 tests required a configured PipeWire graph and a media peer. The ALSA stress test lacked an isolated capture environment on x86_64 and an ALSA device on riscv64.
 
 <a id="x86_64-off"></a>
 

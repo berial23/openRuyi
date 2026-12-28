@@ -1,8 +1,15 @@
 # libsoup · riscv64 · Record some test commands, actual outputs and results
 
-**36 test programs passed · 562 cases · 541 passed · 21 skipped · 0 failed**
+**Installed tests** · With `-Dinstalled_tests=true`, libsoup installs 36 HTTP test programs, their descriptors and fixtures.
 
-The 36 installed HTTP test programs are listed below. Each entry shows the command, actual output, exit code and case results. Apache was unavailable for 13 multithreaded cases and `ntlm_auth` was missing for 8 NTLM cases.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 36 | 562 | 541 | 21 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 36 | 562 | 541 | 21 | 0 |
+
+All 36 programs passed on both architectures. The multithreaded tests skipped 13 cases because Apache was unavailable. The NTLM tests skipped 8 because `ntlm_auth` was missing.
 
 <a id="riscv64-off"></a>
 

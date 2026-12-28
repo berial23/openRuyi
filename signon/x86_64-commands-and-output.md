@@ -1,10 +1,15 @@
 # signon · x86_64 · Record some test commands, actual outputs and results
 
-**Installed tests · 8 entries (8 passed) · 112 cases (106 passed, 6 skipped)**
+**Installed tests** · With `CONFIG+=install_tests`, SignOn builds and installs eight tests for the Qt client, password plug-in and sign-on service.
 
-The Qt client suite skipped five checks. The plug-in proxy skipped one check that requires root.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 8 | 112 | 106 | 6 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 8 | 112 | 106 | 6 | 0 |
 
-**Build-time tests** · `CONFIG+=install_tests` builds and packages the eight test programs. The SPEC leaves `%check` empty because the tests require D-Bus.
+All eight programs passed on both architectures. The Qt client suite skipped five checks and the plug-in proxy skipped one that requires root.
 
 <a id="x86_64-off"></a>
 

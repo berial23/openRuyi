@@ -1,10 +1,17 @@
 # opencv · x86_64 · Record some test commands, actual outputs and results
 
-**Installed tests · 16 entries (14 passed, 2 failed) · 46,934 cases (46,878 passed, 56 failed)**
+**Installed tests** · With the switch on, `-DBUILD_TESTS=ON` builds the 16 `opencv_test_*` programs and `-DINSTALL_TESTS=ON` installs them.
 
-The image codec suite reported 15 failures and the video I/O suite reported 41.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed | Timed out | Incomplete |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – | – | – |
+| x86_64 | 1 (on) | 16 | 46,934 | 46,878 | 0 | 56 | 0 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – | – | – |
+| riscv64 | 1 (on) | 16 | 24,614 | 24,552 | 0 | 59 | 1 | 2 |
 
-**Build-time tests** · `BUILD_TESTS` controls compilation of the 16 test programs. `INSTALL_TESTS` adds them to the RPM. The SPEC leaves `%check` empty because the suite needs test data, network access and a display.
+On x86_64, 14 programs passed and 2 failed. On riscv64, 10 passed, 5 failed and 1 timed out.
+
+Both architectures reported 15 image codec failures and 41 video I/O failures. On riscv64, three ONNX conversions also failed, the core suite timed out, and the image processing and stereo suites aborted.
 
 <a id="x86_64-off"></a>
 

@@ -1,8 +1,15 @@
 # gdk-pixbuf · x86_64 · Record some test commands, actual outputs and results
 
-**23 entries (23 passed) · 343 cases (319 passed, 24 skipped)**
+**Installed tests** · With `-Dinstalled_tests=true`, `gdk-pixbuf-tests` includes 23 image loader tests, their descriptors and reference images.
 
-All 23 image loader tests are listed below. Each entry shows the command, actual output, exit code and case results. The loader skipped 24 cases because their image formats were unsupported.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 23 | 343 | 319 | 24 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 23 | 343 | 319 | 24 | 0 |
+
+All 23 entries passed on both architectures. The loaders skipped 24 cases involving unsupported image formats.
 
 <a id="x86_64-off"></a>
 

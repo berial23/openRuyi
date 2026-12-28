@@ -1,13 +1,16 @@
 # kpipewire · x86_64 · Installed test tools and capture prerequisites
 
-**Installed tests · 3 entries (3 limited)**
+`build-tests` · With `-DBUILD_TESTING=ON`, `%check` runs `TestEncoder`, `TestAudioEncoder` and `mediamonitortest` in a D-Bus session.
 
-All three tools were installed. Live capture requires a Wayland session, a PipeWire stream and source selection. The container lacked these prerequisites.
-
-**Build-time tests** · With `-DBUILD_TESTING=ON`, `%check` went from 0 to 3 CTest targets. `TestEncoder`, `TestAudioEncoder` and `mediamonitortest` all passed in a D-Bus session.
+| Arch | `%bcond tests` | `%check` targets | Added | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | 0 | 0 | 0 |
+| x86_64 | 1 (on) | 3 | 3 | 3 | 0 | 0 |
+| riscv64 | 0 (off) | 0 | – | 0 | 0 | 0 |
+| riscv64 | 1 (on) | 3 | 3 | 3 | 0 | 0 |
 
 <details>
-<summary>Build-time commands and results · OFF and ON</summary>
+<summary>Commands and results of build-tests</summary>
 
 ```text
 Tests OFF
@@ -23,6 +26,17 @@ Tests ON
 ```
 
 </details>
+
+**Installed tests** · With `-DINSTALL_TESTS=ON`, KPipeWire installs `kpipewireheadlesstest`, `recordme` and `xdp-recordme`.
+
+| Arch | `%bcond tests` | Entries | Passed | Skipped | Failed | Blocked |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 3 | 0 | 0 | 0 | 3 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 3 | 0 | 0 | 0 | 3 |
+
+All three tools were installed. Live capture was blocked on both architectures because the containers lacked a Wayland session, an active PipeWire stream and access to source selection.
 
 <a id="x86_64-off"></a>
 

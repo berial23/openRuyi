@@ -1,13 +1,16 @@
 # json-glib · riscv64 · Record some test commands, actual outputs and results
 
-**Installed tests · 14 entries (14 passed) · 240 cases (240 passed)**
+`build-tests` · With `-Dtests=true`, `%check` runs 14 JSON-GLib tests and 3 JSON conformance tests.
 
-The installed programs cover JSON parsing, generation and object serialization.
-
-**Build-time tests** · With `-Dtests=true`, `%check` went from 0 to 17 Meson targets. All passed. The 3 conformance targets run at build time alongside the 14 tests installed in the RPM.
+| Arch | `%bcond tests` | `%check` targets | Added | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | 0 | 0 | 0 |
+| x86_64 | 1 (on) | 17 | 17 | 17 | 0 | 0 |
+| riscv64 | 0 (off) | 0 | – | 0 | 0 | 0 |
+| riscv64 | 1 (on) | 17 | 17 | 17 | 0 | 0 |
 
 <details>
-<summary>Build-time commands and results · OFF and ON</summary>
+<summary>Commands and results of build-tests</summary>
 
 ```text
 Tests OFF
@@ -38,6 +41,17 @@ Fail:              0
 ```
 
 </details>
+
+**Installed tests** · With `-Dinstalled_tests=true`, JSON-GLib installs 14 test programs and their descriptors.
+
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 14 | 240 | 240 | 0 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 14 | 240 | 240 | 0 | 0 |
+
+All 14 programs passed on both architectures, covering JSON parsing, generation and object serialization.
 
 <a id="riscv64-off"></a>
 

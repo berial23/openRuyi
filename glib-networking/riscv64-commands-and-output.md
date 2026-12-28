@@ -1,8 +1,15 @@
 # glib-networking · riscv64 · Record some test commands, actual outputs and results
 
-**4 entries (4 passed) · 91 cases (90 passed, 1 skipped)**
+**Installed tests** · With `-Dinstalled_tests=true`, GLib Networking installs the GnuTLS and proxy tests.
 
-The four installed programs check certificates, TLS connections, trust databases and proxy settings. Each entry shows the command, actual output, exit code and case results. The connection test skipped the unsupported `tls-unique` channel binding.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 4 | 91 | 90 | 1 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 4 | 91 | 90 | 1 | 0 |
+
+All four programs passed on both architectures. The TLS connection test skipped the unsupported `tls-unique` channel binding.
 
 <a id="riscv64-off"></a>
 

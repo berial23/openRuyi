@@ -1,10 +1,15 @@
 # python-dbus-python · riscv64 · Record some test commands, actual outputs and results
 
-**Installed tests · 8 entries (8 passed) · 12 cases (11 passed, 1 skipped)**
+**Installed tests** · With the switch on, the build sets `-Dtests=enabled` and `-Dinstalled_tests=true` to install the Python D-Bus tests.
 
-The driver passed five checks and all six Python suites passed. Upstream skips the repeated-import test due to dbus-python issue 55.
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 8 | 12 | 11 | 1 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 8 | 12 | 11 | 1 | 0 |
 
-**Build-time tests** · Enabling tests sets `-Dtests=enabled` explicitly. Meson built the test helpers in both modes, and the same 14 Python module imports passed in `%check`.
+All eight entries passed on both architectures. Upstream skips the repeated-import test because of dbus-python issue 55.
 
 <a id="riscv64-off"></a>
 

@@ -1,10 +1,15 @@
 # python-pyside6 · riscv64 · Record some test commands, actual outputs and results
 
-**OFF · 1 entry (1 failed) · 1 case (1 failed)**
+**Installed tests** · With `-DINSTALL_TESTS=ON`, PySide6 installs 37 Shiboken and API Extractor tests in addition to the `qtpy2cpp` test.
 
-**ON · 38 entries (37 passed, 1 failed) · 320 cases (318 passed, 1 failed, 1 expected failure)**
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed | Expected failures |
+|---|---|---:|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 1 | 1 | 0 | 0 | 1 | 0 |
+| x86_64 | 1 (on) | 38 | 320 | 318 | 0 | 1 | 1 |
+| riscv64 | 0 (off) | 1 | 1 | 0 | 0 | 1 | 0 |
+| riscv64 | 1 (on) | 38 | 320 | 318 | 0 | 1 | 1 |
 
-The `qtpy2cpp` converter test is present in both modes. Enabling tests adds 37 Shiboken and API Extractor entries. Each entry shows the command, actual output, exit code and case results. The converter failed in both modes.
+The `qtpy2cpp` test failed with either setting because Python lacks `ast.NameConstant`. All 37 additional entries passed. The XML converter reported one expected failure.
 
 <a id="riscv64-off"></a>
 

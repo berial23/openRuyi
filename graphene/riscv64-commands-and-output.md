@@ -1,13 +1,16 @@
 # graphene · riscv64 · Record some test commands, actual outputs and results
 
-**Installed tests · 19 entries (19 passed) · 640 cases (640 passed)**
+`build-tests` · Enabling `tests` adds 18 Graphene targets and 3 targets from the bundled `mutest` to `%check`.
 
-The installed programs cover geometry and Python introspection. All 14 frustum cases passed.
-
-**Build-time tests** · With the bundled `mutest` enabled, `%check` ran 22 Meson targets, up from 1. All 18 additional Graphene targets and 3 `mutest` targets passed.
+| Arch | `%bcond tests` | `%check` targets | Added | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 1 | – | 1 | 0 | 0 |
+| x86_64 | 1 (on) | 22 | 21 | 22 | 0 | 0 |
+| riscv64 | 0 (off) | 1 | – | 1 | 0 | 0 |
+| riscv64 | 1 (on) | 22 | 21 | 22 | 0 | 0 |
 
 <details>
-<summary>Build-time commands and results · OFF and ON</summary>
+<summary>Commands and results of build-tests</summary>
 
 ```text
 Tests OFF
@@ -45,6 +48,17 @@ Fail:              0
 ```
 
 </details>
+
+**Installed tests** · With `-Dinstalled_tests=true`, `graphene-devel` includes 18 geometry tests and `introspection.py`.
+
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – | – |
+| x86_64 | 1 (on) | 19 | 647 | 647 | 0 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – | – |
+| riscv64 | 1 (on) | 19 | 640 | 640 | 0 | 0 |
+
+All 19 entries passed on both architectures. `frustum.test` ran 21 cases on x86_64 and 14 on riscv64.
 
 <a id="riscv64-off"></a>
 
