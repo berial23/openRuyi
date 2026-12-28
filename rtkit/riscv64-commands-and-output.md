@@ -1,4 +1,5 @@
-# rtkit · riscv64
+# rtkit · riscv64 · Record some test commands and actual outputs
+
 
 **1 entry (1 passed)**
 
