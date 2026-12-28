@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-537"></a>
 
 ## 537. ioctl_watchdog-success.gen.test · PASS

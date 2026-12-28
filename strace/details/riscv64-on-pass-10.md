@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1195"></a>
 
 ## 1195. setxattrat.gen.test · PASS

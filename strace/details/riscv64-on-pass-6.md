@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-668"></a>
 
 ## 668. mmap-Xabbrev.gen.test · PASS

@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1152"></a>
 
 ## 1152. select-trace-fd-7.gen.test · PASS

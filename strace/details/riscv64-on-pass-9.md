@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1048"></a>
 
 ## 1048. ptrace_syscall_info-Xverbose.gen.test · PASS

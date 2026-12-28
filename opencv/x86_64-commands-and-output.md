@@ -1,8 +1,10 @@
 # opencv · x86_64 · Record some test commands, actual outputs and results
 
-**16 entries (14 passed, 2 failed) · 46,934 cases (46,878 passed, 56 failed)**
+**Installed tests · 16 entries (14 passed, 2 failed) · 46,934 cases (46,878 passed, 56 failed)**
 
-The 16 programs cover core operations, image processing, codecs and video I/O. Each includes the command, actual output, exit status and case results. The image codec and video I/O tests accounted for all 56 failures.
+The image codec suite reported 15 failures and the video I/O suite reported 41.
+
+**Build-time tests** · `BUILD_TESTS` controls compilation of the 16 test programs. `INSTALL_TESTS` adds them to the RPM. The SPEC leaves `%check` empty because the suite needs test data, network access and a display.
 
 <a id="x86_64-off"></a>
 

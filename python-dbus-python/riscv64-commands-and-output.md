@@ -1,8 +1,10 @@
 # python-dbus-python · riscv64 · Record some test commands, actual outputs and results
 
-**8 entries (8 passed) · 12 cases (11 passed, 1 skipped)**
+**Installed tests · 8 entries (8 passed) · 12 cases (11 passed, 1 skipped)**
 
-All eight Python D-Bus programs are listed with their commands, actual output and exit codes. Counts refer to TAP results, which can group multiple Python methods. Upstream skips the repeated-import check.
+The driver passed five checks and all six Python suites passed. Upstream skips the repeated-import test due to dbus-python issue 55.
+
+**Build-time tests** · Enabling tests sets `-Dtests=enabled` explicitly. Meson built the test helpers in both modes, and the same 14 Python module imports passed in `%check`.
 
 <a id="riscv64-off"></a>
 

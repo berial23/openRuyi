@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1367"></a>
 
 ## 1367. sysctl.gen.test · SKIP

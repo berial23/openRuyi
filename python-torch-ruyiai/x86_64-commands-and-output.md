@@ -1,8 +1,10 @@
 # python-torch-ruyiai · x86_64 · Record some test commands, actual outputs and results
 
-**124 entries (122 passed, 1 failed, 1 timed out) · 3,594 cases (3,576 passed, 12 failed, 4 skipped, 1 timed out, 1 incomplete)**
+**Installed tests · 124 entries (122 passed, 1 failed, 1 timed out) · 3,594 cases (3,576 passed, 12 failed, 4 skipped, 1 timed out, 1 incomplete)**
 
-All 124 PyTorch programs are listed with their commands, actual output and exit status. The lazy execution suite crashed and the container reader test timed out. Counts include only cases that started.
+`test_lazy` reported 12 allocation failures before crashing. `inline_container_test` timed out.
+
+**Build-time tests** · `BUILD_TEST` controls compilation of the C++ tests and `INSTALL_TEST` controls packaging. The Python import checks and functional smoke test passed in `%check` with the switch off and on.
 
 <a id="x86_64-off"></a>
 

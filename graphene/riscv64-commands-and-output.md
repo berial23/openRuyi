@@ -1,8 +1,50 @@
 # graphene · riscv64 · Record some test commands, actual outputs and results
 
-**19 entries (19 passed) · 640 cases (640 passed)**
+**Installed tests · 19 entries (19 passed) · 640 cases (640 passed)**
 
-The 19 programs check geometry operations and Python introspection. Each entry shows the command, actual output, exit code and case results. The frustum test reported 14 cases on this architecture. All passed.
+The installed programs cover geometry and Python introspection. All 14 frustum cases passed.
+
+**Build-time tests** · With the bundled `mutest` enabled, `%check` ran 22 Meson targets, up from 1. All 18 additional Graphene targets and 3 `mutest` targets passed.
+
+<details>
+<summary>Build-time commands and results · OFF and ON</summary>
+
+```text
+Tests OFF
++ /usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+1/1 graphene:introspection.py OK              0.27s   1 subtests passed
+Ok:                1
+Fail:              0
+
+Tests ON
++ /usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+ 1/22 mutest:general            OK              0.04s
+ 2/22 mutest:hooks              OK              0.03s
+ 3/22 mutest:types              OK              0.03s
+ 4/22 graphene:box              OK              0.04s   65 subtests passed
+ 5/22 graphene:euler            OK              0.04s   10 subtests passed
+ 6/22 graphene:frustum          OK              0.04s   14 subtests passed
+ 7/22 graphene:matrix           OK              0.03s   70 subtests passed
+ 8/22 graphene:plane            OK              0.05s   13 subtests passed
+ 9/22 graphene:point            OK              0.04s   24 subtests passed
+10/22 graphene:point3d          OK              0.04s   36 subtests passed
+11/22 graphene:quad             OK              0.03s   12 subtests passed
+12/22 graphene:quaternion       OK              0.05s   24 subtests passed
+13/22 graphene:ray              OK              0.05s   26 subtests passed
+14/22 graphene:rect             OK              0.04s   69 subtests passed
+15/22 graphene:simd             OK              0.04s   35 subtests passed
+16/22 graphene:size             OK              0.05s   17 subtests passed
+17/22 graphene:sphere           OK              0.04s   17 subtests passed
+18/22 graphene:triangle         OK              0.04s   56 subtests passed
+19/22 graphene:vec2             OK              0.03s   37 subtests passed
+20/22 graphene:vec3             OK              0.04s   51 subtests passed
+21/22 graphene:vec4             OK              0.02s   63 subtests passed
+22/22 graphene:introspection.py OK              0.47s   1 subtests passed
+Ok:                22
+Fail:              0
+```
+
+</details>
 
 <a id="riscv64-off"></a>
 

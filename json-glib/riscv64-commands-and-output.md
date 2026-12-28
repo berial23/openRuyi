@@ -1,8 +1,43 @@
 # json-glib · riscv64 · Record some test commands, actual outputs and results
 
-**14 entries (14 passed) · 240 cases (240 passed)**
+**Installed tests · 14 entries (14 passed) · 240 cases (240 passed)**
 
-All 14 programs cover JSON parsing, generation and object serialization. Each entry shows the command, actual output, exit code and case results. All 240 cases passed.
+The installed programs cover JSON parsing, generation and object serialization.
+
+**Build-time tests** · With `-Dtests=true`, `%check` went from 0 to 17 Meson targets. All passed. The 3 conformance targets run at build time alongside the 14 tests installed in the RPM.
+
+<details>
+<summary>Build-time commands and results · OFF and ON</summary>
+
+```text
+Tests OFF
++ /usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+No tests defined.
+
+Tests ON
++ /usr/bin/meson test -C riscv64-openruyi-linux -j4 --print-errorlogs
+ 1/17 json-glib:array                      OK              0.04s
+ 2/17 json-glib:boxed                      OK              0.03s
+ 3/17 json-glib:builder                    OK              0.02s
+ 4/17 json-glib:generator                  OK              0.04s
+ 5/17 json-glib:gvariant                   OK              0.04s
+ 6/17 json-glib:invalid                    OK              0.03s
+ 7/17 json-glib:object                     OK              0.04s
+ 8/17 json-glib:parser                     OK              0.03s
+ 9/17 json-glib:path                       OK              0.04s
+10/17 json-glib:node                       OK              0.09s
+11/17 json-glib:reader                     OK              0.05s
+12/17 json-glib:serialize-simple           OK              0.04s
+13/17 json-glib:serialize-complex          OK              0.04s
+14/17 json-glib:serialize-full             OK              0.05s
+15/17 json-glib:conformance-implementation OK              0.04s   35 subtests passed
+16/17 json-glib:conformance-valid          OK              0.04s   95 subtests passed
+17/17 json-glib:conformance-invalid        OK              0.05s   200 subtests passed
+Ok:                17
+Fail:              0
+```
+
+</details>
 
 <a id="riscv64-off"></a>
 

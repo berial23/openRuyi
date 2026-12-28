@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-782"></a>
 
 ## 782. nlattr_ifstats.gen.test · PASS

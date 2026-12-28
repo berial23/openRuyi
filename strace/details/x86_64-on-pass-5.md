@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-524"></a>
 
 ## 524. ioctl_v4l2-success-Xraw.gen.test · PASS

@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-286"></a>
 
 ## 286. getdents64.gen.test · PASS

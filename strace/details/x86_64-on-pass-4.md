@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-404"></a>
 
 ## 404. ioctl_fs_0x15-success-Xabbrev.gen.test · PASS

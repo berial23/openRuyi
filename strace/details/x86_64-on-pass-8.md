@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-895"></a>
 
 ## 895. ppoll.gen.test · PASS

@@ -1,8 +1,10 @@
 # python-torch-ruyiai · riscv64 · Record some test commands, actual outputs and results
 
-**124 entries (122 passed, 2 failed) · 4,157 cases (4,151 passed, 6 skipped)**
+**Installed tests · 124 entries (122 passed, 2 failed) · 4,157 cases (4,151 passed, 6 skipped)**
 
-All 124 PyTorch programs are listed with their commands, actual output and exit status. Two suites crashed. Of their 623 individual cases, 620 passed and 3 were skipped. The suite failures and individual case outcomes are counted separately.
+`test_lazy` and `inline_container_test` crashed. Run individually, 620 of their 623 cases passed and 3 were skipped.
+
+**Build-time tests** · `BUILD_TEST` controls compilation of the C++ tests and `INSTALL_TEST` controls packaging. The Python import checks and functional smoke test passed in `%check` with the switch off and on.
 
 <a id="riscv64-off"></a>
 

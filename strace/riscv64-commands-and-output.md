@@ -1,8 +1,10 @@
 # strace · riscv64 · Record some test commands, actual outputs and results
 
-**1,467 entries (1,211 passed, 6 failed, 250 skipped)**
+**Installed tests · 1,467 entries (1,211 passed, 6 failed, 250 skipped)**
 
-The 1,467 syscall tests are grouped by result. Each entry includes the command, actual output and exit code. Six scripts require stack tracing, which is unavailable in this build.
+Six scripts require stack tracing, which is unavailable in this build.
+
+**Build-time tests** · `--enable-install-tests=yes` moves compilation of the test programs from `%check` to `%build`. Both settings ran the same 1,461 checks. 1,213 passed and 248 were skipped.
 
 <a id="riscv64-off"></a>
 

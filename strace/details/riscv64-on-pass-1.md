@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-3"></a>
 
 ## 3. accept.gen.test · PASS

@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1467"></a>
 
 ## 1467. xettimeofday.gen.test · PASS

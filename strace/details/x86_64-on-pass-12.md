@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1408"></a>
 
 ## 1408. trace_personality_regex_x32.gen.test · PASS

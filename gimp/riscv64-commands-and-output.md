@@ -4,7 +4,7 @@
 
 **ON · 5 entries (1 passed, 2 failed, 2 limited) · 1,578 cases (1,458 passed, 120 failed)**
 
-Clipboard and Sphere are installed in both modes. Enabling tests adds three file plug-in entries. Each executed entry includes the command, actual output and exit code. Import and export failures are recorded even when the process returns 0. The scripted procedure results are listed separately from the five installed entries.
+Clipboard and Sphere are installed in both modes. Enabling tests adds three file plug-in entries. The importer reported 120 failures despite exiting with code 0. Three scripted Sphere scenes passed and both file procedures failed.
 
 <a id="riscv64-off"></a>
 

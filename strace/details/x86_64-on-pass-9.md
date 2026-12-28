@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1023"></a>
 
 ## 1023. process_madvise-y.gen.test · PASS

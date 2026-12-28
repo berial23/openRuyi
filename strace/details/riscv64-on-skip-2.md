@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-624"></a>
 
 ## 624. llseek.test · SKIP

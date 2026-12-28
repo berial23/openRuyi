@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1287"></a>
 
 ## 1287. strace--absolute-timestamps-format-unix-precision-us.gen.test · PASS

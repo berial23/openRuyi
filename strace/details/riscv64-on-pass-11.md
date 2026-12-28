@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1317"></a>
 
 ## 1317. strace--timestamps-time-ns.gen.test · PASS

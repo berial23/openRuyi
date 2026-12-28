@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-611"></a>
 
 ## 611. linkat--secontext.gen.test · FAIL

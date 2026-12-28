@@ -2,7 +2,7 @@
 
 **1 entry (1 passed) · 13 cases (13 passed)**
 
-One self-test covers all 13 cabinet archive cases. The command and its output apply to the entire table.
+The self-test covers cabinet creation, extraction, compression and error handling.
 
 <a id="riscv64-off"></a>
 

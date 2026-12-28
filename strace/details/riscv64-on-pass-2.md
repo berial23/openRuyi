@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-155"></a>
 
 ## 155. faccessat-y--secontext_full.gen.test · PASS

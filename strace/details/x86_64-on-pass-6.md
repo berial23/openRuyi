@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-650"></a>
 
 ## 650. membarrier.gen.test · PASS

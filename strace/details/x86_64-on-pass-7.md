@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-764"></a>
 
 ## 764. nlattr_ifla_brport-Xverbose.gen.test · PASS

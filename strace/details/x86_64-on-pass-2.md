@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-128"></a>
 
 ## 128. epoll_pwait2-P.gen.test · PASS

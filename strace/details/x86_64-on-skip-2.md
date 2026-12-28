@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-821"></a>
 
 ## 821. oldselect-efault-P.gen.test · SKIP

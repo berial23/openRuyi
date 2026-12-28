@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-917"></a>
 
 ## 917. prctl-pac-enabled-keys-success-Xverbose.gen.test · PASS

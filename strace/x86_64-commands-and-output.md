@@ -1,8 +1,10 @@
 # strace · x86_64 · Record some test commands, actual outputs and results
 
-**1,467 entries (1,260 passed, 8 failed, 199 skipped)**
+**Installed tests · 1,467 entries (1,260 passed, 8 failed, 199 skipped)**
 
-The 1,467 syscall tests are grouped by result. Each entry includes the command, actual output and exit code. Six scripts require stack tracing, which is unavailable in this build. Two `linkat` scripts also failed while parsing SELinux contexts.
+Six scripts require stack tracing, which is unavailable in this build. Two `linkat` scripts also failed while parsing SELinux contexts.
+
+**Build-time tests** · `--enable-install-tests=yes` moves compilation of the test programs from `%check` to `%build`. Both settings ran the same 1,461 checks. 1,296 passed and 165 were skipped.
 
 <a id="x86_64-off"></a>
 

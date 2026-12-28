@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-1340"></a>
 
 ## 1340. strace-k-demangle.test · FAIL

@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-417"></a>
 
 ## 417. ioctl_fs_x-success-Xraw.gen.test · PASS

@@ -1,8 +1,10 @@
 # signon · riscv64 · Record some test commands, actual outputs and results
 
-**8 entries (8 passed) · 112 cases (106 passed, 6 skipped)**
+**Installed tests · 8 entries (8 passed) · 112 cases (106 passed, 6 skipped)**
 
-The eight tests cover the Qt client, password plug-in and sign-on service. Each entry shows the command, actual output, exit code and case results. The client suite skipped five checks and a plug-in proxy check required root.
+The Qt client suite skipped five checks. The plug-in proxy skipped one check that requires root.
+
+**Build-time tests** · `CONFIG+=install_tests` builds and packages the eight test programs. The SPEC leaves `%check` empty because the tests require D-Bus.
 
 <a id="riscv64-off"></a>
 

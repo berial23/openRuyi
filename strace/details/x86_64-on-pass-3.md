@@ -19,8 +19,6 @@
 
 </details>
 
-Only program outcomes were recorded.
-
 <a id="on-275"></a>
 
 ## 275. futex_wake-Xraw.gen.test · PASS
