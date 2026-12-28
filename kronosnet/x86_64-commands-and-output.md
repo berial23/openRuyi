@@ -1,14 +1,12 @@
-# kronosnet · x86_64
+# kronosnet · x86_64 · Record some test commands, actual outputs and results
 
 **79 entries (78 passed, 1 limited)**
 
-The x86_64 handle-limit scenario exceeds the VM’s memory and thread budget.
+All 79 network API and functional tests are listed below. Each executed program includes the command, actual output, exit code and result. The VM lacked the resources for the simultaneous handle limit test.
 
 <a id="x86_64-off"></a>
 
 <a id="x86_64-on"></a>
-
-Only program outcomes were recorded.
 
 <a id="on-1"></a>
 

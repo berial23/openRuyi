@@ -1,8 +1,8 @@
-# opencv · x86_64
+# opencv · x86_64 · Record some test commands, actual outputs and results
 
 **16 entries (14 passed, 2 failed) · 46,934 cases (46,878 passed, 56 failed)**
 
-Image codec and video I/O tests reported failures.
+The 16 programs cover core operations, image processing, codecs and video I/O. Each includes the command, actual output, exit status and case results. The image codec and video I/O tests accounted for all 56 failures.
 
 <a id="x86_64-off"></a>
 
@@ -3385,6 +3385,8 @@ UI framework: "GTK3"
 
 ## 8. opencv_test_imgcodecs · 790 cases · 775 passed, 15 failed
 
+Thirteen PNG encoding and write-option checks and two TIFF compression checks failed.
+
 [Command, output and results](details/x86_64-on-8.md)
 
 <a id="on-9"></a>
@@ -6181,7 +6183,7 @@ frame size = [320 x 240]
 
 ## 16. opencv_test_videoio · 596 cases · 555 passed, 41 failed
 
-Video capture and file I/O.
+Check video capture, stream decoding and writing. The 41 failures include a GStreamer writer that could not open the requested X264 output.
 
 ```sh
 /usr/bin/opencv_test_videoio
@@ -6309,8 +6311,6 @@ CV_MJPEG - BUILTIN
 ```
 
 </details>
-
-The runner reported failed assertions. The failing case names are listed below.
 
 | Case | Result |
 |---|---|

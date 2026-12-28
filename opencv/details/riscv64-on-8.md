@@ -2164,7 +2164,7 @@ Expected equality of these values:
 
 </details>
 
-The runner reported failed assertions. The failing case names are listed below.
+Two TIFF compression checks and 13 PNG encoding or write-option checks failed. One TIFF buffer was larger with the default compression setting than with the minimum setting.
 
 | Case | Result |
 |---|---|

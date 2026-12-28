@@ -1,8 +1,8 @@
-# gdk-pixbuf · x86_64
+# gdk-pixbuf · x86_64 · Record some test commands, actual outputs and results
 
 **23 entries (23 passed) · 343 cases (319 passed, 24 skipped)**
 
-Each architecture skipped 24 unsupported-format cases.
+All 23 image loader tests are listed below. Each entry shows the command, actual output, exit code and case results. The loader skipped 24 cases because their image formats were unsupported.
 
 <a id="x86_64-off"></a>
 

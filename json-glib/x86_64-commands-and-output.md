@@ -1,6 +1,8 @@
-# json-glib · x86_64
+# json-glib · x86_64 · Record some test commands, actual outputs and results
 
 **14 entries (14 passed) · 240 cases (240 passed)**
+
+All 14 programs cover JSON parsing, generation and object serialization. Each entry shows the command, actual output, exit code and case results. All 240 cases passed.
 
 <a id="x86_64-off"></a>
 

@@ -1,10 +1,8 @@
-# libsoup · riscv64
+# libsoup · riscv64 · Record some test commands, actual outputs and results
 
 **36 test programs passed · 562 cases · 541 passed · 21 skipped · 0 failed**
 
-Each command ran the cases in its table. Expand the output to see the full log.
-
-All skips came from two missing tools. Apache was unavailable for 13 multithreaded cases and `ntlm_auth` for 8 NTLM cases.
+The 36 installed HTTP test programs are listed below. Each entry shows the command, actual output, exit code and case results. Apache was unavailable for 13 multithreaded cases and `ntlm_auth` was missing for 8 NTLM cases.
 
 <a id="riscv64-off"></a>
 

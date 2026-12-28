@@ -1,8 +1,8 @@
-# kpipewire · x86_64
+# kpipewire · x86_64 · Installed test tools and capture prerequisites
 
 **3 entries (3 limited)**
 
-Each recorder needs a live desktop capture session, a PipeWire stream and permission to select a source.
+All three tools were installed. Live capture requires a Wayland session, a PipeWire stream and permission to select a source. The container lacked these prerequisites, so none of the capture tests ran.
 
 <a id="x86_64-off"></a>
 
@@ -14,7 +14,7 @@ Each recorder needs a live desktop capture session, a PipeWire stream and permis
 
 Test capture without the recorder UI.
 
-Not run. Requires a Wayland desktop session.
+Not run. Headless capture still requires a stream from a running Wayland session.
 
 <a id="on-2"></a>
 
@@ -22,7 +22,7 @@ Not run. Requires a Wayland desktop session.
 
 Record a PipeWire source.
 
-Not run. Requires a Wayland desktop session.
+Not run. Recording requires an active PipeWire source in a desktop session.
 
 <a id="on-3"></a>
 
@@ -30,4 +30,4 @@ Not run. Requires a Wayland desktop session.
 
 Select a source through the desktop portal.
 
-Not run. Requires a Wayland desktop session.
+Not run. Source selection requires a live desktop portal and user permission.

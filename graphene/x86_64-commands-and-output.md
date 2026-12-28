@@ -1,6 +1,8 @@
-# graphene · x86_64
+# graphene · x86_64 · Record some test commands, actual outputs and results
 
 **19 entries (19 passed) · 647 cases (647 passed)**
+
+The 19 programs check geometry operations and Python introspection. Each entry shows the command, actual output, exit code and case results. The frustum test reported 21 cases on this architecture. All passed.
 
 <a id="x86_64-off"></a>
 

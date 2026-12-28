@@ -1,8 +1,8 @@
-# opencv · riscv64
+# opencv · riscv64 · Record some test commands, actual outputs and results
 
 **16 entries (10 passed, 5 failed, 1 timed out) · 24,614 cases (24,552 passed, 59 failed, 1 timed out, 2 incomplete)**
 
-The core suite exceeded 600 seconds. DNN, image codecs, image processing and stereo also failed. Counts cover only started cases.
+The 16 programs cover core operations, image processing, codecs and video I/O. Each includes the command, actual output, exit status and case results. Counts include only cases that started. The core test timed out and the image processing and stereo tests aborted.
 
 <a id="riscv64-off"></a>
 
@@ -461,7 +461,7 @@ TEST: Skip tests with tags: 'mem_6gb', 'verylong'
 
 </details>
 
-The process reached its time limit before completing the suite.
+The suite exceeded 600 seconds during `Core_AddWeightedMixed/ArithmMixedTest.accuracy/11`. The remaining cases have no recorded outcome.
 
 Case results · [1–1100](details/riscv64-on-2-cases-1.md) · [1101–2200](details/riscv64-on-2-cases-2.md) · [2201–3300](details/riscv64-on-2-cases-3.md) · [3301–4400](details/riscv64-on-2-cases-4.md) · [4401–5500](details/riscv64-on-2-cases-5.md) · [5501–6600](details/riscv64-on-2-cases-6.md) · [6601–7700](details/riscv64-on-2-cases-7.md) · [7701–8800](details/riscv64-on-2-cases-8.md) · [8801–9900](details/riscv64-on-2-cases-9.md) · [9901–11000](details/riscv64-on-2-cases-10.md) · [11001–12100](details/riscv64-on-2-cases-11.md) · [12101–13200](details/riscv64-on-2-cases-12.md) · [13201–14300](details/riscv64-on-2-cases-13.md) · [14301–15400](details/riscv64-on-2-cases-14.md) · [15401–15757](details/riscv64-on-2-cases-15.md)
 
@@ -469,7 +469,7 @@ Case results · [1–1100](details/riscv64-on-2-cases-1.md) · [1101–2200](det
 
 ## 3. opencv_test_dnn · 5,642 cases · 5,639 passed, 3 failed
 
-Neural network operators.
+Three ONNX conversion checks for `FLOAT8E5M2FNUZ` failed because the measured error was NaN.
 
 ```sh
 /usr/bin/opencv_test_dnn
@@ -603,8 +603,6 @@ TEST: Skip tests with tags: 'mem_6gb', 'verylong', 'dnn_skip_opencv_backend', 'd
 ```
 
 </details>
-
-The runner reported failed assertions. The failing case names are listed below.
 
 Case results · [1–1100](details/riscv64-on-3-cases-1.md) · [1101–2200 (3 failed)](details/riscv64-on-3-cases-2.md) · [2201–3300](details/riscv64-on-3-cases-3.md) · [3301–4400](details/riscv64-on-3-cases-4.md) · [4401–5500](details/riscv64-on-3-cases-5.md) · [5501–5642](details/riscv64-on-3-cases-6.md)
 
@@ -3357,13 +3355,15 @@ UI framework: "GTK3"
 
 ## 8. opencv_test_imgcodecs · 790 cases · 775 passed, 15 failed
 
+Thirteen PNG encoding and write-option checks and two TIFF compression checks failed.
+
 [Command, output and results](details/riscv64-on-8.md)
 
 <a id="on-9"></a>
 
 ## 9. opencv_test_imgproc · FAIL · 60 cases · 59 passed, 1 incomplete
 
-Pixel processing and transformations.
+The process aborted on the 1 × 1 phase correlation case. `createHanningWindow` requires both dimensions to be greater than one.
 
 ```sh
 /usr/bin/opencv_test_imgproc
@@ -5173,7 +5173,7 @@ test: image(384,124)=80 vs 80 - ok
 
 ## 13. opencv_test_stereo · FAIL · 3 cases · 2 passed, 1 incomplete
 
-Stereo vision.
+The process aborted because the image width left too little room for the configured disparity range and matching window.
 
 ```sh
 /usr/bin/opencv_test_stereo
@@ -6204,7 +6204,7 @@ frame size = [320 x 240]
 
 ## 16. opencv_test_videoio · 596 cases · 555 passed, 41 failed
 
-Video capture and file I/O.
+Check video capture, stream decoding and writing. The 41 failures include a GStreamer writer that could not open the requested X264 output.
 
 ```sh
 /usr/bin/opencv_test_videoio
@@ -6332,8 +6332,6 @@ CV_MJPEG - BUILTIN
 ```
 
 </details>
-
-The runner reported failed assertions. The failing case names are listed below.
 
 | Case | Result |
 |---|---|

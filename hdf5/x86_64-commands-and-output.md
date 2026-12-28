@@ -1,8 +1,8 @@
-# hdf5 · x86_64
+# hdf5 · x86_64 · Record some test commands, actual outputs and results
 
 **2 entries (2 passed) · 1,144 cases (1,082 passed, 62 skipped)**
 
-The 62 skips per architecture came from the native VOL API suite.
+The two programs check the HDF5 API and core library. Each entry shows the command, actual output, exit code and case results. The native VOL API suite accounted for all 62 skips. Both `testhdf5` checks passed.
 
 <a id="x86_64-off"></a>
 

@@ -1,8 +1,8 @@
-# ibus · riscv64
+# ibus · riscv64 · Record some test commands, actual outputs and results
 
 **16 entries (14 passed, 1 skipped, 1 limited) · 54 cases (50 passed, 4 skipped)**
 
-The layout test needs setxkbmap. The desktop runner requires a graphical login session.
+The 16 entries cover input methods, keyboard layouts and compose sequences. Each executed entry shows the command, actual output, exit code and result. The layout check lacked `setxkbmap` and the desktop runner required a graphical login session.
 
 <a id="riscv64-off"></a>
 
@@ -129,7 +129,7 @@ ok 16 /ibus/bus-new-async/async-apis
 
 ## 2. ibus-compose-locales.test · 12 cases · 9 passed, 3 skipped
 
-Load locale-specific compose tables.
+Load locale-specific compose tables. Three cases were skipped because the locale uses the `en_US` compose table.
 
 ```sh
 dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=default > "$HOME/ibus-daemon.log" 2>&1 & daemon=$!; trap '"'"'kill "$daemon" 2>/dev/null || :; cat "$HOME/ibus-daemon.log"'"'"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test "$ready" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address "$(ibus address)" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test "$backend" = 1 || exit 126; "$@"' sh /usr/libexec/installed-tests/ibus/ibus-compose-locales /usr/share/installed-tests/ibus --tap
@@ -696,7 +696,7 @@ ok 1 /ibus-util
 
 ## 14. xkb-latin-layouts.test · SKIP
 
-Verify Latin keyboard layouts.
+The layout check needs `setxkbmap`, which was unavailable in the container. The runner returned 77 to mark the skip.
 
 ```sh
 dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=default > "$HOME/ibus-daemon.log" 2>&1 & daemon=$!; trap '"'"'kill "$daemon" 2>/dev/null || :; cat "$HOME/ibus-daemon.log"'"'"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test "$ready" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address "$(ibus address)" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test "$backend" = 1 || exit 126; "$@"' sh /usr/libexec/installed-tests/ibus/xkb-latin-layouts /usr/share/installed-tests/ibus --tap
@@ -728,7 +728,7 @@ Not run. Requires a desktop login session.
 
 ## 16. ibus-compose · 2 cases · 1 passed, 1 skipped
 
-Check compose key sequences.
+Check compose key sequences. The locale uses the `en_US` compose table, so one locale-specific check was skipped.
 
 ```sh
 dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=default > "$HOME/ibus-daemon.log" 2>&1 & daemon=$!; trap '"'"'kill "$daemon" 2>/dev/null || :; cat "$HOME/ibus-daemon.log"'"'"' EXIT; ready=; for n in $(seq 1 100); do if ibus list-engine >/dev/null 2>&1; then ready=1; break; fi; sleep .1; done; test "$ready" = 1 || exit 125; backend=; for n in $(seq 1 100); do if gdbus call --address "$(ibus address)" --dest org.freedesktop.DBus --object-path /org/freedesktop/DBus --method org.freedesktop.DBus.NameHasOwner org.freedesktop.IBus.Config | grep -q true; then backend=1; break; fi; sleep .1; done; test "$backend" = 1 || exit 126; "$@"' sh /usr/libexec/installed-tests/ibus/ibus-compose

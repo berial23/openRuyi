@@ -1,12 +1,12 @@
-# kronosnet · riscv64
+# kronosnet · riscv64 · Record some test commands, actual outputs and results
 
 **79 entries (79 passed)**
+
+All 79 network API and functional tests are listed below. Each executed program includes the command, actual output, exit code and result. All 79 programs passed, including the simultaneous handle limit test.
 
 <a id="riscv64-off"></a>
 
 <a id="riscv64-on"></a>
-
-Only program outcomes were recorded.
 
 <a id="on-1"></a>
 

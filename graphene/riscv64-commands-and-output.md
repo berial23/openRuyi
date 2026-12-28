@@ -1,6 +1,8 @@
-# graphene · riscv64
+# graphene · riscv64 · Record some test commands, actual outputs and results
 
 **19 entries (19 passed) · 640 cases (640 passed)**
+
+The 19 programs check geometry operations and Python introspection. Each entry shows the command, actual output, exit code and case results. The frustum test reported 14 cases on this architecture. All passed.
 
 <a id="riscv64-off"></a>
 

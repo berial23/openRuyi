@@ -39,7 +39,7 @@ strace-k-demangle.test: failed test: /usr/bin/strace -e chdir -k ../stack-fcall-
 
 </details>
 
-The build lacks stack-trace support.
+This script requests a stack trace. The installed `strace` binary lacks stack-trace support.
 
 <a id="on-1341"></a>
 
@@ -59,7 +59,7 @@ strace-k-p.test: failed test: /usr/bin/strace --trace=chdir --stack-trace --atta
 
 </details>
 
-The build lacks stack-trace support.
+This script requests a stack trace. The installed `strace` binary lacks stack-trace support.
 
 <a id="on-1342"></a>
 
@@ -79,7 +79,7 @@ strace-k-with-depth-limit.test: failed test: /usr/bin/strace -e chdir -k --stack
 
 </details>
 
-The build lacks stack-trace support.
+This script requests a stack trace. The installed `strace` binary lacks stack-trace support.
 
 <a id="on-1343"></a>
 
@@ -99,7 +99,7 @@ strace-k.test: failed test: /usr/bin/strace -e chdir -k ../stack-fcall failed wi
 
 </details>
 
-The build lacks stack-trace support.
+This script requests a stack trace. The installed `strace` binary lacks stack-trace support.
 
 <a id="on-1344"></a>
 
@@ -119,7 +119,7 @@ strace-kk-p.test: failed test: /usr/bin/strace --trace=chdir --stack-trace=sourc
 
 </details>
 
-The build lacks stack-trace support.
+This script requests a stack trace. The installed `strace` binary lacks stack-trace support.
 
 <a id="on-1345"></a>
 
@@ -139,4 +139,4 @@ strace-kk.test: failed test: /usr/bin/strace -e chdir -kk ../stack-fcall failed 
 
 </details>
 
-The build lacks stack-trace support.
+This script requests a stack trace. The installed `strace` binary lacks stack-trace support.

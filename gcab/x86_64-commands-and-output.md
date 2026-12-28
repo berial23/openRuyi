@@ -1,6 +1,8 @@
-# gcab · x86_64
+# gcab · x86_64 · Record some test commands and actual outputs
 
 **1 entry (1 passed) · 13 cases (13 passed)**
+
+One self-test covers all 13 cabinet archive cases. The command and its output apply to the entire table.
 
 <a id="x86_64-off"></a>
 

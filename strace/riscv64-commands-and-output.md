@@ -1,8 +1,8 @@
-# strace · riscv64
+# strace · riscv64 · Record some test commands, actual outputs and results
 
 **1,467 entries (1,211 passed, 6 failed, 250 skipped)**
 
-The six failed stack-trace scripts require a feature missing from the existing build.
+The 1,467 syscall tests are grouped by result. Each entry includes the command, actual output and exit code. Six scripts require stack tracing, which is unavailable in this build.
 
 <a id="riscv64-off"></a>
 
@@ -26,8 +26,6 @@ The six failed stack-trace scripts require a feature missing from the existing b
 ```
 
 </details>
-
-Only program outcomes were recorded.
 
 | Result | Entries | Commands and output by entry |
 |---|---:|---|

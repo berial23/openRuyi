@@ -1,8 +1,8 @@
-# glib-networking · x86_64
+# glib-networking · x86_64 · Record some test commands, actual outputs and results
 
 **4 entries (4 passed) · 91 cases (90 passed, 1 skipped)**
 
-The tls-unique channel binding was unsupported.
+The four installed programs check certificates, TLS connections, trust databases and proxy settings. Each entry shows the command, actual output, exit code and case results. The connection test skipped the unsupported `tls-unique` channel binding.
 
 <a id="x86_64-off"></a>
 

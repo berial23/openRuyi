@@ -1,8 +1,8 @@
-# python-dbus-python · riscv64
+# python-dbus-python · riscv64 · Record some test commands, actual outputs and results
 
 **8 entries (8 passed) · 12 cases (11 passed, 1 skipped)**
 
-The repeated-import TAP check is skipped upstream. Several TAP records each cover a group of Python unittest methods.
+All eight Python D-Bus programs are listed with their commands, actual output and exit codes. Counts refer to TAP results, which can group multiple Python methods. Upstream skips the repeated-import check.
 
 <a id="riscv64-off"></a>
 

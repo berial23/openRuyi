@@ -1,10 +1,10 @@
-# gimp · riscv64
+# gimp · riscv64 · Record some test commands, actual outputs and results
 
 **OFF · 2 entries (2 passed) · 4 cases (4 passed)**
 
 **ON · 5 entries (1 passed, 2 failed, 2 limited) · 1,578 cases (1,458 passed, 120 failed)**
 
-Image import reported 120 regressions despite exit 0. Export rejected the num-drawables property.
+Clipboard and Sphere are installed in both modes. Enabling tests adds three file plug-in entries. Each executed entry includes the command, actual output and exit code. Import and export failures are recorded even when the process returns 0. The scripted procedure results are listed separately from the five installed entries.
 
 <a id="riscv64-off"></a>
 
@@ -288,7 +288,7 @@ stale context: PDB Context (of type GimpPDBContext)
 
 </details>
 
-The export procedure rejected the num-drawables property.
+The export procedure rejected the `num-drawables` property and returned exit code 64.
 
 <a id="on-3"></a>
 
@@ -395,7 +395,7 @@ Unexpected pitch (0) set to 800
 
 </details>
 
-The framework reports import regressions even though the process returned zero.
+The import report identified 120 failures among 1,577 images. The process returned 0, so the case report determines the result.
 
 Case results · [1–1100 (115 failed)](details/riscv64-on-3-cases-1.md) · [1101–1577 (5 failed)](details/riscv64-on-3-cases-2.md)
 

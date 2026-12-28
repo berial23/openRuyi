@@ -1,8 +1,8 @@
-# python-torch-ruyiai · riscv64
+# python-torch-ruyiai · riscv64 · Record some test commands, actual outputs and results
 
 **124 entries (122 passed, 2 failed) · 4,157 cases (4,151 passed, 6 skipped)**
 
-Two suites failed. Of their 623 individual cases, 620 passed and 3 were skipped.
+All 124 PyTorch programs are listed with their commands, actual output and exit status. Two suites crashed. Of their 623 individual cases, 620 passed and 3 were skipped. The suite failures and individual case outcomes are counted separately.
 
 <a id="riscv64-off"></a>
 
@@ -711,6 +711,8 @@ Note: Google Test filter = *-*_CUDA:*_MultiCUDA
 
 ## 9. test_lazy · FAIL · 610 cases · 607 passed, 3 skipped
 
+The suite received SIGSEGV during `LazyOpsTest.TestAddMixedPrecision`. The individual results cover 607 passes and 3 skips.
+
 ```sh
 /usr/lib64/python3.15/site-packages/torch/bin/test_lazy
 ```
@@ -902,8 +904,6 @@ C++ exception with description "std::bad_alloc" thrown in the test body.
 ```
 
 </details>
-
-The suite failed.
 
 Individual cases · [1–100](details/riscv64-on-9-filters-1.md) · [101–200](details/riscv64-on-9-filters-2.md) · [201–300](details/riscv64-on-9-filters-3.md) · [301–400](details/riscv64-on-9-filters-4.md) · [401–500](details/riscv64-on-9-filters-5.md) · [501–600](details/riscv64-on-9-filters-6.md) · [601–610](details/riscv64-on-9-filters-7.md)
 
@@ -7161,6 +7161,8 @@ Running main() from /home/abuild/rpmbuild/BUILD/python-torch-ruyiai-2.15.0_a0+gi
 
 ## 88. inline_container_test · FAIL · 13 passed
 
+The suite received SIGSEGV in `LoadWithMultiThreadsWithAllocator`. All 13 individual cases passed.
+
 ```sh
 /usr/lib64/python3.15/site-packages/torch/test/inline_container_test
 ```
@@ -7183,8 +7185,6 @@ Running main() from /home/abuild/rpmbuild/BUILD/python-torch-ruyiai-2.15.0_a0+gi
 ```
 
 </details>
-
-The suite failed.
 
 ### PyTorchStreamWriterAndReader.SaveAndLoad · PASS
 

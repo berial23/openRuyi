@@ -1,10 +1,10 @@
-# gimp · x86_64
+# gimp · x86_64 · Record some test commands, actual outputs and results
 
 **OFF · 2 entries (2 passed) · 9 cases (9 passed)**
 
 **ON · 5 entries (2 passed, 3 failed) · 1,588 cases (1,466 passed, 122 failed)**
 
-Image import reported regressions and a plug-in crash. Export rejected the num-drawables property.
+Clipboard and Sphere are installed in both modes. Enabling tests adds three file plug-in entries. Each executed entry includes the command, actual output and exit code. Import and export failures are recorded even when the process returns 0.
 
 <a id="x86_64-off"></a>
 
@@ -377,7 +377,7 @@ stale context: PDB Context (of type GimpPDBContext)
 
 </details>
 
-The export procedure rejected the num-drawables property.
+The export procedure rejected the `num-drawables` property and returned exit code 64.
 
 <a id="on-3"></a>
 
@@ -486,7 +486,7 @@ Unexpected pitch (0) set to 800
 
 </details>
 
-The framework reports import regressions even though the process returned zero.
+The import report identified 120 failures among 1,577 images. The process returned 0, so the case report determines the result.
 
 Case results · [1–1100 (115 failed)](details/x86_64-on-3-cases-1.md) · [1101–1577 (5 failed)](details/x86_64-on-3-cases-2.md)
 

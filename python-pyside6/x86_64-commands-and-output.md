@@ -1,10 +1,10 @@
-# python-pyside6 · x86_64
+# python-pyside6 · x86_64 · Record some test commands, actual outputs and results
 
 **OFF · 1 entry (1 failed) · 1 case (1 failed)**
 
 **ON · 38 entries (37 passed, 1 failed) · 320 cases (318 passed, 1 failed, 1 expected failure)**
 
-qtpy2cpp failed in both modes because ast.NameConstant is unavailable.
+The `qtpy2cpp` converter test is present in both modes. Enabling tests adds 37 Shiboken and API Extractor entries. Each entry shows the command, actual output, exit code and case results. The converter failed in both modes.
 
 <a id="x86_64-off"></a>
 
@@ -261,7 +261,7 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
 
 </details>
 
-The converter uses the unavailable ast.NameConstant attribute.
+The converter references `ast.NameConstant`, which the installed Python runtime does not provide.
 
 | Case | Result |
 |---|---|
@@ -522,7 +522,7 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
 
 </details>
 
-The converter uses the unavailable ast.NameConstant attribute.
+The converter references `ast.NameConstant`, which the installed Python runtime does not provide.
 
 | Case | Result |
 |---|---|
@@ -2820,7 +2820,7 @@ Totals: 16 passed, 0 failed, 0 skipped, 0 blacklisted, 9ms
 
 </details>
 
-The suite recorded an expected failure.
+The suite marks `testTable(testBrokenTable)` as an expected failure. The other 16 cases passed.
 
 | Case | Result |
 |---|---|

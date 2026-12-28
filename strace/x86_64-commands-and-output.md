@@ -1,8 +1,8 @@
-# strace · x86_64
+# strace · x86_64 · Record some test commands, actual outputs and results
 
 **1,467 entries (1,260 passed, 8 failed, 199 skipped)**
 
-Six stack-trace scripts per architecture require unsupported stack tracing. Two more x86_64 scripts hit the SELinux context parser assertion.
+The 1,467 syscall tests are grouped by result. Each entry includes the command, actual output and exit code. Six scripts require stack tracing, which is unavailable in this build. Two `linkat` scripts also failed while parsing SELinux contexts.
 
 <a id="x86_64-off"></a>
 
@@ -26,8 +26,6 @@ Six stack-trace scripts per architecture require unsupported stack tracing. Two 
 ```
 
 </details>
-
-Only program outcomes were recorded.
 
 | Result | Entries | Commands and output by entry |
 |---|---:|---|

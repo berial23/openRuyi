@@ -1,8 +1,8 @@
-# python-torch-ruyiai · x86_64
+# python-torch-ruyiai · x86_64 · Record some test commands, actual outputs and results
 
 **124 entries (122 passed, 1 failed, 1 timed out) · 3,594 cases (3,576 passed, 12 failed, 4 skipped, 1 timed out, 1 incomplete)**
 
-test_lazy crashed and inline_container_test timed out.
+All 124 PyTorch programs are listed with their commands, actual output and exit status. The lazy execution suite crashed and the container reader test timed out. Counts include only cases that started.
 
 <a id="x86_64-off"></a>
 
@@ -907,7 +907,7 @@ C++ exception with description "std::bad_alloc" thrown in the test body.
 
 </details>
 
-The runner reported failed assertions. The failing case names are listed below.
+Twelve cases reported `std::bad_alloc`. The process then received SIGSEGV during `LazyOpsTest.TestAddInPlace`, leaving that case incomplete.
 
 | Case | Result |
 |---|---|
@@ -7245,7 +7245,7 @@ Running main() from /home/abuild/rpmbuild/BUILD/python-torch-ruyiai-2.15.0_a0+gi
 
 </details>
 
-The process reached its time limit before completing the suite.
+The process timed out in `LoadWithMultiThreadsWithAllocator` after the first three cases passed.
 
 | Case | Result |
 |---|---|

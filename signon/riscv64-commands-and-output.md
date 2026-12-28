@@ -1,8 +1,8 @@
-# signon · riscv64
+# signon · riscv64 · Record some test commands, actual outputs and results
 
 **8 entries (8 passed) · 112 cases (106 passed, 6 skipped)**
 
-The Qt suite skipped five client checks and one root-only proxy check per architecture.
+The eight tests cover the Qt client, password plug-in and sign-on service. Each entry shows the command, actual output, exit code and case results. The client suite skipped five checks and a plug-in proxy check required root.
 
 <a id="riscv64-off"></a>
 
