@@ -1,4 +1,4 @@
-# Mesa 26.3.3 · Enabling `build-tests` adds more tests to `%check`
+# Mesa · Enabling `build-tests` adds more tests to `%check`
 
 `%bcond tests 1` enables `build-tests` by default. Mesa builds additional unit tests and `%check` runs them. The table compares both settings on x86_64 and riscv64. Each row counts Meson test targets, including skips.
 
