@@ -1,14 +1,12 @@
-# pipewire · x86_64
+# pipewire · x86_64 · Record some test commands, actual outputs and results
 
 **59 entries (22 passed, 1 failed, 36 limited)**
 
-The SPEC disables WebRTC echo cancellation. Its AEC benchmark cannot load the plug-in. Live examples require media peers.
+All 59 installed test programs, benchmarks, and examples are recorded in this page. Each executed test entry includes the command, actual output, exit code, and result. Failed and blocked test entries include an explanation of the failure or unmet prerequisites.
 
 <a id="x86_64-off"></a>
 
 <a id="x86_64-on"></a>
-
-Only program outcomes were recorded.
 
 <a id="on-1"></a>
 
@@ -3740,7 +3738,7 @@ Exercise PipeWire streams.
 
 ## 21. spa-benchmark-aec.test · FAIL
 
-Measure acoustic echo cancellation performance.
+The benchmark failed because the SPEC explicitly disables WebRTC echo cancellation with `-Decho-cancel-webrtc=disabled`. As a result, `libspa-aec-webrtc.so` is not installed.
 
 ```sh
 /usr/libexec/installed-tests/pipewire-0.3/spa-benchmark-aec
