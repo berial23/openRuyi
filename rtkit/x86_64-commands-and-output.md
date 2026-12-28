@@ -1,4 +1,4 @@
-# rtkit · x86_64
+# rtkit · x86_64 · Record some test commands and actual outputs
 
 **1 entry (1 failed)**
 
