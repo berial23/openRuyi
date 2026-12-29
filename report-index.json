@@ -963,12 +963,14 @@
           "mode": "OFF",
           "flavor": "libdrm",
           "build": "OBS succeeded",
-          "installation_file_check_smoke": "PASS / absent / PASS",
-          "outcome": "No conditional tests",
-          "entry_counts": {},
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "3 entries (3 passed)",
+          "entry_counts": {
+            "PASS": 3
+          },
           "case_counts": {},
-          "entries": 0,
-          "ran": 0,
+          "entries": 3,
+          "ran": 3,
           "cases": 0,
           "detailed": 0,
           "reason": ""
@@ -995,12 +997,14 @@
           "mode": "OFF",
           "flavor": "libdrm",
           "build": "OBS succeeded",
-          "installation_file_check_smoke": "PASS / absent / PASS",
-          "outcome": "No conditional tests",
-          "entry_counts": {},
+          "installation_file_check_smoke": "PASS / present / PASS",
+          "outcome": "3 entries (3 passed)",
+          "entry_counts": {
+            "PASS": 3
+          },
           "case_counts": {},
-          "entries": 0,
-          "ran": 0,
+          "entries": 3,
+          "ran": 3,
           "cases": 0,
           "detailed": 0,
           "reason": ""
@@ -1029,8 +1033,10 @@
         "libdrm/riscv64-commands-and-output.md"
       ],
       "candidate": false,
-      "pr_head": "28d062ad54dc5edc3531194c538d9c83e3ea6032",
-      "reviewed_input": "28d062ad54dc5edc3531194c538d9c83e3ea6032"
+      "pr_head": "ad37ba180b7f5cee62c4d0dc4c2386d5240710f8",
+      "reviewed_input": "ad37ba180b7f5cee62c4d0dc4c2386d5240710f8",
+      "installation": "default",
+      "mode_description": "OFF and ON identify the OBS build configurations. Both install the three tools unconditionally."
     },
     {
       "package": "libqb",

@@ -1,13 +1,11 @@
 # libdrm · x86_64
 
-**Installed tests** · With `--with tests`, the main RPM installs only `drmdevice`, `modeprint` and `modetest` in `/usr/bin`.
+**Installed tests** · The main `libdrm` RPM installs `drmdevice`, `modeprint` and `modetest` in `/usr/bin` by default.
 
-| Arch | `%bcond tests` | Entries | Passed | Skipped | Failed |
-|---|---|---:|---:|---:|---:|
-| x86_64 | 0 (off) | 0 | – | – | – |
-| x86_64 | 1 (on) | 3 | 3 | 0 | 0 |
-| riscv64 | 0 (off) | 0 | – | – | – |
-| riscv64 | 1 (on) | 3 | 3 | 0 | 0 |
+| Arch | Entries | Passed | Skipped | Failed |
+|---|---:|---:|---:|---:|
+| x86_64 | 3 | 3 | 0 | 0 |
+| riscv64 | 3 | 3 | 0 | 0 |
 
 The VMware driver reported eight connectors. Virtual-1 was connected and advertised 35 modes.
 
@@ -290,7 +288,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55cf71ed964c
+	mode           : 0x562b28c0c64c
 	gamma size     : 256
 Crtc
 	id             : 57
@@ -298,7 +296,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55cf71ed964c
+	mode           : 0x562b28c0c64c
 	gamma size     : 256
 Crtc
 	id             : 68
@@ -306,7 +304,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55cf71ed964c
+	mode           : 0x562b28c0c64c
 	gamma size     : 256
 Crtc
 	id             : 79
@@ -314,7 +312,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55cf71ed964c
+	mode           : 0x562b28c0c64c
 	gamma size     : 256
 Crtc
 	id             : 90
@@ -322,7 +320,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55cf71ed964c
+	mode           : 0x562b28c0c64c
 	gamma size     : 256
 Crtc
 	id             : 101
@@ -330,7 +328,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55cf71ed964c
+	mode           : 0x562b28c0c64c
 	gamma size     : 256
 Crtc
 	id             : 112
@@ -338,7 +336,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55cf71ed964c
+	mode           : 0x562b28c0c64c
 	gamma size     : 256
 Crtc
 	id             : 123
@@ -346,7 +344,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55cf71ed964c
+	mode           : 0x562b28c0c64c
 	gamma size     : 256
 
 Ok

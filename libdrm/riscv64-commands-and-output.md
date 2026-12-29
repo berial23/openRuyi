@@ -1,13 +1,11 @@
 # libdrm · riscv64
 
-**Installed tests** · With `--with tests`, the main RPM installs only `drmdevice`, `modeprint` and `modetest` in `/usr/bin`.
+**Installed tests** · The main `libdrm` RPM installs `drmdevice`, `modeprint` and `modetest` in `/usr/bin` by default.
 
-| Arch | `%bcond tests` | Entries | Passed | Skipped | Failed |
-|---|---|---:|---:|---:|---:|
-| x86_64 | 0 (off) | 0 | – | – | – |
-| x86_64 | 1 (on) | 3 | 3 | 0 | 0 |
-| riscv64 | 0 (off) | 0 | – | – | – |
-| riscv64 | 1 (on) | 3 | 3 | 0 | 0 |
+| Arch | Entries | Passed | Skipped | Failed |
+|---|---:|---:|---:|---:|
+| x86_64 | 3 | 3 | 0 | 0 |
+| riscv64 | 3 | 3 | 0 | 0 |
 
 The SpacemiT driver reported one connector. DP-1 was disconnected, so the query returned no display modes.
 
@@ -108,7 +106,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x2af89de5cc
+	mode           : 0x2aba13f5cc
 	gamma size     : 256
 
 Ok
