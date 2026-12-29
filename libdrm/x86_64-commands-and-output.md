@@ -1,28 +1,25 @@
 # libdrm · x86_64
 
-**19 entries (3 passed, 16 limited)**
+**Installed tests** · With `--with tests`, the main RPM installs only `drmdevice`, `modeprint` and `modetest` in `/usr/bin`.
 
-The driver-specific tools require compatible DRM devices. The vblank ioctl failed and proptest needs operator-selected display objects.
+| Arch | `%bcond tests` | Entries | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 0 | – | – | – |
+| x86_64 | 1 (on) | 3 | 3 | 0 | 0 |
+| riscv64 | 0 (off) | 0 | – | – | – |
+| riscv64 | 1 (on) | 3 | 3 | 0 | 0 |
 
+The VMware driver reported eight connectors. Virtual-1 was connected and advertised 35 modes.
+
+<a id="on-1"></a><a id="on-3"></a><a id="on-4"></a><a id="on-5"></a><a id="on-6"></a><a id="on-7"></a><a id="on-8"></a><a id="on-11"></a><a id="on-12"></a><a id="on-13"></a><a id="on-14"></a><a id="on-15"></a><a id="on-16"></a><a id="on-17"></a><a id="on-18"></a><a id="on-19"></a><a id="probe-vbltest"></a>
 <a id="x86_64-off"></a>
-
 <a id="x86_64-on"></a>
 
-Only program outcomes were recorded.
+<a id="on-2"></a><a id="command-1"></a>
 
-<a id="on-1"></a>
+## 1. drmdevice · PASS
 
-## 1. amdgpu_stress · BLOCKED
-
-Stress an AMDGPU device.
-
-Not run. No accessible AMDGPU device with a matching driver.
-
-<a id="on-2"></a>
-
-## 2. drmdevice · PASS
-
-Enumerate DRM devices.
+Enumerate DRM devices and inspect their device nodes.
 
 ```sh
 /usr/bin/drmdevice
@@ -100,59 +97,11 @@ device[0]
 
 </details>
 
-<a id="on-3"></a>
+<a id="on-9"></a><a id="command-2"></a>
 
-## 3. etnaviv_2d_test · BLOCKED
+## 2. modeprint · PASS
 
-Exercise Etnaviv 2D operations.
-
-Not run. No accessible Vivante etnaviv device with a matching driver.
-
-<a id="on-4"></a>
-
-## 4. etnaviv_bo_cache_test · BLOCKED
-
-Check Etnaviv buffer caching.
-
-Not run. No accessible Vivante etnaviv device with a matching driver.
-
-<a id="on-5"></a>
-
-## 5. etnaviv_cmd_stream_test · BLOCKED
-
-Submit Etnaviv commands.
-
-Not run. No accessible Vivante etnaviv device with a matching driver.
-
-<a id="on-6"></a>
-
-## 6. exynos_fimg2d_event · BLOCKED
-
-Receive Exynos 2D events.
-
-Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver.
-
-<a id="on-7"></a>
-
-## 7. exynos_fimg2d_perf · BLOCKED
-
-Measure Exynos 2D performance.
-
-Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver.
-
-<a id="on-8"></a>
-
-## 8. exynos_fimg2d_test · BLOCKED
-
-Exercise Exynos 2D operations.
-
-Not run. No accessible Samsung Exynos FIMD/G2D device with a matching driver.
-
-<a id="on-9"></a>
-
-## 9. modeprint · PASS
-
-Read display modes.
+List connectors, encoders, display controllers and available modes.
 
 ```sh
 /usr/bin/modeprint vmwgfx
@@ -341,7 +290,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55b2a035464c
+	mode           : 0x55cf71ed964c
 	gamma size     : 256
 Crtc
 	id             : 57
@@ -349,7 +298,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55b2a035464c
+	mode           : 0x55cf71ed964c
 	gamma size     : 256
 Crtc
 	id             : 68
@@ -357,7 +306,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55b2a035464c
+	mode           : 0x55cf71ed964c
 	gamma size     : 256
 Crtc
 	id             : 79
@@ -365,7 +314,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55b2a035464c
+	mode           : 0x55cf71ed964c
 	gamma size     : 256
 Crtc
 	id             : 90
@@ -373,7 +322,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55b2a035464c
+	mode           : 0x55cf71ed964c
 	gamma size     : 256
 Crtc
 	id             : 101
@@ -381,7 +330,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55b2a035464c
+	mode           : 0x55cf71ed964c
 	gamma size     : 256
 Crtc
 	id             : 112
@@ -389,7 +338,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55b2a035464c
+	mode           : 0x55cf71ed964c
 	gamma size     : 256
 Crtc
 	id             : 123
@@ -397,7 +346,7 @@ Crtc
 	y              : 0
 	width          : 0
 	height         : 0
-	mode           : 0x55b2a035464c
+	mode           : 0x55cf71ed964c
 	gamma size     : 256
 
 Ok
@@ -405,11 +354,11 @@ Ok
 
 </details>
 
-<a id="on-10"></a>
+<a id="on-10"></a><a id="command-3"></a>
 
-## 10. modetest · PASS
+## 3. modetest · PASS
 
-Inspect connectors and modes.
+Query connector status and display modes without setting a mode.
 
 ```sh
 /usr/bin/modetest -M vmwgfx -c
@@ -711,94 +660,3 @@ id	encoder	status		name		size (mm)	modes	encoders
 ```
 
 </details>
-
-<a id="on-11"></a>
-
-## 11. proptest · BLOCKED
-
-Inspect or change a display property.
-
-Not run. Property mutation test needs an operator-selected DRM object/property/value and an exclusive disposable display configuration.
-
-<a id="on-12"></a>
-
-## 12. tegra-gr2d-fill · BLOCKED
-
-Fill a surface with Tegra GR2D.
-
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
-
-<a id="on-13"></a>
-
-## 13. tegra-openclose · BLOCKED
-
-Open and close a Tegra device.
-
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
-
-<a id="on-14"></a>
-
-## 14. tegra-syncpt-timeout · BLOCKED
-
-Check syncpoint timeouts.
-
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
-
-<a id="on-15"></a>
-
-## 15. tegra-syncpt-wait · BLOCKED
-
-Wait on a Tegra syncpoint.
-
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
-
-<a id="on-16"></a>
-
-## 16. tegra-vic-blit · BLOCKED
-
-Copy pixels with Tegra VIC.
-
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
-
-<a id="on-17"></a>
-
-## 17. tegra-vic-clear · BLOCKED
-
-Clear a surface with Tegra VIC.
-
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
-
-<a id="on-18"></a>
-
-## 18. tegra-vic-flip · BLOCKED
-
-Flip an image with Tegra VIC.
-
-Not run. No accessible NVIDIA Tegra DRM/VIC device with a matching driver.
-
-<a id="on-19"></a>
-
-## 19. vbltest · BLOCKED
-
-Wait for vertical blanking.
-
-```sh
-/usr/bin/vbltest
-```
-
-<details>
-<summary>Command output · exit 255</summary>
-
-```text
-trying to open device '/dev/dri/card0'... done
-opened device `Linux drm driver for VMware graphics devices` on driver `vmwgfx` (version 2.21.0 at 0)
-drmWaitVBlank (relative) failed ret: -1
-```
-
-</details>
-
-The vmwgfx driver rejected drmWaitVBlank.
-
-The command ran but could not complete the requested operation.
-
-<a id="command-1"></a><a id="command-2"></a><a id="command-3"></a><a id="probe-vbltest"></a>
