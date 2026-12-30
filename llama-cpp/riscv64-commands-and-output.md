@@ -12,8 +12,8 @@
 In each flavor, 46 programs passed and four failed. `test-fusion` could not run without a trusted reference CSV for the device. GPU execution was not verified.
 
 - All four failed cases came from `test-jinja` and `test-mtmd-impl`. They looked for three templates and a JPEG under the build directory.
-- Two other programs failed before reporting individual cases. `test-export-graph-ops` found no loaded backend, and `test-tokenizer-1-bpe` failed the round trip for token 94.
-- The suite skipped six unimplemented Jinja features and seven checks that required different model or cache capabilities.
+- Two other programs failed because： `test-export-graph-ops` found no loaded backend, and `test-tokenizer-1-bpe` failed the round trip for token 94.
+- Of 13 skipped. The suite skipped six unimplemented Jinja features and seven checks that required different model or cache capabilities.
 
 The commands below ran from `/tmp/tester` unless a command specifies another directory.
 
