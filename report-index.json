@@ -1347,16 +1347,16 @@
           "architecture": "x86_64",
           "mode": "OFF",
           "flavor": "mariadb",
-          "build": "OBS failed",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS failed",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "RPM found ten unpackaged manual pages for test clients. The OFF cleanup did not expand the file-list patterns."
+          "reason": ""
         },
         {
           "architecture": "x86_64",
@@ -1364,34 +1364,40 @@
           "flavor": "mariadb",
           "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "2 entries (1 passed, 1 failed) · 19 cases (19 passed)",
+          "outcome": "2 entries · 8531 test scripts (6278 passed, 127 partial, 1024 skipped, 211 disabled, 170 failed, 721 blocked)",
           "entry_counts": {
             "FAIL": 1,
             "PASS": 1
           },
           "case_counts": {
-            "PASS": 19
+            "PASS": 6278,
+            "SKIPPED": 1024,
+            "DISABLED": 211,
+            "FAIL": 170,
+            "PARTIAL": 127,
+            "BLOCKED": 721
           },
           "entries": 2,
           "ran": 2,
-          "cases": 19,
+          "cases": 8531,
           "detailed": 1,
-          "reason": ""
+          "reason": "No SST scripts blocked 721 test scripts across six suites.",
+          "case_unit": "installed .test script"
         },
         {
           "architecture": "riscv64",
           "mode": "OFF",
           "flavor": "mariadb",
-          "build": "OBS failed",
-          "installation_file_check_smoke": "NOT RUN / — / —",
-          "outcome": "OBS failed",
+          "build": "OBS succeeded",
+          "installation_file_check_smoke": "PASS / absent / PASS",
+          "outcome": "No conditional tests",
           "entry_counts": {},
           "case_counts": {},
           "entries": 0,
           "ran": 0,
           "cases": 0,
           "detailed": 0,
-          "reason": "RPM found ten unpackaged manual pages for test clients. The OFF cleanup did not expand the file-list patterns."
+          "reason": ""
         },
         {
           "architecture": "riscv64",
@@ -1399,19 +1405,25 @@
           "flavor": "mariadb",
           "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "2 entries (1 passed, 1 failed) · 19 cases (19 passed)",
+          "outcome": "2 entries · 7233 test scripts (5241 passed, 147 partial, 928 skipped, 104 disabled, 92 failed, 721 blocked)",
           "entry_counts": {
             "FAIL": 1,
             "PASS": 1
           },
           "case_counts": {
-            "PASS": 19
+            "PASS": 5241,
+            "SKIPPED": 928,
+            "DISABLED": 104,
+            "FAIL": 92,
+            "PARTIAL": 147,
+            "BLOCKED": 721
           },
           "entries": 2,
           "ran": 2,
-          "cases": 19,
+          "cases": 7233,
           "detailed": 1,
-          "reason": ""
+          "reason": "No SST scripts blocked 721 test scripts across six suites.",
+          "case_unit": "installed .test script"
         }
       ],
       "appendix": "mariadb/appendix.md",
@@ -1419,9 +1431,9 @@
         "mariadb/x86_64-commands-and-output.md",
         "mariadb/riscv64-commands-and-output.md"
       ],
-      "candidate": true,
-      "pr_head": "131c900c83ccfccfd7951ebb7c72023e098fba17",
-      "reviewed_input": "f98f8807ef5aaeb6a9e5ee3ef44bafe7d0bc9593"
+      "candidate": false,
+      "pr_head": "c3efd5b3cf1ea6b4d3b018ae1ec694efd8a2f2fc",
+      "reviewed_input": "c3efd5b3cf1ea6b4d3b018ae1ec694efd8a2f2fc"
     },
     {
       "package": "mesa",

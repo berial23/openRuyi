@@ -1,14 +1,22 @@
-# mariadb · Scripts and logs
+# mariadb · Build and test evidence
 
 [Package](README.md) · [OBS package](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/mariadb)
 
-> **Rebased candidate · OBS revision 3.** These results cover the local candidate `f98f8807ef`. The PR still points to `131c900c83`. [Earlier report](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/mariadb/README.md)
+**MariaDB 11.8.10 · OBS revision 4**
+
+Both configurations passed the build, installation, file and SQL rollback checks on x86_64 and riscv64. Each build passed all 99 CTest targets.
+
+The tested package tree `2437e6f58f5acc34fdb54bb223314df6e3ac1ddb` matches [the MariaDB change](https://github.com/berial23/openRuyi/commit/c3efd5b3cf1ea6b4d3b018ae1ec694efd8a2f2fc).
+
+## Historical evidence
+
+The files below belong to [OBS revision 3](https://github.com/berial23/openRuyi/blob/919e34660dc82213fbac47ba6e9f8c608047d7ce/mariadb/appendix.md).
 
 | Configuration | OBS | Evidence |
 |---|---|---|
-| [x86_64 OFF](x86_64-commands-and-output.md#x86_64-off) | [OBS failed](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64/x86_64/mariadb/_log?nostream=1) | [Build log](evidence/x86_64-off-build.log.gz) |
-| [x86_64 ON](x86_64-commands-and-output.md#x86_64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/x86_64-tests-on/x86_64/mariadb/_log?nostream=1) | [Build log](evidence/x86_64-on-build.log.gz) · [Run archive](evidence/x86_64-on-run.tar.gz) · [install.log](evidence/x86_64-on-install.log.gz) · [container.log](evidence/x86_64-on-container.log.gz) |
-| [riscv64 OFF](riscv64-commands-and-output.md#riscv64-off) | [OBS failed](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64/riscv64/mariadb/_log?nostream=1) | [Build log](evidence/riscv64-off-build.log.gz) |
-| [riscv64 ON](riscv64-commands-and-output.md#riscv64-on) | [OBS pass](https://build.openruyi.cn/public/build/home:berial:installed-tests-20261126/riscv64-tests-on/riscv64/mariadb/_log?nostream=1) | [Build log](evidence/riscv64-on-build.log.gz) · [Run archive](evidence/riscv64-on-run.tar.gz) · [install.log](evidence/riscv64-on-install.log.gz) · [container.log](evidence/riscv64-on-container.log.gz) |
+| x86_64 OFF | OBS failed | [Build log](evidence/x86_64-off-build.log.gz) |
+| x86_64 ON | OBS pass | [Build log](evidence/x86_64-on-build.log.gz) · [Run archive](evidence/x86_64-on-run.tar.gz) · [install.log](evidence/x86_64-on-install.log.gz) · [container.log](evidence/x86_64-on-container.log.gz) |
+| riscv64 OFF | OBS failed | [Build log](evidence/riscv64-off-build.log.gz) |
+| riscv64 ON | OBS pass | [Build log](evidence/riscv64-on-build.log.gz) · [Run archive](evidence/riscv64-on-run.tar.gz) · [install.log](evidence/riscv64-on-install.log.gz) · [container.log](evidence/riscv64-on-container.log.gz) |
 
 Build logs use gzip. Run archives contain the scripts, configuration, transactions, exits and logs. The default working directory is `/tmp/tester`.
