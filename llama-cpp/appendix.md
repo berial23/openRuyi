@@ -2,7 +2,7 @@
 
 [Package](README.md) · [OBS package](https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/llama-cpp)
 
-> **Rebased candidate · OBS revision 4.** These results cover the local candidate `f08063d5ec`. The PR still points to `ee4af27a34`. [Earlier report](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/llama-cpp/README.md)
+> **OBS revision 4.** The package tree `ad633b5fb476` is identical in the tested commit `f08063d5ec` and the rebased commit `096eb1b432` for [PR #2179](https://github.com/openRuyi-Project/openRuyi/pull/2179). [Earlier report](https://github.com/berial23/openRuyi/blob/55c8171fdb8f3a6b4a1a2d717c1652b0764bf41f/llama-cpp/README.md)
 
 | Configuration | OBS | Evidence |
 |---|---|---|
