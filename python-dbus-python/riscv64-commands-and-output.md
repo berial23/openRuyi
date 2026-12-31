@@ -1,6 +1,6 @@
 # python-dbus-python · riscv64 · Record some test commands, actual outputs and results
 
-**Installed tests** · With the switch on, the build sets `-Dtests=enabled` and `-Dinstalled_tests=true` to install the Python D-Bus tests.
+**Installed tests** · With the switch on, `BuildOption(conf)` passes `-Dtests=enabled` and `-Dinstalled_tests=true` to Meson, which installs the Python D-Bus tests.
 
 | Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
 |---|---|---:|---:|---:|---:|---:|
@@ -9,7 +9,9 @@
 | riscv64 | 0 (off) | 0 | – | – | – | – |
 | riscv64 | 1 (on) | 8 | 12 | 11 | 1 | 0 |
 
-All eight entries passed on both architectures. Upstream skips the repeated-import test because of dbus-python issue 55.
+All eight entries passed on both architectures. Upstream skips the repeated-import test because of [dbus-python issue 55](https://gitlab.freedesktop.org/dbus/dbus-python/-/issues/55).
+
+[Build and installation logs](appendix.md)
 
 <a id="riscv64-off"></a>
 
@@ -34,7 +36,7 @@ env PYTHON=/usr/bin/python3 DBUS_TOP_SRCDIR=/usr/lib64/python3.15/site-packages/
 # PYTHONPATH=
 # PYTHON=/usr/bin/python3
 # running cross-test (for better diagnostics use mjj29's dbus-test)
-dbus-daemon[58]: [session uid=2000 pid=58 pidfd=5] Connection :1.0 (uid=2000 pid=62 comm="dbus-monitor" label="kernel") became a monitor.
+dbus-daemon[61]: [session uid=2000 pid=61 pidfd=5] Connection :1.0 (uid=2000 pid=65 comm="dbus-monitor" label="kernel") became a monitor.
 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/cross-test-server.py:35: DeprecationWarning: Importing dbus.glib to use the GLib main loop with dbus-python is deprecated.
 Instead, use this sequence:
 
@@ -309,7 +311,7 @@ Instead, use this sequence:
     DBusGMainLoop(set_as_default=True)
 
   import dbus.glib
-dbus-daemon[79]: [session uid=2000 pid=79 pidfd=5] Activating service name='org.freedesktop.DBus.TestSuitePythonService' requested by ':1.0' (uid=2000 pid=80 comm="/usr/bin/python3 /usr/lib64/python3.15/site-packag" label="kernel")
+dbus-daemon[82]: [session uid=2000 pid=82 pidfd=5] Activating service name='org.freedesktop.DBus.TestSuitePythonService' requested by ':1.0' (uid=2000 pid=83 comm="/usr/bin/python3 /usr/lib64/python3.15/site-packag" label="kernel")
 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-service.py:50: DeprecationWarning: Importing dbus.glib to use the GLib main loop with dbus-python is deprecated.
 Instead, use this sequence:
 
@@ -323,7 +325,7 @@ Instead, use this sequence:
 INFO:test-service:entering main
 INFO:test-service:getting session bus
 INFO:test-service:getting bus name org.freedesktop.DBus.TestSuitePythonService
-dbus-daemon[79]: [session uid=2000 pid=79 pidfd=5] Successfully activated service 'org.freedesktop.DBus.TestSuitePythonService'
+dbus-daemon[82]: [session uid=2000 pid=82 pidfd=5] Successfully activated service 'org.freedesktop.DBus.TestSuitePythonService'
 INFO:test-service:making TestObject
 INFO:test-service:making TestGObject
 INFO:test-service:making Fallback
@@ -416,7 +418,7 @@ INFO:test-service:Emitting SignalDict with (['', '', ''],)
   if not isinstance(_get_event_loop_policy(), GLibEventLoopPolicy):
 ........
 ----------------------------------------------------------------------
-Ran 39 tests in 4.443s
+Ran 39 tests in 4.440s
 
 OK
 1..1
@@ -472,10 +474,10 @@ RuntimeError
 calling AsynchronousMethod with False False ('a', 1, False, [1, 2], {1: 2})
 
 ********* Benchmark Introspect ************
-1798268019.3446937
-dbus.Array([dbus.Struct((dbus.UInt32(13), dbus.UInt32(34), dbus.String('33')), signature=None), dbus.Struct((dbus.UInt32(85), dbus.UInt32(27), dbus.String('50')), signature=None), dbus.Struct((dbus.UInt32(70), dbus.UInt32(63), dbus.String('78')), signature=None), dbus.Struct((dbus.UInt32(25), dbus.UInt32(41), dbus.String('23')), signature=None), dbus.Struct((dbus.UInt32(39), dbus.UInt32(56), dbus.String('52')), signature=None), dbus.Struct((dbus.UInt32(45), dbus.UInt32(51), dbus.String('22')), signature=None), dbus.Struct((dbus.UInt32(5), dbus.UInt32(49), dbus.String('11')), signature=None), dbus.Struct((dbus.UInt32(93), dbus.UInt32(79), dbus.String('18')), signature=None), dbus.Struct((dbus.UInt32(21), dbus.UInt32(59), dbus.String('77')), signature=None), dbus.Struct((dbus.UInt32(6), dbus.UInt32(21), dbus.String('11')), signature=None), dbus.Struct((dbus.UInt32(95), dbus.UInt32(82), dbus.String('34')), signature=None), dbus.Struct((dbus.UInt32(92), dbus.UInt32(2), dbus.String('11')), signature=None), dbus.Struct((dbus.UInt32(13), dbus.UInt32(38), dbus.String('34')), signature=None), dbus.Struct((dbus.UInt32(77), dbus.UInt32(53), dbus.String('79')), signature=None), dbus.Struct((dbus.UInt32(4), dbus.UInt32(1), dbus.String('8')), signature=None), dbus.Struct((dbus.UInt32(98), dbus.UInt32(24), dbus.String('34')), signature=None), dbus.Struct((dbus.UInt32(45), dbus.UInt32(81), dbus.String('17')), signature=None), dbus.Struct((dbus.UInt32(5), dbus.UInt32(95), dbus.String('15')), signature=None), dbus.Struct((dbus.UInt32(11), dbus.UInt32(1), dbus.String('98')), signature=None), dbus.Struct((dbus.UInt32(70), dbus.UInt32(26), dbus.String('17')), signature=None), dbus.Struct((dbus.UInt32(50), dbus.UInt32(55), dbus.String('91')), signature=None), dbus.Struct((dbus.UInt32(70), dbus.UInt32(5), dbus.String('11')), signature=None), dbus.Struct((dbus.UInt32(99), dbus.UInt32(90), dbus.String('80')), signature=None), dbus.Struct((dbus.UInt32(5), dbus.UInt32(12), dbus.String('100')), signature=None), dbus.Struct((dbus.UInt32(56), dbus.UInt32(54), dbus.String('50')), signature=None), dbus.Struct((dbus.UInt32(6), dbus.UInt32(59), dbus.String('1')), signature=None), dbus.Struct((dbus.UInt32(83), dbus.UInt32(19), dbus.String('59')), signature=None), dbus.Struct((dbus.UInt32(65), dbus.UInt32(5), dbus.String('21')), signature=None), dbus.Struct((dbus.UInt32(34), dbus.UInt32(62), dbus.String('63')), signature=None), dbus.Struct((dbus.UInt32(45), dbus.UInt32(85), dbus.String('9')), signature=None), dbus.Struct((dbus.UInt32(51), dbus.UInt32(9), dbus.String('71')), signature=None), dbus.Struct((dbus.UInt32(11), dbus.UInt32(80), dbus.String('80')), signature=None), dbus.Struct((dbus.UInt32(19), dbus.UInt32(72), dbus.String('33')), signature=None), dbus.Struct((dbus.UInt32(36), dbus.UInt32(57), dbus.String('68')), signature=None), dbus.Struct((dbus.UInt32(45), dbus.UInt32(24), dbus.String('48')), signature=None), dbus.Struct((dbus.UInt32(2), dbus.UInt32(28), dbus.String('97')), signature=None), dbus.Struct((dbus.UInt32(94), dbus.UInt32(13), dbus.String('97')), signature=None), dbus.Struct((dbus.UInt32(65), dbus.UInt32(10), dbus.String('98')), signature=None), dbus.Struct((dbus.UInt32(2), dbus.UInt32(71), dbus.String('64')), signature=None), dbus.Struct((dbus.UInt32(44), dbus.UInt32(55), dbus.String('20')), signature=None), dbus.Struct((dbus.UInt32(3), dbus.UInt32(0), dbus.String('66')), signature=None), dbus.Struct((dbus.UInt32(77), dbus.UInt32(43), dbus.String('98')), signature=None), dbus.Struct((dbus.UInt32(10), dbus.UInt32(64), dbus.String('52')), signature=None), dbus.Struct((dbus.UInt32(82), dbus.UInt32(44), dbus.String('32')), signature=None), dbus.Struct((dbus.UInt32(17), dbus.UInt32(60), dbus.String('97')), signature=None), dbus.Struct((dbus.UInt32(33), dbus.UInt32(66), dbus.String('97')), signature=None), dbus.Struct((dbus.UInt32(95), dbus.UInt32(54), dbus.String('36')), signature=None), dbus.Struct((dbus.UInt32(94), dbus.UInt32(69), dbus.String('74')), signature=None), dbus.Struct((dbus.UInt32(87), dbus.UInt32(45), dbus.String('62')), signature=None), dbus.Struct((dbus.UInt32(7), dbus.UInt32(43), dbus.String('67')), signature=None), dbus.Struct((dbus.UInt32(69), dbus.UInt32(22), dbus.String('61')), signature=None), dbus.Struct((dbus.UInt32(58), dbus.UInt32(94), dbus.String('68')), signature=None), dbus.Struct((dbus.UInt32(63), dbus.UInt32(43), dbus.String('51')), signature=None), dbus.Struct((dbus.UInt32(61), dbus.UInt32(93), dbus.String('53')), signature=None), dbus.Struct((dbus.UInt32(67), dbus.UInt32(84), dbus.String('99')), signature=None), dbus.Struct((dbus.UInt32(67), dbus.UInt32(50), dbus.String('79')), signature=None), dbus.Struct((dbus.UInt32(24), dbus.UInt32(41), dbus.String('54')), signature=None), dbus.Struct((dbus.UInt32(35), dbus.UInt32(39), dbus.String('8')), signature=None), dbus.Struct((dbus.UInt32(8), dbus.UInt32(93), dbus.String('45')), signature=None), dbus.Struct((dbus.UInt32(25), dbus.UInt32(66), dbus.String('67')), signature=None), dbus.Struct((dbus.UInt32(14), dbus.UInt32(81), dbus.String('38')), signature=None), dbus.Struct((dbus.UInt32(61), dbus.UInt32(75), dbus.String('52')), signature=None), dbus.Struct((dbus.UInt32(4), dbus.UInt32(32), dbus.String('31')), signature=None), dbus.Struct((dbus.UInt32(81), dbus.UInt32(24), dbus.String('19')), signature=None), dbus.Struct((dbus.UInt32(3), dbus.UInt32(40), dbus.String('84')), signature=None), dbus.Struct((dbus.UInt32(19), dbus.UInt32(14), dbus.String('55')), signature=None), dbus.Struct((dbus.UInt32(40), dbus.UInt32(62), dbus.String('71')), signature=None), dbus.Struct((dbus.UInt32(71), dbus.UInt32(34), dbus.String('21')), signature=None), dbus.Struct((dbus.UInt32(6), dbus.UInt32(32), dbus.String('89')), signature=None), dbus.Struct((dbus.UInt32(42), dbus.UInt32(100), dbus.String('8')), signature=None), dbus.Struct((dbus.UInt32(93), dbus.UInt32(91), dbus.String('48')), signature=None), dbus.Struct((dbus.UInt32(61), dbus.UInt32(95), dbus.String('1')), signature=None), dbus.Struct((dbus.UInt32(45), dbus.UInt32(23), dbus.String('76')), signature=None), dbus.Struct((dbus.UInt32(58), dbus.UInt32(47), dbus.String('68')), signature=None), dbus.Struct((dbus.UInt32(88), dbus.UInt32(35), dbus.String('27')), signature=None), dbus.Struct((dbus.UInt32(45), dbus.UInt32(10), dbus.String('3')), signature=None), dbus.Struct((dbus.UInt32(62), dbus.UInt32(90), dbus.String('10')), signature=None), dbus.Struct((dbus.UInt32(68), dbus.UInt32(29), dbus.String('74')), signature=None), dbus.Struct((dbus.UInt32(61), dbus.UInt32(23), dbus.String('69')), signature=None), dbus.Struct((dbus.UInt32(100), dbus.UInt32(41), dbus.String('10')), signature=None), dbus.Struct((dbus.UInt32(69), dbus.UInt32(35), dbus.String('56')), signature=None), dbus.Struct((dbus.UInt32(35), dbus.UInt32(35), dbus.String('88')), signature=None), dbus.Struct((dbus.UInt32(85), dbus.UInt32(46), dbus.String('3')), signature=None), dbus.Struct((dbus.UInt32(53), dbus.UInt32(54), dbus.String('83')), signature=None), dbus.Struct((dbus.UInt32(64), dbus.UInt32(18), dbus.String('80')), signature=None), dbus.Struct((dbus.UInt32(60), dbus.UInt32(0), dbus.String('83')), signature=None), dbus.Struct((dbus.UInt32(80), dbus.UInt32(85), dbus.String('70')), signature=None), dbus.Struct((dbus.UInt32(70), dbus.UInt32(65), dbus.String('18')), signature=None), dbus.Struct((dbus.UInt32(98), dbus.UInt32(68), dbus.String('7')), signature=None), dbus.Struct((dbus.UInt32(80), dbus.UInt32(61), dbus.String('35')), signature=None), dbus.Struct((dbus.UInt32(91), dbus.UInt32(14), dbus.String('3')), signature=None), dbus.Struct((dbus.UInt32(28), dbus.UInt32(23), dbus.String('56')), signature=None), dbus.Struct((dbus.UInt32(91), dbus.UInt32(11), dbus.String('84')), signature=None), dbus.Struct((dbus.UInt32(35), dbus.UInt32(72), dbus.String('17')), signature=None), dbus.Struct((dbus.UInt32(25), dbus.UInt32(27), dbus.String('18')), signature=None), dbus.Struct((dbus.UInt32(64), dbus.UInt32(10), dbus.String('47')), signature=None), dbus.Struct((dbus.UInt32(23), dbus.UInt32(77), dbus.String('31')), signature=None), dbus.Struct((dbus.UInt32(62), dbus.UInt32(30), dbus.String('49')), signature=None), dbus.Struct((dbus.UInt32(12), dbus.UInt32(89), dbus.String('73')), signature=None), dbus.Struct((dbus.UInt32(90), dbus.UInt32(32), dbus.String('16')), signature=None)], signature=dbus.Signature('(uus)'))
-1798268019.3494735
-Delta: 0.004780
+1798692399.7319996
+dbus.Array([dbus.Struct((dbus.UInt32(54), dbus.UInt32(43), dbus.String('68')), signature=None), dbus.Struct((dbus.UInt32(85), dbus.UInt32(3), dbus.String('64')), signature=None), dbus.Struct((dbus.UInt32(74), dbus.UInt32(15), dbus.String('1')), signature=None), dbus.Struct((dbus.UInt32(53), dbus.UInt32(74), dbus.String('78')), signature=None), dbus.Struct((dbus.UInt32(21), dbus.UInt32(54), dbus.String('73')), signature=None), dbus.Struct((dbus.UInt32(70), dbus.UInt32(48), dbus.String('5')), signature=None), dbus.Struct((dbus.UInt32(7), dbus.UInt32(40), dbus.String('58')), signature=None), dbus.Struct((dbus.UInt32(67), dbus.UInt32(26), dbus.String('65')), signature=None), dbus.Struct((dbus.UInt32(20), dbus.UInt32(67), dbus.String('17')), signature=None), dbus.Struct((dbus.UInt32(58), dbus.UInt32(88), dbus.String('30')), signature=None), dbus.Struct((dbus.UInt32(49), dbus.UInt32(14), dbus.String('75')), signature=None), dbus.Struct((dbus.UInt32(42), dbus.UInt32(0), dbus.String('86')), signature=None), dbus.Struct((dbus.UInt32(5), dbus.UInt32(54), dbus.String('99')), signature=None), dbus.Struct((dbus.UInt32(34), dbus.UInt32(2), dbus.String('63')), signature=None), dbus.Struct((dbus.UInt32(10), dbus.UInt32(51), dbus.String('27')), signature=None), dbus.Struct((dbus.UInt32(18), dbus.UInt32(40), dbus.String('26')), signature=None), dbus.Struct((dbus.UInt32(72), dbus.UInt32(39), dbus.String('17')), signature=None), dbus.Struct((dbus.UInt32(55), dbus.UInt32(31), dbus.String('14')), signature=None), dbus.Struct((dbus.UInt32(29), dbus.UInt32(38), dbus.String('55')), signature=None), dbus.Struct((dbus.UInt32(68), dbus.UInt32(97), dbus.String('95')), signature=None), dbus.Struct((dbus.UInt32(90), dbus.UInt32(85), dbus.String('51')), signature=None), dbus.Struct((dbus.UInt32(41), dbus.UInt32(76), dbus.String('77')), signature=None), dbus.Struct((dbus.UInt32(9), dbus.UInt32(69), dbus.String('33')), signature=None), dbus.Struct((dbus.UInt32(61), dbus.UInt32(48), dbus.String('89')), signature=None), dbus.Struct((dbus.UInt32(88), dbus.UInt32(37), dbus.String('54')), signature=None), dbus.Struct((dbus.UInt32(8), dbus.UInt32(38), dbus.String('59')), signature=None), dbus.Struct((dbus.UInt32(95), dbus.UInt32(10), dbus.String('83')), signature=None), dbus.Struct((dbus.UInt32(38), dbus.UInt32(40), dbus.String('85')), signature=None), dbus.Struct((dbus.UInt32(83), dbus.UInt32(14), dbus.String('97')), signature=None), dbus.Struct((dbus.UInt32(79), dbus.UInt32(78), dbus.String('53')), signature=None), dbus.Struct((dbus.UInt32(6), dbus.UInt32(49), dbus.String('77')), signature=None), dbus.Struct((dbus.UInt32(23), dbus.UInt32(4), dbus.String('85')), signature=None), dbus.Struct((dbus.UInt32(37), dbus.UInt32(14), dbus.String('58')), signature=None), dbus.Struct((dbus.UInt32(22), dbus.UInt32(31), dbus.String('23')), signature=None), dbus.Struct((dbus.UInt32(33), dbus.UInt32(15), dbus.String('7')), signature=None), dbus.Struct((dbus.UInt32(89), dbus.UInt32(7), dbus.String('53')), signature=None), dbus.Struct((dbus.UInt32(54), dbus.UInt32(16), dbus.String('26')), signature=None), dbus.Struct((dbus.UInt32(79), dbus.UInt32(100), dbus.String('74')), signature=None), dbus.Struct((dbus.UInt32(21), dbus.UInt32(69), dbus.String('84')), signature=None), dbus.Struct((dbus.UInt32(53), dbus.UInt32(38), dbus.String('12')), signature=None), dbus.Struct((dbus.UInt32(19), dbus.UInt32(76), dbus.String('97')), signature=None), dbus.Struct((dbus.UInt32(95), dbus.UInt32(44), dbus.String('67')), signature=None), dbus.Struct((dbus.UInt32(21), dbus.UInt32(93), dbus.String('20')), signature=None), dbus.Struct((dbus.UInt32(90), dbus.UInt32(41), dbus.String('58')), signature=None), dbus.Struct((dbus.UInt32(88), dbus.UInt32(58), dbus.String('81')), signature=None), dbus.Struct((dbus.UInt32(12), dbus.UInt32(6), dbus.String('86')), signature=None), dbus.Struct((dbus.UInt32(34), dbus.UInt32(42), dbus.String('47')), signature=None), dbus.Struct((dbus.UInt32(5), dbus.UInt32(79), dbus.String('1')), signature=None), dbus.Struct((dbus.UInt32(95), dbus.UInt32(21), dbus.String('49')), signature=None), dbus.Struct((dbus.UInt32(25), dbus.UInt32(24), dbus.String('41')), signature=None), dbus.Struct((dbus.UInt32(48), dbus.UInt32(17), dbus.String('60')), signature=None), dbus.Struct((dbus.UInt32(58), dbus.UInt32(54), dbus.String('36')), signature=None), dbus.Struct((dbus.UInt32(26), dbus.UInt32(46), dbus.String('76')), signature=None), dbus.Struct((dbus.UInt32(5), dbus.UInt32(82), dbus.String('75')), signature=None), dbus.Struct((dbus.UInt32(13), dbus.UInt32(61), dbus.String('32')), signature=None), dbus.Struct((dbus.UInt32(41), dbus.UInt32(28), dbus.String('62')), signature=None), dbus.Struct((dbus.UInt32(31), dbus.UInt32(4), dbus.String('30')), signature=None), dbus.Struct((dbus.UInt32(92), dbus.UInt32(66), dbus.String('56')), signature=None), dbus.Struct((dbus.UInt32(91), dbus.UInt32(1), dbus.String('9')), signature=None), dbus.Struct((dbus.UInt32(72), dbus.UInt32(56), dbus.String('6')), signature=None), dbus.Struct((dbus.UInt32(44), dbus.UInt32(16), dbus.String('77')), signature=None), dbus.Struct((dbus.UInt32(31), dbus.UInt32(92), dbus.String('29')), signature=None), dbus.Struct((dbus.UInt32(91), dbus.UInt32(38), dbus.String('63')), signature=None), dbus.Struct((dbus.UInt32(45), dbus.UInt32(95), dbus.String('63')), signature=None), dbus.Struct((dbus.UInt32(5), dbus.UInt32(6), dbus.String('80')), signature=None), dbus.Struct((dbus.UInt32(48), dbus.UInt32(36), dbus.String('44')), signature=None), dbus.Struct((dbus.UInt32(76), dbus.UInt32(69), dbus.String('78')), signature=None), dbus.Struct((dbus.UInt32(85), dbus.UInt32(46), dbus.String('91')), signature=None), dbus.Struct((dbus.UInt32(75), dbus.UInt32(90), dbus.String('81')), signature=None), dbus.Struct((dbus.UInt32(93), dbus.UInt32(64), dbus.String('20')), signature=None), dbus.Struct((dbus.UInt32(32), dbus.UInt32(39), dbus.String('66')), signature=None), dbus.Struct((dbus.UInt32(79), dbus.UInt32(60), dbus.String('44')), signature=None), dbus.Struct((dbus.UInt32(22), dbus.UInt32(75), dbus.String('88')), signature=None), dbus.Struct((dbus.UInt32(62), dbus.UInt32(32), dbus.String('71')), signature=None), dbus.Struct((dbus.UInt32(48), dbus.UInt32(39), dbus.String('93')), signature=None), dbus.Struct((dbus.UInt32(62), dbus.UInt32(12), dbus.String('66')), signature=None), dbus.Struct((dbus.UInt32(67), dbus.UInt32(37), dbus.String('54')), signature=None), dbus.Struct((dbus.UInt32(13), dbus.UInt32(18), dbus.String('62')), signature=None), dbus.Struct((dbus.UInt32(73), dbus.UInt32(40), dbus.String('47')), signature=None), dbus.Struct((dbus.UInt32(24), dbus.UInt32(84), dbus.String('9')), signature=None), dbus.Struct((dbus.UInt32(88), dbus.UInt32(36), dbus.String('91')), signature=None), dbus.Struct((dbus.UInt32(30), dbus.UInt32(75), dbus.String('48')), signature=None), dbus.Struct((dbus.UInt32(66), dbus.UInt32(75), dbus.String('32')), signature=None), dbus.Struct((dbus.UInt32(25), dbus.UInt32(60), dbus.String('70')), signature=None), dbus.Struct((dbus.UInt32(24), dbus.UInt32(66), dbus.String('50')), signature=None), dbus.Struct((dbus.UInt32(70), dbus.UInt32(86), dbus.String('12')), signature=None), dbus.Struct((dbus.UInt32(69), dbus.UInt32(67), dbus.String('88')), signature=None), dbus.Struct((dbus.UInt32(0), dbus.UInt32(87), dbus.String('85')), signature=None), dbus.Struct((dbus.UInt32(29), dbus.UInt32(8), dbus.String('88')), signature=None), dbus.Struct((dbus.UInt32(1), dbus.UInt32(50), dbus.String('38')), signature=None), dbus.Struct((dbus.UInt32(19), dbus.UInt32(2), dbus.String('22')), signature=None), dbus.Struct((dbus.UInt32(45), dbus.UInt32(86), dbus.String('32')), signature=None), dbus.Struct((dbus.UInt32(45), dbus.UInt32(58), dbus.String('90')), signature=None), dbus.Struct((dbus.UInt32(57), dbus.UInt32(84), dbus.String('82')), signature=None), dbus.Struct((dbus.UInt32(14), dbus.UInt32(73), dbus.String('69')), signature=None), dbus.Struct((dbus.UInt32(63), dbus.UInt32(40), dbus.String('83')), signature=None), dbus.Struct((dbus.UInt32(52), dbus.UInt32(41), dbus.String('53')), signature=None), dbus.Struct((dbus.UInt32(81), dbus.UInt32(64), dbus.String('91')), signature=None), dbus.Struct((dbus.UInt32(53), dbus.UInt32(15), dbus.String('70')), signature=None), dbus.Struct((dbus.UInt32(64), dbus.UInt32(100), dbus.String('10')), signature=None)], signature=dbus.Signature('(uus)'))
+1798692399.7368486
+Delta: 0.004849
 
 ********* Testing dbus.Bus instance sharing *********
 
@@ -491,10 +493,10 @@ Testing StarterBus:
 
 ******** Testing BusName creation ********
 requesting org.freedesktop.DBus.Python.TestName
-<dbus.service.BusName org.freedesktop.DBus.Python.TestName on <dbus._dbus.SessionBus (session) at 0x3f91966e50> at 0x3f917b5400>
+<dbus.service.BusName org.freedesktop.DBus.Python.TestName on <dbus._dbus.SessionBus (session) at 0x3fa1876e50> at 0x3fa16c5400>
 
 requesting org.freedesktop.DBus.Python.TestName
-<dbus.service.BusName org.freedesktop.DBus.Python.TestName on <dbus._dbus.SessionBus (session) at 0x3f91966e50> at 0x3f917b5400>
+<dbus.service.BusName org.freedesktop.DBus.Python.TestName on <dbus._dbus.SessionBus (session) at 0x3fa1876e50> at 0x3fa16c5400>
 instance of org.freedesktop.DBus.Python.TestName re-used, good!
 
 requesting org.freedesktop.DBus.Python.InvalidName&^*%$
@@ -647,7 +649,7 @@ Introspection test passed
 Testing MethodExtraInfoKeywords...
 Message filter received message: <dbus.lowlevel.SignalMessage path: /org/freedesktop/DBus, iface: org.freedesktop.DBus, member: NameAcquired, dest: :1.0>, [dbus.String('org.freedesktop.DBus.Python.TestName')]
 Message filter received message: <dbus.lowlevel.SignalMessage path: /org/freedesktop/DBus, iface: org.freedesktop.DBus, member: NameLost, dest: :1.0>, [dbus.String('org.freedesktop.DBus.Python.TestName')]
-Message filter received message: <dbus.lowlevel.MethodReturnMessage object at 0x3f91847d70>, [dbus.String('TestNoReply report'), dbus.Int32(1), dbus.Int32(1)]
+Message filter received message: <dbus.lowlevel.MethodReturnMessage object at 0x3fa1757d70>, [dbus.String('TestNoReply report'), dbus.Int32(1), dbus.Int32(1)]
 
 ********* Testing Python Types ***********
 Testing 1
@@ -1021,7 +1023,7 @@ Instead, use this sequence:
     DBusGMainLoop(set_as_default=True)
 
   import dbus.glib
-dbus-daemon[93]: [session uid=2000 pid=93 pidfd=5] Activating service name='org.freedesktop.DBus.TestSuitePythonService' requested by ':1.0' (uid=2000 pid=94 comm="/usr/bin/python3 /usr/lib64/python3.15/site-packag" label="kernel")
+dbus-daemon[96]: [session uid=2000 pid=96 pidfd=5] Activating service name='org.freedesktop.DBus.TestSuitePythonService' requested by ':1.0' (uid=2000 pid=97 comm="/usr/bin/python3 /usr/lib64/python3.15/site-packag" label="kernel")
 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-service.py:50: DeprecationWarning: Importing dbus.glib to use the GLib main loop with dbus-python is deprecated.
 Instead, use this sequence:
 
@@ -1035,7 +1037,7 @@ Instead, use this sequence:
 INFO:test-service:entering main
 INFO:test-service:getting session bus
 INFO:test-service:getting bus name org.freedesktop.DBus.TestSuitePythonService
-dbus-daemon[93]: [session uid=2000 pid=93 pidfd=5] Successfully activated service 'org.freedesktop.DBus.TestSuitePythonService'
+dbus-daemon[96]: [session uid=2000 pid=96 pidfd=5] Successfully activated service 'org.freedesktop.DBus.TestSuitePythonService'
 INFO:test-service:making TestObject
 INFO:test-service:making TestGObject
 INFO:test-service:making Fallback
@@ -1043,7 +1045,7 @@ INFO:test-service:creating mainloop
 INFO:test-service:running
 ....
 ----------------------------------------------------------------------
-Ran 4 tests in 0.353s
+Ran 4 tests in 0.343s
 
 OK
 1..1
@@ -1082,7 +1084,7 @@ INFO:test-signals:dbus found at '/usr/lib64/python3.15/site-packages/dbus/__init
 INFO:test-signals:_dbus_bindings found at '/usr/lib64/python3.15/site-packages/_dbus_bindings.cpython-315-riscv64-linux-gnu.so'
 INFO:test-signals:Starting unit test
 INFO:test-signals:setUp()
-dbus-daemon[98]: [session uid=2000 pid=98 pidfd=5] Activating service name='org.freedesktop.DBus.TestSuitePythonService' requested by ':1.0' (uid=2000 pid=99 comm="/usr/bin/python3 /usr/lib64/python3.15/site-packag" label="kernel")
+dbus-daemon[101]: [session uid=2000 pid=101 pidfd=5] Activating service name='org.freedesktop.DBus.TestSuitePythonService' requested by ':1.0' (uid=2000 pid=102 comm="/usr/bin/python3 /usr/lib64/python3.15/site-packag" label="kernel")
 /usr/lib64/python3.15/site-packages/dbus/installed-tests/test/test-service.py:50: DeprecationWarning: Importing dbus.glib to use the GLib main loop with dbus-python is deprecated.
 Instead, use this sequence:
 
@@ -1096,7 +1098,7 @@ Instead, use this sequence:
 INFO:test-service:entering main
 INFO:test-service:getting session bus
 INFO:test-service:getting bus name org.freedesktop.DBus.TestSuitePythonService
-dbus-daemon[98]: [session uid=2000 pid=98 pidfd=5] Successfully activated service 'org.freedesktop.DBus.TestSuitePythonService'
+dbus-daemon[101]: [session uid=2000 pid=101 pidfd=5] Successfully activated service 'org.freedesktop.DBus.TestSuitePythonService'
 INFO:test-service:making TestObject
 INFO:test-service:making TestGObject
 INFO:test-service:making Fallback
@@ -1237,7 +1239,7 @@ INFO:test-signals:Received signal from :1.1:/org/freedesktop/DBus/TestSuitePytho
 DEBUG:test-signals:Removing match
 .
 ----------------------------------------------------------------------
-Ran 10 tests in 4.403s
+Ran 10 tests in 4.407s
 
 OK
 1..1
@@ -1268,7 +1270,7 @@ INFO:test-standalone:dbus found at '/usr/lib64/python3.15/site-packages/dbus/__i
 INFO:test-standalone:_dbus_bindings found at '/usr/lib64/python3.15/site-packages/_dbus_bindings.cpython-315-riscv64-linux-gnu.so'
 ....................................................
 ----------------------------------------------------------------------
-Ran 52 tests in 0.014s
+Ran 52 tests in 0.013s
 
 OK
 1..1
