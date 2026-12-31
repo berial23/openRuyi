@@ -42,7 +42,7 @@ The self-test passed all checks for cabinet creation, extraction, compression an
 
 ```text
 TAP version 14
-# random seed: R02Se94e7178029eccd65e1d764e6e84e5df
+# random seed: R02S9b582a9f9dfb03fdee0ece5a0e3625be
 1..13
 # Start of GCab tests
 # GLib-GIO-DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
