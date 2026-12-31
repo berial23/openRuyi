@@ -1,6 +1,6 @@
 # ibus · riscv64 · Record some test commands, actual outputs and results
 
-**Installed tests** · With the switch on, `--enable-install-tests` installs the input method tests and `--enable-dconf` enables the dconf settings backend.
+**Installed tests** · With the switch on, `--enable-install-tests` installs the input method tests and `--enable-dconf` enables the dconf settings backend. The tests ran without `ibus-devel`, PyGObject, or the IBus typelib on both architectures.
 
 | Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
 |---|---|---:|---:|---:|---:|---:|
@@ -45,10 +45,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[107]: [session uid=2000 pid=107 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=109 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[107]: [session uid=2000 pid=107 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[160]: [session uid=2000 pid=160 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=162 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[160]: [session uid=2000 pid=160 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02S5d441f7abc771c307f6da380459b0448
+# random seed: R02S75ad2f1905ab9e03186a95318b1e7f3b
 # GLib-GIO-DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
 1..16
 # Start of ibus tests
@@ -92,11 +92,11 @@ ok 9 /ibus/set-preload-engines
 # DEBUG: IBus socket file is created
 # DEBUG: IBus socket file is changed
 ok 10 /ibus/async-apis
-# slow test /ibus/async-apis executed in 2.23 secs
-dbus-daemon[107]: [session uid=2000 pid=107 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.3' (uid=2000 pid=109 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+# slow test /ibus/async-apis executed in 1.77 secs
+dbus-daemon[160]: [session uid=2000 pid=160 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.3' (uid=2000 pid=162 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
 ok 11 /ibus/bus-new-async
 # Start of bus-new-async tests
-dbus-daemon[107]: [session uid=2000 pid=107 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[160]: [session uid=2000 pid=160 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 ok 12 /ibus/bus-new-async/list-engines
 ok 13 /ibus/bus-new-async/list-active-engines
 # DEBUG: name_owner_changed_cb: bus=:1.2, old=, new=:1.2
@@ -145,14 +145,14 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <details>
 <summary>Command output · exit 0 · escaped or normalized</summary>
 
-[Full output (.gz)](output/riscv64-on-2.log.gz)
+[Full output and verification logs (.zip)](evidence/ibus-obs-r7.zip)
 
 ```text
-dbus-daemon[180]: [session uid=2000 pid=180 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=182 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[180]: [session uid=2000 pid=180 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[233]: [session uid=2000 pid=233 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=235 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[233]: [session uid=2000 pid=233 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 # Starting LANG=el_GR.UTF-8 NO_LOAD_COMPOSE_FILE=ibus-compose.usmin2 /usr/libexec/installed-tests/ibus/ibus-compose /usr/share/installed-tests/ibus /usr/share/installed-tests/ibus --tap
 TAP version 14
-# random seed: R02S3c51af4669acd579b38eec1a4b60b1c7
+# random seed: R02Sfeca47de66c55550efd9be85e7b2f2d4
 # GLib-DEBUG: unsetenv() is not thread-safe and should not be used after threads are created
 1..2
 # Start of ibus-compose tests
@@ -170,7 +170,7 @@ ok 2 /ibus-compose/C.UTF-8::ibus-compose.usmin2 # SKIP Your locale uses en_US co
 ls: cannot access '*.cache': No such file or directory
 # Starting LANG=fi_FI.UTF-8 NO_LOAD_COMPOSE_FILE=ibus-compose.usmin /usr/libexec/installed-tests/ibus/ibus-compose /usr/share/installed-tests/ibus /usr/share/installed-tests/ibus --tap
 TAP version 14
-# random seed: R02S9ca995671b39adeeeba7c3c9fc4cda16
+# random seed: R02S76a0924dd7f78b197452af3c3acd1afa
 # GLib-DEBUG: unsetenv() is not thread-safe and should not be used after threads are created
 1..2
 # Start of ibus-compose tests
@@ -188,7 +188,7 @@ ok 2 /ibus-compose/C.UTF-8::ibus-compose.usmin # SKIP Your locale uses en_US com
 ls: cannot access '*.cache': No such file or directory
 # Starting LANG=pt_BR.UTF-8 NO_LOAD_COMPOSE_FILE=ibus-compose.usmin /usr/libexec/installed-tests/ibus/ibus-compose /usr/share/installed-tests/ibus /usr/share/installed-tests/ibus --tap
 TAP version 14
-# random seed: R02S876985e1db33e0ae1334e92a26912f97
+# random seed: R02Sbc530141f9c454d6460413447723de9e
 # GLib-DEBUG: unsetenv() is not thread-safe and should not be used after threads are created
 1..2
 # Start of ibus-compose tests
@@ -199,14 +199,13 @@ ok 1 /ibus-compose/test-init
 # GLib-DEBUG: setenv()/putenv() are not thread-safe and should not be used after threads are created
 # Entry emits "focus-in-event" signal
 # set_engine() is calling
-# engine_focus_in_cb
 ok 2 /ibus-compose/C.UTF-8::ibus-compose.usmin # SKIP Your locale uses en_US compose table.
 # End of ibus-compose tests
 # Finished LANG=pt_BR.UTF-8 NO_LOAD_COMPOSE_FILE=ibus-compose.usmin /usr/libexec/installed-tests/ibus/ibus-compose /usr/share/installed-tests/ibus /usr/share/installed-tests/ibus --tap with 0
 ls: cannot access '*.cache': No such file or directory
 # Starting LANG=en_US.UTF-8 COMPOSE_FILE=ibus-compose.basic /usr/libexec/installed-tests/ibus/ibus-compose /usr/share/installed-tests/ibus /usr/share/installed-tests/ibus --tap
 TAP version 14
-# random seed: R02S70c39b1b5196de37fbec809cada1ff26
+# random seed: R02Sd77b9aaa9c9566d827189029d0031ec3
 # GLib-DEBUG: unsetenv() is not thread-safe and should not be used after threads are created
 1..2
 # Start of ibus-compose tests
@@ -244,7 +243,7 @@ ok 2 /ibus-compose/C.UTF-8:ibus-compose.basic:
 Clean 2f3327f6.cache
 # Starting LANG=en_US.UTF-8 NO_LOAD_COMPOSE_FILE=ibus-compose.usmin COMPOSE_FILE=ibus-compose.basic2 /usr/libexec/installed-tests/ibus/ibus-compose /usr/share/installed-tests/ibus /usr/share/installed-tests/ibus --tap
 TAP version 14
-# random seed: R02Sc4709935ab8e81d2cbfb44398c5d69ee
+# random seed: R02Sa550896c5e1bf9c637ad2e526a6e13a4
 # GLib-DEBUG: unsetenv() is not thread-safe and should not be used after threads are created
 1..2
 # Start of ibus-compose tests
@@ -255,9 +254,6 @@ ok 1 /ibus-compose/test-init
 # GLib-DEBUG: setenv()/putenv() are not thread-safe and should not be used after threads are created
 # Entry emits "focus-in-event" signal
 # set_engine() is calling
-# engine_focus_in_cb
-# engine_focus_out_cb
-# engine_focus_in_cb
 # 00001/00002 \x1b[0;32mPASS\x1b[0m expected: 04DC typed: 04DC
 # 00002/00002 \x1b[0;32mPASS\x1b[0m expected: 04DD typed: 04DD
 # 00001/00008 \x1b[0;32mPASS\x1b[0m expected: 005E typed: 005E
@@ -274,7 +270,7 @@ ok 2 /ibus-compose/C.UTF-8:ibus-compose.basic2:ibus-compose.usmin
 Clean 159826e8.cache
 # Starting LANG=en_US.UTF-8 COMPOSE_FILE=ibus-compose.emoji /usr/libexec/installed-tests/ibus/ibus-compose /usr/share/installed-tests/ibus /usr/share/installed-tests/ibus --tap
 TAP version 14
-# random seed: R02S97b25ffd2f26aefd2cb123815b679b51
+# random seed: R02S68a01a923a469011ad70961691c9a0b9
 # GLib-DEBUG: unsetenv() is not thread-safe and should not be used after threads are created
 1..2
 # Start of ibus-compose tests
@@ -340,16 +336,16 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[305]: [session uid=2000 pid=305 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=307 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[305]: [session uid=2000 pid=305 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[358]: [session uid=2000 pid=358 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=360 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[358]: [session uid=2000 pid=358 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02S397594c5633e6b852b8eb4303a3aa96e
+# random seed: R02Se701e1ca92eb1df125b362fcf3266a45
 # GLib-GIO-DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
 1..2
 # Start of ibus tests
 ok 1 /ibus/create-config-async
-dbus-daemon[305]: [session uid=2000 pid=305 pidfd=5] Activating service name='ca.desrt.dconf' requested by ':1.1' (uid=2000 pid=315 comm="/usr/libexec/ibus-dconf" label="kernel")
-dbus-daemon[305]: [session uid=2000 pid=305 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+dbus-daemon[358]: [session uid=2000 pid=358 pidfd=5] Activating service name='ca.desrt.dconf' requested by ':1.1' (uid=2000 pid=368 comm="/usr/libexec/ibus-dconf" label="kernel")
+dbus-daemon[358]: [session uid=2000 pid=358 pidfd=5] Successfully activated service 'ca.desrt.dconf'
 ok 2 /ibus/config-set-get
 # End of ibus tests
 ```
@@ -375,10 +371,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[355]: [session uid=2000 pid=355 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=357 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[355]: [session uid=2000 pid=355 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[408]: [session uid=2000 pid=408 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=410 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[408]: [session uid=2000 pid=408 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02Sd1d226dc02d2f9bbdc1297e1e23bdfb1
+# random seed: R02S2e83519ec7295584d5058beab7dc3253
 1..1
 # Start of ibus tests
 # GLib-GIO-DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
@@ -407,10 +403,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[400]: [session uid=2000 pid=400 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=402 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[400]: [session uid=2000 pid=400 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[453]: [session uid=2000 pid=453 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=455 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[453]: [session uid=2000 pid=453 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02S7e5075fd657c919db5bc79221f039214
+# random seed: R02S77c6a02893441d279a00f6c770fc4134
 # GLib-GIO-DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
 1..5
 # Start of ibus tests
@@ -451,10 +447,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[449]: [session uid=2000 pid=449 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=451 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[449]: [session uid=2000 pid=449 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[502]: [session uid=2000 pid=502 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=504 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[502]: [session uid=2000 pid=502 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02S2558e413630bfc63f35633f5fb16b6c1
+# random seed: R02S6e2b7328038a2db20e8a362823e792a3
 1..1
 # Start of ibus tests
 # GLib-GIO-DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
@@ -483,10 +479,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[494]: [session uid=2000 pid=494 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=496 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[494]: [session uid=2000 pid=494 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[547]: [session uid=2000 pid=547 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=549 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[547]: [session uid=2000 pid=547 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02Sbf41b8d9d9df06f0d301d178a9e2c294
+# random seed: R02Sf2f177f91fda28ab4f32577c9ee08c83
 # GLib-GIO-DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
 1..2
 # Start of ibus tests
@@ -517,10 +513,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[540]: [session uid=2000 pid=540 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=542 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[540]: [session uid=2000 pid=540 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[593]: [session uid=2000 pid=593 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=595 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[593]: [session uid=2000 pid=593 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02Sf87a6f7de9b22c508410b85b81284c86
+# random seed: R02S942117b0e7c1522f691958a9db0b15e4
 # GLib-GIO-DEBUG: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
 1..2
 # Start of ibus tests
@@ -555,10 +551,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[585]: [session uid=2000 pid=585 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=587 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[585]: [session uid=2000 pid=585 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[638]: [session uid=2000 pid=638 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=640 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[638]: [session uid=2000 pid=638 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02S26c3aa8c6f0831fd50309795e0cda069
+# random seed: R02S614b8d10d21091a70fc02e5c16a43352
 1..1
 # Start of ibus tests
 ok 1 /ibus/keyname
@@ -585,10 +581,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[627]: [session uid=2000 pid=627 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=629 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[627]: [session uid=2000 pid=627 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[680]: [session uid=2000 pid=680 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=682 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[680]: [session uid=2000 pid=680 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02Sdc9362419aa727455a5e565d850e4f62
+# random seed: R02S3cb453806950260be32785ae59c4100c
 1..1
 ok 1 /ibus-registry
 ```
@@ -613,10 +609,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[669]: [session uid=2000 pid=669 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=671 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[669]: [session uid=2000 pid=669 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[722]: [session uid=2000 pid=722 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=724 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[722]: [session uid=2000 pid=722 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02S3f1fb8bc4822db18fb5e6901efd687a2
+# random seed: R02Sbfb9a9c1114d46a05f7d39cf5726e3ff
 1..7
 # Start of ibus tests
 ok 1 /ibus/varianttypeinfo
@@ -655,10 +651,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[711]: [session uid=2000 pid=711 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=713 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[711]: [session uid=2000 pid=711 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[764]: [session uid=2000 pid=764 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=766 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[764]: [session uid=2000 pid=764 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02S1690f74beea1030a4e5a7997cbb95e8e
+# random seed: R02Sbdb93e014877af077a1095dc168a6271
 1..1
 # Start of ibus tests
 ok 1 /ibus/marchine-id
@@ -685,10 +681,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[753]: [session uid=2000 pid=753 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=755 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[753]: [session uid=2000 pid=753 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[806]: [session uid=2000 pid=806 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=808 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[806]: [session uid=2000 pid=806 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02Sdddc2882ab1e62a7048751b184f3e2d6
+# random seed: R02S9ee3151dfd842586cf09370e696d5258
 1..1
 ok 1 /ibus-util
 ```
@@ -713,8 +709,8 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 77</summary>
 
 ```text
-dbus-daemon[795]: [session uid=2000 pid=795 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=797 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[795]: [session uid=2000 pid=795 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[848]: [session uid=2000 pid=848 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=850 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[848]: [session uid=2000 pid=848 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 which: no setxkbmap in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
 # skip No setxkbmap
 ```
@@ -745,10 +741,10 @@ dbus-run-session -- sh -c 'ibus-daemon --replace --xim --panel=disable --config=
 <summary>Command output · exit 0</summary>
 
 ```text
-dbus-daemon[839]: [session uid=2000 pid=839 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=841 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
-dbus-daemon[839]: [session uid=2000 pid=839 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
+dbus-daemon[892]: [session uid=2000 pid=892 pidfd=5] Activating service name='org.freedesktop.portal.IBus' requested by ':1.0' (uid=2000 pid=894 comm="ibus-daemon --replace --xim --panel=disable --conf" label="kernel")
+dbus-daemon[892]: [session uid=2000 pid=892 pidfd=5] Successfully activated service 'org.freedesktop.portal.IBus'
 TAP version 14
-# random seed: R02S88eb6830e0fbed5e3273a33a545ed14d
+# random seed: R02S188ef00a1addbba26efa4e3f17a55ba2
 # GLib-DEBUG: unsetenv() is not thread-safe and should not be used after threads are created
 1..2
 # Start of ibus-compose tests
