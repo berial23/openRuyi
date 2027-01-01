@@ -1752,7 +1752,7 @@
           "architecture": "x86_64",
           "mode": "OFF",
           "flavor": "python-pyside6",
-          "build": "OBS succeeded (archived)",
+          "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / absent / PASS",
           "outcome": "1 entry (1 failed) · 1 case (1 failed)",
           "entry_counts": {
@@ -1765,29 +1765,32 @@
           "ran": 1,
           "cases": 1,
           "detailed": 1,
-          "reason": ""
+          "reason": "qtpy2cpp fails because Python lacks ast.NameConstant.",
+          "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/python-pyside6",
+          "source_revision": "13"
         },
         {
           "architecture": "x86_64",
           "mode": "ON",
           "flavor": "python-pyside6",
-          "build": "OBS succeeded (archived)",
+          "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "38 entries (37 passed, 1 failed) · 320 cases (318 passed, 1 failed, 1 expected failure)",
+          "outcome": "38 entries (37 passed, 1 failed) · 319 cases (318 passed, 1 failed)",
           "entry_counts": {
             "FAIL": 1,
             "PASS": 37
           },
           "case_counts": {
             "FAIL": 1,
-            "PASS": 318,
-            "XFAIL": 1
+            "PASS": 318
           },
           "entries": 38,
           "ran": 38,
-          "cases": 320,
+          "cases": 319,
           "detailed": 38,
-          "reason": ""
+          "reason": "qtpy2cpp fails because Python lacks ast.NameConstant. Qt counted testTable(testBrokenTable) as passed after an expected assertion failure.",
+          "source": "https://build.openruyi.cn/package/show/home:berial:installed-tests-20261126/python-pyside6",
+          "source_revision": "13"
         },
         {
           "architecture": "riscv64",
@@ -1806,7 +1809,9 @@
           "ran": 1,
           "cases": 1,
           "detailed": 1,
-          "reason": ""
+          "reason": "qtpy2cpp fails because Python lacks ast.NameConstant.",
+          "source": "https://build.openruyi.cn/package/show/home:berial:pyside6-pr2184-j2/python-pyside6",
+          "source_revision": "1"
         },
         {
           "architecture": "riscv64",
@@ -1814,21 +1819,22 @@
           "flavor": "python-pyside6",
           "build": "OBS succeeded",
           "installation_file_check_smoke": "PASS / present / PASS",
-          "outcome": "38 entries (37 passed, 1 failed) · 320 cases (318 passed, 1 failed, 1 expected failure)",
+          "outcome": "38 entries (37 passed, 1 failed) · 319 cases (318 passed, 1 failed)",
           "entry_counts": {
             "FAIL": 1,
             "PASS": 37
           },
           "case_counts": {
             "FAIL": 1,
-            "PASS": 318,
-            "XFAIL": 1
+            "PASS": 318
           },
           "entries": 38,
           "ran": 38,
-          "cases": 320,
+          "cases": 319,
           "detailed": 38,
-          "reason": ""
+          "reason": "qtpy2cpp fails because Python lacks ast.NameConstant. Qt counted testTable(testBrokenTable) as passed after an expected assertion failure.",
+          "source": "https://build.openruyi.cn/package/show/home:berial:pyside6-pr2184-j2/python-pyside6",
+          "source_revision": "1"
         }
       ],
       "appendix": "python-pyside6/appendix.md",
@@ -1837,8 +1843,9 @@
         "python-pyside6/riscv64-commands-and-output.md"
       ],
       "candidate": false,
-      "pr_head": "fbaf4b767ce1fb271b8b5d4a84248cff3e3b9d87",
-      "reviewed_input": "fbaf4b767ce1fb271b8b5d4a84248cff3e3b9d87"
+      "pr_head": "604e487cf9fb55ad20869136128faf9b3db0aabb",
+      "reviewed_input": "604e487cf9fb55ad20869136128faf9b3db0aabb",
+      "spec_sha256": "68aa4991ed07120680a398ed6217d048088b610e88736727926fed14e2e3a243"
     },
     {
       "package": "python-torch-ruyiai",

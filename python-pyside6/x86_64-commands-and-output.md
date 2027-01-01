@@ -1,15 +1,15 @@
 # python-pyside6 · x86_64 · Record some test commands, actual outputs and results
 
-**Installed tests** · With `-DINSTALL_TESTS=ON`, PySide6 installs 37 Shiboken and API Extractor tests in addition to the `qtpy2cpp` test.
+**Installed tests** · With `-DINSTALL_TESTS=ON`, PySide6 installs 37 additional Shiboken and API Extractor programs and requires `gcc-c++` and `python3dist(shiboken6)`.
 
-| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed | Expected failures |
-|---|---|---:|---:|---:|---:|---:|---:|
-| x86_64 | 0 (off) | 1 | 1 | 0 | 0 | 1 | 0 |
-| x86_64 | 1 (on) | 38 | 320 | 318 | 0 | 1 | 1 |
-| riscv64 | 0 (off) | 1 | 1 | 0 | 0 | 1 | 0 |
-| riscv64 | 1 (on) | 38 | 320 | 318 | 0 | 1 | 1 |
+| Arch | `%bcond tests` | Entries | Cases | Passed | Skipped | Failed |
+|---|---|---:|---:|---:|---:|---:|
+| x86_64 | 0 (off) | 1 | 1 | 0 | 0 | 1 |
+| x86_64 | 1 (on) | 38 | 319 | 318 | 0 | 1 |
+| riscv64 | 0 (off) | 1 | 1 | 0 | 0 | 1 |
+| riscv64 | 1 (on) | 38 | 319 | 318 | 0 | 1 |
 
-The `qtpy2cpp` test failed with either setting because Python lacks `ast.NameConstant`. All 37 additional entries passed. The XML converter reported one expected failure.
+All 37 additional programs passed. The existing `qtpy2cpp` test failed with both settings because Python lacks `ast.NameConstant`. Qt reported an expected assertion failure in `testTable(testBrokenTable)` and counted the case as passed.
 
 <a id="x86_64-off"></a>
 
@@ -37,7 +37,9 @@ python3 -m pytest -vv -o cache_dir=/tmp/tester/pytest-cache /usr/lib/python3.15/
 ```
 
 <details>
-<summary>Command output · exit 1</summary>
+<summary>Command output · exit 1 · trailing spaces trimmed</summary>
+
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/OFF/results/entry-00000.log`
 
 ```text
 ============================= test session starts ==============================
@@ -66,12 +68,12 @@ ________________________________ test_examples _________________________________
                 code_start = expected_code.find("// Converted from")
                 assert code_start != -1
                 expected_code = expected_code[code_start:]
-    
+
                 if actual_code != expected_code:
                     diff_code(actual_code, expected_file)
 >               assert actual_code == expected_code
 E               assert "// Converted from basic_test.py\n#include <QtCore/Qt>\n#include <QtGui/QColor>\n#include <QtGui/QPainter>\n#include <QtGui/QPaintEvent>\n#include <QtGui/QShortcut>\n#include <QtWidgets/QApplication>\n#include <QtWidgets/QWidget>\n\nclass Window : public QWidget\n{\npublic:\n\n\n// module 'ast' has no attribute 'NameConstant'\n" == '// Converted from basic_test.py\n#include <QtCore/Qt>\n#include <QtGui/QColor>\n#include <QtGui/QPainter>\n#include <QtGui/QPaintEvent>\n#include <QtGui/QShortcut>\n#include <QtWidgets/QApplication>\n#include <QtWidgets/QWidget>\n\nclass Window : public QWidget\n{\npublic:\n\n    Window(QWidget * parent = nullptr)\n    {\n        super()->__init__(parent);\n    }\n\n    void paintEvent(QPaintEvent * e)\n    {\n        paint("bla");\n    }\n\n    void paint(const QString & what, color = Qt::blue)\n    {\n        { // Converted from context manager\n            p = QPainter();\n            p->setPen(QColor(color));\n            rect = rect();\n            w = rect->width();\n            h = rect->height();\n            p->drawLine(0, 0, w, h);\n            p->drawLine(0, h, w, 0);\n            p->drawText(rect->center(), what);\n        }\n    }\n\n    void sum()\n    {\n        values = {1, 2, 3};\n        result = 0;\n        for (v: values) {\n            result += v\n        }\n        return result;\n    }\n};\n\nint main(int argc, char *argv[])\n{\n    QApplication app(sys->argv);\n    window = Window();\n    auto *sc = new QShortcut((Qt::CTRL | Qt::Key_Q), window);\n    sc->activated->connect(window->close);\n    window->setWindowTitle("Test");\n    window->show();\n    sys->exit(app.exec());\n    return 0;\n}\n'
-E                 
+E
 E                   // Converted from basic_test.py
 E                   #include <QtCore/Qt>
 E                   #include <QtGui/QColor>
@@ -80,22 +82,22 @@ E                   #include <QtGui/QPaintEvent>
 E                   #include <QtGui/QShortcut>
 E                   #include <QtWidgets/QApplication>
 E                   #include <QtWidgets/QWidget>
-E                   
+E
 E                   class Window : public QWidget
 E                   {
 E                   public:
-E                   
+E
 E                 -     Window(QWidget * parent = nullptr)
 E                 -     {
 E                 -         super()->__init__(parent);
 E                 -     }
-E                   
+E
 E                 + // module 'ast' has no attribute 'NameConstant'
 E                 -     void paintEvent(QPaintEvent * e)
 E                 -     {
 E                 -         paint("bla");
 E                 -     }
-E                 - 
+E                 -
 E                 -     void paint(const QString & what, color = Qt::blue)
 E                 -     {
 E                 -         { // Converted from context manager
@@ -109,7 +111,7 @@ E                 -             p->drawLine(0, h, w, 0);
 E                 -             p->drawText(rect->center(), what);
 E                 -         }
 E                 -     }
-E                 - 
+E                 -
 E                 -     void sum()
 E                 -     {
 E                 -         values = {1, 2, 3};
@@ -120,7 +122,7 @@ E                 -         }
 E                 -         return result;
 E                 -     }
 E                 - };
-E                 - 
+E                 -
 E                 - int main(int argc, char *argv[])
 E                 - {
 E                 -     QApplication app(sys->argv);
@@ -136,7 +138,7 @@ E                 - }
 /usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py:53: AssertionError
 ----------------------------- Captured stdout call -----------------------------
 --- /usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp	2026-10-01 15:02:02.000000000 +0000
-+++ /tmp/tmpq28ljmh8.cpp	2026-12-18 05:06:02.923773577 +0000
++++ /tmp/tmpmoiowq13.cpp	2026-12-31 04:48:21.079206382 +0000
 @@ -1,6 +1,3 @@
 -// Copyright (C) 2022 The Qt Company Ltd.
 -// SPDX-License-Identifier: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
@@ -147,7 +149,7 @@ E                 - }
 @@ -14,49 +11,5 @@
  {
  public:
- 
+
 -    Window(QWidget * parent = nullptr)
 -    {
 -        super()->__init__(parent);
@@ -171,7 +173,7 @@ E                 - }
 -            p->drawText(rect->center(), what);
 -        }
 -    }
- 
+
 -    void sum()
 -    {
 -        values = {1, 2, 3};
@@ -200,7 +202,7 @@ E                 - }
   warnings.warn(message)
 =========================== short test summary info ============================
 FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py::test_examples - assert "// Converted from basic_test.py\n#include <QtCore/Qt>\n#include <QtGui/QColor>\n#include <QtGui/QPainter>\n#include <QtGui/QPaintEvent>\n#include <QtGui/QShortcut>\n#include <QtWidgets/QApplication>\n#include <QtWidgets/QWidget>\n\nclass Window : public QWidget\n{\npublic:\n\n\n// module 'ast' has no attribute 'NameConstant'\n" == '// Converted from basic_test.py\n#include <QtCore/Qt>\n#include <QtGui/QColor>\n#include <QtGui/QPainter>\n#include <QtGui/QPaintEvent>\n#include <QtGui/QShortcut>\n#include <QtWidgets/QApplication>\n#include <QtWidgets/QWidget>\n\nclass Window : public QWidget\n{\npublic:\n\n    Window(QWidget * parent = nullptr)\n    {\n        super()->__init__(parent);\n    }\n\n    void paintEvent(QPaintEvent * e)\n    {\n        paint("bla");\n    }\n\n    void paint(const QString & what, color = Qt::blue)\n    {\n        { // Converted from context manager\n            p = QPainter();\n            p->setPen(QColor(color));\n            rect = rect();\n            w = rect->width();\n            h = rect->height();\n            p->drawLine(0, 0, w, h);\n            p->drawLine(0, h, w, 0);\n            p->drawText(rect->center(), what);\n        }\n    }\n\n    void sum()\n    {\n        values = {1, 2, 3};\n        result = 0;\n        for (v: values) {\n            result += v\n        }\n        return result;\n    }\n};\n\nint main(int argc, char *argv[])\n{\n    QApplication app(sys->argv);\n    window = Window();\n    auto *sc = new QShortcut((Qt::CTRL | Qt::Key_Q), window);\n    sc->activated->connect(window->close);\n    window->setWindowTitle("Test");\n    window->show();\n    sys->exit(app.exec());\n    return 0;\n}\n'
-  
+
     // Converted from basic_test.py
     #include <QtCore/Qt>
     #include <QtGui/QColor>
@@ -209,22 +211,22 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
     #include <QtGui/QShortcut>
     #include <QtWidgets/QApplication>
     #include <QtWidgets/QWidget>
-    
+
     class Window : public QWidget
     {
     public:
-    
+
   -     Window(QWidget * parent = nullptr)
   -     {
   -         super()->__init__(parent);
   -     }
-    
+
   + // module 'ast' has no attribute 'NameConstant'
   -     void paintEvent(QPaintEvent * e)
   -     {
   -         paint("bla");
   -     }
-  - 
+  -
   -     void paint(const QString & what, color = Qt::blue)
   -     {
   -         { // Converted from context manager
@@ -238,7 +240,7 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
   -             p->drawText(rect->center(), what);
   -         }
   -     }
-  - 
+  -
   -     void sum()
   -     {
   -         values = {1, 2, 3};
@@ -249,7 +251,7 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
   -         return result;
   -     }
   - };
-  - 
+  -
   - int main(int argc, char *argv[])
   - {
   -     QApplication app(sys->argv);
@@ -261,7 +263,7 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
   -     sys->exit(app.exec());
   -     return 0;
   - }
-============================== 1 failed in 0.24s ===============================
+============================== 1 failed in 0.15s ===============================
 ```
 
 </details>
@@ -298,7 +300,9 @@ python3 -m pytest -vv -o cache_dir=/tmp/tester/pytest-cache /usr/lib/python3.15/
 ```
 
 <details>
-<summary>Command output · exit 1</summary>
+<summary>Command output · exit 1 · trailing spaces trimmed</summary>
+
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00000.log`
 
 ```text
 ============================= test session starts ==============================
@@ -327,12 +331,12 @@ ________________________________ test_examples _________________________________
                 code_start = expected_code.find("// Converted from")
                 assert code_start != -1
                 expected_code = expected_code[code_start:]
-    
+
                 if actual_code != expected_code:
                     diff_code(actual_code, expected_file)
 >               assert actual_code == expected_code
 E               assert "// Converted from basic_test.py\n#include <QtCore/Qt>\n#include <QtGui/QColor>\n#include <QtGui/QPainter>\n#include <QtGui/QPaintEvent>\n#include <QtGui/QShortcut>\n#include <QtWidgets/QApplication>\n#include <QtWidgets/QWidget>\n\nclass Window : public QWidget\n{\npublic:\n\n\n// module 'ast' has no attribute 'NameConstant'\n" == '// Converted from basic_test.py\n#include <QtCore/Qt>\n#include <QtGui/QColor>\n#include <QtGui/QPainter>\n#include <QtGui/QPaintEvent>\n#include <QtGui/QShortcut>\n#include <QtWidgets/QApplication>\n#include <QtWidgets/QWidget>\n\nclass Window : public QWidget\n{\npublic:\n\n    Window(QWidget * parent = nullptr)\n    {\n        super()->__init__(parent);\n    }\n\n    void paintEvent(QPaintEvent * e)\n    {\n        paint("bla");\n    }\n\n    void paint(const QString & what, color = Qt::blue)\n    {\n        { // Converted from context manager\n            p = QPainter();\n            p->setPen(QColor(color));\n            rect = rect();\n            w = rect->width();\n            h = rect->height();\n            p->drawLine(0, 0, w, h);\n            p->drawLine(0, h, w, 0);\n            p->drawText(rect->center(), what);\n        }\n    }\n\n    void sum()\n    {\n        values = {1, 2, 3};\n        result = 0;\n        for (v: values) {\n            result += v\n        }\n        return result;\n    }\n};\n\nint main(int argc, char *argv[])\n{\n    QApplication app(sys->argv);\n    window = Window();\n    auto *sc = new QShortcut((Qt::CTRL | Qt::Key_Q), window);\n    sc->activated->connect(window->close);\n    window->setWindowTitle("Test");\n    window->show();\n    sys->exit(app.exec());\n    return 0;\n}\n'
-E                 
+E
 E                   // Converted from basic_test.py
 E                   #include <QtCore/Qt>
 E                   #include <QtGui/QColor>
@@ -341,22 +345,22 @@ E                   #include <QtGui/QPaintEvent>
 E                   #include <QtGui/QShortcut>
 E                   #include <QtWidgets/QApplication>
 E                   #include <QtWidgets/QWidget>
-E                   
+E
 E                   class Window : public QWidget
 E                   {
 E                   public:
-E                   
+E
 E                 -     Window(QWidget * parent = nullptr)
 E                 -     {
 E                 -         super()->__init__(parent);
 E                 -     }
-E                   
+E
 E                 + // module 'ast' has no attribute 'NameConstant'
 E                 -     void paintEvent(QPaintEvent * e)
 E                 -     {
 E                 -         paint("bla");
 E                 -     }
-E                 - 
+E                 -
 E                 -     void paint(const QString & what, color = Qt::blue)
 E                 -     {
 E                 -         { // Converted from context manager
@@ -370,7 +374,7 @@ E                 -             p->drawLine(0, h, w, 0);
 E                 -             p->drawText(rect->center(), what);
 E                 -         }
 E                 -     }
-E                 - 
+E                 -
 E                 -     void sum()
 E                 -     {
 E                 -         values = {1, 2, 3};
@@ -381,7 +385,7 @@ E                 -         }
 E                 -         return result;
 E                 -     }
 E                 - };
-E                 - 
+E                 -
 E                 - int main(int argc, char *argv[])
 E                 - {
 E                 -     QApplication app(sys->argv);
@@ -397,7 +401,7 @@ E                 - }
 /usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py:53: AssertionError
 ----------------------------- Captured stdout call -----------------------------
 --- /usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/baseline/basic_test.cpp	2026-10-01 15:02:02.000000000 +0000
-+++ /tmp/tmpz4prev8r.cpp	2026-12-18 05:09:03.458934599 +0000
++++ /tmp/tmpg55pwiny.cpp	2026-12-31 03:21:35.803271396 +0000
 @@ -1,6 +1,3 @@
 -// Copyright (C) 2022 The Qt Company Ltd.
 -// SPDX-License-Identifier: LicenseRef-Qt-Commercial OR GPL-3.0-only WITH Qt-GPL-exception-1.0
@@ -408,7 +412,7 @@ E                 - }
 @@ -14,49 +11,5 @@
  {
  public:
- 
+
 -    Window(QWidget * parent = nullptr)
 -    {
 -        super()->__init__(parent);
@@ -432,7 +436,7 @@ E                 - }
 -            p->drawText(rect->center(), what);
 -        }
 -    }
- 
+
 -    void sum()
 -    {
 -        values = {1, 2, 3};
@@ -461,7 +465,7 @@ E                 - }
   warnings.warn(message)
 =========================== short test summary info ============================
 FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests/test_qtpy2cpp.py::test_examples - assert "// Converted from basic_test.py\n#include <QtCore/Qt>\n#include <QtGui/QColor>\n#include <QtGui/QPainter>\n#include <QtGui/QPaintEvent>\n#include <QtGui/QShortcut>\n#include <QtWidgets/QApplication>\n#include <QtWidgets/QWidget>\n\nclass Window : public QWidget\n{\npublic:\n\n\n// module 'ast' has no attribute 'NameConstant'\n" == '// Converted from basic_test.py\n#include <QtCore/Qt>\n#include <QtGui/QColor>\n#include <QtGui/QPainter>\n#include <QtGui/QPaintEvent>\n#include <QtGui/QShortcut>\n#include <QtWidgets/QApplication>\n#include <QtWidgets/QWidget>\n\nclass Window : public QWidget\n{\npublic:\n\n    Window(QWidget * parent = nullptr)\n    {\n        super()->__init__(parent);\n    }\n\n    void paintEvent(QPaintEvent * e)\n    {\n        paint("bla");\n    }\n\n    void paint(const QString & what, color = Qt::blue)\n    {\n        { // Converted from context manager\n            p = QPainter();\n            p->setPen(QColor(color));\n            rect = rect();\n            w = rect->width();\n            h = rect->height();\n            p->drawLine(0, 0, w, h);\n            p->drawLine(0, h, w, 0);\n            p->drawText(rect->center(), what);\n        }\n    }\n\n    void sum()\n    {\n        values = {1, 2, 3};\n        result = 0;\n        for (v: values) {\n            result += v\n        }\n        return result;\n    }\n};\n\nint main(int argc, char *argv[])\n{\n    QApplication app(sys->argv);\n    window = Window();\n    auto *sc = new QShortcut((Qt::CTRL | Qt::Key_Q), window);\n    sc->activated->connect(window->close);\n    window->setWindowTitle("Test");\n    window->show();\n    sys->exit(app.exec());\n    return 0;\n}\n'
-  
+
     // Converted from basic_test.py
     #include <QtCore/Qt>
     #include <QtGui/QColor>
@@ -470,22 +474,22 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
     #include <QtGui/QShortcut>
     #include <QtWidgets/QApplication>
     #include <QtWidgets/QWidget>
-    
+
     class Window : public QWidget
     {
     public:
-    
+
   -     Window(QWidget * parent = nullptr)
   -     {
   -         super()->__init__(parent);
   -     }
-    
+
   + // module 'ast' has no attribute 'NameConstant'
   -     void paintEvent(QPaintEvent * e)
   -     {
   -         paint("bla");
   -     }
-  - 
+  -
   -     void paint(const QString & what, color = Qt::blue)
   -     {
   -         { // Converted from context manager
@@ -499,7 +503,7 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
   -             p->drawText(rect->center(), what);
   -         }
   -     }
-  - 
+  -
   -     void sum()
   -     {
   -         values = {1, 2, 3};
@@ -510,7 +514,7 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
   -         return result;
   -     }
   - };
-  - 
+  -
   - int main(int argc, char *argv[])
   - {
   -     QApplication app(sys->argv);
@@ -522,7 +526,7 @@ FAILED ../../usr/lib/python3.15/site-packages/PySide6/scripts/qtpy2cpp_lib/tests
   -     sys->exit(app.exec());
   -     return 0;
   - }
-============================== 1 failed in 0.15s ===============================
+============================== 1 failed in 0.17s ===============================
 ```
 
 </details>
@@ -546,7 +550,7 @@ The converter references `ast.NameConstant`, which the installed Python runtime 
 
 ```text
 ********* Start testing of TestAbstractMetaClass *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestAbstractMetaClass::initTestCase()
 QINFO  : TestAbstractMetaClass::testClassName() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestAbstractMetaClass::testClassName()
@@ -607,7 +611,7 @@ PASS   : TestAbstractMetaClass::testUsingTemplateMembers(with-template-params)
 QINFO  : TestAbstractMetaClass::testGenerateFunctions() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestAbstractMetaClass::testGenerateFunctions()
 PASS   : TestAbstractMetaClass::cleanupTestCase()
-Totals: 31 passed, 0 failed, 0 skipped, 0 blacklisted, 1358ms
+Totals: 31 passed, 0 failed, 0 skipped, 0 blacklisted, 1331ms
 ********* Finished testing of TestAbstractMetaClass *********
 ```
 
@@ -656,13 +660,13 @@ Totals: 31 passed, 0 failed, 0 skipped, 0 blacklisted, 1358ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-3.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00002.log`
 
 ```text
 ********* Start testing of TestAbstractMetaType *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestAbstractMetaType::initTestCase()
 PASS   : TestAbstractMetaType::parsing(primitive)
 PASS   : TestAbstractMetaType::parsing(ref)
@@ -680,22 +684,22 @@ PASS   : TestAbstractMetaType::testTypedef()
 QINFO  : TestAbstractMetaType::testTypedefWithTemplates() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestAbstractMetaType::testTypedefWithTemplates()
 QINFO  : TestAbstractMetaType::testApiVersionSupported() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [41ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in typesystem (64).             [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [51ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [51ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [51ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [51ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [51ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [51ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [51ms] Checked for inconsistencies in typesystem (64).             [\x1b[0;32mOK\x1b[0m]
+   [51ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [51ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestAbstractMetaType::testApiVersionSupported()
 QINFO  : TestAbstractMetaType::testApiVersionNotSupported() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestAbstractMetaType::testApiVersionNotSupported()
 QINFO  : TestAbstractMetaType::testObjectTypeUsedAsValue() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestAbstractMetaType::testObjectTypeUsedAsValue()
 PASS   : TestAbstractMetaType::cleanupTestCase()
-Totals: 15 passed, 0 failed, 0 skipped, 0 blacklisted, 298ms
+Totals: 15 passed, 0 failed, 0 skipped, 0 blacklisted, 303ms
 ********* Finished testing of TestAbstractMetaType *********
 ```
 
@@ -732,7 +736,7 @@ Totals: 15 passed, 0 failed, 0 skipped, 0 blacklisted, 298ms
 
 ```text
 ********* Start testing of TestAddFunction *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestAddFunction::initTestCase()
 PASS   : TestAddFunction::testParsingFuncNameAndConstness()
 QINFO  : TestAddFunction::testAddFunction() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
@@ -769,7 +773,7 @@ PASS   : TestAddFunction::testAddFunctionTypeParser(1-arg)
 PASS   : TestAddFunction::testAddFunctionTypeParser(2-args)
 PASS   : TestAddFunction::testAddFunctionTypeParser(template-var_args)
 PASS   : TestAddFunction::cleanupTestCase()
-Totals: 21 passed, 0 failed, 0 skipped, 0 blacklisted, 583ms
+Totals: 21 passed, 0 failed, 0 skipped, 0 blacklisted, 584ms
 ********* Finished testing of TestAddFunction *********
 ```
 
@@ -808,35 +812,35 @@ Totals: 21 passed, 0 failed, 0 skipped, 0 blacklisted, 583ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-5.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00004.log`
 
 ```text
 ********* Start testing of TestArrayArgument *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestArrayArgument::initTestCase()
 QINFO  : TestArrayArgument::testArrayArgumentWithSizeDefinedByInteger() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [42ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in typesystem (65).             [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [51ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [52ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [52ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [52ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [52ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [52ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [52ms] Checked for inconsistencies in typesystem (65).             [\x1b[0;32mOK\x1b[0m]
+   [52ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [52ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestArrayArgument::testArrayArgumentWithSizeDefinedByInteger()
 QINFO  : TestArrayArgument::testArraySignature() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [45ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [46ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [46ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [46ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [46ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [46ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [46ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [47ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [47ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [47ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [50ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [50ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [50ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [50ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [50ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [50ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestArrayArgument::testArraySignature()
 QINFO  : TestArrayArgument::testArrayArgumentWithSizeDefinedByEnumValue() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
    [44ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
@@ -850,18 +854,18 @@ QINFO  : TestArrayArgument::testArrayArgumentWithSizeDefinedByEnumValue() qt.shi
    [44ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestArrayArgument::testArrayArgumentWithSizeDefinedByEnumValue()
 QINFO  : TestArrayArgument::testArrayArgumentWithSizeDefinedByEnumValueFromGlobalEnum() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [37ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [37ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
-   [37ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [37ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [37ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [37ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [37ms] Checked for inconsistencies in typesystem (65).             [\x1b[0;32mOK\x1b[0m]
-   [37ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [37ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in typesystem (65).             [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestArrayArgument::testArrayArgumentWithSizeDefinedByEnumValueFromGlobalEnum()
 PASS   : TestArrayArgument::cleanupTestCase()
-Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 174ms
+Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 194ms
 ********* Finished testing of TestArrayArgument *********
 ```
 
@@ -889,7 +893,7 @@ Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 174ms
 
 ```text
 ********* Start testing of TestClangParser *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestClangParser::initTestCase()
 PASS   : TestClangParser::testClangTypeParsing(list)
 PASS   : TestClangParser::testClangTypeParsing(mapData)
@@ -905,7 +909,7 @@ PASS   : TestClangParser::testParseTriplet(AndroidArm32)
 PASS   : TestClangParser::testParseTriplet(AndroidArm64)
 PASS   : TestClangParser::testParseTriplet(iOS)
 PASS   : TestClangParser::cleanupTestCase()
-Totals: 14 passed, 0 failed, 0 skipped, 0 blacklisted, 50ms
+Totals: 14 passed, 0 failed, 0 skipped, 0 blacklisted, 65ms
 ********* Finished testing of TestClangParser *********
 ```
 
@@ -941,7 +945,7 @@ Totals: 14 passed, 0 failed, 0 skipped, 0 blacklisted, 50ms
 
 ```text
 ********* Start testing of TestCodeInjections *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestCodeInjections::initTestCase()
 QWARN  : TestCodeInjections::testReadFile(utf8) Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
 Qt depends on a UTF-8 locale, but has failed to switch to one.
@@ -962,7 +966,7 @@ PASS   : TestCodeInjections::testInjectWithInvalidApiVersion()
 PASS   : TestCodeInjections::testTextStream()
 PASS   : TestCodeInjections::testTextStreamRst()
 PASS   : TestCodeInjections::cleanupTestCase()
-Totals: 8 passed, 0 failed, 0 skipped, 0 blacklisted, 176ms
+Totals: 8 passed, 0 failed, 0 skipped, 0 blacklisted, 187ms
 ********* Finished testing of TestCodeInjections *********
 ```
 
@@ -992,14 +996,14 @@ Totals: 8 passed, 0 failed, 0 skipped, 0 blacklisted, 176ms
 
 ```text
 ********* Start testing of TestContainer *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestContainer::initTestCase()
 QINFO  : TestContainer::testContainerType() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestContainer::testContainerType()
 QINFO  : TestContainer::testListOfValueType() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestContainer::testListOfValueType()
 PASS   : TestContainer::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 96ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 83ms
 ********* Finished testing of TestContainer *********
 ```
 
@@ -1025,7 +1029,7 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 96ms
 
 ```text
 ********* Start testing of TestConversionOperator *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestConversionOperator::initTestCase()
 QINFO  : TestConversionOperator::testConversionOperator() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestConversionOperator::testConversionOperator()
@@ -1038,7 +1042,7 @@ PASS   : TestConversionOperator::testConversionOperatorReturningReference()
 QINFO  : TestConversionOperator::testConversionOperatorReturningConstReference() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestConversionOperator::testConversionOperatorReturningConstReference()
 PASS   : TestConversionOperator::cleanupTestCase()
-Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 228ms
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 339ms
 ********* Finished testing of TestConversionOperator *********
 ```
 
@@ -1067,7 +1071,7 @@ Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 228ms
 
 ```text
 ********* Start testing of TestConversionRuleTag *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestConversionRuleTag::initTestCase()
 QWARN  : TestConversionRuleTag::testConversionRuleTagWithFile() qt.shiboken: Specifying conversion rules by "file" is deprecated.
 QINFO  : TestConversionRuleTag::testConversionRuleTagWithFile() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
@@ -1079,7 +1083,7 @@ PASS   : TestConversionRuleTag::testConversionRuleTagAdd()
 QINFO  : TestConversionRuleTag::testConversionRuleTagWithInsertTemplate() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestConversionRuleTag::testConversionRuleTagWithInsertTemplate()
 PASS   : TestConversionRuleTag::cleanupTestCase()
-Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 171ms
+Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 210ms
 ********* Finished testing of TestConversionRuleTag *********
 ```
 
@@ -1107,14 +1111,14 @@ Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 171ms
 
 ```text
 ********* Start testing of TestCtorInformation *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestCtorInformation::initTestCase()
 QINFO  : TestCtorInformation::testCtorIsPrivate() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestCtorInformation::testCtorIsPrivate()
 QINFO  : TestCtorInformation::testHasNonPrivateCtor() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestCtorInformation::testHasNonPrivateCtor()
 PASS   : TestCtorInformation::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 93ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 98ms
 ********* Finished testing of TestCtorInformation *********
 ```
 
@@ -1136,67 +1140,67 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 93ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-12.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00011.log`
 
 ```text
 ********* Start testing of TestDropTypeEntries *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestDropTypeEntries::initTestCase()
 QINFO  : TestDropTypeEntries::testDropEntries() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [45ms] Generated class model (4).                                  [\x1b[0;32mOK\x1b[0m]
-QWARN  : TestDropTypeEntries::testDropEntries() qt.shiboken: /tmp/st_GDIlcw_main.cpp:11:	Enum 'EnumB' does not have a type entry (type systems: Foo)
-   [45ms] Generated enum model (2).                                   [\x1b[0;32mOK\x1b[0m]
-QWARN  : TestDropTypeEntries::testDropEntries() qt.shiboken: /tmp/st_GDIlcw_main.cpp:7:	namespace 'NamespaceA::InnerNamespaceA' does not have a type entry (type systems: Foo)
-QWARN  : TestDropTypeEntries::testDropEntries() qt.shiboken: /tmp/st_GDIlcw_main.cpp:9:	namespace 'NamespaceB' does not have a type entry (type systems: Foo)
-   [45ms] Generated namespace model (2).                              [\x1b[0;32mOK\x1b[0m]
-   [45ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in typesystem (66).             [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [51ms] Generated class model (4).                                  [\x1b[0;32mOK\x1b[0m]
+QWARN  : TestDropTypeEntries::testDropEntries() qt.shiboken: /tmp/st_ZUhgoa_main.cpp:11:	Enum 'EnumB' does not have a type entry (type systems: Foo)
+   [51ms] Generated enum model (2).                                   [\x1b[0;32mOK\x1b[0m]
+QWARN  : TestDropTypeEntries::testDropEntries() qt.shiboken: /tmp/st_ZUhgoa_main.cpp:7:	namespace 'NamespaceA::InnerNamespaceA' does not have a type entry (type systems: Foo)
+QWARN  : TestDropTypeEntries::testDropEntries() qt.shiboken: /tmp/st_ZUhgoa_main.cpp:9:	namespace 'NamespaceB' does not have a type entry (type systems: Foo)
+   [51ms] Generated namespace model (2).                              [\x1b[0;32mOK\x1b[0m]
+   [51ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [51ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [51ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [51ms] Checked for inconsistencies in typesystem (66).             [\x1b[0;32mOK\x1b[0m]
+   [51ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [51ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestDropTypeEntries::testDropEntries()
 QINFO  : TestDropTypeEntries::testDontDropEntries() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [41ms] Generated class model (4).                                  [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated enum model (2).                                   [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated namespace model (2).                              [\x1b[0;32mOK\x1b[0m]
-   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in typesystem (74).             [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated class model (4).                                  [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated enum model (2).                                   [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated namespace model (2).                              [\x1b[0;32mOK\x1b[0m]
+   [48ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [48ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [49ms] Checked for inconsistencies in typesystem (74).             [\x1b[0;32mOK\x1b[0m]
+   [49ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [49ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestDropTypeEntries::testDontDropEntries()
 QINFO  : TestDropTypeEntries::testDropEntryWithChildTags() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [41ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in typesystem (60).             [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [48ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [48ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in typesystem (60).             [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [48ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestDropTypeEntries::testDropEntryWithChildTags()
 QINFO  : TestDropTypeEntries::testDontDropEntryWithChildTags() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [43ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [43ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [43ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [43ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [48ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [48ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [48ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestDropTypeEntries::testDontDropEntryWithChildTags()
 PASS   : TestDropTypeEntries::testConditionalParsing(no-keywords)
 PASS   : TestDropTypeEntries::testConditionalParsing(skip-nested-condition)
 PASS   : TestDropTypeEntries::testConditionalParsing(both/check-not)
 PASS   : TestDropTypeEntries::testEntityParsing()
 PASS   : TestDropTypeEntries::cleanupTestCase()
-Totals: 10 passed, 0 failed, 0 skipped, 0 blacklisted, 175ms
+Totals: 10 passed, 0 failed, 0 skipped, 0 blacklisted, 201ms
 ********* Finished testing of TestDropTypeEntries *********
 ```
 
@@ -1228,7 +1232,7 @@ Totals: 10 passed, 0 failed, 0 skipped, 0 blacklisted, 175ms
 
 ```text
 ********* Start testing of TestDtorInformation *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestDtorInformation::initTestCase()
 QINFO  : TestDtorInformation::testDtorIsPrivate() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestDtorInformation::testDtorIsPrivate()
@@ -1241,7 +1245,7 @@ PASS   : TestDtorInformation::testDtorFromBaseIsVirtual()
 QINFO  : TestDtorInformation::testClassWithVirtualDtorIsPolymorphic() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestDtorInformation::testClassWithVirtualDtorIsPolymorphic()
 PASS   : TestDtorInformation::cleanupTestCase()
-Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 220ms
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 262ms
 ********* Finished testing of TestDtorInformation *********
 ```
 
@@ -1266,95 +1270,95 @@ Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 220ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-14.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00013.log`
 
 ```text
 ********* Start testing of TestEnum *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestEnum::initTestCase()
 QINFO  : TestEnum::testEnumCppSignature() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestEnum::testEnumCppSignature()
 QINFO  : TestEnum::testEnumWithApiVersion() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-QWARN  : TestEnum::testEnumWithApiVersion() qt.shiboken: /tmp/st_MHXkUz_main.cpp:3:	Enum 'A::ClassEnum2' (class: A) does not have a type entry (type systems: Foo)
+QWARN  : TestEnum::testEnumWithApiVersion() qt.shiboken: /tmp/st_cJTSBE_main.cpp:3:	Enum 'A::ClassEnum2' (class: A) does not have a type entry (type systems: Foo)
 PASS   : TestEnum::testEnumWithApiVersion()
 QINFO  : TestEnum::testAnonymousEnum() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [41ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in typesystem (70).             [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [50ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [50ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
+   [50ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [50ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [50ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [50ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [50ms] Checked for inconsistencies in typesystem (70).             [\x1b[0;32mOK\x1b[0m]
+   [50ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [51ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestEnum::testAnonymousEnum()
 QINFO  : TestEnum::testGlobalEnums() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [41ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated enum model (2).                                   [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in typesystem (66).             [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [43ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [43ms] Generated enum model (2).                                   [\x1b[0;32mOK\x1b[0m]
+   [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [43ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [43ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in typesystem (66).             [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestEnum::testGlobalEnums()
 QINFO  : TestEnum::testEnumValueFromNeighbourEnum() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [47ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [47ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [48ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [48ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in typesystem (67).             [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [48ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestEnum::testEnumValueFromNeighbourEnum()
+QINFO  : TestEnum::testEnumValueFromExpression() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [51ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [51ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [51ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [51ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [51ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [51ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [51ms] Checked for inconsistencies in typesystem (72).             [\x1b[0;32mOK\x1b[0m]
+   [51ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [51ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestEnum::testEnumValueFromExpression()
+QINFO  : TestEnum::testPrivateEnum() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [45ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [45ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [45ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [45ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [45ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [45ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [45ms] Checked for inconsistencies in typesystem (67).             [\x1b[0;32mOK\x1b[0m]
+   [45ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [46ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestEnum::testPrivateEnum()
+QINFO  : TestEnum::testTypedefEnum() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [45ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [45ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
+   [45ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [45ms] Resolved typedefs (1).                                      [\x1b[0;32mOK\x1b[0m]
+   [45ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [45ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [45ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
+   [45ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestEnum::testTypedefEnum()
+QINFO  : TestEnum::testEnumDefaultValues() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
    [42ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
    [42ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
    [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
    [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
    [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in typesystem (67).             [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in typesystem (72).             [\x1b[0;32mOK\x1b[0m]
    [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
    [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestEnum::testEnumValueFromNeighbourEnum()
-QINFO  : TestEnum::testEnumValueFromExpression() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [39ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [39ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [39ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [39ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [39ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in typesystem (72).             [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [40ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestEnum::testEnumValueFromExpression()
-QINFO  : TestEnum::testPrivateEnum() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [44ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [44ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in typesystem (67).             [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestEnum::testPrivateEnum()
-QINFO  : TestEnum::testTypedefEnum() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [40ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [41ms] Resolved typedefs (1).                                      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestEnum::testTypedefEnum()
-QINFO  : TestEnum::testEnumDefaultValues() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [39ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [39ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
-   [39ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [39ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [39ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in typesystem (72).             [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [40ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestEnum::testEnumDefaultValues(global)
 PASS   : TestEnum::testEnumDefaultValues(global-int)
 PASS   : TestEnum::testEnumDefaultValues(global-hex-int)
@@ -1374,7 +1378,7 @@ PASS   : TestEnum::testEnumDefaultValues(namespace-options-int-cast)
 PASS   : TestEnum::testEnumDefaultValues(namespace-option-cast-expression1)
 PASS   : TestEnum::testEnumDefaultValues(namespace-option-cast-expression2)
 PASS   : TestEnum::cleanupTestCase()
-Totals: 28 passed, 0 failed, 0 skipped, 0 blacklisted, 394ms
+Totals: 28 passed, 0 failed, 0 skipped, 0 blacklisted, 433ms
 ********* Finished testing of TestEnum *********
 ```
 
@@ -1420,15 +1424,26 @@ Totals: 28 passed, 0 failed, 0 skipped, 0 blacklisted, 394ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-15.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00014.log`
 
 ```text
 ********* Start testing of TestExtraInclude *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestExtraInclude::initTestCase()
 QINFO  : TestExtraInclude::testClassExtraInclude() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [49ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [49ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [49ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [49ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [49ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [49ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [49ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [49ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [49ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestExtraInclude::testClassExtraInclude()
+QINFO  : TestExtraInclude::testGlobalExtraIncludes() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
    [43ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
    [43ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
    [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
@@ -1436,22 +1451,11 @@ QINFO  : TestExtraInclude::testClassExtraInclude() qt.shiboken: CLANG v23/0.64 t
    [43ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
    [43ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
    [43ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestExtraInclude::testClassExtraInclude()
-QINFO  : TestExtraInclude::testGlobalExtraIncludes() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [44ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [44ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestExtraInclude::testGlobalExtraIncludes()
 PASS   : TestExtraInclude::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 90ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 96ms
 ********* Finished testing of TestExtraInclude *********
 ```
 
@@ -1473,24 +1477,24 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 90ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-16.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00015.log`
 
 ```text
 ********* Start testing of TestFunctionTag *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestFunctionTag::initTestCase()
 QINFO  : TestFunctionTag::testFunctionTagForSpecificSignature() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [47ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [47ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [47ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [47ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [48ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [48ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [48ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [48ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [48ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [52ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [52ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [52ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [52ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [52ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [52ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [52ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [52ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [52ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestFunctionTag::testFunctionTagForSpecificSignature()
 QINFO  : TestFunctionTag::testFunctionTagForAllSignatures() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
    [42ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
@@ -1504,18 +1508,18 @@ QINFO  : TestFunctionTag::testFunctionTagForAllSignatures() qt.shiboken: CLANG v
    [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestFunctionTag::testFunctionTagForAllSignatures()
 QINFO  : TestFunctionTag::testRenameGlobalFunction() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [39ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [39ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [39ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [39ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [39ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [39ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [43ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [43ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [43ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [43ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestFunctionTag::testRenameGlobalFunction()
 PASS   : TestFunctionTag::cleanupTestCase()
-Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 132ms
+Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 141ms
 ********* Finished testing of TestFunctionTag *********
 ```
 
@@ -1542,7 +1546,7 @@ Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 132ms
 
 ```text
 ********* Start testing of TestImplicitConversions *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestImplicitConversions::initTestCase()
 QINFO  : TestImplicitConversions::testWithPrivateCtors() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestImplicitConversions::testWithPrivateCtors()
@@ -1553,7 +1557,7 @@ PASS   : TestImplicitConversions::testWithAddedCtor()
 QINFO  : TestImplicitConversions::testWithExternalConversionOperator() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestImplicitConversions::testWithExternalConversionOperator()
 PASS   : TestImplicitConversions::cleanupTestCase()
-Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 177ms
+Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 170ms
 ********* Finished testing of TestImplicitConversions *********
 ```
 
@@ -1577,38 +1581,38 @@ Totals: 6 passed, 0 failed, 0 skipped, 0 blacklisted, 177ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-18.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00017.log`
 
 ```text
 ********* Start testing of TestInsertTemplate *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestInsertTemplate::initTestCase()
 QINFO  : TestInsertTemplate::testInsertTemplateOnClassInjectCode() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [45ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [45ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [40ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [40ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [40ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [40ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [40ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [40ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [40ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [40ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [40ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestInsertTemplate::testInsertTemplateOnClassInjectCode()
 QINFO  : TestInsertTemplate::testInsertTemplateOnModuleInjectCode() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [45ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [45ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in typesystem (60).             [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in typesystem (60).             [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestInsertTemplate::testInsertTemplateOnModuleInjectCode()
 PASS   : TestInsertTemplate::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 92ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 84ms
 ********* Finished testing of TestInsertTemplate *********
 ```
 
@@ -1634,14 +1638,14 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 92ms
 
 ```text
 ********* Start testing of TestModifyDocumentation *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestModifyDocumentation::initTestCase()
 QINFO  : TestModifyDocumentation::testModifyDocumentation() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestModifyDocumentation::testModifyDocumentation()
 QINFO  : TestModifyDocumentation::testInjectAddedFunctionDocumentation() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestModifyDocumentation::testInjectAddedFunctionDocumentation()
 PASS   : TestModifyDocumentation::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 104ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 84ms
 ********* Finished testing of TestModifyDocumentation *********
 ```
 
@@ -1663,27 +1667,16 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 104ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-20.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00019.log`
 
 ```text
 ********* Start testing of TestModifyFunction *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestModifyFunction::initTestCase()
 QINFO  : TestModifyFunction::testOwnershipTransfer() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [44ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [44ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestModifyFunction::testOwnershipTransfer()
-QINFO  : TestModifyFunction::testWithApiVersion() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [40ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
    [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
    [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
    [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
@@ -1692,8 +1685,30 @@ QINFO  : TestModifyFunction::testWithApiVersion() qt.shiboken: CLANG v23/0.64 ta
    [41ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
    [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
    [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestModifyFunction::testOwnershipTransfer()
+QINFO  : TestModifyFunction::testWithApiVersion() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [42ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestModifyFunction::testWithApiVersion()
 QINFO  : TestModifyFunction::testAllowThread() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [36ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [36ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [36ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [36ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestModifyFunction::testAllowThread()
+QINFO  : TestModifyFunction::testRenameArgument(fixed_string) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
    [43ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
    [43ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
    [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
@@ -1702,29 +1717,18 @@ QINFO  : TestModifyFunction::testAllowThread() qt.shiboken: CLANG v23/0.64 targe
    [43ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
    [43ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
    [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestModifyFunction::testAllowThread()
-QINFO  : TestModifyFunction::testRenameArgument(fixed_string) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [44ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [45ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [44ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestModifyFunction::testRenameArgument(fixed_string)
 QINFO  : TestModifyFunction::testRenameArgument(regular_expression) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [41ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [33ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [33ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [33ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestModifyFunction::testRenameArgument(regular_expression)
 QINFO  : TestModifyFunction::invalidateAfterUse() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
    [45ms] Generated class model (5).                                  [\x1b[0;32mOK\x1b[0m]
@@ -1738,72 +1742,17 @@ QINFO  : TestModifyFunction::invalidateAfterUse() qt.shiboken: CLANG v23/0.64 ta
    [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestModifyFunction::invalidateAfterUse()
 QINFO  : TestModifyFunction::testGlobalFunctionModification() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [43ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [43ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [43ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [43ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestModifyFunction::testGlobalFunctionModification()
 QINFO  : TestModifyFunction::testScopedModifications(none) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [40ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [40ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [40ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [40ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [40ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [40ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [40ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [40ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [40ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestModifyFunction::testScopedModifications(none)
-QINFO  : TestModifyFunction::testScopedModifications(modify-function1) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [40ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [40ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [40ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [40ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [40ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [40ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [40ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [40ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [40ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestModifyFunction::testScopedModifications(modify-function1)
-QINFO  : TestModifyFunction::testScopedModifications(modify-function2) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [38ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [38ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [38ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [38ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [38ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [38ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [38ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [38ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [38ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestModifyFunction::testScopedModifications(modify-function2)
-QINFO  : TestModifyFunction::testScopedModifications(typesystem-on) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [41ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestModifyFunction::testScopedModifications(typesystem-on)
-QINFO  : TestModifyFunction::testScopedModifications(class-on) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [41ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
-PASS   : TestModifyFunction::testScopedModifications(class-on)
-QINFO  : TestModifyFunction::testScopedModifications(baseclass-on) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
    [43ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
    [43ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
    [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
@@ -1813,23 +1762,78 @@ QINFO  : TestModifyFunction::testScopedModifications(baseclass-on) qt.shiboken: 
    [43ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
    [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
    [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestModifyFunction::testScopedModifications(none)
+QINFO  : TestModifyFunction::testScopedModifications(modify-function1) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [41ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestModifyFunction::testScopedModifications(modify-function1)
+QINFO  : TestModifyFunction::testScopedModifications(modify-function2) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [40ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [40ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [40ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [40ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [40ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [40ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [40ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestModifyFunction::testScopedModifications(modify-function2)
+QINFO  : TestModifyFunction::testScopedModifications(typesystem-on) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [42ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestModifyFunction::testScopedModifications(typesystem-on)
+QINFO  : TestModifyFunction::testScopedModifications(class-on) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [43ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [44ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [44ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [44ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [44ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [44ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [44ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [44ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [44ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+PASS   : TestModifyFunction::testScopedModifications(class-on)
+QINFO  : TestModifyFunction::testScopedModifications(baseclass-on) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
+   [44ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [44ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [44ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [44ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [44ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [44ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [44ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [44ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [44ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestModifyFunction::testScopedModifications(baseclass-on)
 QINFO  : TestModifyFunction::testScopedModifications(override-class-on) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [37ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [37ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [37ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [37ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [37ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [37ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [37ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [37ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [37ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [39ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [39ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [39ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [39ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [39ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [39ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [39ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [39ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [39ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestModifyFunction::testScopedModifications(override-class-on)
 PASS   : TestModifyFunction::testSnakeCaseRenaming(s1)
 PASS   : TestModifyFunction::testSnakeCaseRenaming(s2)
 PASS   : TestModifyFunction::testSnakeCaseRenaming(consecutive-uppercase)
 PASS   : TestModifyFunction::cleanupTestCase()
-Totals: 19 passed, 0 failed, 0 skipped, 0 blacklisted, 598ms
+Totals: 19 passed, 0 failed, 0 skipped, 0 blacklisted, 589ms
 ********* Finished testing of TestModifyFunction *********
 ```
 
@@ -1870,12 +1874,12 @@ Totals: 19 passed, 0 failed, 0 skipped, 0 blacklisted, 598ms
 
 ```text
 ********* Start testing of TestMultipleInheritance *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestMultipleInheritance::initTestCase()
 QINFO  : TestMultipleInheritance::testVirtualClass() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestMultipleInheritance::testVirtualClass()
 PASS   : TestMultipleInheritance::cleanupTestCase()
-Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 50ms
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 44ms
 ********* Finished testing of TestMultipleInheritance *********
 ```
 
@@ -1896,38 +1900,38 @@ Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 50ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-22.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00021.log`
 
 ```text
 ********* Start testing of NamespaceTest *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : NamespaceTest::initTestCase()
 QINFO  : NamespaceTest::testNamespaceMembers() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [51ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [51ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [51ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [51ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [51ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [51ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [51ms] Checked for inconsistencies in typesystem (64).             [\x1b[0;32mOK\x1b[0m]
-   [51ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [51ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [44ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [44ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [44ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [44ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [44ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [44ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [44ms] Checked for inconsistencies in typesystem (64).             [\x1b[0;32mOK\x1b[0m]
+   [44ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : NamespaceTest::testNamespaceMembers()
 QINFO  : NamespaceTest::testNamespaceInnerClassMembers() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [40ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [40ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [40ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [40ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [40ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [40ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [40ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
-   [40ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [40ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : NamespaceTest::testNamespaceInnerClassMembers()
 PASS   : NamespaceTest::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 94ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 89ms
 ********* Finished testing of NamespaceTest *********
 ```
 
@@ -1949,38 +1953,38 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 94ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-23.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00022.log`
 
 ```text
 ********* Start testing of TestNestedTypes *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestNestedTypes::initTestCase()
 QINFO  : TestNestedTypes::testNestedTypesModifications() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [44ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [44ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [46ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [46ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [46ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [47ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [47ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [47ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [47ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
+   [47ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [47ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestNestedTypes::testNestedTypesModifications()
 QINFO  : TestNestedTypes::testDuplicationOfNestedTypes() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [52ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [52ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [53ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [53ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [53ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [53ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [53ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [53ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [53ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestNestedTypes::testDuplicationOfNestedTypes()
 PASS   : TestNestedTypes::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 100ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 92ms
 ********* Finished testing of TestNestedTypes *********
 ```
 
@@ -2002,13 +2006,13 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 100ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-24.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00023.log`
 
 ```text
 ********* Start testing of TestNumericalTypedef *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestNumericalTypedef::initTestCase()
 QINFO  : TestNumericalTypedef::testNumericalTypedef() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
    [47ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
@@ -2022,18 +2026,18 @@ QINFO  : TestNumericalTypedef::testNumericalTypedef() qt.shiboken: CLANG v23/0.6
    [47ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestNumericalTypedef::testNumericalTypedef()
 QINFO  : TestNumericalTypedef::testUnsignedNumericalTypedef() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [41ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [42ms] Resolved typedefs (1).                                      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [46ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [46ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [46ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [46ms] Resolved typedefs (1).                                      [\x1b[0;32mOK\x1b[0m]
+   [46ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [47ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [47ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
+   [47ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [47ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestNumericalTypedef::testUnsignedNumericalTypedef()
 PASS   : TestNumericalTypedef::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 92ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 97ms
 ********* Finished testing of TestNumericalTypedef *********
 ```
 
@@ -2055,27 +2059,27 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 92ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-25.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00024.log`
 
 ```text
 ********* Start testing of TestPrimitiveTypeTag *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestPrimitiveTypeTag::initTestCase()
 QINFO  : TestPrimitiveTypeTag::testPrimitiveTypeDefaultConstructor() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [44ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [44ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [44ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [44ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [48ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [48ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [48ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [48ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [48ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestPrimitiveTypeTag::testPrimitiveTypeDefaultConstructor()
 PASS   : TestPrimitiveTypeTag::cleanupTestCase()
-Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 46ms
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 50ms
 ********* Finished testing of TestPrimitiveTypeTag *********
 ```
 
@@ -2096,38 +2100,38 @@ Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 46ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-26.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00025.log`
 
 ```text
 ********* Start testing of TestRefCountTag *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestRefCountTag::initTestCase()
 QINFO  : TestRefCountTag::testReferenceCountTag() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [46ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [46ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [46ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [46ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [46ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [46ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [46ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [46ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [46ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [38ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [38ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [38ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [38ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [38ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [38ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [38ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [38ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [38ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestRefCountTag::testReferenceCountTag()
 QINFO  : TestRefCountTag::testWithApiVersion() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [39ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [39ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [39ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [39ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [39ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [39ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [40ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [35ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [35ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [35ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestRefCountTag::testWithApiVersion()
 PASS   : TestRefCountTag::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 88ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 76ms
 ********* Finished testing of TestRefCountTag *********
 ```
 
@@ -2149,27 +2153,27 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 88ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-27.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00026.log`
 
 ```text
 ********* Start testing of TestReferenceToPointer *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestReferenceToPointer::initTestCase()
 QINFO  : TestReferenceToPointer::testReferenceToPointerArgument() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [53ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [54ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [54ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [54ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [54ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [54ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [54ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [54ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [54ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [43ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [43ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [43ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [43ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestReferenceToPointer::testReferenceToPointerArgument()
 PASS   : TestReferenceToPointer::cleanupTestCase()
-Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 56ms
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 45ms
 ********* Finished testing of TestReferenceToPointer *********
 ```
 
@@ -2190,38 +2194,38 @@ Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 56ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-28.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00027.log`
 
 ```text
 ********* Start testing of TestRemoveField *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestRemoveField::initTestCase()
 QINFO  : TestRemoveField::testRemoveField() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [42ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [41ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [41ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [41ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [41ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestRemoveField::testRemoveField()
 QINFO  : TestRemoveField::testConstExprField() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [42ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [36ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [36ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [36ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestRemoveField::testConstExprField()
 PASS   : TestRemoveField::cleanupTestCase()
-Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 86ms
+Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 79ms
 ********* Finished testing of TestRemoveField *********
 ```
 
@@ -2247,12 +2251,12 @@ Totals: 4 passed, 0 failed, 0 skipped, 0 blacklisted, 86ms
 
 ```text
 ********* Start testing of TestRemoveImplConv *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestRemoveImplConv::initTestCase()
 QINFO  : TestRemoveImplConv::testRemoveImplConv() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestRemoveImplConv::testRemoveImplConv()
 PASS   : TestRemoveImplConv::cleanupTestCase()
-Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 45ms
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 49ms
 ********* Finished testing of TestRemoveImplConv *********
 ```
 
@@ -2273,27 +2277,27 @@ Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 45ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-30.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00029.log`
 
 ```text
 ********* Start testing of TestRemoveOperatorMethod *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestRemoveOperatorMethod::initTestCase()
 QINFO  : TestRemoveOperatorMethod::testRemoveOperatorMethod() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [64ms] Generated class model (6).                                  [\x1b[0;32mOK\x1b[0m]
-   [64ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [64ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [64ms] Resolved typedefs (83).                                     [\x1b[0;32mOK\x1b[0m]
-   [64ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [64ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [64ms] Checked for inconsistencies in typesystem (145).            [\x1b[0;32mOK\x1b[0m]
-   [64ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [64ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [52ms] Generated class model (6).                                  [\x1b[0;32mOK\x1b[0m]
+   [52ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [52ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [52ms] Resolved typedefs (83).                                     [\x1b[0;32mOK\x1b[0m]
+   [52ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [53ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [53ms] Checked for inconsistencies in typesystem (145).            [\x1b[0;32mOK\x1b[0m]
+   [53ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [53ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestRemoveOperatorMethod::testRemoveOperatorMethod()
 PASS   : TestRemoveOperatorMethod::cleanupTestCase()
-Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 66ms
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 55ms
 ********* Finished testing of TestRemoveOperatorMethod *********
 ```
 
@@ -2314,35 +2318,35 @@ Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 66ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-31.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00030.log`
 
 ```text
 ********* Start testing of TestResolveType *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestResolveType::initTestCase()
 QINFO  : TestResolveType::testResolveReturnTypeFromParentScope() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [45ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [45ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in typesystem (64).             [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [46ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [39ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [39ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [39ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [39ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [39ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [39ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [39ms] Checked for inconsistencies in typesystem (64).             [\x1b[0;32mOK\x1b[0m]
+   [39ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [39ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestResolveType::testResolveReturnTypeFromParentScope()
 QINFO  : TestResolveType::testFixDefaultArguments() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-  [568ms] Generated class model (10).                                 [\x1b[0;32mOK\x1b[0m]
-  [569ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-  [569ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-  [569ms] Resolved typedefs (113).                                    [\x1b[0;32mOK\x1b[0m]
-  [569ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-  [569ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-  [569ms] Checked for inconsistencies in typesystem (172).            [\x1b[0;32mOK\x1b[0m]
-  [569ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-  [569ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+  [355ms] Generated class model (10).                                 [\x1b[0;32mOK\x1b[0m]
+  [355ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+  [355ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+  [355ms] Resolved typedefs (113).                                    [\x1b[0;32mOK\x1b[0m]
+  [355ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+  [355ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+  [355ms] Checked for inconsistencies in typesystem (172).            [\x1b[0;32mOK\x1b[0m]
+  [355ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+  [355ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestResolveType::testFixDefaultArguments(int)
 PASS   : TestResolveType::testFixDefaultArguments(int-macro)
 PASS   : TestResolveType::testFixDefaultArguments(int-enum)
@@ -2361,18 +2365,18 @@ PASS   : TestResolveType::testFixDefaultArguments(self from qualified enum)
 PASS   : TestResolveType::testFixDefaultArguments(self from enum)
 PASS   : TestResolveType::testFixDefaultArguments(enum from static field)
 QINFO  : TestResolveType::testCppTypes() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [42ms] Generated class model (3).                                  [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [42ms] Resolved typedefs (83).                                     [\x1b[0;32mOK\x1b[0m]
-   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in typesystem (142).            [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [38ms] Generated class model (3).                                  [\x1b[0;32mOK\x1b[0m]
+   [38ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [38ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [38ms] Resolved typedefs (83).                                     [\x1b[0;32mOK\x1b[0m]
+   [38ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [38ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [38ms] Checked for inconsistencies in typesystem (142).            [\x1b[0;32mOK\x1b[0m]
+   [38ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [39ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestResolveType::testCppTypes()
 PASS   : TestResolveType::cleanupTestCase()
-Totals: 21 passed, 0 failed, 0 skipped, 0 blacklisted, 662ms
+Totals: 21 passed, 0 failed, 0 skipped, 0 blacklisted, 437ms
 ********* Finished testing of TestResolveType *********
 ```
 
@@ -2411,49 +2415,49 @@ Totals: 21 passed, 0 failed, 0 skipped, 0 blacklisted, 662ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-32.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00031.log`
 
 ```text
 ********* Start testing of TestReverseOperators *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestReverseOperators::initTestCase()
 QINFO  : TestReverseOperators::testReverseSum() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [42ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [36ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [36ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [37ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [37ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestReverseOperators::testReverseSum()
 QINFO  : TestReverseOperators::testReverseSumWithAmbiguity() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [43ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [43ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [43ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [43ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [43ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [37ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [38ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [38ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [38ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [38ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [38ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [38ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [38ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [39ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestReverseOperators::testReverseSumWithAmbiguity()
 QINFO  : TestReverseOperators::testSpaceshipOperator() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [43ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [43ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [43ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [43ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [43ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
-   [43ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [44ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [37ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [37ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [37ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [37ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [37ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [37ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [37ms] Checked for inconsistencies in typesystem (61).             [\x1b[0;32mOK\x1b[0m]
+   [37ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [37ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestReverseOperators::testSpaceshipOperator()
 PASS   : TestReverseOperators::cleanupTestCase()
-Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 133ms
+Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 116ms
 ********* Finished testing of TestReverseOperators *********
 ```
 
@@ -2476,124 +2480,124 @@ Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 133ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-33.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00032.log`
 
 ```text
 ********* Start testing of TestTemplates *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestTemplates::initTestCase()
 QINFO  : TestTemplates::testTemplateOnContainers() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [51ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [51ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [52ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [52ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [52ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [52ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [52ms] Checked for inconsistencies in typesystem (68).             [\x1b[0;32mOK\x1b[0m]
-   [52ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [52ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [40ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [40ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [40ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [40ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [40ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [40ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [40ms] Checked for inconsistencies in typesystem (68).             [\x1b[0;32mOK\x1b[0m]
+   [40ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [41ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testTemplateOnContainers()
 QWARN  : TestTemplates::testTemplateWithNamespace() qt.shiboken: Duplicate type entry: 'Url'
 QINFO  : TestTemplates::testTemplateWithNamespace() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [49ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [49ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [49ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [49ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [49ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [49ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [49ms] Checked for inconsistencies in typesystem (65).             [\x1b[0;32mOK\x1b[0m]
-   [49ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [50ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [33ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [33ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in typesystem (65).             [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [33ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testTemplateWithNamespace()
 QINFO  : TestTemplates::testTemplateValueAsArgument() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [60ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [60ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [60ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [60ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [60ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [60ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [60ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [60ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [61ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [35ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [35ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [35ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testTemplateValueAsArgument()
 QINFO  : TestTemplates::testTemplatePointerAsArgument() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [60ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [60ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [60ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [60ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [60ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [60ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [60ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [60ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [61ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [36ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [36ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [37ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testTemplatePointerAsArgument()
 QINFO  : TestTemplates::testTemplateReferenceAsArgument() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [59ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [59ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [59ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [59ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [59ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [59ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [59ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [59ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [59ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [36ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [36ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [36ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [36ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [36ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testTemplateReferenceAsArgument()
 QINFO  : TestTemplates::testTemplateParameterFixup() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [59ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
-   [59ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [59ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [59ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [59ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [59ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [59ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [59ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [59ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated class model (1).                                  [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [33ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [33ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [33ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testTemplateParameterFixup()
 QINFO  : TestTemplates::testInheritanceFromContainterTemplate() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [55ms] Generated class model (3).                                  [\x1b[0;32mOK\x1b[0m]
-   [55ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [55ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [55ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [55ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [56ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [56ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
-   [56ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [56ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated class model (3).                                  [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [33ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [33ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in typesystem (63).             [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [34ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testInheritanceFromContainterTemplate()
 QINFO  : TestTemplates::testTemplateInheritanceMixedWithForwardDeclaration() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [58ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [58ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
-   [58ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [58ms] Resolved typedefs (1).                                      [\x1b[0;32mOK\x1b[0m]
-   [58ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [58ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [58ms] Checked for inconsistencies in typesystem (66).             [\x1b[0;32mOK\x1b[0m]
-   [58ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [58ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated enum model (1).                                   [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [35ms] Resolved typedefs (1).                                      [\x1b[0;32mOK\x1b[0m]
+   [35ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in typesystem (66).             [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [35ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testTemplateInheritanceMixedWithForwardDeclaration()
 QINFO  : TestTemplates::testTemplateInheritanceMixedWithNamespaceAndForwardDeclaration() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [45ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [45ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [45ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in typesystem (67).             [\x1b[0;32mOK\x1b[0m]
-   [45ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [45ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [33ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [33ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [33ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in typesystem (67).             [\x1b[0;32mOK\x1b[0m]
+   [33ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [33ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testTemplateInheritanceMixedWithNamespaceAndForwardDeclaration()
 QINFO  : TestTemplates::testTypedefOfInstantiationOfTemplateClass() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [53ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
-   [53ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [54ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
-   [54ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [54ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [54ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [54ms] Checked for inconsistencies in typesystem (65).             [\x1b[0;32mOK\x1b[0m]
-   [54ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [54ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated class model (0).                                  [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [35ms] Generated namespace model (1).                              [\x1b[0;32mOK\x1b[0m]
+   [35ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [35ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in typesystem (65).             [\x1b[0;32mOK\x1b[0m]
+   [35ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [35ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestTemplates::testTypedefOfInstantiationOfTemplateClass()
 QINFO  : TestTemplates::testContainerTypeIncompleteArgument() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestTemplates::testContainerTypeIncompleteArgument()
@@ -2608,7 +2612,7 @@ PASS   : TestTemplates::testTemplateTypeDefs(nested-class)
 QINFO  : TestTemplates::testTemplateTypeAliases() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestTemplates::testTemplateTypeAliases()
 PASS   : TestTemplates::cleanupTestCase()
-Totals: 18 passed, 0 failed, 0 skipped, 0 blacklisted, 830ms
+Totals: 18 passed, 0 failed, 0 skipped, 0 blacklisted, 590ms
 ********* Finished testing of TestTemplates *********
 ```
 
@@ -2648,13 +2652,13 @@ Totals: 18 passed, 0 failed, 0 skipped, 0 blacklisted, 830ms
 
 ```text
 ********* Start testing of TestTopoSort *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestTopoSort::initTestCase()
 PASS   : TestTopoSort::testTopoSort(DAG)
 PASS   : TestTopoSort::testTopoSort(No edges)
 PASS   : TestTopoSort::testTopoSort(Cyclic)
 PASS   : TestTopoSort::cleanupTestCase()
-Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 2ms
+Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 1ms
 ********* Finished testing of TestTopoSort *********
 ```
 
@@ -2681,7 +2685,7 @@ Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 2ms
 
 ```text
 ********* Start testing of TestTypeRevision *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestTypeRevision::initTestCase()
 QINFO  : TestTypeRevision::testRevisionAttr() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestTypeRevision::testRevisionAttr()
@@ -2694,7 +2698,7 @@ PASS   : TestTypeRevision::testVersion(2.0)
 QINFO  : TestTypeRevision::testVersion(3.0) qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestTypeRevision::testVersion(3.0)
 PASS   : TestTypeRevision::cleanupTestCase()
-Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 214ms
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 189ms
 ********* Finished testing of TestTypeRevision *********
 ```
 
@@ -2719,27 +2723,27 @@ Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 214ms
 ```
 
 <details>
-<summary>Command output · exit 0 · escaped or normalized</summary>
+<summary>Command output · exit 0 · ANSI escapes shown</summary>
 
-[Full output (.gz)](output/x86_64-on-36.log.gz)
+[Raw output in ZIP](evidence/python-pyside6-68aa4991ed07.zip) · `x86_64/ON/results/entry-00035.log`
 
 ```text
 ********* Start testing of TestValueTypeDefaultCtorTag *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestValueTypeDefaultCtorTag::initTestCase()
 QINFO  : TestValueTypeDefaultCtorTag::testValueTypeDefaultCtorTagArgument() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
-   [46ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
-   [46ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
-   [47ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
-   [47ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
-   [47ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
-   [47ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
-   [47ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
-   [47ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
-   [47ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated class model (2).                                  [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated enum model (0).                                   [\x1b[0;32mOK\x1b[0m]
+   [42ms] Generated namespace model (0).                              [\x1b[0;32mOK\x1b[0m]
+   [42ms] Resolved typedefs (0).                                      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Fixed class inheritance.                                    [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in class model.                 [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in typesystem (62).             [\x1b[0;32mOK\x1b[0m]
+   [42ms] Checked for inconsistencies in function modifications.      [\x1b[0;32mOK\x1b[0m]
+   [42ms] Wrote log files.                                            [\x1b[0;32mOK\x1b[0m]
 PASS   : TestValueTypeDefaultCtorTag::testValueTypeDefaultCtorTagArgument()
 PASS   : TestValueTypeDefaultCtorTag::cleanupTestCase()
-Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 49ms
+Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 44ms
 ********* Finished testing of TestValueTypeDefaultCtorTag *********
 ```
 
@@ -2764,7 +2768,7 @@ Totals: 3 passed, 0 failed, 0 skipped, 0 blacklisted, 49ms
 
 ```text
 ********* Start testing of TestVoidArg *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : TestVoidArg::initTestCase()
 QINFO  : TestVoidArg::testVoidParsedFunction() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestVoidArg::testVoidParsedFunction()
@@ -2773,7 +2777,7 @@ PASS   : TestVoidArg::testVoidPointerParsedFunction()
 QINFO  : TestVoidArg::testVoidAddedFunction() qt.shiboken: CLANG v23/0.64 targeting "x86_64-openruyi-linux"/gnu, 64bit.
 PASS   : TestVoidArg::testVoidAddedFunction()
 PASS   : TestVoidArg::cleanupTestCase()
-Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 142ms
+Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 121ms
 ********* Finished testing of TestVoidArg *********
 ```
 
@@ -2789,7 +2793,7 @@ Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 142ms
 
 <a id="on-38"></a>
 
-## 38. qtxmltosphinxtest · 17 cases · 16 passed, 1 expected failure
+## 38. qtxmltosphinxtest · 16 passed
 
 ```sh
 /usr/share/shiboken6/tests/qtxmltosphinxtest
@@ -2800,7 +2804,7 @@ Totals: 5 passed, 0 failed, 0 skipped, 0 blacklisted, 142ms
 
 ```text
 ********* Start testing of QtXmlToSphinxTest *********
-Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.0), openruyi Creek
+Config: Using QtTest library 6.12.1, Qt 6.12.1 (x86_64-little_endian-lp64 shared (dynamic) release build; by GCC 16.2.1 20261211), openruyi Creek
 PASS   : QtXmlToSphinxTest::initTestCase()
 PASS   : QtXmlToSphinxTest::testTable(emptyString)
 PASS   : QtXmlToSphinxTest::testTable(testSimpleTable)
@@ -2819,13 +2823,13 @@ PASS   : QtXmlToSphinxTest::testTableFormattingIoDevice(multi-line)
 PASS   : QtXmlToSphinxTest::testSnippetExtraction(c++)
 PASS   : QtXmlToSphinxTest::testSnippetExtraction(Python)
 PASS   : QtXmlToSphinxTest::cleanupTestCase()
-Totals: 16 passed, 0 failed, 0 skipped, 0 blacklisted, 9ms
+Totals: 16 passed, 0 failed, 0 skipped, 0 blacklisted, 6ms
 ********* Finished testing of QtXmlToSphinxTest *********
 ```
 
 </details>
 
-The suite marks `testTable(testBrokenTable)` as an expected failure. The other 16 cases passed.
+Qt logged `XFAIL` for an assertion in `testTable(testBrokenTable)`, then reported `PASS` for that case. The suite passed all 16 cases.
 
 | Case | Result |
 |---|---|
@@ -2837,7 +2841,6 @@ The suite marks `testTable(testBrokenTable)` as an expected failure. The other 1
 | `QtXmlToSphinxTest::testTable(testComplexTable)` | PASS |
 | `QtXmlToSphinxTest::testTable(testRowSpan2)` | PASS |
 | `QtXmlToSphinxTest::testTable(testNestedList)` | PASS |
-| `QtXmlToSphinxTest::testTable(testBrokenTable) testBrokenTable fails` | XFAIL |
 | `QtXmlToSphinxTest::testTable(testBrokenTable)` | PASS |
 | `QtXmlToSphinxTest::testTableFormatting(normal)` | PASS |
 | `QtXmlToSphinxTest::testTableFormatting(multi-line)` | PASS |
